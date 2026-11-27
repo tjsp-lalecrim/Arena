@@ -1,5 +1,13 @@
 # Arena_FangCells 0.10.0
 
+## Cópia técnica da ilha de lava (27/11/2026)
+
+`Arena_FangLavaStudy` é módulo de inspeção separado, após DebugHub/Continuation/FangCells. Registra uma entrada central no hub de campanha, somente com debug habilitado. Usa a fixture/RAM existentes, bloqueio de slots e retorno ao título; sem efeito na campanha. [Proposta, evidências e limite](../FANG_CELAS_M02_06A.md#ilha-de-lava--proposta-e-cópia-técnica-27112026).
+
+`doc/mapas/FANG_LAVA_PROPOSTA_M02.json` contém a cadeia-fonte, margens, volumes preservados, marcadores e a **regra não implementada**. `node tools/build-fang-lava-study.cjs` copia Map017 para **Map021/tileset13**, libera somente 60 tiles inferiores/região6 e 25 células secas 3×3, reutilizando o renderizador `arenaGhostPassage`. Paredes de piso normal e demais lava/volumes ficam bloqueados. O tileset13 é cópia privada: não altera flags dos outros mapas. O enigma permanece fechado e todos os eventos de campanha são removidos dessa cópia; os oito marcadores são somente leitura. `data/ArenaFangLavaStudy.json` registra entrada e pontos. Reconstruir a campanha pelo comando canônico e depois executar esse gerador independente para atualizar a cópia; não depende de extrações ignoradas para gerar.
+
+`Esc` oferece pontos, guardar/carregar RAM, continuar e título; RAM é transitória, sem mudança de namespace. `node tools/test-fang-lava-study.cjs` usa Chrome/Playwright do ambiente e servidor canônico, verifica ida/volta desde o corredor da escada, laterais, seis marcadores com ghouls presentes, recursos/quests inalterados, isolamento de saves e duas reconstruções. `python tools/check-fang-lava-study-source.py` é auditoria opcional da instalação, exige o leitor/extratos reutilizados em `tmp/original-review` e `tmp/m02-objects`; compara MAP1/FLOR instalados, gera planta anotada e, se existir a cópia DOS isolada, confere seus saves contra os originais. Nada é extraído no pacote. Sem regras de dano/proteção, combate, coleta, migração de partidas ou alteração do motor.
+
 Os montes das alas secas usam o mesmo evento e recibo dos tesouros das celas, com posições geradas pela matriz. Saves anteriores recebem os eventos novos no Map013 sem mudar a posição. [Cobertura dos tesouros](../FANG_CELAS_M02_06A.md#tesouros-das-alas-secas--primeiro-nível).
 
 As celas opcionais reutilizam chaves, portas e tesouros da campanha. A chave de latão é o item 10. As portas têm self-switch A próprio e os quatro montes são reconciliados pelo recibo `container/<id>`. [Fontes e roteiro](../FANG_CELAS_M02_06A.md#celas-opcionais-de-tesouro--primeiro-nível).

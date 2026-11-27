@@ -69,5 +69,6 @@ var $plugins =
 {"name":"MV_ArchitecturePlanes","status":true,"description":"Planos compartilhados: paredes e piso horizontal contínuo.","parameters":{}},
 {"name":"Arena_RihadArchitecture","status":true,"description":"Seções arquitetônicas de Rihad compiladas sem alterar colisões.","parameters":{}},
 {"name":"Arena_RihadDecor","status":true,"description":"Bases físicas e placas de Rihad; retomada segura.","parameters":{}},
-{"name":"Arena_ArchitectureLab","status":true,"description":"Protótipo RAM de paredes e entradas em quatro orientações; campanha preservada.","parameters":{}}
+{"name":"Arena_ArchitectureLab","status":true,"description":"Protótipo RAM de paredes e entradas em quatro orientações; campanha preservada.","parameters":{}},
+{"name":"Arena_FangLavaStudy","status":true,"description":"Cópia RAM da geometria da ilha; sem regra de risco ou integração de campanha.","parameters":{}}
 ];

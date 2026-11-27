@@ -1,5 +1,34 @@
 # Fang Lair — amostra funcional das celas (M02-06A)
 
+## Ilha de lava — proposta e cópia técnica (27/11/2026)
+
+**Recomendação:** rota inferior de lava sob a parede superior, com proteção local obrigatória e retorno reservado. A geometria está demonstrada em **Map021/RAM**; **a regra de acesso/risco aguarda avaliação do responsável**. Map017, itens, recompensas, MQ02 e prévia pública não mudaram. Campanha: **76/76 e 17/19 encontros; 13/13 e 0/6 tesouros**. Isso não conclui a ilha nem o marco.
+
+**Comprovado e interpretado.** Reutilizados leitor/extrações, segundo LEVL de `42068779.MIF`, `FANG2.INF` e [guia local da quest, PDF5/Notes](wiki/Arena_Fang%20Lair%20(quest)%20-%20UESP%20Wiki%20-%20The%20Unofficial%20Elder%20Scrolls%20Pages.pdf). A [conferência instalada](evidencias/fang-lava-proposta/fonte-verificada.json) confirma 20 células de FLOR `0x0E00`/`LAVACHASM MLAVA.IMG`,17 com parede comum MAP1 `0x1717–0x1A1A` acima; sem MAP2. O leitor técnico consultado anteriormente (`OpenTESArena/MapGeneration.cpp`, planos FLOR/MAP1 e `allowsSwimming`) sustenta a projeção em dois planos, como nas passagens inferiores secas. A [planta/seção anotada](evidencias/fang-lava-proposta/rota-camadas.png) é interpretação dos dados, não captura original nem inferência de material pela cor do automapa. **Incertos:** folga exata em primeira pessoa, tempo/dano de travessia e força/duração das poções. Tentou-se abrir uma cópia isolada no DOSBox, sem janela utilizável para observar o trecho; **não houve observação da travessia original**. Os 22 arquivos de save/catálogo originais comparados continuam idênticos à cópia inicial; extrações e cópia permanecem ignoradas.
+
+| Percurso MIF base-zero → MV de Map017/021 | Função / adaptação |
+| --- | --- |
+| Corredor da escada (88,97) → (15,135), até margem A **(72,58) → (63,18)** | Aproximação seca já acessível; ligação ao primeiro nível preservada na campanha |
+| A → (72,57) → (72,56) → **X72–86/Y55** → (86,56) → (86,57) → (86,58) |20 células-fonte de lava, projetadas com 1 tile útil por módulo 3×3 e cobertura superior nas17 células; não remove parede nem libera toda lava |
+| Margem B **(86,59) → (21,21)**, ilha X84–88/Y59–63 |25 células secas; retorno pela mesma cadeia até A/corredor. Paredes sobre piso normal permanecem sólidas |
+
+Transformação mantida: `MV=(3+3×(92−X),3+3×(Y−53))`. Área opcional, sem exigir acertar o segundo enigma. O guia descreve **duas poções Resist Fire, uma por sentido**, ou um túnel por **Passwall**, sem coordenar o trajeto. O `Docs/Player Guide.pdf` instalado, PDF77/impressa69, descreve a **magia** Resist Fire com chance 30%+2%/nível e duração1 rodada/nível; isso não estabelece os valores de uma poção. PDF80/impressa72: Passwall destrói até 3 paredes permanentemente, com exceções protegidas; Pitfalls remove piso criando túneis inferiores. Passwall exigiria mutação/persistência de paredes e auditoria de atalhos, não sendo a regra de circulação inferior nem recomendado neste recorte.
+
+**Regra proposta, não implementada:**
+
+- Em A, **“Preparar travessia protegida — ida e volta”**, gratuita, máximo duas cargas locais, sem venda, transferência ou acumulação. A oferta gratuita/local é **adaptação do projeto**, não fonte canônica de poções. Evita exigir catálogo, comércio ou resistência geral; precisa de aceite explícito.
+- Entrada desprotegida recusada; uma carga por sentido, reservando a volta antes de sair de A. Proteção impede dano ambiental **só nesse trajeto**, sem expiração, chance aleatória, cura ou bônus de combate. O acesso é condicionado, sem reproduzir o dano/tempo original. Dano residual ou poção comum exigiriam definir fonte, efeito e duração em outra solução.
+- Persistir preparação, fase e reserva. Abortar a ida antes da ilha devolve a reserva sem duplicar; retornar à ilha durante a volta mantém sua carga ativa. A proteção não expira deixando o jogador preso. Sem EXP/recompensa pela travessia.
+- Reusar lava A1, atlas, máscaras/cobertura inferior, ghoul, encontros, `MVStateStore`/recibos e tesouros. Novos contratos limitados à preparação, validação dos dois acessos/reserva, dois encontros e seis fontes. Sem sistema geral de fogo, Passwall, mergulho ou levitação.
+
+**Conteúdo e saves.** Ghouls **(84,61)/(87,61)**, GHOUL.DFA/ITEM41, assets/configuração de campanha existentes, parâmetros provisórios; nenhum combate obrigatório para coletar. Tesouros **(85,60),(88,60),(84,62),(85,62),(86,62),(88,63)**: cinco montes TREASRE2/3 e **CHESTC.IMG/ITEM7 em (85,62)**. Conferir componente/arte/abertura do baú, tratado separadamente na cópia por marcador provisório. IDs planejados `fang.2.enemy.mifX.Y` e `fang.2.treasure.mifX.Y`. Extensão de save aditiva, proteção inicialmente inativa, sem alterar `arena:m01:save-v1`; futuro estado de travessia inválido deve retomar numa margem válida sem apagar ator, recursos, inventário, quests ou recibos. Nenhum save pessoal migrado nesta entrega.
+
+**Demonstração:** [localhost canônico](http://127.0.0.1:8774/) → **Testes / Debug → Campanha e mapas → Fang Lair · ilha de lava (geometria RAM)**. Inicia no corredor da escada; `Esc`: margens, passagem sob parede, ilha, guardar/carregar **em RAM**, título. Percorrer A→B→A e conferir cobertura/marcadores. **Sem dano, preparação, proteção, combate ou coleta**. Slots normais bloqueados; RAM perdida ao fechar/recarregar a página. Campanha e Pages mantêm a ilha bloqueada.
+
+**Verificado:** [Chrome 158, perfil isolado](evidencias/fang-lava-proposta/resultado.json): escada→A→ilha e volta; seis marcadores alcançáveis com dois ghouls estáticos presentes; 120 tentativas laterais sem fuga; corte visual; recursos/atributos/inventário/MQ01/MQ02/recibos inalterados; restauração RAM e recusa de slots; debug desabilitado oculta acesso; duas reconstruções idênticas. Movimento nativo acelerado para colisão, sem alegar teste manual ou de combate. [Contrato](mapas/FANG_LAVA_PROPOSTA_M02.json) · [módulo/reconstrução](plugins/Arena_FangCells.md#cópia-técnica-da-ilha-de-lava-27112026) · [captura](evidencias/fang-lava-proposta/ilha.png). Sem arte nova, alteração do motor, promoção à main, Pages ou release.
+
+**Próximo recorte recomendado:** após decisão sobre **preparação gratuita, duas cargas e proteção sem dano/expiração**, implementar reserva e acessos; integrar os dois ghouls e cinco montes; conferir o baú para completar a sexta fonte. Validar abortos, save na travessia/ilha, retorno e recompensas/coletas únicas. Se essa regra não for aceita, definir consumível/dano antes de habilitar a campanha; não é necessária nova pesquisa geral da dungeon.
+
 
 ## Centro e salas sul: seis encontros finais do primeiro nível — 27/11/2026
 
@@ -31,7 +60,7 @@ Fixture RAM e slot19 descartável. HP letal foi aplicado somente ao inimigo de t
 
 **Roteiro integrado:** de Rihad, viajar a Fang Lair já descoberta. Seguir pela rota normal até a margem MIF(75,83)/MV(75,252), entrar no poço e alcançar a margem(63,93)/MV(111,282). Explorar o centro, voltar ao corredor inferior e seguir ao ramo(59,88) para sair em(59,87)/MV(123,264), nas salas das aranhas. Após uma vitória, salvar/carregar e conferir ausência do encontro/recompensa repetida. Retornar pela mesma rede e continuar pelos enigmas, fragmento e retaliação. Pode ser agrupado à exploração [nordeste/leste abaixo](#alas-nordeste-e-leste--27112026); não é necessário derrotar todos. Hub de celas/RAM preservado, sem comandos redundantes.
 
-**Pendências reais:** geometria e props além do recorte explicitamente auditado; função/representação de EQUIPMEN(50,84); três suportes de origem ainda não projetados; dragon gate exterior/vagonetes e ilustrações seguem seus registros. A ilha de lava, com dois ghouls e seis tesouros, mantém confirmação de rota e regras de risco/proteção próprias. Não confundir76/76encontros com conclusão da dungeon, aprovação manual ou fechamento de MQ02/M02.
+**Pendências reais:** geometria e props além do recorte explicitamente auditado; função/representação de EQUIPMEN(50,84); três suportes de origem ainda não projetados; dragon gate exterior/vagonetes e ilustrações seguem seus registros. A ilha de lava, com dois ghouls e seis tesouros, tem [geometria técnica sustentada e regra de acesso/proteção proposta acima](#ilha-de-lava--proposta-e-cópia-técnica-27112026), aguardando avaliação antes da campanha. Não confundir76/76encontros com conclusão da dungeon, aprovação manual ou fechamento de MQ02/M02.
 
 ## Alas nordeste e leste — 27/11/2026
 
@@ -299,6 +328,8 @@ A adaptação usa as celas erradas já liberadas pelo fluxo existente de MQ02. A
 **Roteiro.** No corredor antes da sala das aranhas, tente abrir uma cela de tesouro. A porta deve pedir latão. No enigma principal, escolha **Cela 1** ou **Cela 3**, vá às extremidades da sala ao sul e recolha as chaves. Volte às portas de tesouro, abra uma com cada chave e recolha os dois montes em cada sala. Salve e carregue. As portas continuam abertas e os montes recolhidos ficam ausentes. Em seguida, resolva o enigma com **Cela 2** e prossiga normalmente. [Arena local](http://127.0.0.1:8774/) · [Evidências automatizadas](evidencias/m02-fang-celas-tesouro/resultado.json)
 
 ## Ilha dos ghouls — verificação da travessia de lava
+
+**Histórico da análise em plano único.** A desconexão abaixo continua válida para a colisão de campanha atual. A interpretação dos dois planos e a demonstração isolada estão na [proposta27/11](#ilha-de-lava--proposta-e-cópia-técnica-27112026); não houve liberação de lava na campanha.
 
 O guia local de Fang Lair (PDF p.5, *Notes* e planta do segundo nível) descreve a ida e a volta por um longo trecho de lava usando **uma poção de resistência ao fogo para cada sentido**. Como alternativa, descreve abrir um túnel com **Passwall**. O guia confirma a travessia no original, mas não indica as células exatas ou uma passagem específica sob a parede. A leitura abaixo usa o segundo `LEVL` de `42068779.MIF`, com o SHA-256 já registrado, e `FANG2.INF` no `GLOBAL.BSA` (`*LAVACHASM MLAVA.IMG`). [Matriz e coordenadas](mapas/FANG_COBERTURA_M02.json)
 
