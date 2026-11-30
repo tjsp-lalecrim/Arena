@@ -1,0 +1,37 @@
+{
+  "url": "https://tjsp-lalecrim.github.io/Arena/",
+  "sourceCommit": "7798d59081993cda97c7fae948c86c2c4243eb3f",
+  "workflow": "https://github.com/tjsp-lalecrim/Arena/actions/runs/46532428047",
+  "infraCommit": "8f3ed48dbbe3c74c945ccb51fa3d35e367adba76",
+  "manifestSha256": "cdc4c8a8670ca71113a1e7d5967d76feeb84065db364804febe5fb05211efc94",
+  "namespace": "arena:m01:save-v1",
+  "runtimeFiles": 454,
+  "totalBytes": 58253725,
+  "browser": "158.0.8127.37",
+  "coverage": {
+    "upperEnemies": 76,
+    "lowerEnemies": 19,
+    "upperTreasures": 13,
+    "lowerTreasures": 6
+  },
+  "status": {
+    "debug": false,
+    "title": [
+      "newGame",
+      "continue",
+      "options"
+    ],
+    "namespace": "arena:m01:save-v1",
+    "item": "Poção de resistência ao fogo",
+    "itemSource": "Items.json?arena-data=fang-fire-protection-v1",
+    "localKeys": []
+  },
+  "errors": [],
+  "retries": [],
+  "checks": [
+    "Every public file size/SHA-256 and exact source/manifest verified",
+    "Public Chrome boots, protection item11/current database revision/module and island geometry, events56/57/60–65/70 present",
+    "Player profile has no debug entry; public origin/namespace unchanged, no personal storage touched"
+  ],
+  "limits": "Publication smoke only; acquisition, native item use, protected traversal, contacts/rewards/treasures and legacy/normal save/load reuse isolated local evidence. Owner manual evaluation pending."
+}

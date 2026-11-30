@@ -3001,7 +3001,17 @@
           ],
           "evidence": "doc/evidencias/fang-ilha-protecao/resultado.json",
           "sourceEvidence": "doc/evidencias/fang-ilha-protecao/fonte-item-bau.json",
-          "manualEvaluation": "pending"
+          "manualEvaluation": "pending",
+          "publication": {
+            "date": "2026-11-30",
+            "sourceCommit": "7798d59081993cda97c7fae948c86c2c4243eb3f",
+            "url": "https://tjsp-lalecrim.github.io/Arena/",
+            "workflow": "https://github.com/tjsp-lalecrim/Arena/actions/runs/46532428047",
+            "manifestSha256": "cdc4c8a8670ca71113a1e7d5967d76feeb84065db364804febe5fb05211efc94",
+            "namespace": "arena:m01:save-v1",
+            "evidence": "doc/evidencias/fang-ilha-pages/resultado.json",
+            "status": "published and public checksums/Chrome opening verified; owner manual campaign evaluation pending"
+          }
         }
       },
       "treasures": [
@@ -3231,5 +3241,51 @@
       ],
       "dependency": "integradas com arte e recompensas provisórias"
     }
-  ]
+  ],
+  "integratedTotals": {
+    "encounters": {
+      "integrated": 95,
+      "total": 95
+    },
+    "treasures": {
+      "integrated": 19,
+      "total": 19
+    },
+    "byLevel": [
+      {
+        "level": 1,
+        "encounters": {
+          "integrated": 76,
+          "total": 76
+        },
+        "treasures": {
+          "integrated": 13,
+          "total": 13
+        }
+      },
+      {
+        "level": 2,
+        "encounters": {
+          "integrated": 19,
+          "total": 19
+        },
+        "treasures": {
+          "integrated": 6,
+          "total": 6
+        }
+      }
+    ],
+    "verifiedAgainst": "ArenaCampaign entries and ArenaFangCells/ArenaFangLava treasure sources in selected package",
+    "scope": "Inventoried encounter/treasure records; not full geometry/prop completion or owner manual acceptance"
+  },
+  "publication": {
+    "date": "2026-11-30",
+    "sourceCommit": "7798d59081993cda97c7fae948c86c2c4243eb3f",
+    "url": "https://tjsp-lalecrim.github.io/Arena/",
+    "workflow": "https://github.com/tjsp-lalecrim/Arena/actions/runs/46532428047",
+    "manifestSha256": "cdc4c8a8670ca71113a1e7d5967d76feeb84065db364804febe5fb05211efc94",
+    "namespace": "arena:m01:save-v1",
+    "evidence": "doc/evidencias/fang-ilha-pages/resultado.json",
+    "status": "published and public checksums/Chrome opening verified; owner manual campaign evaluation pending"
+  }
 }
