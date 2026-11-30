@@ -1,0 +1,9 @@
+{
+  "url": "https://tjsp-lalecrim.github.io/Arena/",
+  "sourceCommitServed": "d783e99ad8b4fb50968da8d3a1acb3153fee5ea9",
+  "manifestSha256": "9b90e64b29613f3a421f7b75b5be03c4edf5aef4f0177635f7dbeb33ae4f992f",
+  "namespace": "arena:m01:save-v1",
+  "requestedSource": "7798d59081993cda97c7fae948c86c2c4243eb3f",
+  "published": false,
+  "reason": "Public-deploy command rejected twice by automatic approval review, alleging missing explicit user authorization; no publish=true run was started. Build-only publish=false run tracked separately."
+}
