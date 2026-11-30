@@ -570,7 +570,7 @@
     "uncertain": "Exact potion strength/duration and original swim/damage timing; CHESTC.IMG opening/component remains distinct from five ordinary treasure piles"
   },
   "proposal": {
-    "status": "awaiting owner decision; no risk/access rule implemented",
+    "status": "superseded by owner decision 2026-11-30; see implementation",
     "recommended": "Local protection with two nonstacking charges prepared at mainland bank, one per leg; mandatory access protection, no real-time expiry. Not a general inventory item/combat resistance.",
     "damage": "Unprotected entry refused; active local crossing protection gives zero environmental lava damage. General lava damage/chance-based resistance not implemented by this MVP proposal.",
     "returnSafety": "Reserve a return charge before outbound entry, preserve crossing/escrow in save. Refund on outbound cancellation before island, never duplicate; returning to island mid-return keeps active return reservation.",
@@ -633,5 +633,15 @@
     "Prototype opens only bounded route and island in technical copy, not all lava",
     "No new art or general swimming/fire/Passwall system",
     "Owner must approve protection/access/supply proposal before campaign integration"
-  ]
+  ],
+  "implementation": {
+    "status": "implemented; isolated Chrome checks passed, manual evaluation pending",
+    "decision": "Owner requires an actual fire protection item; free bank preparation replaced",
+    "configuration": "data/ArenaFangLava.json",
+    "protection": "One consumable grants persistent protection only for this optional environmental route, including return/revisits. Original temporary fire resistance adapted; no general combat effect.",
+    "supply": "Fixed emergency provision near stairs, one vial when inactive and none held; no gold/loot RNG, no rewards. Missing discarded vial recoverable before activation.",
+    "chest": "CHESTC closed and CHESTO open counterpart confirmed in GLOBAL.BSA/FANG2 ITEM7; existing chest frame reused, no new lock invented.",
+    "evidence": "doc/evidencias/fang-ilha-protecao/resultado.json",
+    "sourceEvidence": "doc/evidencias/fang-ilha-protecao/fonte-item-bau.json"
+  }
 }

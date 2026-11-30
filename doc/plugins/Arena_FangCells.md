@@ -1,5 +1,13 @@
 # Arena_FangCells 0.10.0
 
+## Ilha de lava na campanha (30/11/2026)
+
+`Arena_FangLava` após Inventory/Recovery/FangCells, antes de FangLavaStudy. Configuração `data/ArenaFangLava.json`, fonte/item 11, Map017, área `fang-lair.lower`. [Regra, fontes, limites e roteiro](../FANG_CELAS_M02_06A.md#ilha-de-lava-na-campanha--proteção-por-item-30112026). API `state/protected/canActivate/supply/takeTreasure/sync`; consumidores são somente o item e os eventos 70/60–65. `MVStateStore` registra contrato aditivo `arena.fang-lava`; a operação de aplicação é única, e fornecimento/inventário usam rollback conjunto. Consumo pertence a `Scene_ItemBase`, validade/efeito estendidos por `Game_Action` e `Game_BattlerBase`; sem novo caminho de consumo, timers ou imunidade de combate.
+
+Geometria comum `tools/fang-lava-passage.cjs`, usada pelo gerador canônico de Fang Lair e pela cópia técnica. Região 6 é somente a máscara inferior; região 1 bloqueada inclusive nas demais células A1. Passabilidade de Map017 exige proteção nos dois sentidos; sobreposição reutiliza `arenaGhostPassage`. Ghouls restritos à região 4 e mesmos núcleos de encontros/loot. Cinco montes/baú usam recibos existentes e self-switch derivado. Saves sem evento 70 solicitam reload no mesmo lugar; fonte sólida/estado incompatível de travessia têm retomada segura sem alterar recursos/quests. Sem mudança da base do motor ou namespace web.
+
+Reconstrução: `node tools/build-rihad-arrival.cjs`. Verificação focal: `node tools/test-fang-lava-access.cjs`; fonte opcional instalada: `python tools/check-fang-lava-item-source.py`, reutilizando o leitor PKLITE e índice BSA ignorados. O item 11 é conservado/validado pelo gerador; IDs1–10 preservados. `Arena_Inventory` aceita ícones declarados em `ArenaInventory.itemIcons` e reutiliza o ajuste de nome completo para a poção longa. A revisão fixa do cadastro HTTP passa a `fang-fire-protection-v1`, sem parâmetros aleatórios ou namespace novo. O protótipo abaixo continua separado e seu teste original documenta a base fba5518; a regressão vigente da campanha é o teste de acesso/proteção acima.
+
 ## Cópia técnica da ilha de lava (27/11/2026)
 
 `Arena_FangLavaStudy` é módulo de inspeção separado, após DebugHub/Continuation/FangCells. Registra uma entrada central no hub de campanha, somente com debug habilitado. Usa a fixture/RAM existentes, bloqueio de slots e retorno ao título; sem efeito na campanha. [Proposta, evidências e limite](../FANG_CELAS_M02_06A.md#ilha-de-lava--proposta-e-cópia-técnica-27112026).
