@@ -349,5 +349,18 @@
       "id": 6
     }
   ],
-  "labEventId": 8
+  "labEventId": 8,
+  "itemIcons": {
+    "11": {
+      "picture": "arena_icones_v01",
+      "rect": [
+        64,
+        0,
+        32,
+        32
+      ],
+      "hue": 0,
+      "interpretation": "Generic approved flask reused; no claim that gold icon is canonical Resist Fire color"
+    }
+  }
 }

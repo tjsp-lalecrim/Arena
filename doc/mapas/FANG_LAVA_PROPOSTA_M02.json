@@ -1,0 +1,647 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "file": "42068779.MIF",
+    "sha256": "582f039f79a5c428d94a838a8c8ffc0124b35c742dacd41d911d6400e16b02e7",
+    "level": 2,
+    "inf": "FANG2.INF",
+    "map2Present": false,
+    "references": [
+      {
+        "file": "doc/wiki/Arena_Fang Lair (quest) - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf",
+        "pdfPages": [
+          5
+        ],
+        "role": "Map and Notes: two Resist Fire potions, one per leg, or alternate Passwall tunnel; no crossing coordinates"
+      },
+      {
+        "file": "D:/SteamLibrary/steamapps/common/The Elder Scrolls Arena/Docs/Player Guide.pdf",
+        "pdfPages": [
+          77,
+          80
+        ],
+        "printedPages": [
+          69,
+          72
+        ],
+        "role": "Resist Fire spell chance/duration, not potion stats; Passwall destroys walls; Pitfalls tunnels under walls"
+      },
+      {
+        "file": "tmp/original-review/MapGeneration.cpp",
+        "role": "Existing OpenTESArena format reference: FLOR below MAP1; swimming/non-dry chasm. Format interpretation, not observed DOS traversal"
+      }
+    ]
+  },
+  "coordinates": "MIF zero-based; Map017/021 MV=(3+3*(92-X),3+3*(Y-53))",
+  "entryBank": [
+    72,
+    58
+  ],
+  "exitBank": [
+    86,
+    59
+  ],
+  "lava": [
+    {
+      "original": [
+        72,
+        57
+      ],
+      "map1": 0,
+      "flor": 3584
+    },
+    {
+      "original": [
+        72,
+        56
+      ],
+      "map1": 6682,
+      "flor": 3584
+    },
+    {
+      "original": [
+        72,
+        55
+      ],
+      "map1": 6682,
+      "flor": 3584
+    },
+    {
+      "original": [
+        73,
+        55
+      ],
+      "map1": 6682,
+      "flor": 3584
+    },
+    {
+      "original": [
+        74,
+        55
+      ],
+      "map1": 6168,
+      "flor": 3584
+    },
+    {
+      "original": [
+        75,
+        55
+      ],
+      "map1": 6682,
+      "flor": 3584
+    },
+    {
+      "original": [
+        76,
+        55
+      ],
+      "map1": 6168,
+      "flor": 3584
+    },
+    {
+      "original": [
+        77,
+        55
+      ],
+      "map1": 6168,
+      "flor": 3584
+    },
+    {
+      "original": [
+        78,
+        55
+      ],
+      "map1": 6425,
+      "flor": 3584
+    },
+    {
+      "original": [
+        79,
+        55
+      ],
+      "map1": 5911,
+      "flor": 3584
+    },
+    {
+      "original": [
+        80,
+        55
+      ],
+      "map1": 6425,
+      "flor": 3584
+    },
+    {
+      "original": [
+        81,
+        55
+      ],
+      "map1": 6682,
+      "flor": 3584
+    },
+    {
+      "original": [
+        82,
+        55
+      ],
+      "map1": 6168,
+      "flor": 3584
+    },
+    {
+      "original": [
+        83,
+        55
+      ],
+      "map1": 5911,
+      "flor": 3584
+    },
+    {
+      "original": [
+        84,
+        55
+      ],
+      "map1": 6168,
+      "flor": 3584
+    },
+    {
+      "original": [
+        85,
+        55
+      ],
+      "map1": 6425,
+      "flor": 3584
+    },
+    {
+      "original": [
+        86,
+        55
+      ],
+      "map1": 6425,
+      "flor": 3584
+    },
+    {
+      "original": [
+        86,
+        56
+      ],
+      "map1": 6168,
+      "flor": 3584
+    },
+    {
+      "original": [
+        86,
+        57
+      ],
+      "map1": 0,
+      "flor": 3584
+    },
+    {
+      "original": [
+        86,
+        58
+      ],
+      "map1": 0,
+      "flor": 3584
+    }
+  ],
+  "island": [
+    {
+      "original": [
+        84,
+        59
+      ],
+      "map1": 0,
+      "flor": 768
+    },
+    {
+      "original": [
+        85,
+        59
+      ],
+      "map1": 0,
+      "flor": 768
+    },
+    {
+      "original": [
+        86,
+        59
+      ],
+      "map1": 0,
+      "flor": 768
+    },
+    {
+      "original": [
+        87,
+        59
+      ],
+      "map1": 0,
+      "flor": 768
+    },
+    {
+      "original": [
+        88,
+        59
+      ],
+      "map1": 0,
+      "flor": 768
+    },
+    {
+      "original": [
+        84,
+        60
+      ],
+      "map1": 0,
+      "flor": 1024
+    },
+    {
+      "original": [
+        85,
+        60
+      ],
+      "map1": 32779,
+      "flor": 768
+    },
+    {
+      "original": [
+        86,
+        60
+      ],
+      "map1": 0,
+      "flor": 1024
+    },
+    {
+      "original": [
+        87,
+        60
+      ],
+      "map1": 0,
+      "flor": 768
+    },
+    {
+      "original": [
+        88,
+        60
+      ],
+      "map1": 32778,
+      "flor": 768
+    },
+    {
+      "original": [
+        84,
+        61
+      ],
+      "map1": 32824,
+      "flor": 768
+    },
+    {
+      "original": [
+        85,
+        61
+      ],
+      "map1": 0,
+      "flor": 768
+    },
+    {
+      "original": [
+        86,
+        61
+      ],
+      "map1": 0,
+      "flor": 768
+    },
+    {
+      "original": [
+        87,
+        61
+      ],
+      "map1": 32824,
+      "flor": 768
+    },
+    {
+      "original": [
+        88,
+        61
+      ],
+      "map1": 0,
+      "flor": 1024
+    },
+    {
+      "original": [
+        84,
+        62
+      ],
+      "map1": 32778,
+      "flor": 1024
+    },
+    {
+      "original": [
+        85,
+        62
+      ],
+      "map1": 32790,
+      "flor": 768
+    },
+    {
+      "original": [
+        86,
+        62
+      ],
+      "map1": 32778,
+      "flor": 1024
+    },
+    {
+      "original": [
+        87,
+        62
+      ],
+      "map1": 0,
+      "flor": 768
+    },
+    {
+      "original": [
+        88,
+        62
+      ],
+      "map1": 0,
+      "flor": 768
+    },
+    {
+      "original": [
+        84,
+        63
+      ],
+      "map1": 0,
+      "flor": 768
+    },
+    {
+      "original": [
+        85,
+        63
+      ],
+      "map1": 0,
+      "flor": 768
+    },
+    {
+      "original": [
+        86,
+        63
+      ],
+      "map1": 0,
+      "flor": 768
+    },
+    {
+      "original": [
+        87,
+        63
+      ],
+      "map1": 0,
+      "flor": 1024
+    },
+    {
+      "original": [
+        88,
+        63
+      ],
+      "map1": 32779,
+      "flor": 768
+    }
+  ],
+  "preserved": [
+    {
+      "original": [
+        73,
+        56
+      ],
+      "map1": 6168,
+      "flor": 768
+    },
+    {
+      "original": [
+        74,
+        56
+      ],
+      "map1": 5911,
+      "flor": 768
+    },
+    {
+      "original": [
+        85,
+        56
+      ],
+      "map1": 5911,
+      "flor": 768
+    },
+    {
+      "original": [
+        87,
+        56
+      ],
+      "map1": 6682,
+      "flor": 768
+    },
+    {
+      "original": [
+        83,
+        58
+      ],
+      "map1": 5911,
+      "flor": 768
+    },
+    {
+      "original": [
+        83,
+        59
+      ],
+      "map1": 5911,
+      "flor": 768
+    }
+  ],
+  "encounters": [
+    {
+      "original": [
+        84,
+        61
+      ],
+      "flat": 56,
+      "resource": "GHOUL.DFA",
+      "item": 41,
+      "status": "pending",
+      "area": "ilha dos ghouls",
+      "dependency": "lava-access",
+      "plannedId": "fang.2.enemy.mif84.61"
+    },
+    {
+      "original": [
+        87,
+        61
+      ],
+      "flat": 56,
+      "resource": "GHOUL.DFA",
+      "item": 41,
+      "status": "pending",
+      "area": "ilha dos ghouls",
+      "dependency": "lava-access",
+      "plannedId": "fang.2.enemy.mif87.61"
+    }
+  ],
+  "treasures": [
+    {
+      "original": [
+        85,
+        60
+      ],
+      "resource": "TREASRE3.IMG",
+      "item": 6,
+      "flat": 11,
+      "status": "pending",
+      "area": "ilha dos ghouls",
+      "dependency": "acesso pela lava",
+      "plannedId": "fang.2.treasure.mif85.60"
+    },
+    {
+      "original": [
+        88,
+        60
+      ],
+      "resource": "TREASRE2.IMG",
+      "item": 5,
+      "flat": 10,
+      "status": "pending",
+      "area": "ilha dos ghouls",
+      "dependency": "acesso pela lava",
+      "plannedId": "fang.2.treasure.mif88.60"
+    },
+    {
+      "original": [
+        84,
+        62
+      ],
+      "resource": "TREASRE2.IMG",
+      "item": 5,
+      "flat": 10,
+      "status": "pending",
+      "area": "ilha dos ghouls",
+      "dependency": "acesso pela lava",
+      "plannedId": "fang.2.treasure.mif84.62"
+    },
+    {
+      "original": [
+        85,
+        62
+      ],
+      "resource": "CHESTC.IMG",
+      "item": 7,
+      "flat": 22,
+      "status": "pending",
+      "area": "ilha dos ghouls",
+      "dependency": "acesso pela lava; verificar também o componente de baú",
+      "plannedId": "fang.2.treasure.mif85.62"
+    },
+    {
+      "original": [
+        86,
+        62
+      ],
+      "resource": "TREASRE2.IMG",
+      "item": 5,
+      "flat": 10,
+      "status": "pending",
+      "area": "ilha dos ghouls",
+      "dependency": "acesso pela lava",
+      "plannedId": "fang.2.treasure.mif86.62"
+    },
+    {
+      "original": [
+        88,
+        63
+      ],
+      "resource": "TREASRE3.IMG",
+      "item": 6,
+      "flat": 11,
+      "status": "pending",
+      "area": "ilha dos ghouls",
+      "dependency": "acesso pela lava",
+      "plannedId": "fang.2.treasure.mif88.63"
+    }
+  ],
+  "certainty": {
+    "confirmed": "Installed MAP1/FLOR continuity, FLOR0x0E00/FANG2 LAVACHASM, ordinary equal-byte MAP1 walls above17route cells, open banks and island flats; local quest guide explicitly describes lava swim and Passwall alternative",
+    "interpreted": "Two vertical levels: FLOR below MAP1. One-tile lower channel with overhead cutaway adapts this to MV, as previous dry passages. Exact original first-person clearance not measured.",
+    "notObserved": "DOSBox copy launched, but no usable captured game window/traversal; do not claim first-person observation",
+    "uncertain": "Exact potion strength/duration and original swim/damage timing; CHESTC.IMG opening/component remains distinct from five ordinary treasure piles"
+  },
+  "proposal": {
+    "status": "superseded by owner decision 2026-11-30; see implementation",
+    "recommended": "Local protection with two nonstacking charges prepared at mainland bank, one per leg; mandatory access protection, no real-time expiry. Not a general inventory item/combat resistance.",
+    "damage": "Unprotected entry refused; active local crossing protection gives zero environmental lava damage. General lava damage/chance-based resistance not implemented by this MVP proposal.",
+    "returnSafety": "Reserve a return charge before outbound entry, preserve crossing/escrow in save. Refund on outbound cancellation before island, never duplicate; returning to island mid-return keeps active return reservation.",
+    "supply": "Proposed free preparation at entry bank, maximum two route-only charges, no sale/transfer/storage farming. Explicit project adaptation, not a canonical potion source.",
+    "passwall": "Not recommended in this scope: requires wall mutation, protection rules and possible riddle bypass audit. Original spell is not ordinary swimming.",
+    "newDependencies": [
+      "One local passage state/receipt contract and contextual preparation/confirmation",
+      "Bidirectional protected entry checks and additive resume validation",
+      "Two campaign ghoul entries and six treasure sources, including separate chest component check"
+    ],
+    "saves": "No namespace change. Append local passage state with inactive default. Resume in valid bank only for invalid future crossing state, without altering resources, actor, quest or receipts."
+  },
+  "prototype": {
+    "mapId": 21,
+    "tilesetId": 13,
+    "entry": {
+      "id": "technical.fang.lava-study",
+      "mapId": 21,
+      "x": 15,
+      "y": 135,
+      "direction": 8
+    },
+    "points": [
+      {
+        "name": "Escada / corredor existente",
+        "original": [
+          88,
+          97
+        ]
+      },
+      {
+        "name": "Margem A",
+        "original": [
+          72,
+          58
+        ]
+      },
+      {
+        "name": "Sob a parede superior",
+        "original": [
+          79,
+          55
+        ]
+      },
+      {
+        "name": "Ilha / margem B",
+        "original": [
+          86,
+          59
+        ]
+      }
+    ],
+    "riskEnabled": false,
+    "combatEnabled": false,
+    "collectionEnabled": false,
+    "normalSaves": false
+  },
+  "limits": [
+    "Production Map017, quests, encounters, lava collision and rules unchanged",
+    "Prototype opens only bounded route and island in technical copy, not all lava",
+    "No new art or general swimming/fire/Passwall system",
+    "Owner must approve protection/access/supply proposal before campaign integration"
+  ],
+  "implementation": {
+    "status": "implemented; isolated Chrome checks passed, manual evaluation pending",
+    "decision": "Owner requires an actual fire protection item; free bank preparation replaced",
+    "configuration": "data/ArenaFangLava.json",
+    "protection": "One consumable grants persistent protection only for this optional environmental route, including return/revisits. Original temporary fire resistance adapted; no general combat effect.",
+    "supply": "Fixed emergency provision near stairs, one vial when inactive and none held; no gold/loot RNG, no rewards. Missing discarded vial recoverable before activation.",
+    "chest": "CHESTC closed and CHESTO open counterpart confirmed in GLOBAL.BSA/FANG2 ITEM7; existing chest frame reused, no new lock invented.",
+    "evidence": "doc/evidencias/fang-ilha-protecao/resultado.json",
+    "sourceEvidence": "doc/evidencias/fang-ilha-protecao/fonte-item-bau.json"
+  }
+}

@@ -2480,11 +2480,11 @@
         "########################################",
         "########################################",
         "####################..................##",
-        "####################..................##",
-        "##################....................##",
-        "##################....................##",
-        "##################....................##",
-        "##################....................##",
+        "####.....###########..................##",
+        "####.....#########....................##",
+        "####.....#########....................##",
+        "####.....#########....................##",
+        "####.....#########....................##",
         "##################....................##",
         "##################....######.######...##",
         "##################....##.........##...##",
@@ -2522,7 +2522,7 @@
         "####S###################################"
       ],
       "priorWalkable": 129,
-      "walkable": 665,
+      "walkable": 690,
       "encounters": [
         {
           "original": [
@@ -2554,9 +2554,12 @@
           "flat": 56,
           "resource": "GHOUL.DFA",
           "item": 41,
-          "status": "pending",
+          "status": "implemented",
           "area": "ilha dos ghouls",
-          "dependency": "lava-access"
+          "dependency": null,
+          "eventId": 56,
+          "id": "fang.2.enemy.mif84.61",
+          "access": "protected-lower-lava-route"
         },
         {
           "original": [
@@ -2566,9 +2569,12 @@
           "flat": 56,
           "resource": "GHOUL.DFA",
           "item": 41,
-          "status": "pending",
+          "status": "implemented",
           "area": "ilha dos ghouls",
-          "dependency": "lava-access"
+          "dependency": null,
+          "eventId": 57,
+          "id": "fang.2.enemy.mif87.61",
+          "access": "protected-lower-lava-route"
         },
         {
           "original": [
@@ -2920,7 +2926,7 @@
         "classification": {
           "lavaFloor": "FLOR high byte 0x0E",
           "wall": "MAP1 same nonzero high and low bytes, here 0x1717–0x1A1A",
-          "lavaWithWallIsCandidateNotConfirmed": "The same coordinate declares both a lava floor and a wall volume. Underpass clearance or another legitimate crossing is unverified."
+          "lavaWithWallIsCandidateNotConfirmed": "Installed FLOR lava below ordinary MAP1 upper wall supports the bounded lower route in FANG_LAVA_PROPOSTA_M02. Exact first-person clearance is not observed. Campaign still uses the former blocked single-plane collision until access/risk approval."
         },
         "graph": {
           "adjacency": "cardinal, source coordinates, plus previously adapted campaign floor; open MAP1/flat/0x91xx only",
@@ -2933,21 +2939,69 @@
             "openLavaCells": 10
           },
           "connected": false,
-          "minimumWallOverLavaCellsIfIgnoringTheirCollision": 17
+          "minimumWallOverLavaCellsIfIgnoringTheirCollision": 17,
+          "scope": "Historical single-plane audit of campaign collision, not a rejection of the two-plane source interpretation demonstrated separately in Map021."
         },
         "guide": "The guide describes swimming both ways using Resist Fire, or carving a tunnel with Passwall. It does not identify the crossing cells.",
-        "blockedBy": [
-          "No verified crossing of the separating wall volumes",
-          "No implemented map lava damage with protection or Passwall. Normal water and native floor damage do not supply these rules."
-        ],
-        "decision": "Traversal pending. Animated V01 applied to confirmed open lava cells only; wall volumes, collisions, ghoul placements and route conditions preserved.",
+        "blockedBy": [],
+        "decision": "Integrated into campaign with actual consumable Potion of Resist Fire, deterministic supply before crossing and persistent local environmental protection. Free bank preparation superseded. No Passwall, timer or combat fire resistance.",
         "surface": {
           "state": "animated-v01-integrated-visual-evaluation-pending",
           "sourceOpenCells": 210,
           "animatedTiles": 1890,
           "wallOverLavaKept": 17,
           "configuration": "doc/mapas/FANG_LAVA_M02.json",
-          "collision": "unchanged, blocked; no swimming/damage/protection rule added"
+          "collision": "Only60authored region6 lava tiles pass with protection; all other lava/solid region1 remains blocked. Upper walls rendered over lower route."
+        },
+        "proposal": {
+          "contract": "doc/mapas/FANG_LAVA_PROPOSTA_M02.json",
+          "evidence": "doc/evidencias/fang-lava-proposta/resultado.json",
+          "sourceEvidence": "doc/evidencias/fang-lava-proposta/fonte-verificada.json",
+          "mapId": 21,
+          "tilesetId": 13,
+          "campaignMapId": 17,
+          "campaignUnchanged": true,
+          "entryBank": [
+            72,
+            58
+          ],
+          "exitBank": [
+            86,
+            59
+          ],
+          "lavaSourceCells": 20,
+          "upperWallOverLavaCells": 17,
+          "technicalRouteTiles": 60,
+          "geometry": "Source-supported lower channel, native traversal from stair approach through island and back passed in isolated Chrome. No first-person DOS traversal observed.",
+          "ruleStatus": "Implemented by owner item requirement; old free-preparation recommendation superseded. Technical Map021 remains separate.",
+          "coverage": "Campaign L2 encounters19/19 and treasures6/6; manual evaluation pending."
+        },
+        "campaignIntegration": {
+          "configuration": "data/ArenaFangLava.json",
+          "sourceContract": "doc/mapas/FANG_LAVA_PROPOSTA_M02.json",
+          "itemId": 11,
+          "supplyEventId": 70,
+          "supplyOriginal": [
+            88,
+            96
+          ],
+          "entryBank": [
+            72,
+            58
+          ],
+          "exitBank": [
+            86,
+            59
+          ],
+          "environmentalProtection": "Consume one on dry floor of lower level. Persistent only for this route; no expiry/damage while protected; both legs/revisits safe.",
+          "adaptations": [
+            "Guaranteed free one-vial provision before crossing, not original source position or commerce",
+            "Permanent route-only environmental effect replaces original temporary magic/potion resistance; no combat effect",
+            "Existing open chest frame reused for CHESTC, no lock invented"
+          ],
+          "evidence": "doc/evidencias/fang-ilha-protecao/resultado.json",
+          "sourceEvidence": "doc/evidencias/fang-ilha-protecao/fonte-item-bau.json",
+          "manualEvaluation": "pending"
         }
       },
       "treasures": [
@@ -2959,9 +3013,13 @@
           "resource": "TREASRE3.IMG",
           "item": 6,
           "flat": 11,
-          "status": "pending",
+          "status": "integrated",
           "area": "ilha dos ghouls",
-          "dependency": "acesso pela lava"
+          "dependency": null,
+          "eventId": 60,
+          "id": "fang.2.treasure.mif85.60",
+          "access": "protected-lower-lava-route",
+          "presentation": "Existing treasure pile"
         },
         {
           "original": [
@@ -2971,9 +3029,13 @@
           "resource": "TREASRE2.IMG",
           "item": 5,
           "flat": 10,
-          "status": "pending",
+          "status": "integrated",
           "area": "ilha dos ghouls",
-          "dependency": "acesso pela lava"
+          "dependency": null,
+          "eventId": 61,
+          "id": "fang.2.treasure.mif88.60",
+          "access": "protected-lower-lava-route",
+          "presentation": "Existing treasure pile"
         },
         {
           "original": [
@@ -2983,9 +3045,13 @@
           "resource": "TREASRE2.IMG",
           "item": 5,
           "flat": 10,
-          "status": "pending",
+          "status": "integrated",
           "area": "ilha dos ghouls",
-          "dependency": "acesso pela lava"
+          "dependency": null,
+          "eventId": 62,
+          "id": "fang.2.treasure.mif84.62",
+          "access": "protected-lower-lava-route",
+          "presentation": "Existing treasure pile"
         },
         {
           "original": [
@@ -2995,9 +3061,13 @@
           "resource": "CHESTC.IMG",
           "item": 7,
           "flat": 22,
-          "status": "pending",
+          "status": "integrated",
           "area": "ilha dos ghouls",
-          "dependency": "acesso pela lava; verificar também o componente de baú"
+          "dependency": null,
+          "eventId": 63,
+          "id": "fang.2.treasure.mif85.62",
+          "access": "protected-lower-lava-route",
+          "presentation": "Existing open chest frame; original closed-chest appearance adapted, collection removes it"
         },
         {
           "original": [
@@ -3007,9 +3077,13 @@
           "resource": "TREASRE2.IMG",
           "item": 5,
           "flat": 10,
-          "status": "pending",
+          "status": "integrated",
           "area": "ilha dos ghouls",
-          "dependency": "acesso pela lava"
+          "dependency": null,
+          "eventId": 64,
+          "id": "fang.2.treasure.mif86.62",
+          "access": "protected-lower-lava-route",
+          "presentation": "Existing treasure pile"
         },
         {
           "original": [
@@ -3019,21 +3093,40 @@
           "resource": "TREASRE3.IMG",
           "item": 6,
           "flat": 11,
-          "status": "pending",
+          "status": "integrated",
           "area": "ilha dos ghouls",
-          "dependency": "acesso pela lava"
+          "dependency": null,
+          "eventId": 65,
+          "id": "fang.2.treasure.mif88.63",
+          "access": "protected-lower-lava-route",
+          "presentation": "Existing treasure pile"
         }
       ],
       "treasureCoverage": {
         "total": 6,
-        "optional-cell": 0,
-        "dry": 0,
-        "pending": 6
+        "integrated": 6,
+        "pending": 0
+      },
+      "conditionalLavaSourceCells": 20,
+      "coverageStatus": {
+        "encounters": {
+          "integrated": 19,
+          "total": 19,
+          "pending": 0
+        },
+        "treasures": {
+          "integrated": 6,
+          "total": 6,
+          "pending": 0
+        },
+        "access": "All inventoried encounters/treasures accessible through dry corridors and bounded protected lava route; no requirement to defeat both island ghouls.",
+        "geometry": "690 dry source cells plus20conditional lava source cells projected; other volumes/props not declared complete",
+        "manualEvaluation": "pending owner integrated campaign test"
       }
     }
   ],
   "coordinates": "MIF original zero-based. MV x=3+3*(crop.maxX-x), y=3+3*(y-crop.minY). crop=[minX,maxX,minY,maxY].",
-  "method": "Existing campaign plus cardinal flood fill through dry MAP1 zero, flat 8xxx or walk-through brace 91xx. Dry/wet/lava chasm FLOR 12/13/14 excluded from new floor. Solid, diagonal and raised volumes are retained as blocked wherever not already adapted, except the documented correction that restores the fragment room wall. Lower Ghost trench is explicitly bounded by FANG_FANTASMA_ACESSO_M02.json; FLOR12 under ordinary MAP1 walls is projected only along that route, using native walking and overhead visuals.",
+  "method": "Existing campaign plus cardinal flood fill through dry MAP1 zero, flat 8xxx or walk-through brace 91xx. Dry/wet/lava chasm FLOR 12/13/14 excluded from new floor. Solid, diagonal and raised volumes are retained as blocked wherever not already adapted, except the documented correction that restores the fragment room wall. Lower Ghost trench is explicitly bounded by FANG_FANTASMA_ACESSO_M02.json; FLOR12 under ordinary MAP1 walls is projected only along that route, using native walking and overhead visuals. The bounded lava exception follows FANG_LAVA_PROPOSTA_M02 plus ArenaFangLava.json: source20FLOR14 cells are projected lower than17ordinary upper walls, conditional on persistent local item protection. No other lava/normal-floor wall is opened.",
   "materialAreas": [
     {
       "level": 1,
@@ -3110,7 +3203,7 @@
         59,
         63
       ],
-      "dependency": "rota de lava separada por MAP1 sólido; confirmar passagem e regra de lava/proteção ou Passwall (levels[1].lavaAccessAudit)"
+      "dependency": "Integrated protected lower route, two ghouls and six sources. Manual/visual evaluation pending; no further species/art required for this route."
     },
     {
       "level": 2,

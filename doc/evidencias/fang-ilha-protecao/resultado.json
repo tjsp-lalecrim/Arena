@@ -1,0 +1,28 @@
+{
+  "baseline": "eedf7c32ee23aa81422d2c8145762185174fa213",
+  "browser": "158.0.8127.37",
+  "url": "http://127.0.0.1:8774/",
+  "itemId": 11,
+  "routeTiles": 60,
+  "blocked": {
+    "tested": 120,
+    "invalid": 0
+  },
+  "battles": [
+    "fang.2.enemy.mif84.61",
+    "fang.2.enemy.mif87.61"
+  ],
+  "coverage": {
+    "upperEnemies": 76,
+    "lowerEnemies": 19,
+    "upperTreasures": 13,
+    "lowerTreasures": 6
+  },
+  "checks": [
+    "Normal campaign descent to Map017; unprotected bank entry refused with clear message, no resource/quest mutation",
+    "Deterministic one-vial source, duplicate acquisition refused, lost unused vial recoverable; real inventory/confirmation/native consumption once; active use has no effect/consumption; legacy save receives additive state/events without losing progress",
+    "Protected traversal both ways, save/load under roof and on island, all six sources reachable while ghouls alive; two native contacts, transition lock and normal victory/reward once; six container receipts/visual removal persist; real staircase return/revisit retains protection without another vial or repeated rewards; MQ01/MQ02/Ria preserved"
+  ],
+  "errors": [],
+  "limits": "Synthetic accepted fixture, accelerated native route with stationary patrols; lethal HP only for existing ghoul reward/return verification, no balance or new animation claim. Disposable normal slot19/profile, no personal saves. No original DOS route observation or manual approval."
+}

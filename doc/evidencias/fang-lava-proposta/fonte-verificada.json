@@ -1,0 +1,59 @@
+{
+  "source": {
+    "file": "42068779.MIF",
+    "sha256": "582f039f79a5c428d94a838a8c8ffc0124b35c742dacd41d911d6400e16b02e7",
+    "level": 2,
+    "inf": "FANG2.INF",
+    "map2Present": false,
+    "references": [
+      {
+        "file": "doc/wiki/Arena_Fang Lair (quest) - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf",
+        "pdfPages": [
+          5
+        ],
+        "role": "Map and Notes: two Resist Fire potions, one per leg, or alternate Passwall tunnel; no crossing coordinates"
+      },
+      {
+        "file": "D:/SteamLibrary/steamapps/common/The Elder Scrolls Arena/Docs/Player Guide.pdf",
+        "pdfPages": [
+          77,
+          80
+        ],
+        "printedPages": [
+          69,
+          72
+        ],
+        "role": "Resist Fire spell chance/duration, not potion stats; Passwall destroys walls; Pitfalls tunnels under walls"
+      },
+      {
+        "file": "tmp/original-review/MapGeneration.cpp",
+        "role": "Existing OpenTESArena format reference: FLOR below MAP1; swimming/non-dry chasm. Format interpretation, not observed DOS traversal"
+      }
+    ]
+  },
+  "layers": {
+    "MAP1": {
+      "bytes": 20000,
+      "sha256": "563d8cd7730815776d54b511882036623adb4600d34971a8fac4e3caa4752f5b"
+    },
+    "FLOR": {
+      "bytes": 20000,
+      "sha256": "fea2b2c8260469c946919d1c98b13b116803a7bb4d51be8eb1e5106ecbfb8a7f"
+    }
+  },
+  "routeCells": 20,
+  "wallAboveLavaCells": 17,
+  "islandDryCells": 25,
+  "originalAttempt": {
+    "result": "No usable native window or traversal captured; no original first-person clearance observation claimed",
+    "copyOnly": true,
+    "originalSaveFilesCompared": 22,
+    "identicalToUntouchedCopy": true
+  },
+  "certainty": {
+    "confirmed": "Installed MAP1/FLOR continuity, FLOR0x0E00/FANG2 LAVACHASM, ordinary equal-byte MAP1 walls above17route cells, open banks and island flats; local quest guide explicitly describes lava swim and Passwall alternative",
+    "interpreted": "Two vertical levels: FLOR below MAP1. One-tile lower channel with overhead cutaway adapts this to MV, as previous dry passages. Exact original first-person clearance not measured.",
+    "notObserved": "DOSBox copy launched, but no usable captured game window/traversal; do not claim first-person observation",
+    "uncertain": "Exact potion strength/duration and original swim/damage timing; CHESTC.IMG opening/component remains distinct from five ordinary treasure piles"
+  }
+}

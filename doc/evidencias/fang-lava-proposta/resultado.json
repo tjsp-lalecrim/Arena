@@ -1,0 +1,38 @@
+{
+  "baseline": "eedf7c32ee23aa81422d2c8145762185174fa213",
+  "browser": "158.0.8127.37",
+  "url": "http://127.0.0.1:8774/",
+  "mapId": 21,
+  "sourceMap17Unchanged": true,
+  "routeSourceCells": 20,
+  "wallOverLavaCells": 17,
+  "routeTiles": 60,
+  "distances": [
+    211,
+    30,
+    33,
+    6,
+    9,
+    18,
+    3,
+    3,
+    9,
+    81,
+    211
+  ],
+  "blocked": {
+    "tested": 120,
+    "invalid": 0
+  },
+  "markers": 8,
+  "errors": [],
+  "checks": [
+    "Existing title hub opens isolated RAM copy; no direct title command",
+    "Native staircase -> mainland bank -> lower lava route -> island, all6treasure markers reachable with both static ghoul markers alive, reverse route returns to staircase",
+    "Protected ordinary walls and non-authored lava blocked; cutaway rendered; all campaign data/old tilesets/maps unchanged",
+    "Read-only markers, no risk/protection/combat/collection policy implemented, resources/inventory/quests/receipts unchanged",
+    "RAM restore returns correct bank/state; normal slots refused, localStorage unchanged; disabled debug profile hides access",
+    "Two stable technical rebuilds; production Map017 remains byte/logically unchanged"
+  ],
+  "limits": "Technical copy only. Native walk accelerated for passability; no DOS traversal observation, lava damage/protection/potion timing or ghoul battle claim. No personal save."
+}

@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "mapId": 17,
+  "areaId": "fang-lair.lower",
+  "itemId": 11,
+  "entryBank": [
+    63,
+    18
+  ],
+  "exitBank": [
+    21,
+    21
+  ],
+  "islandBounds": [
+    14,
+    20,
+    28,
+    34
+  ],
+  "supply": {
+    "id": "fang.lava.resist-fire.supply",
+    "eventId": 70,
+    "original": [
+      88,
+      96
+    ],
+    "position": [
+      15,
+      132
+    ]
+  },
+  "treasures": [
+    {
+      "id": "fang.2.treasure.mif85.60",
+      "eventId": 60,
+      "original": [
+        85,
+        60
+      ],
+      "position": [
+        24,
+        24
+      ],
+      "chest": false
+    },
+    {
+      "id": "fang.2.treasure.mif88.60",
+      "eventId": 61,
+      "original": [
+        88,
+        60
+      ],
+      "position": [
+        15,
+        24
+      ],
+      "chest": false
+    },
+    {
+      "id": "fang.2.treasure.mif84.62",
+      "eventId": 62,
+      "original": [
+        84,
+        62
+      ],
+      "position": [
+        27,
+        30
+      ],
+      "chest": false
+    },
+    {
+      "id": "fang.2.treasure.mif85.62",
+      "eventId": 63,
+      "original": [
+        85,
+        62
+      ],
+      "position": [
+        24,
+        30
+      ],
+      "chest": true
+    },
+    {
+      "id": "fang.2.treasure.mif86.62",
+      "eventId": 64,
+      "original": [
+        86,
+        62
+      ],
+      "position": [
+        21,
+        30
+      ],
+      "chest": false
+    },
+    {
+      "id": "fang.2.treasure.mif88.63",
+      "eventId": 65,
+      "original": [
+        88,
+        63
+      ],
+      "position": [
+        15,
+        33
+      ],
+      "chest": false
+    }
+  ],
+  "source": {
+    "item": "Potion of Resist Fire",
+    "nameTranslation": "Poção de resistência ao fogo",
+    "originalPrice": 75,
+    "localPrice": 0,
+    "description": "Existing vial icon; iridescent liquid described in original. Deterministic provision near stairs is project adaptation."
+  },
+  "effect": "Consume one in dry floor of Fang Lair level2. Persistent environmental protection only for the authored island route, both ways and revisits. No combat fire resistance, timer, healing or random resistance roll."
+}

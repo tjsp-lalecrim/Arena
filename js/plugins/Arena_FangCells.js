@@ -8,7 +8,7 @@ var ArenaFangCells;
 (function(){'use strict';var pending=false;
  DataManager._databaseFiles.push({name:'$arenaFangCells',src:'ArenaFangCells.json'});
  // Content-contract revision only. Editor/file storage and save namespace unchanged.
- if(/^https?:$/.test(location.protocol))DataManager._databaseFiles.forEach(function(f){if(f.name==='$dataItems')f.src='Items.json?arena-data=fang-brass-key-v1';});
+ if(/^https?:$/.test(location.protocol))DataManager._databaseFiles.forEach(function(f){if(f.name==='$dataItems')f.src='Items.json?arena-data=fang-fire-protection-v1';});
  function c(){return $arenaFangCells;}
  function here(){return $gameMap&&$gameMap.mapId()===c().mapId;}
  function below(){return $gameMap&&$gameMap.mapId()===c().lower.mapId;}
