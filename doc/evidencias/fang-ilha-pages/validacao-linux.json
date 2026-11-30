@@ -1,0 +1,26 @@
+{
+  "sourceCommit": "7798d59081993cda97c7fae948c86c2c4243eb3f",
+  "infraCommit": "8925809836e61bf50ec7a99f253c5d606f5a63f8",
+  "workflow": "https://github.com/tjsp-lalecrim/Arena/actions/runs/46528562271",
+  "inputs": {"publish": false, "source_sha": "7798d59081993cda97c7fae948c86c2c4243eb3f"},
+  "build": "success",
+  "deploy": "skipped",
+  "platform": "linux",
+  "namespace": "arena:m01:save-v1",
+  "runtimeFiles": 454,
+  "totalBytes": 58253725,
+  "manifestSha256": "cdc4c8a8670ca71113a1e7d5967d76feeb84065db364804febe5fb05211efc94",
+  "artifact": {
+    "id": 15431026709,
+    "url": "https://github.com/tjsp-lalecrim/Arena/actions/runs/46528562271/artifacts/15431026709",
+    "bytes": 44534071,
+    "sha256": "aca5df00f1f2a11e0b5a26c32722f07dbd1d78ff6efc7d6cb30545d431f44cbc"
+  },
+  "checks": [
+    "Exact source checkout; two packages compared deterministically on Linux",
+    "Registered manifest matched; inventory, path case, size and checksum validation succeeded",
+    "Player profile debug disabled; stable web namespace preserved",
+    "No publication occurred: deploy skipped because publish=false"
+  ],
+  "pending": "Authenticated publish=true dispatch was rejected twice by automatic approval review before execution, alleging absent explicit publication authorization despite the current user request. No alternate deployment attempted; public source remains d783e99. Fresh confirmation requested from owner."
+}
