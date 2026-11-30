@@ -1,6 +1,6 @@
 // Fang Lair campaign and connected dry wings, using provisional runtime tiles.
 const fs=require('fs'),path=require('path'),R=path.resolve(__dirname,'..');
-const read=f=>JSON.parse(fs.readFileSync(path.join(R,f),'utf8')),write=(n,v,atlas)=>{if(n==='Map013'||n==='Map017')require('./m02-dungeon-objects.cjs')(n,v);if(n==='Map017')require('./fang-lava.cjs')(v,atlas);return fs.writeFileSync(path.join(R,'data/'+n+'.json'),(Array.isArray(v)?'[\n'+v.map(x=>JSON.stringify(x)).join(',\n')+'\n]':v.data&&v.events?JSON.stringify(v):JSON.stringify(v,null,2))+'\n');};
+const read=f=>JSON.parse(fs.readFileSync(path.join(R,f),'utf8')),write=(n,v,atlas)=>{if(n==='Map013'||n==='Map017')require('./m02-dungeon-objects.cjs')(n,v);if(n==='Map017'){require('./fang-lava.cjs')(v,atlas);require('./fang-lava-passage.cjs')(v,atlas);v.arenaLavaAccess={version:1};const sets=read('data/Tilesets.json');for(let i=2240;i<2288;i++)sets[11].flags[i]=0;fs.writeFileSync(path.join(R,'data/Tilesets.json'),'[\n'+sets.map(x=>JSON.stringify(x)).join(',\n')+'\n]\n');}return fs.writeFileSync(path.join(R,'data/'+n+'.json'),(Array.isArray(v)?'[\n'+v.map(x=>JSON.stringify(x)).join(',\n')+'\n]':v.data&&v.events?JSON.stringify(v):JSON.stringify(v,null,2))+'\n');};
 const installAtlas=require('./m02-surface-atlas.cjs');
 const materialSpec=require('../doc/arte/m02-tilesets/fang.json');
 const materialPlan=require('../doc/mapas/FANG_MATERIAIS_M02.json');
@@ -159,6 +159,19 @@ module.exports=function(){
  staffEvent.note='FANG2 MAP1 0x8066 at (64,75): CHAOS1.DFA / ITEM13';
  lowerEvents[staff.eventId]=staffEvent;
  const lowerEntries=addEncounters(lowerPlan,lowerEvents,[{id:'fang.lower.approach.skeleton.01',eventId:3,sourceOriginal:layout.anchors.skeleton}]);
+ const lava=read('data/ArenaFangLava.json');
+ for(const chest of lava.treasures){
+  if(lowerEvents[chest.eventId])throw Error('Lava treasure event occupied');
+  const image={...read('data/Map008.json').events[138].pages[0].image};
+  if(chest.chest)image.pattern=1;
+  lowerEvents[chest.eventId]=collectible(chest.eventId,(chest.chest?'Baú':'Tesouro')+' / '+chest.id,chest.position,'ArenaFangLava.takeTreasure(this);',image);
+ }
+ const supply=event(lava.supply.eventId,'Provisão de resistência ao fogo',lava.supply.position,'ArenaFangLava.supply(this);',true);
+ supply.note='Project adaptation: deterministic one-vial source; no original fixed potion placement claimed';
+ supply.pages[0].image={...read('data/Map008.json').events[138].pages[0].image,pattern:2};
+ supply.pages[0].through=false;
+ lowerEvents[supply.id]=supply;
+
  write('Map'+String(lower.mapId).padStart(3,'0'),{...read('data/Map001.json'),...terrain(lowerPlan,3,2,atlas,lower.stair),
   tilesetId:materialSpec.tilesetId,displayName:'',note:'FANG2: escada, alas secas, segundo enigma e sala do fragmento. Atlas da mina V01.',
   encounterList:[],scrollType:0,parallaxName:'',specifyBattleback:false,events:lowerEvents},atlas);
@@ -176,6 +189,10 @@ module.exports=function(){
  items[optional.itemId]={...items[8],id:optional.itemId,name:'Chave de latão de Fang Lair',
   description:'Abre uma das duas celas opcionais de tesouro. Uma chave é usada por fechadura.',
   note:'fang.brass-key'};
+ if(items[lava.itemId]&&!items[lava.itemId].note.includes('ArenaLavaProtection'))throw Error('Fire potion item ID occupied');
+ items[lava.itemId]={...items[2],id:lava.itemId,name:'Poção de resistência ao fogo',price:0,occasion:2,effects:[],
+  description:'Líquido iridescente. Use no piso seco do nível 2 de Fang Lair. Protege a passagem da ilha, ida, volta e revisitas; não expira no combate. Sem efeito de combate.',
+  note:'<ArenaLavaProtection>\nPotion of Resist Fire: original fire resistance, price75. Persistent local exploration effect and deterministic provision adapted.'};
  write('Items',items);
  Object.assign(campaign.areas.find(area=>area.id===lower.areaId),{mapId:lower.mapId,encounters:{
   schemaVersion:1,mapId:lower.mapId,areaId:lower.areaId,completionQuestId:c.questId,

@@ -2447,6 +2447,15 @@
             "ground": 62,
             "animationWait": 10
           },
+          "5": {
+            "file": "$Arena_ghoul_walk_v01",
+            "cell": [
+              64,
+              64
+            ],
+            "ground": 62,
+            "animationWait": 10
+          },
           "10": {
             "file": "$Arena_hell_hound_walk_v01",
             "cell": [
@@ -2494,6 +2503,50 @@
             "sourceFlat": "FANG2 flat53 SKELETON.DFA / ITEM38",
             "enemyId": 4,
             "troopId": 5,
+            "questSpecific": true,
+            "radius": 2,
+            "interval": 90,
+            "regions": [
+              4
+            ],
+            "scale": 1
+          },
+          {
+            "id": "fang.2.enemy.mif84.61",
+            "eventId": 56,
+            "origin": [
+              27,
+              27
+            ],
+            "sourceOriginal": [
+              84,
+              61
+            ],
+            "sourceFlat": "FANG2 flat56 GHOUL.DFA / ITEM41",
+            "enemyId": 5,
+            "troopId": 6,
+            "questSpecific": true,
+            "radius": 2,
+            "interval": 90,
+            "regions": [
+              4
+            ],
+            "scale": 1
+          },
+          {
+            "id": "fang.2.enemy.mif87.61",
+            "eventId": 57,
+            "origin": [
+              18,
+              27
+            ],
+            "sourceOriginal": [
+              87,
+              61
+            ],
+            "sourceFlat": "FANG2 flat56 GHOUL.DFA / ITEM41",
+            "enemyId": 5,
+            "troopId": 6,
             "questSpecific": true,
             "radius": 2,
             "interval": 90,

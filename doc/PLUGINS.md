@@ -260,3 +260,6 @@ Arena_Spider0.2.0: um exemplar de batalha/patrulha, Enemy9/Troop10, área privad
 `Arena_RihadDecor` após Arena_RihadDirections: [bases físicas, placas, seções de entrada e retomada segura](plugins/Arena_RihadDecor.md). Colisão nativa compilada, âncora explícita das fontes, montagem arquitetônica com assets existentes; sem retângulos de imagem como obstáculo ou alteração de quest.
 
 `MV_ArchitecturePlanes` → `Arena_RihadArchitecture` → `Arena_RihadDecor`: geometria compartilhada do protótipo, seções urbanas compiladas e montagem/colisão anterior. [Contratos, limites e reconstrução](plugins/Arena_RihadDecor.md#arquitetura-gradual-na-campanha--26112026). `Arena_ArchitectureLab` usa o mesmo núcleo e permanece condicionado ao hub de desenvolvimento; sem nova disponibilidade pública de debug.
+## Ilha de lava de Fang Lair
+
+Arena_FangLava0.1.0: item11, provisão determinística, proteção persistente local e seis fontes no Map017; integra-se aos núcleos de itens, estado, encontros e loot. Sem imunidade de combate ou timer. [Configuração, ordem, API e regressão](plugins/Arena_FangCells.md#ilha-de-lava-na-campanha-30112026).

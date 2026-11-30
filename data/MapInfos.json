@@ -19,5 +19,6 @@ null,
 {"id":17,"expanded":true,"name":"M02-07 Fang Lair — nível 2","order":17,"parentId":13,"scrollX":0,"scrollY":0},
 {"id":18,"name":"Pousada do portão","order":18,"parentId":9,"expanded":true,"scrollX":0,"scrollY":0},
 {"id":19,"name":"Arquitetura — quatro orientações (RAM)","order":19,"parentId":0,"expanded":true,"scrollX":0,"scrollY":0},
-{"id":20,"name":"Rihad — cópia de fachadas (RAM)","order":20,"parentId":0,"expanded":true,"scrollX":0,"scrollY":0}
+{"id":20,"name":"Rihad — cópia de fachadas (RAM)","order":20,"parentId":0,"expanded":true,"scrollX":0,"scrollY":0},
+{"id":21,"expanded":true,"name":"Fang Lair — lava (geometria RAM)","order":21,"parentId":0,"scrollX":0,"scrollY":0}
 ]

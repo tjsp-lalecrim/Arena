@@ -1,0 +1,80 @@
+{
+  "item": {
+    "name": "Potion of Resist Fire",
+    "translation": "Poção de resistência ao fogo",
+    "catalog": "Local Arena_Potions PDF1–2; original ACD.EXE decompressed read-only using existing reader",
+    "exeSha256": "40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d",
+    "unpackedSha256": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+    "namesOffset": "0x3E2CD",
+    "pricesOffset": "0x3E420",
+    "names": [
+      "Potion of Stamina",
+      "Potion of Strength",
+      "Potion of Healing",
+      "Potion of Restore Power",
+      "Potion of Resist Fire",
+      "Potion of Resist Cold",
+      "Potion of Resist Shock",
+      "Potion of Cure Disease",
+      "Potion of Heal True",
+      "Potion of Levitation",
+      "Potion of Resist Poison",
+      "Potion of Free Action",
+      "Potion of Cure Poison",
+      "Potion of Invisibility",
+      "Potion of Purification"
+    ],
+    "prices": [
+      25,
+      50,
+      50,
+      75,
+      75,
+      75,
+      75,
+      100,
+      100,
+      125,
+      125,
+      150,
+      200,
+      250,
+      500
+    ],
+    "spellListNameOffset": 1242,
+    "wiki": "Potion effect equals spell cast at level16; Resist Fire price75; iridescent multicolored liquid, no unique bottle model established"
+  },
+  "chest": {
+    "original": [
+      85,
+      62
+    ],
+    "flat": 22,
+    "item": 7,
+    "resources": [
+      {
+        "resource": "CHESTC.IMG",
+        "archiveOffset": 2246289,
+        "sha256": "6ef1eb9cbb9d3e55809554e125d2144c2713ccb464f7f822cb8587b6a002748c",
+        "dimensions": [
+          63,
+          27
+        ],
+        "flags": 0
+      },
+      {
+        "resource": "CHESTO.IMG",
+        "archiveOffset": 2248002,
+        "sha256": "3fd77835ea520b946267a377cec0880950bfc364d26492f7c7e281e4cf4fa6b0",
+        "dimensions": [
+          71,
+          29
+        ],
+        "flags": 0
+      }
+    ],
+    "locksAtChest": [],
+    "interpretation": "CHESTC/CHESTO are prop closed/open states, not a door or separate LOCK at this location. Existing project chest frame reused; already-open appearance adapted. Same container receipt as other treasures."
+  },
+  "limits": "No direct DOS traversal observed. Extracted images/executable remain ignored, never distributed."
+}

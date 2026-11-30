@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "mapId": 21,
+  "tilesetId": 13,
+  "entry": {
+    "id": "technical.fang.lava-study",
+    "mapId": 21,
+    "x": 15,
+    "y": 135,
+    "direction": 8
+  },
+  "points": [
+    {
+      "name": "Escada / corredor existente",
+      "original": [
+        88,
+        97
+      ],
+      "mapId": 21,
+      "x": 15,
+      "y": 135,
+      "direction": 2
+    },
+    {
+      "name": "Margem A",
+      "original": [
+        72,
+        58
+      ],
+      "mapId": 21,
+      "x": 63,
+      "y": 18,
+      "direction": 2
+    },
+    {
+      "name": "Sob a parede superior",
+      "original": [
+        79,
+        55
+      ],
+      "mapId": 21,
+      "x": 42,
+      "y": 9,
+      "direction": 2
+    },
+    {
+      "name": "Ilha / margem B",
+      "original": [
+        86,
+        59
+      ],
+      "mapId": 21,
+      "x": 21,
+      "y": 21,
+      "direction": 2
+    }
+  ],
+  "riskEnabled": false,
+  "markers": [
+    {
+      "eventId": 1,
+      "type": "ghoul",
+      "original": [
+        84,
+        61
+      ],
+      "plannedId": "fang.2.enemy.mif84.61"
+    },
+    {
+      "eventId": 2,
+      "type": "ghoul",
+      "original": [
+        87,
+        61
+      ],
+      "plannedId": "fang.2.enemy.mif87.61"
+    },
+    {
+      "eventId": 3,
+      "type": "treasure",
+      "original": [
+        85,
+        60
+      ],
+      "plannedId": "fang.2.treasure.mif85.60"
+    },
+    {
+      "eventId": 4,
+      "type": "treasure",
+      "original": [
+        88,
+        60
+      ],
+      "plannedId": "fang.2.treasure.mif88.60"
+    },
+    {
+      "eventId": 5,
+      "type": "treasure",
+      "original": [
+        84,
+        62
+      ],
+      "plannedId": "fang.2.treasure.mif84.62"
+    },
+    {
+      "eventId": 6,
+      "type": "chest-placeholder",
+      "original": [
+        85,
+        62
+      ],
+      "plannedId": "fang.2.treasure.mif85.62"
+    },
+    {
+      "eventId": 7,
+      "type": "treasure",
+      "original": [
+        86,
+        62
+      ],
+      "plannedId": "fang.2.treasure.mif86.62"
+    },
+    {
+      "eventId": 8,
+      "type": "treasure",
+      "original": [
+        88,
+        63
+      ],
+      "plannedId": "fang.2.treasure.mif88.63"
+    }
+  ]
+}
