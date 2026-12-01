@@ -6,6 +6,8 @@
 
 [Objetos de Fang Lair](FANG_CELAS_M02_06A.md#objetos-das-salas-centrosul--01122026):19representações, três suportes com colocação pendente, nenhuma nova recompensa ou correção presumida de geometria. Avaliações manuais/visuais continuam adiadas. A preparação autorizada de assets M03 não inicia MQ03 nem elimina os requisitos de fechamento do M02.
 
+[Lobo da Neve e preparação M03](LOBO_DA_NEVE_M03.md): um exemplar de combate/patrulha, somente no hub RAM; configuração e distribuição de MQ03 pendentes. Golem de Gelo e Warriors exigem conferência própria antes de produzir. [Relação curta por local](FANG_CELAS_M02_06A.md#preparação-de-assets-do-m03--01122026). Objetos integrados em main a3d6afa; nenhum novo Pages ou aceite visual inferido.
+
 ## Referências vigentes
 
 | Referência | Estado conferido |

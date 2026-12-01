@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-01",
+  "creatureIdentity": {
+    "exe": "ACD.EXE",
+    "exeSha256": "40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d",
+    "namesOffset": "0x36DBE",
+    "animationNamesOffset": "0x3E7FF",
+    "index": 4,
+    "name": "Snow Wolf",
+    "pattern": "swolf0@.cfa"
+  },
+  "resources": [
+    {
+      "resource": "SWOLF01.CFA",
+      "archiveOffset": 12914785,
+      "sha256": "e590d1572c294014b81bb943dc5250fac5d770629dc00d0fbffb80980fa34923",
+      "width": 61,
+      "height": 92,
+      "frames": 12,
+      "lookupOffset": 76,
+      "bpp": 6
+    },
+    {
+      "resource": "SWOLF02.CFA",
+      "archiveOffset": 12945477,
+      "sha256": "9d2e039f2c70fe920f34a50c5d218c96c3acb55b7eac40d1e9d0f535ac2cca09",
+      "width": 126,
+      "height": 84,
+      "frames": 8,
+      "lookupOffset": 76,
+      "bpp": 6
+    },
+    {
+      "resource": "SWOLF03.CFA",
+      "archiveOffset": 12976821,
+      "sha256": "439dfa6b7b7198817e2d2fdeb54a5d5a42748c37368dd2391216803f66011ab2",
+      "width": 157,
+      "height": 70,
+      "frames": 8,
+      "lookupOffset": 76,
+      "bpp": 6
+    },
+    {
+      "resource": "SWOLF04.CFA",
+      "archiveOffset": 13007401,
+      "sha256": "9cfbf8a96aa1b89b610eb6a41e2827fa60f0fd29e3d1ccc56943c2f1997de934",
+      "width": 135,
+      "height": 70,
+      "frames": 8,
+      "lookupOffset": 76,
+      "bpp": 5
+    },
+    {
+      "resource": "SWOLF05.CFA",
+      "archiveOffset": 13031209,
+      "sha256": "6fb8d5fc805136df5877f3102f3d9381a3032889a804ff65ee019d8ad076b2d2",
+      "width": 62,
+      "height": 86,
+      "frames": 8,
+      "lookupOffset": 76,
+      "bpp": 4
+    },
+    {
+      "resource": "SWOLF06.CFA",
+      "archiveOffset": 13044161,
+      "sha256": "c8fca6431fee958213f293d306a84ef613b27c9ae7ef42d40df100ace94d07f6",
+      "width": 97,
+      "height": 93,
+      "frames": 3,
+      "lookupOffset": 76,
+      "bpp": 7
+    }
+  ],
+  "references": [
+    "doc/wiki/Arena_Monsters - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf, PDF18–19",
+    "doc/wiki/Arena_Fortress of Ice - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf, PDF1–3",
+    "doc/wiki/Arena_Labyrinthian - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf, PDF2"
+  ],
+  "appearance": "Original SWOLF shows white bulky ruff, strong long canid body, blue eyes, dark muzzle and cold mouth spell frames. Not a recolor of approved ordinary Wolf. Coat layering and top-down projection are project adaptations.",
+  "originalAbilities": {
+    "hitPoints": [
+      15,
+      30
+    ],
+    "damage": [
+      1,
+      12
+    ],
+    "spell": "Ice Bolt",
+    "casterLevel": 6,
+    "experience": "HP*10+150 (300–450)",
+    "loot": "unknown in available source",
+    "pendingAdaptation": "Ice action/animation, Mana/tempo/cold protection and campaign rewards assessed with the MQ03 combat configuration; no spell or resistance silently imported."
+  },
+  "limits": "Read-only original GLOBAL.BSA/PAL.COL and prior decoder/exe reader; no new DOS gameplay. Original images remain ignored; no map-count/placement claim."
+}

@@ -1,0 +1,620 @@
+{
+  "battle": {
+    "source": "art/masters/snow-wolf-v01/battle-source.png",
+    "sourceSha256": "ef1496ed29483bed49a0b466d0db0d587e169c2686519c126fd7f9ec1fba7579",
+    "output": "img/enemies/Arena_Combat_snow_wolf_v01.png",
+    "outputSha256": "f45cbc0f669aff4e9e53bce789d8a043dff615348c865ac59daf1a9b811d8ac2",
+    "cell": [
+      192,
+      128
+    ],
+    "ground": 120,
+    "scale": 0.4067796610169492,
+    "frames": [
+      {
+        "row": 0,
+        "pattern": 0,
+        "sourceRect": [
+          25,
+          57,
+          335,
+          234
+        ],
+        "placement": [
+          33,
+          48
+        ],
+        "alphaBox": [
+          33,
+          48,
+          159,
+          120
+        ],
+        "sha256": "756681dcb8695702d0e0c516a3fd1e1403ef9ef8f553b981bd0e1f7f70a22cc8"
+      },
+      {
+        "row": 0,
+        "pattern": 1,
+        "sourceRect": [
+          387,
+          56,
+          696,
+          233
+        ],
+        "placement": [
+          33,
+          48
+        ],
+        "alphaBox": [
+          33,
+          48,
+          159,
+          120
+        ],
+        "sha256": "0ccf860dc1926336f91c952744602b74f067c43c5aac6afac43dc8be0ca1d9bd"
+      },
+      {
+        "row": 0,
+        "pattern": 2,
+        "sourceRect": [
+          748,
+          51,
+          1059,
+          234
+        ],
+        "placement": [
+          32,
+          46
+        ],
+        "alphaBox": [
+          32,
+          46,
+          159,
+          120
+        ],
+        "sha256": "47c756ca8b5ffab684a35cbd092a52b884dbd083cb399b074551ad8c5221ea1d"
+      },
+      {
+        "row": 0,
+        "pattern": 3,
+        "sourceRect": [
+          1110,
+          62,
+          1421,
+          234
+        ],
+        "placement": [
+          32,
+          50
+        ],
+        "alphaBox": [
+          32,
+          50,
+          159,
+          120
+        ],
+        "sha256": "260531ed4bfd6dc7de06c25a53f0de07148ec4811b0154fa241c7006e5fa11e5"
+      },
+      {
+        "row": 1,
+        "pattern": 0,
+        "sourceRect": [
+          16,
+          344,
+          329,
+          504
+        ],
+        "placement": [
+          29,
+          55
+        ],
+        "alphaBox": [
+          29,
+          55,
+          156,
+          120
+        ],
+        "sha256": "ced1a7f0ab7743529db123b11a219bc89b2fc5524e5897cbc86c25acc880afb7"
+      },
+      {
+        "row": 1,
+        "pattern": 1,
+        "sourceRect": [
+          376,
+          326,
+          691,
+          504
+        ],
+        "placement": [
+          28,
+          48
+        ],
+        "alphaBox": [
+          28,
+          48,
+          156,
+          120
+        ],
+        "sha256": "225b9b56998f4559eff8572c302db79dcd73559a75a2a771f7a215d07f1b5f6c"
+      },
+      {
+        "row": 1,
+        "pattern": 2,
+        "sourceRect": [
+          732,
+          340,
+          1080,
+          503
+        ],
+        "placement": [
+          26,
+          54
+        ],
+        "alphaBox": [
+          26,
+          54,
+          168,
+          120
+        ],
+        "sha256": "9b7cf33d33f816a5b27de835a117f9db930f28f24e84f4b965a079e8ba5457ce"
+      },
+      {
+        "row": 1,
+        "pattern": 3,
+        "sourceRect": [
+          1102,
+          340,
+          1421,
+          504
+        ],
+        "placement": [
+          29,
+          53
+        ],
+        "alphaBox": [
+          29,
+          53,
+          159,
+          120
+        ],
+        "sha256": "07b7c48d90e4f1665efdd09cee993e5985b9bec3984641fe3f5147c3e43d7f83"
+      },
+      {
+        "row": 2,
+        "pattern": 0,
+        "sourceRect": [
+          26,
+          585,
+          321,
+          780
+        ],
+        "placement": [
+          33,
+          41
+        ],
+        "alphaBox": [
+          33,
+          41,
+          153,
+          120
+        ],
+        "sha256": "32479f3f1a64e1b9ecb13d568ee7b08a5c480a1e4655a5a2d819790b9ff7438e"
+      },
+      {
+        "row": 2,
+        "pattern": 1,
+        "sourceRect": [
+          387,
+          613,
+          661,
+          780
+        ],
+        "placement": [
+          33,
+          52
+        ],
+        "alphaBox": [
+          33,
+          52,
+          144,
+          120
+        ],
+        "sha256": "b4218fe823d219d72185dce58276586d13db452f6f6be5b139f80698e43feb0b"
+      },
+      {
+        "row": 2,
+        "pattern": 2,
+        "sourceRect": [
+          743,
+          604,
+          1053,
+          780
+        ],
+        "placement": [
+          30,
+          48
+        ],
+        "alphaBox": [
+          30,
+          48,
+          156,
+          120
+        ],
+        "sha256": "ca6952ac4f63121e6e0aece1654c8f3e1fb56cab8773139a826cd8f8cb9f19f4"
+      },
+      {
+        "row": 2,
+        "pattern": 3,
+        "sourceRect": [
+          1111,
+          603,
+          1422,
+          779
+        ],
+        "placement": [
+          33,
+          48
+        ],
+        "alphaBox": [
+          33,
+          48,
+          160,
+          120
+        ],
+        "sha256": "766308183d06888a825e9c541ffd9348c703f65ee41271240d0928fa3e38e0ed"
+      },
+      {
+        "row": 3,
+        "pattern": 0,
+        "sourceRect": [
+          18,
+          886,
+          333,
+          1049
+        ],
+        "placement": [
+          30,
+          54
+        ],
+        "alphaBox": [
+          30,
+          54,
+          158,
+          120
+        ],
+        "sha256": "105e1fa6c307d17a64761a2aaf0850718e9f3d4b6249cb3c2fff1309d2ddb62d"
+      },
+      {
+        "row": 3,
+        "pattern": 1,
+        "sourceRect": [
+          380,
+          899,
+          692,
+          1046
+        ],
+        "placement": [
+          30,
+          60
+        ],
+        "alphaBox": [
+          30,
+          60,
+          157,
+          120
+        ],
+        "sha256": "70f9f7840e3481842096dfd1d870c701bd4bcaa0b2160e1925f5f5b968c4f578"
+      },
+      {
+        "row": 3,
+        "pattern": 2,
+        "sourceRect": [
+          734,
+          921,
+          1053,
+          1048
+        ],
+        "placement": [
+          26,
+          68
+        ],
+        "alphaBox": [
+          26,
+          68,
+          156,
+          120
+        ],
+        "sha256": "5360f33dcfb11a40b0eb8476a0db091ce8ba38ca33615095eb1ad92e3a87c2e0"
+      },
+      {
+        "row": 3,
+        "pattern": 3,
+        "sourceRect": [
+          1089,
+          940,
+          1430,
+          1045
+        ],
+        "placement": [
+          24,
+          77
+        ],
+        "alphaBox": [
+          24,
+          77,
+          163,
+          120
+        ],
+        "sha256": "55b85db4306fceb42d77a0e0e5f585445320c8a77c12382b36e5ab3f9f03c747"
+      }
+    ],
+    "alpha": "Original alpha preserved, values<=48 discarded as faint disconnected fringe; no painted repairs or replaced phases."
+  },
+  "walk": {
+    "source": "art/masters/snow-wolf-v01/walk-source.png",
+    "sourceSha256": "0b872cbc005fb0be4b1702ad521613a4015d5fad4069560950fe33a68228224d",
+    "output": "img/characters/$Arena_snow_wolf_walk_v01.png",
+    "outputSha256": "54e24d35b348a7ffc2aee5b4386abceead9280d85cfbf7174bf04b5862baed17",
+    "cell": [
+      64,
+      64
+    ],
+    "ground": 62,
+    "scale": 0.15424164524421594,
+    "frames": [
+      {
+        "row": 0,
+        "pattern": 0,
+        "sourceRect": [
+          129,
+          23,
+          271,
+          398
+        ],
+        "placement": [
+          22,
+          4
+        ],
+        "alphaBox": [
+          22,
+          4,
+          44,
+          62
+        ],
+        "sha256": "9440f3c23948ad81b8d880f2f0188a5465100de27c3f62c2171023cac0a37217"
+      },
+      {
+        "row": 0,
+        "pattern": 1,
+        "sourceRect": [
+          469,
+          18,
+          619,
+          380
+        ],
+        "placement": [
+          20,
+          3
+        ],
+        "alphaBox": [
+          20,
+          3,
+          43,
+          59
+        ],
+        "sha256": "859289be3d493c53a77cc023257971f43c5160cf73af8c953998de88dbbf5f93"
+      },
+      {
+        "row": 0,
+        "pattern": 2,
+        "sourceRect": [
+          817,
+          23,
+          959,
+          401
+        ],
+        "placement": [
+          21,
+          4
+        ],
+        "alphaBox": [
+          21,
+          4,
+          43,
+          62
+        ],
+        "sha256": "bbcc6f6a997e7145168caa1c4faefa62a0e0eb6c048bedba72fec80f6785ff5f"
+      },
+      {
+        "row": 1,
+        "pattern": 0,
+        "sourceRect": [
+          23,
+          482,
+          354,
+          657
+        ],
+        "placement": [
+          6,
+          35
+        ],
+        "alphaBox": [
+          6,
+          35,
+          57,
+          62
+        ],
+        "sha256": "5444254eee2de42c9ae4ea1537803b53806dce823084491376924bb867a09df6"
+      },
+      {
+        "row": 1,
+        "pattern": 1,
+        "sourceRect": [
+          370,
+          481,
+          704,
+          659
+        ],
+        "placement": [
+          6,
+          35
+        ],
+        "alphaBox": [
+          6,
+          35,
+          58,
+          62
+        ],
+        "sha256": "5b48e31de54d63e0fa2eeee6f9543b41f3f8f27df987b3e1ac0dfca9cdd0dc34"
+      },
+      {
+        "row": 1,
+        "pattern": 2,
+        "sourceRect": [
+          718,
+          482,
+          1062,
+          656
+        ],
+        "placement": [
+          5,
+          35
+        ],
+        "alphaBox": [
+          5,
+          35,
+          58,
+          62
+        ],
+        "sha256": "62222f31c3012cb8f2ec7fb50b2c8216174265d98c3ce0490942fc3f26523674"
+      },
+      {
+        "row": 2,
+        "pattern": 0,
+        "sourceRect": [
+          19,
+          741,
+          357,
+          928
+        ],
+        "placement": [
+          6,
+          33
+        ],
+        "alphaBox": [
+          6,
+          33,
+          58,
+          62
+        ],
+        "sha256": "35946eb43c4a796f8be6f0ca045cdd5a17079d27fedc6e94dee2e7a3ce8fc188"
+      },
+      {
+        "row": 2,
+        "pattern": 1,
+        "sourceRect": [
+          374,
+          741,
+          714,
+          925
+        ],
+        "placement": [
+          6,
+          33
+        ],
+        "alphaBox": [
+          6,
+          33,
+          58,
+          61
+        ],
+        "sha256": "b8f943b012c2163713259f3c087c7cc009f33e11a2a535e51a7ecd44d0840001"
+      },
+      {
+        "row": 2,
+        "pattern": 2,
+        "sourceRect": [
+          726,
+          741,
+          1074,
+          926
+        ],
+        "placement": [
+          5,
+          33
+        ],
+        "alphaBox": [
+          5,
+          33,
+          59,
+          62
+        ],
+        "sha256": "76f9d6c220d5f817dd14a1a5cf58b4a6d7abcd338988feaa372ab53b7118def1"
+      },
+      {
+        "row": 3,
+        "pattern": 0,
+        "sourceRect": [
+          120,
+          985,
+          268,
+          1363
+        ],
+        "placement": [
+          20,
+          2
+        ],
+        "alphaBox": [
+          20,
+          2,
+          43,
+          60
+        ],
+        "sha256": "87b2211e56c55d5af7c2c0cdbce2e085c1194d81356c36d651b95272a48e0a8b"
+      },
+      {
+        "row": 3,
+        "pattern": 1,
+        "sourceRect": [
+          467,
+          985,
+          619,
+          1372
+        ],
+        "placement": [
+          20,
+          2
+        ],
+        "alphaBox": [
+          20,
+          2,
+          43,
+          62
+        ],
+        "sha256": "2cd7500fde9116393ee27dbabcef3c0f2062b6cecc2c25ea7f120d6c45077efe"
+      },
+      {
+        "row": 3,
+        "pattern": 2,
+        "sourceRect": [
+          817,
+          984,
+          963,
+          1373
+        ],
+        "placement": [
+          21,
+          2
+        ],
+        "alphaBox": [
+          21,
+          2,
+          44,
+          62
+        ],
+        "sha256": "bc0130d1069175ac2a9201fafca6c7337eb60c19dfa861342d3395203ee9e5d5"
+      }
+    ],
+    "alpha": "Original alpha preserved, values<=48 discarded as faint disconnected fringe; no painted repairs or replaced phases."
+  }
+}
