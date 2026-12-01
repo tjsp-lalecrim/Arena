@@ -1,0 +1,1352 @@
+{
+  "method": "Existing local MIF/INF readers and primary reimplementation format notes (OpenTESArena MapGeneration.cpp/INFFile.cpp); static data + local wiki images. No new DOS gameplay observation.",
+  "mif": {
+    "file": "42110737.MIF",
+    "size": [
+      96,
+      80
+    ],
+    "levels": 2,
+    "coordinates": "MIF X,Y zero-based; viewX=95-X, Y unchanged"
+  },
+  "files": [
+    {
+      "name": "42110737.MIF",
+      "bytes": 7038,
+      "sha256": "4e2e4cba4be225de57ef02fa7a76929c1e7d210b3cdd508feb28d92542786a7c"
+    },
+    {
+      "name": "FORTI1.INF",
+      "bytes": 3116,
+      "sha256": "edc52895f398a49fde703804b206eb8ee3daee070089886e558a997577383d42"
+    },
+    {
+      "name": "FORTI2.INF",
+      "bytes": 3629,
+      "sha256": "deef0200a592ddca30c6777db76e8100e0935faf35d05dbde6270c824e79c053"
+    },
+    {
+      "name": "FLOORA1.IMG",
+      "bytes": 4096,
+      "sha256": "a4e6a1817dfd603a5d2e09586dad2e4daf8098065be96ace691d0b70728199ec"
+    },
+    {
+      "name": "FLOORB1.IMG",
+      "bytes": 4096,
+      "sha256": "606596ac2749caa2e79ee7f56c6f46a7db952836b7c7238e3e6e11709f982640"
+    },
+    {
+      "name": "FLOORC1.IMG",
+      "bytes": 4096,
+      "sha256": "c4f725a51baed29c99a2325f46541a711f3986b9baded6cfb0d173d57c6f6bcf"
+    },
+    {
+      "name": "FLOORD1.IMG",
+      "bytes": 4096,
+      "sha256": "a2e6d3d2387c317d2991d07a2e7ba9722410a366dbfa0aaa24b660c7364a04c7"
+    },
+    {
+      "name": "FLOORE1.IMG",
+      "bytes": 4096,
+      "sha256": "8ea31200c5f4bc9332f24e4e50c75b0cc04d2531daf343202330e9f7f2d278eb"
+    },
+    {
+      "name": "FLOORF1.IMG",
+      "bytes": 4096,
+      "sha256": "895ed5f0b7d0c43969e62a77f7163b8a29ada60471ab5c1d1cc26ba7d9f76130"
+    },
+    {
+      "name": "IDOOR1.IMG",
+      "bytes": 4096,
+      "sha256": "a2b3c1f0591aa67728d93e9abb02706d005854d95f98d6e711b2c935c769ab51"
+    },
+    {
+      "name": "IDOOR2.IMG",
+      "bytes": 4096,
+      "sha256": "a6c02a0dd3e9cdf97d33b9f3124a08ad39b8a7e5636fd3355631d2475f6f0cf8"
+    },
+    {
+      "name": "IDOOR3.IMG",
+      "bytes": 4096,
+      "sha256": "b20fc24590686b1a22ddaf1601e416a76aec60feec5f22454e3df7e138aa5bcd"
+    },
+    {
+      "name": "IDOOR4.IMG",
+      "bytes": 4096,
+      "sha256": "36a41ec9bab47b3eaefc2283af1f1d7c2fbab2f508ee19b76468a0598b6435ff"
+    },
+    {
+      "name": "IDOOR5.IMG",
+      "bytes": 4096,
+      "sha256": "086e6a819d3dc41fcf67ddfc88bc03080e677840998214df337e2b78d9ec7045"
+    },
+    {
+      "name": "IDOOR6.IMG",
+      "bytes": 4096,
+      "sha256": "935a7d9ce248eacee08d6f576ff10e8b34fa6ed898935f010581a821ab487ba4"
+    },
+    {
+      "name": "ISD.IMG",
+      "bytes": 4096,
+      "sha256": "f02d228fc8a6caedf7f845f3be58d06bfaf351e6dcc74b220966e27de7587136"
+    },
+    {
+      "name": "ISU.IMG",
+      "bytes": 4096,
+      "sha256": "b7aa82e8a14ea10ad8ed1a594959bc712482a751f0c6e730e3709f57be05dd7f"
+    },
+    {
+      "name": "MCELL.IMG",
+      "bytes": 4096,
+      "sha256": "ccead6c6be33c45fe3de2522d8b01039a2714df60afacb0aa903461957376196"
+    },
+    {
+      "name": "ICEA.SET",
+      "bytes": 8192,
+      "sha256": "1f58c0da0348f12eb41a632fdb05e4c46a0af4589426e5d44efb4d2872811c7e"
+    },
+    {
+      "name": "ICEB.SET",
+      "bytes": 8192,
+      "sha256": "f25b389bb8367e1ff7204278cd1a166470ff4e4f61613d41749d5cfca06b1d0d"
+    },
+    {
+      "name": "ICEC.SET",
+      "bytes": 12288,
+      "sha256": "bf3e57b03069a9dc29914e48e2560169af71c0e9f9a3831d9756d1b8fd4c6c91"
+    },
+    {
+      "name": "ICED.SET",
+      "bytes": 12288,
+      "sha256": "384368e8c7da0d4153d43b0fa0962c3a445e4f133e19cf3e28bae18239f8d1e2"
+    },
+    {
+      "name": "ICEE.SET",
+      "bytes": 12288,
+      "sha256": "d0d2790ad81e3d5c3d84786a1e373d154ea430fe61fdbfcd01320a262fae4bc1"
+    },
+    {
+      "name": "ICEF.SET",
+      "bytes": 12288,
+      "sha256": "adc4ffc7f7676403cb44f71447d7fb4dfeae8bf5cab61c5ab8d760304756408d"
+    },
+    {
+      "name": "ICEG.SET",
+      "bytes": 12288,
+      "sha256": "cbf7bca66c07854739982bfd499c9af9d35952dba5e4cac0455299e426605b96"
+    },
+    {
+      "name": "ICEH.SET",
+      "bytes": 8192,
+      "sha256": "d8abd97033257e1c223faed4ac8680fca98570b9457cff8905ab5e28e413e859"
+    },
+    {
+      "name": "ICEI.SET",
+      "bytes": 16384,
+      "sha256": "0141c2433229e23740d465a16028fab471f2f1ff0286a49b1262766b085f10f7"
+    },
+    {
+      "name": "ICEJ.SET",
+      "bytes": 12288,
+      "sha256": "20586af8ab1b7627efe5dc259ad38ff07e006e26810a2a92034c8b528455f08d"
+    },
+    {
+      "name": "ICEK.SET",
+      "bytes": 16384,
+      "sha256": "105a566532976efb3b3a341f202c854d15ff6de6def3eeab2aef0e95e524bcf7"
+    },
+    {
+      "name": "ICEL.SET",
+      "bytes": 16384,
+      "sha256": "29468ce07be0a8d468b421e8058752a235a0fbbbec72213f6a8d4b5bd267b50f"
+    },
+    {
+      "name": "ICEM.SET",
+      "bytes": 16384,
+      "sha256": "12b44921c5d57ea0560235859c6da201979389c7076711fef4c8fc71696697e2"
+    },
+    {
+      "name": "ICEN.SET",
+      "bytes": 8192,
+      "sha256": "f8dbf160994fd145e27d721d7dd6c482477476cfbbd142b565aca71108a62c95"
+    },
+    {
+      "name": "IWATER.IMG",
+      "bytes": 4096,
+      "sha256": "fdf0564fbecef21aa798731fcecb44ed0505226478dfc67f8de8a3ccfae21765"
+    },
+    {
+      "name": "IPIT.IMG",
+      "bytes": 4096,
+      "sha256": "df28645af1c43c951bc63537a805071c72a5d2aaaddf4093de32ba2059712326"
+    }
+  ],
+  "registry": [
+    {
+      "resource": "FLOORA1.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "FLOORB1.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "FLOORC1.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "FLOORD1.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "FLOORE1.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "FLOORF1.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "IDOOR1.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "IDOOR2.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "IDOOR3.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "IDOOR4.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "IDOOR5.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "IDOOR6.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "ISD.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "ISU.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "MCELL.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "ICEA.SET",
+      "frame": 0
+    },
+    {
+      "resource": "ICEA.SET",
+      "frame": 1
+    },
+    {
+      "resource": "ICEB.SET",
+      "frame": 0
+    },
+    {
+      "resource": "ICEB.SET",
+      "frame": 1
+    },
+    {
+      "resource": "ICEC.SET",
+      "frame": 0
+    },
+    {
+      "resource": "ICEC.SET",
+      "frame": 1
+    },
+    {
+      "resource": "ICEC.SET",
+      "frame": 2
+    },
+    {
+      "resource": "ICED.SET",
+      "frame": 0
+    },
+    {
+      "resource": "ICED.SET",
+      "frame": 1
+    },
+    {
+      "resource": "ICED.SET",
+      "frame": 2
+    },
+    {
+      "resource": "ICEE.SET",
+      "frame": 0
+    },
+    {
+      "resource": "ICEE.SET",
+      "frame": 1
+    },
+    {
+      "resource": "ICEE.SET",
+      "frame": 2
+    },
+    {
+      "resource": "ICEF.SET",
+      "frame": 0
+    },
+    {
+      "resource": "ICEF.SET",
+      "frame": 1
+    },
+    {
+      "resource": "ICEF.SET",
+      "frame": 2
+    },
+    {
+      "resource": "ICEG.SET",
+      "frame": 0
+    },
+    {
+      "resource": "ICEG.SET",
+      "frame": 1
+    },
+    {
+      "resource": "ICEG.SET",
+      "frame": 2
+    },
+    {
+      "resource": "ICEH.SET",
+      "frame": 0
+    },
+    {
+      "resource": "ICEH.SET",
+      "frame": 1
+    },
+    {
+      "resource": "ICEI.SET",
+      "frame": 0
+    },
+    {
+      "resource": "ICEI.SET",
+      "frame": 1
+    },
+    {
+      "resource": "ICEI.SET",
+      "frame": 2
+    },
+    {
+      "resource": "ICEI.SET",
+      "frame": 3
+    },
+    {
+      "resource": "ICEJ.SET",
+      "frame": 0
+    },
+    {
+      "resource": "ICEJ.SET",
+      "frame": 1
+    },
+    {
+      "resource": "ICEJ.SET",
+      "frame": 2
+    },
+    {
+      "resource": "ICEK.SET",
+      "frame": 0
+    },
+    {
+      "resource": "ICEK.SET",
+      "frame": 1
+    },
+    {
+      "resource": "ICEK.SET",
+      "frame": 2
+    },
+    {
+      "resource": "ICEK.SET",
+      "frame": 3
+    },
+    {
+      "resource": "ICEL.SET",
+      "frame": 0
+    },
+    {
+      "resource": "ICEL.SET",
+      "frame": 1
+    },
+    {
+      "resource": "ICEL.SET",
+      "frame": 2
+    },
+    {
+      "resource": "ICEL.SET",
+      "frame": 3
+    },
+    {
+      "resource": "ICEM.SET",
+      "frame": 0
+    },
+    {
+      "resource": "ICEM.SET",
+      "frame": 1
+    },
+    {
+      "resource": "ICEM.SET",
+      "frame": 2
+    },
+    {
+      "resource": "ICEM.SET",
+      "frame": 3
+    },
+    {
+      "resource": "ICEN.SET",
+      "frame": 0
+    },
+    {
+      "resource": "ICEN.SET",
+      "frame": 1
+    },
+    {
+      "resource": "IWATER.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "IPIT.IMG",
+      "frame": 0
+    }
+  ],
+  "caps": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 5,
+    "6": 15,
+    "7": 17,
+    "8": 19,
+    "9": 22,
+    "10": 25,
+    "11": 28,
+    "12": 31,
+    "13": 34,
+    "14": 36,
+    "15": 40
+  },
+  "sides": {
+    "0": 15,
+    "1": 17,
+    "2": 19,
+    "3": 22,
+    "4": 25,
+    "5": 28,
+    "6": 31,
+    "7": 34,
+    "8": 36,
+    "9": 40,
+    "10": 43,
+    "11": 47,
+    "12": 51,
+    "13": 55,
+    "14": 57,
+    "15": 58
+  },
+  "levels": [
+    {
+      "level": 1,
+      "map2Present": false,
+      "floorCellsIncludingUnderVolumes": {
+        "0": 4679,
+        "3": 1101,
+        "4": 237,
+        "13": 144,
+        "2": 77,
+        "12": 150,
+        "5": 1292
+      },
+      "wallCells": [
+        {
+          "index": 12,
+          "resource": "ISD.IMG",
+          "frame": 0,
+          "count": 1
+        },
+        {
+          "index": 13,
+          "resource": "ISU.IMG",
+          "frame": 0,
+          "count": 1
+        },
+        {
+          "index": 15,
+          "resource": "ICEA.SET",
+          "frame": 0,
+          "count": 93
+        },
+        {
+          "index": 16,
+          "resource": "ICEA.SET",
+          "frame": 1,
+          "count": 103
+        },
+        {
+          "index": 36,
+          "resource": "ICEI.SET",
+          "frame": 0,
+          "count": 4
+        },
+        {
+          "index": 37,
+          "resource": "ICEI.SET",
+          "frame": 1,
+          "count": 3
+        },
+        {
+          "index": 38,
+          "resource": "ICEI.SET",
+          "frame": 2,
+          "count": 4
+        },
+        {
+          "index": 39,
+          "resource": "ICEI.SET",
+          "frame": 3,
+          "count": 6
+        },
+        {
+          "index": 40,
+          "resource": "ICEJ.SET",
+          "frame": 0,
+          "count": 4
+        },
+        {
+          "index": 41,
+          "resource": "ICEJ.SET",
+          "frame": 1,
+          "count": 7
+        },
+        {
+          "index": 42,
+          "resource": "ICEJ.SET",
+          "frame": 2,
+          "count": 4
+        },
+        {
+          "index": 51,
+          "resource": "ICEM.SET",
+          "frame": 0,
+          "count": 1052
+        },
+        {
+          "index": 52,
+          "resource": "ICEM.SET",
+          "frame": 1,
+          "count": 960
+        },
+        {
+          "index": 53,
+          "resource": "ICEM.SET",
+          "frame": 2,
+          "count": 1025
+        },
+        {
+          "index": 54,
+          "resource": "ICEM.SET",
+          "frame": 3,
+          "count": 1046
+        },
+        {
+          "index": 55,
+          "resource": "ICEN.SET",
+          "frame": 0,
+          "count": 10
+        },
+        {
+          "index": 56,
+          "resource": "ICEN.SET",
+          "frame": 1,
+          "count": 12
+        }
+      ],
+      "raisedCells": [
+        {
+          "side": {
+            "resource": "ICEM.SET",
+            "frame": 0
+          },
+          "cap": {
+            "resource": "FLOORA1.IMG",
+            "frame": 0
+          },
+          "count": 287
+        },
+        {
+          "side": {
+            "resource": "ICEH.SET",
+            "frame": 0
+          },
+          "cap": {
+            "resource": "ICEG.SET",
+            "frame": 0
+          },
+          "count": 4
+        },
+        {
+          "side": {
+            "resource": "ICEH.SET",
+            "frame": 0
+          },
+          "cap": {
+            "resource": "ICEF.SET",
+            "frame": 0
+          },
+          "count": 5
+        },
+        {
+          "side": {
+            "resource": "ICEK.SET",
+            "frame": 0
+          },
+          "cap": {
+            "resource": "ICEF.SET",
+            "frame": 0
+          },
+          "count": 10
+        }
+      ],
+      "doors": [
+        {
+          "original": [
+            59,
+            3
+          ],
+          "texture": {
+            "resource": "IDOOR5.IMG",
+            "frame": 0
+          },
+          "raw": "0xb00b"
+        },
+        {
+          "original": [
+            21,
+            8
+          ],
+          "texture": {
+            "resource": "IDOOR6.IMG",
+            "frame": 0
+          },
+          "raw": "0xb00c"
+        },
+        {
+          "original": [
+            59,
+            12
+          ],
+          "texture": {
+            "resource": "IDOOR5.IMG",
+            "frame": 0
+          },
+          "raw": "0xb00b"
+        },
+        {
+          "original": [
+            15,
+            16
+          ],
+          "texture": {
+            "resource": "IDOOR6.IMG",
+            "frame": 0
+          },
+          "raw": "0xb00c"
+        },
+        {
+          "original": [
+            21,
+            18
+          ],
+          "texture": {
+            "resource": "IDOOR6.IMG",
+            "frame": 0
+          },
+          "raw": "0xb00c"
+        },
+        {
+          "original": [
+            59,
+            18
+          ],
+          "texture": {
+            "resource": "IDOOR2.IMG",
+            "frame": 0
+          },
+          "raw": "0xb008"
+        },
+        {
+          "original": [
+            54,
+            19
+          ],
+          "texture": {
+            "resource": "ICEM.SET",
+            "frame": 0
+          },
+          "raw": "0xb0b4"
+        },
+        {
+          "original": [
+            26,
+            20
+          ],
+          "texture": {
+            "resource": "IDOOR6.IMG",
+            "frame": 0
+          },
+          "raw": "0xb00c"
+        },
+        {
+          "original": [
+            32,
+            21
+          ],
+          "texture": {
+            "resource": "IDOOR6.IMG",
+            "frame": 0
+          },
+          "raw": "0xb00c"
+        },
+        {
+          "original": [
+            57,
+            23
+          ],
+          "texture": {
+            "resource": "IDOOR3.IMG",
+            "frame": 0
+          },
+          "raw": "0xb009"
+        },
+        {
+          "original": [
+            50,
+            26
+          ],
+          "texture": {
+            "resource": "IDOOR3.IMG",
+            "frame": 0
+          },
+          "raw": "0xb009"
+        },
+        {
+          "original": [
+            59,
+            27
+          ],
+          "texture": {
+            "resource": "IDOOR2.IMG",
+            "frame": 0
+          },
+          "raw": "0xb008"
+        },
+        {
+          "original": [
+            57,
+            29
+          ],
+          "texture": {
+            "resource": "IDOOR3.IMG",
+            "frame": 0
+          },
+          "raw": "0xb009"
+        },
+        {
+          "original": [
+            59,
+            33
+          ],
+          "texture": {
+            "resource": "IDOOR5.IMG",
+            "frame": 0
+          },
+          "raw": "0xb00b"
+        },
+        {
+          "original": [
+            28,
+            35
+          ],
+          "texture": {
+            "resource": "IDOOR1.IMG",
+            "frame": 0
+          },
+          "raw": "0xb007"
+        },
+        {
+          "original": [
+            59,
+            35
+          ],
+          "texture": {
+            "resource": "IDOOR2.IMG",
+            "frame": 0
+          },
+          "raw": "0xb008"
+        },
+        {
+          "original": [
+            13,
+            37
+          ],
+          "texture": {
+            "resource": "IDOOR1.IMG",
+            "frame": 0
+          },
+          "raw": "0xb007"
+        },
+        {
+          "original": [
+            59,
+            38
+          ],
+          "texture": {
+            "resource": "IDOOR2.IMG",
+            "frame": 0
+          },
+          "raw": "0xb008"
+        },
+        {
+          "original": [
+            18,
+            39
+          ],
+          "texture": {
+            "resource": "IDOOR3.IMG",
+            "frame": 0
+          },
+          "raw": "0xb009"
+        },
+        {
+          "original": [
+            59,
+            41
+          ],
+          "texture": {
+            "resource": "IDOOR1.IMG",
+            "frame": 0
+          },
+          "raw": "0xb007"
+        },
+        {
+          "original": [
+            26,
+            42
+          ],
+          "texture": {
+            "resource": "IDOOR3.IMG",
+            "frame": 0
+          },
+          "raw": "0xb009"
+        },
+        {
+          "original": [
+            28,
+            42
+          ],
+          "texture": {
+            "resource": "IDOOR3.IMG",
+            "frame": 0
+          },
+          "raw": "0xb009"
+        },
+        {
+          "original": [
+            35,
+            43
+          ],
+          "texture": {
+            "resource": "IDOOR3.IMG",
+            "frame": 0
+          },
+          "raw": "0xb009"
+        },
+        {
+          "original": [
+            45,
+            44
+          ],
+          "texture": {
+            "resource": "IDOOR3.IMG",
+            "frame": 0
+          },
+          "raw": "0xb009"
+        },
+        {
+          "original": [
+            59,
+            44
+          ],
+          "texture": {
+            "resource": "IDOOR5.IMG",
+            "frame": 0
+          },
+          "raw": "0xb00b"
+        },
+        {
+          "original": [
+            44,
+            45
+          ],
+          "texture": {
+            "resource": "IDOOR3.IMG",
+            "frame": 0
+          },
+          "raw": "0xb009"
+        },
+        {
+          "original": [
+            10,
+            46
+          ],
+          "texture": {
+            "resource": "IDOOR1.IMG",
+            "frame": 0
+          },
+          "raw": "0xb007"
+        },
+        {
+          "original": [
+            18,
+            47
+          ],
+          "texture": {
+            "resource": "IDOOR3.IMG",
+            "frame": 0
+          },
+          "raw": "0xb009"
+        },
+        {
+          "original": [
+            59,
+            47
+          ],
+          "texture": {
+            "resource": "IDOOR2.IMG",
+            "frame": 0
+          },
+          "raw": "0xb008"
+        },
+        {
+          "original": [
+            21,
+            48
+          ],
+          "texture": {
+            "resource": "IDOOR3.IMG",
+            "frame": 0
+          },
+          "raw": "0xb009"
+        },
+        {
+          "original": [
+            28,
+            48
+          ],
+          "texture": {
+            "resource": "IDOOR3.IMG",
+            "frame": 0
+          },
+          "raw": "0xb009"
+        },
+        {
+          "original": [
+            45,
+            48
+          ],
+          "texture": {
+            "resource": "IDOOR3.IMG",
+            "frame": 0
+          },
+          "raw": "0xb009"
+        },
+        {
+          "original": [
+            12,
+            49
+          ],
+          "texture": {
+            "resource": "IDOOR3.IMG",
+            "frame": 0
+          },
+          "raw": "0xb009"
+        },
+        {
+          "original": [
+            59,
+            50
+          ],
+          "texture": {
+            "resource": "IDOOR1.IMG",
+            "frame": 0
+          },
+          "raw": "0xb007"
+        },
+        {
+          "original": [
+            25,
+            53
+          ],
+          "texture": {
+            "resource": "IDOOR3.IMG",
+            "frame": 0
+          },
+          "raw": "0xb009"
+        },
+        {
+          "original": [
+            56,
+            53
+          ],
+          "texture": {
+            "resource": "IDOOR1.IMG",
+            "frame": 0
+          },
+          "raw": "0xb007"
+        },
+        {
+          "original": [
+            59,
+            53
+          ],
+          "texture": {
+            "resource": "IDOOR2.IMG",
+            "frame": 0
+          },
+          "raw": "0xb008"
+        },
+        {
+          "original": [
+            14,
+            55
+          ],
+          "texture": {
+            "resource": "IDOOR3.IMG",
+            "frame": 0
+          },
+          "raw": "0xb009"
+        },
+        {
+          "original": [
+            59,
+            56
+          ],
+          "texture": {
+            "resource": "IDOOR5.IMG",
+            "frame": 0
+          },
+          "raw": "0xb00b"
+        },
+        {
+          "original": [
+            14,
+            59
+          ],
+          "texture": {
+            "resource": "IDOOR1.IMG",
+            "frame": 0
+          },
+          "raw": "0xb007"
+        }
+      ],
+      "stairs": [
+        {
+          "original": [
+            3,
+            1
+          ],
+          "resource": "ISU.IMG"
+        },
+        {
+          "original": [
+            7,
+            24
+          ],
+          "resource": "ISD.IMG"
+        }
+      ],
+      "wetChasmCells": 144,
+      "dryChasmCells": 150
+    },
+    {
+      "level": 2,
+      "map2Present": false,
+      "floorCellsIncludingUnderVolumes": {
+        "2": 3443,
+        "0": 4038,
+        "12": 130,
+        "5": 22,
+        "13": 47
+      },
+      "wallCells": [
+        {
+          "index": 13,
+          "resource": "ISU.IMG",
+          "frame": 0,
+          "count": 1
+        },
+        {
+          "index": 17,
+          "resource": "ICEB.SET",
+          "frame": 0,
+          "count": 6
+        },
+        {
+          "index": 18,
+          "resource": "ICEB.SET",
+          "frame": 1,
+          "count": 6
+        },
+        {
+          "index": 19,
+          "resource": "ICEC.SET",
+          "frame": 0,
+          "count": 17
+        },
+        {
+          "index": 20,
+          "resource": "ICEC.SET",
+          "frame": 1,
+          "count": 10
+        },
+        {
+          "index": 21,
+          "resource": "ICEC.SET",
+          "frame": 2,
+          "count": 16
+        },
+        {
+          "index": 22,
+          "resource": "ICED.SET",
+          "frame": 0,
+          "count": 4
+        },
+        {
+          "index": 23,
+          "resource": "ICED.SET",
+          "frame": 1,
+          "count": 8
+        },
+        {
+          "index": 24,
+          "resource": "ICED.SET",
+          "frame": 2,
+          "count": 6
+        },
+        {
+          "index": 25,
+          "resource": "ICEE.SET",
+          "frame": 0,
+          "count": 2
+        },
+        {
+          "index": 26,
+          "resource": "ICEE.SET",
+          "frame": 1,
+          "count": 6
+        },
+        {
+          "index": 27,
+          "resource": "ICEE.SET",
+          "frame": 2,
+          "count": 4
+        },
+        {
+          "index": 28,
+          "resource": "ICEF.SET",
+          "frame": 0,
+          "count": 1
+        },
+        {
+          "index": 29,
+          "resource": "ICEF.SET",
+          "frame": 1,
+          "count": 3
+        },
+        {
+          "index": 30,
+          "resource": "ICEF.SET",
+          "frame": 2,
+          "count": 2
+        },
+        {
+          "index": 31,
+          "resource": "ICEG.SET",
+          "frame": 0,
+          "count": 12
+        },
+        {
+          "index": 32,
+          "resource": "ICEG.SET",
+          "frame": 1,
+          "count": 11
+        },
+        {
+          "index": 33,
+          "resource": "ICEG.SET",
+          "frame": 2,
+          "count": 6
+        },
+        {
+          "index": 36,
+          "resource": "ICEI.SET",
+          "frame": 0,
+          "count": 458
+        },
+        {
+          "index": 37,
+          "resource": "ICEI.SET",
+          "frame": 1,
+          "count": 443
+        },
+        {
+          "index": 38,
+          "resource": "ICEI.SET",
+          "frame": 2,
+          "count": 419
+        },
+        {
+          "index": 39,
+          "resource": "ICEI.SET",
+          "frame": 3,
+          "count": 438
+        }
+      ],
+      "raisedCells": [
+        {
+          "side": {
+            "resource": "ICEI.SET",
+            "frame": 0
+          },
+          "cap": {
+            "resource": "ICEJ.SET",
+            "frame": 0
+          },
+          "count": 240
+        },
+        {
+          "side": {
+            "resource": "ICEB.SET",
+            "frame": 0
+          },
+          "cap": {
+            "resource": "FLOORA1.IMG",
+            "frame": 0
+          },
+          "count": 15
+        },
+        {
+          "side": {
+            "resource": "ICEA.SET",
+            "frame": 0
+          },
+          "cap": {
+            "resource": "FLOORD1.IMG",
+            "frame": 0
+          },
+          "count": 5
+        }
+      ],
+      "doors": [
+        {
+          "original": [
+            44,
+            4
+          ],
+          "texture": {
+            "resource": "IDOOR4.IMG",
+            "frame": 0
+          },
+          "raw": "0xb00a"
+        },
+        {
+          "original": [
+            12,
+            10
+          ],
+          "texture": {
+            "resource": "MCELL.IMG",
+            "frame": 0
+          },
+          "raw": "0xb00f"
+        }
+      ],
+      "stairs": [
+        {
+          "original": [
+            7,
+            24
+          ],
+          "resource": "ISU.IMG"
+        }
+      ],
+      "wetChasmCells": 47,
+      "dryChasmCells": 130
+    }
+  ],
+  "ceiling": {
+    "resource": "FLOORA1.IMG",
+    "textureIndex": 0,
+    "heightField": 150,
+    "boxScaleField": 384,
+    "meaning": "150/384 are height/box scale, not texture IDs; following BOXCAP0 assigns texture0. Orthogonal cap is an artistic reinterpretation, not visible original roof."
+  },
+  "reuseByteMatches": [],
+  "excluded": "FLOORB1 declared but no FLOR1 or raised BOXCAP1 observed; ICEL declared but no regular/raised usage observed. Counts include under solid volumes and do not prove visible surface/access. Original .IMG64x64 surfaces are headerless; .SET frames are contiguous64x64.",
+  "sourceCrop": {
+    "level": 1,
+    "roomView": [
+      33,
+      2,
+      35,
+      7
+    ],
+    "roomOriginal": [
+      60,
+      2,
+      62,
+      7
+    ],
+    "corridorView": [
+      37,
+      2,
+      37,
+      10
+    ],
+    "doorOriginal": [
+      59,
+      3
+    ],
+    "doorResource": "IDOOR5.IMG",
+    "floorRoom": "FLOORC1.IMG",
+    "floorCorridor": "FLOORD1.IMG",
+    "wallRoom": "ICEA.SET",
+    "wallCorridor": "ICEM.SET",
+    "pitDetail": {
+      "level": 2,
+      "view": [
+        85,
+        34
+      ],
+      "original": [
+        10,
+        34
+      ],
+      "resource": "IPIT.IMG",
+      "adjacentFloor": "FLOORC1.IMG",
+      "adjacentWalls": "ICEI.SET"
+    },
+    "adaptation": "Clear floor3 tiles/MIF. Shared wall widened3→5 only in small RAM specimen for face2+cap1+face2; detached pit detail, no claim of original traversal/final MQ03 layout."
+  }
+}
