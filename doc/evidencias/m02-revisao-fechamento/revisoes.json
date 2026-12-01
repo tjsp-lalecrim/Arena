@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-01",
+  "main": "e3265edc93d34d49f085ab617685660a9821b866",
+  "develop": "bf9eff6ae497fe89a8c239f31b689dc4c8c2d254",
+  "publicSource": "7798d59081993cda97c7fae948c86c2c4243eb3f",
+  "publicManifestSha256": "cdc4c8a8670ca71113a1e7d5967d76feeb84065db364804febe5fb05211efc94",
+  "runtimeFiles": 454,
+  "namespace": "arena:m01:save-v1",
+  "mainRuntimeDiffersFromPublished": false,
+  "changesAfterPublishedSource": [
+    "doc/BACKLOG_M02.md",
+    "doc/PAGES_INFRA.md",
+    "doc/evidencias/fang-ilha-pages/publicacao-pendente.json",
+    "doc/evidencias/fang-ilha-pages/resultado.json",
+    "doc/evidencias/fang-ilha-pages/titulo-publico.png",
+    "doc/evidencias/fang-ilha-pages/validacao-linux.json",
+    "doc/mapas/FANG_COBERTURA_M02.json",
+    "tools/pages-package-policy.json",
+    "tools/test-pages-fang-lava.cjs"
+  ],
+  "checks": "Read-only public manifest; source/namespace/hash match previous full checks. Git main differs only outside selected runtime files. No re-execution of publication or personal save access."
+}

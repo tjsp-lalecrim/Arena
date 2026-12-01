@@ -1,5 +1,9 @@
 # QUALIDADE-01 — refinamento técnico focal
 
+## Limites confirmados na revisão do M02 — 01/12/2026
+
+[Revisão de fechamento](BACKLOG_M02.md#matriz-de-pendências-e-decisão-de-fechamento): REF07/08/16/17, comparação da aranha e acabamento visual continuam nesta fila futura, sem novo item duplicado ou início automático. **Não absorver** os 15acessos de encontros de Stonekeep, a comprovação de geometria/função de Fang Lair ou M02-BAL: são requisitos do marco ativo. Se a colisão da fonte ou uma porta necessária falhar no teste, a correção física também pertence ao backlog funcional. Testes manuais adiados não são aprovação nem defeito confirmado; a ressalva de cobertura precisa decisão própria.
+
 **Marco técnico planejado, não iniciado; data a planejar.** Não renumera M01–M10, não substitui MOBILE-01 e **não é pré-requisito automático para começar M02**. Recomendar reavaliar sua execução depois da entrega funcional do M02. Finalidade: corrigir inconsistências selecionadas com impacto perceptível no percurso, sem transformar cada marco em polimento ilimitado.
 
 ## Entrada e seleção

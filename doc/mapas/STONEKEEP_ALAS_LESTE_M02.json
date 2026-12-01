@@ -1934,5 +1934,19 @@
         }
       ]
     }
-  ]
+  ],
+  "closingReview": {
+    "date": "2026-12-01",
+    "referenceMain": "e3265edc93d34d49f085ab617685660a9821b866",
+    "record": "../BACKLOG_M02.md",
+    "registeredEncounters": 180,
+    "reachableContacts": 165,
+    "reachableDoors": 70,
+    "pendingAccessBySector": {
+      "A3": 12,
+      "C3": 3
+    },
+    "evidence": "../evidencias/m02-revisao-fechamento/stonekeep-acesso.json",
+    "status": "Map closure blocked by15pending contacts; no new gameplay or coordinate changes"
+  }
 }

@@ -1287,197 +1287,216 @@
     }
   ],
   "objectsAudit": [
-    {
-      "original": [
-        70,
-        72
-      ],
-      "flat": 1,
-      "source": "brazier.dfa     S:3",
-      "status": "not-represented",
-      "dependency": "Source prop not instantiated; matching visual/physical representation remains separate; routes do not require these cells"
-    },
-    {
-      "original": [
-        70,
-        76
-      ],
-      "flat": 0,
-      "source": "bagage1.img     F:1",
-      "status": "not-represented",
-      "dependency": "Source prop not instantiated; matching visual/physical representation remains separate; routes do not require these cells"
-    },
-    {
-      "original": [
-        68,
-        86
-      ],
-      "flat": 0,
-      "source": "bagage1.img     F:1",
-      "status": "not-represented",
-      "dependency": "Source prop not instantiated; matching visual/physical representation remains separate; routes do not require these cells"
-    },
-    {
-      "original": [
-        70,
-        88
-      ],
-      "flat": 24,
-      "source": "torchpst.dfa    S:4",
-      "status": "not-represented",
-      "dependency": "Source prop not instantiated; matching visual/physical representation remains separate; routes do not require these cells"
-    },
-    {
-      "original": [
-        72,
-        92
-      ],
-      "flat": 0,
-      "source": "bagage1.img     F:1",
-      "status": "not-represented",
-      "dependency": "Source prop not instantiated; matching visual/physical representation remains separate; routes do not require these cells"
-    },
-    {
-      "original": [
-        64,
-        92
-      ],
-      "flat": 24,
-      "source": "torchpst.dfa    S:4",
-      "status": "not-represented",
-      "dependency": "Source prop not instantiated; matching visual/physical representation remains separate; routes do not require these cells"
-    },
-    {
-      "original": [
-        50,
-        84
-      ],
-      "flat": 8,
-      "source": "equipmen.img",
-      "status": "not-represented",
-      "dependency": "EQUIPMEN visual/function and any collection still to confirm; not claimed as implemented treasure"
-    },
-    {
-      "original": [
-        51,
-        86
-      ],
-      "flat": 24,
-      "source": "torchpst.dfa    S:4",
-      "status": "not-represented",
-      "dependency": "Source prop not instantiated; matching visual/physical representation remains separate; routes do not require these cells"
-    },
-    {
-      "original": [
-        55,
-        87
-      ],
-      "flat": 0,
-      "source": "bagage1.img     F:1",
-      "status": "not-represented",
-      "dependency": "Source prop not instantiated; matching visual/physical representation remains separate; routes do not require these cells"
-    },
-    {
-      "original": [
-        54,
-        92
-      ],
-      "flat": 28,
-      "source": "barrel.img",
-      "status": "not-represented",
-      "dependency": "Source prop not instantiated; matching visual/physical representation remains separate; routes do not require these cells"
-    },
-    {
-      "original": [
-        59,
-        85
-      ],
-      "flat": 0,
-      "source": "bagage1.img     F:1",
-      "status": "not-represented",
-      "dependency": "Source prop not instantiated; matching visual/physical representation remains separate; routes do not require these cells"
-    },
-    {
-      "original": [
-        46,
-        91
-      ],
-      "flat": 28,
-      "source": "barrel.img",
-      "status": "not-represented",
-      "dependency": "Source prop not instantiated; matching visual/physical representation remains separate; routes do not require these cells"
-    },
-    {
-      "original": [
-        45,
-        91
-      ],
-      "flat": 28,
-      "source": "barrel.img",
-      "status": "not-represented",
-      "dependency": "Source prop not instantiated; matching visual/physical representation remains separate; routes do not require these cells"
-    },
-    {
-      "original": [
-        44,
-        93
-      ],
-      "flat": 24,
-      "source": "torchpst.dfa    S:4",
-      "status": "not-represented",
-      "dependency": "Source prop not instantiated; matching visual/physical representation remains separate; routes do not require these cells"
-    },
-    {
-      "original": [
-        38,
-        90
-      ],
-      "flat": 24,
-      "source": "torchpst.dfa    S:4",
-      "status": "not-represented",
-      "dependency": "Source prop not instantiated; matching visual/physical representation remains separate; routes do not require these cells"
-    },
-    {
-      "original": [
-        24,
-        89
-      ],
-      "flat": 28,
-      "source": "barrel.img",
-      "status": "not-represented",
-      "dependency": "Source prop not instantiated; matching visual/physical representation remains separate; routes do not require these cells"
-    },
-    {
-      "original": [
-        25,
-        90
-      ],
-      "flat": 24,
-      "source": "torchpst.dfa    S:4",
-      "status": "not-represented",
-      "dependency": "Source prop not instantiated; matching visual/physical representation remains separate; routes do not require these cells"
-    },
-    {
-      "original": [
-        24,
-        90
-      ],
-      "flat": 28,
-      "source": "barrel.img",
-      "status": "not-represented",
-      "dependency": "Source prop not instantiated; matching visual/physical representation remains separate; routes do not require these cells"
-    },
-    {
-      "original": [
-        24,
-        91
-      ],
-      "flat": 28,
-      "source": "barrel.img",
-      "status": "not-represented",
-      "dependency": "Source prop not instantiated; matching visual/physical representation remains separate; routes do not require these cells"
-    }
-  ],
+  {
+    "original": [
+      70,
+      72
+    ],
+    "flat": 1,
+    "source": "brazier.dfa     S:3",
+    "status": "represented",
+    "dependency": "Visual evaluation postponed; physical base configured and routes verified separately",
+    "eventId": 903
+  },
+  {
+    "original": [
+      70,
+      76
+    ],
+    "flat": 0,
+    "source": "bagage1.img     F:1",
+    "status": "represented",
+    "dependency": "Visual evaluation postponed; physical base configured and routes verified separately",
+    "eventId": 904
+  },
+  {
+    "original": [
+      68,
+      86
+    ],
+    "flat": 0,
+    "source": "bagage1.img     F:1",
+    "status": "represented",
+    "dependency": "Visual evaluation postponed; physical base configured and routes verified separately",
+    "eventId": 905
+  },
+  {
+    "original": [
+      70,
+      88
+    ],
+    "flat": 24,
+    "source": "torchpst.dfa    S:4",
+    "status": "represented",
+    "dependency": "Visual evaluation postponed; physical base configured and routes verified separately",
+    "eventId": 906
+  },
+  {
+    "original": [
+      72,
+      92
+    ],
+    "flat": 0,
+    "source": "bagage1.img     F:1",
+    "status": "represented",
+    "dependency": "Visual evaluation postponed; physical base configured and routes verified separately",
+    "eventId": 907
+  },
+  {
+    "original": [
+      64,
+      92
+    ],
+    "flat": 24,
+    "source": "torchpst.dfa    S:4",
+    "status": "represented",
+    "dependency": "Visual evaluation postponed; physical base configured and routes verified separately",
+    "eventId": 908
+  },
+  {
+    "original": [
+      50,
+      84
+    ],
+    "flat": 8,
+    "source": "equipmen.img",
+    "status": "represented",
+    "dependency": "EQUIPMEN collection/function still unidentified; no new loot or reward",
+    "eventId": 909
+  },
+  {
+    "original": [
+      51,
+      86
+    ],
+    "flat": 24,
+    "source": "torchpst.dfa    S:4",
+    "status": "represented",
+    "dependency": "Visual evaluation postponed; physical base configured and routes verified separately",
+    "eventId": 910
+  },
+  {
+    "original": [
+      55,
+      87
+    ],
+    "flat": 0,
+    "source": "bagage1.img     F:1",
+    "status": "represented",
+    "dependency": "Visual evaluation postponed; physical base configured and routes verified separately",
+    "eventId": 911
+  },
+  {
+    "original": [
+      54,
+      92
+    ],
+    "flat": 28,
+    "source": "barrel.img",
+    "status": "represented",
+    "dependency": "Visual evaluation postponed; physical base configured and routes verified separately",
+    "eventId": 912
+  },
+  {
+    "original": [
+      59,
+      85
+    ],
+    "flat": 0,
+    "source": "bagage1.img     F:1",
+    "status": "represented",
+    "dependency": "Visual evaluation postponed; physical base configured and routes verified separately",
+    "eventId": 913
+  },
+  {
+    "original": [
+      46,
+      91
+    ],
+    "flat": 28,
+    "source": "barrel.img",
+    "status": "represented",
+    "dependency": "Visual evaluation postponed; physical base configured and routes verified separately",
+    "eventId": 914
+  },
+  {
+    "original": [
+      45,
+      91
+    ],
+    "flat": 28,
+    "source": "barrel.img",
+    "status": "represented",
+    "dependency": "Visual evaluation postponed; physical base configured and routes verified separately",
+    "eventId": 915
+  },
+  {
+    "original": [
+      44,
+      93
+    ],
+    "flat": 24,
+    "source": "torchpst.dfa    S:4",
+    "status": "represented",
+    "dependency": "Visual evaluation postponed; physical base configured and routes verified separately",
+    "eventId": 916
+  },
+  {
+    "original": [
+      38,
+      90
+    ],
+    "flat": 24,
+    "source": "torchpst.dfa    S:4",
+    "status": "represented",
+    "dependency": "Visual evaluation postponed; physical base configured and routes verified separately",
+    "eventId": 917
+  },
+  {
+    "original": [
+      24,
+      89
+    ],
+    "flat": 28,
+    "source": "barrel.img",
+    "status": "represented",
+    "dependency": "Visual evaluation postponed; physical base configured and routes verified separately",
+    "eventId": 918
+  },
+  {
+    "original": [
+      25,
+      90
+    ],
+    "flat": 24,
+    "source": "torchpst.dfa    S:4",
+    "status": "represented",
+    "dependency": "Visual evaluation postponed; physical base configured and routes verified separately",
+    "eventId": 919
+  },
+  {
+    "original": [
+      24,
+      90
+    ],
+    "flat": 28,
+    "source": "barrel.img",
+    "status": "represented",
+    "dependency": "Visual evaluation postponed; physical base configured and routes verified separately",
+    "eventId": 920
+  },
+  {
+    "original": [
+      24,
+      91
+    ],
+    "flat": 28,
+    "source": "barrel.img",
+    "status": "represented",
+    "dependency": "Visual evaluation postponed; physical base configured and routes verified separately",
+    "eventId": 921
+  }
+],
   "encounters": [
     {
       "original": [
@@ -1581,5 +1600,17 @@
     "BAGAGE/F1 cell exclusions checked conservatively for route independence; no new prop collider inferred",
     "EQUIPMEN50,84 does not silently become a generic treasure; visual and function remain pending",
     "No new mechanics, artwork, balances or lava island integration"
-  ]
+  ],
+  "objectsDelivery": {
+  "date": "2026-12-01",
+  "record": "doc/arte/fang-props-v02/application.json",
+  "represented": 19,
+  "functionPending": [
+    [
+      50,
+      84
+    ]
+  ],
+  "manualEvaluation": "postponed"
+}
 }

@@ -1,4 +1,20 @@
-# M02-04 — amostra integrada de Stonekeep
+# M02-04 — Stonekeep: cobertura funcional e histórico
+
+## Revisão de fechamento — 01/12/2026
+
+**Não concluída como mapa completo.** A [matriz vigente](#matriz-vigente) distingue cadastro de acesso: 180 encontros cadastrados, **165 alcançáveis**, 70 portas alcançadas/abertas. A [checagem focal atual](evidencias/m02-revisao-fechamento/stonekeep-acesso.json) reutilizou somente `coverage(page)` de `tools/test-stonekeep-coverage.cjs`, Chrome 158 em RAM: sem batalhas, partida pessoal, alterações de dados ou liberação de água incerta. Os mesmos 15 contatos continuam pendentes. Não se trata apenas de texto desatualizado.
+
+| Componente pendente | Coordenadas MIF base-zero / espécie | Consequência |
+| --- | --- | --- |
+| A3 — 12 encontros | Aranhas (18,5),(10,6),(16,6),(17,12),(18,13),(9,15),(11,15),(8,16),(8,21); ghouls (20,6),(20,7); esqueleto (20,10) | Resolver acesso pelas camadas/alturas; nenhum novo asset é necessário |
+| C3 — 3 encontros | Homens-lagarto (14,77),(12,78),(13,78) → Map015 (228,234),(234,237),(231,237), eventos 552/554/555 | Primeiro recorte recomendado, conectado à investigação da sala C3; não duplicar encontros nem remover paredes por suposição |
+| Provisões | Tesouros A3 (21,4),(12,5),(11,13),(16,13); refúgio candidato (50,60) | 17 fontes de tesouro acessíveis e seis refúgios funcionais; quatro fontes e o candidato não são entregues. Adiamento opcional exige ressalva explícita; não dispensa a circulação da ala |
+
+Transformação Map015: `MV=(3+3×(89−X),3+3×Y)`. IDs individuais permanecem no [contrato das alas leste](mapas/STONEKEEP_ALAS_LESTE_M02.json), não substituídos por novos IDs nesta revisão. O grafo usa a regra de porta implementada, ignora ocupação transitória de patrulhas e exclui os volumes aquáticos incertos; não certifica cada colisão/altura do original. A pendência dos quatro blocos elevados de A1 permanece sem folga comprovada.
+
+O percurso MQ02/Map015 está integrado e tecnicamente validado; não se exige derrotar todos. O responsável adiou a avaliação completa e fez apenas avaliação preliminar satisfatória da construção. A porta relatada sem localização continua aberta para diagnóstico; 70 portas passarem no grafo não identifica nem invalida esse relato. “Forçar a porta”, determinístico e sem consumo, é adaptação documentada ainda a avaliar no teste integrado. M02-BAL não foi realizado. [Classificação de fechamento, ressalvas e próximo trabalho](BACKLOG_M02.md#matriz-de-pendências-e-decisão-de-fechamento) · [roteiro único](MQ02_ESPECIFICACAO.md#roteiro-integrado-de-mq02-no-chrome).
+
+As seções datadas preservam a evolução da entrega; números de amostras antigas não substituem esta revisão e a matriz vigente.
 
 ## Ferragens V01 — 19/11/2026
 
@@ -20,7 +36,7 @@ As12grades `PORTCULS.IMG` de B3 agora têm arte de grade elevatória, sem altera
 |Aranha /59 /20 |**Aprovado com ressalva** |**Aprovado com ressalva** |f5ebdba: preferência pela primeira geração de batalha; [revisão futura](ARANHA_M02.md), ativa preservada |Reutilizar; vinte registros distribuídos |
 |Ghoul /60 /21 |Disponível V01 |Disponível V01 |Batalha8ea06c9 aprovada; ghoul na ilha99203b2 e coleta relatados funcionais, sem aprovação de equilíbrio/persistência por inferência |Reutilizar |
 
-**Sequência vigente.** Stonekeep está disponível para avaliação pela campanha. O levantamento M02-03E1 está documentado. O próximo recorte de conteúdo é M02-03E2, ligar o portão urbano à corte com os recursos existentes. Balanceamento fica para depois da avaliação do percurso.
+**Sequência vigente.** Rihad → Stonekeep → entrega do pergaminho já está integrado. Resolver os 15 acessos pendentes (C3, depois A3), revalidar cobertura e executar M02-BAL na rodada integrada; nenhum novo lote artístico é necessário para esses encontros.
 
 ## Stonekeep na campanha — integração de 10/11/2026
 
@@ -41,7 +57,7 @@ A estrada de Rihad usa o Map015 depois de aceitar o pedido de Blubamka. A saída
 | C3 | 22/22 | 19 | 0/0 |
 | **Total** | **180/180** | **165** | **70/70** |
 
-A base 9c9b802 tinha 119 encontros e 46 portas. A extensão começa por C3 central/Y70–74, pela passagem seca MIF 30↔29/Y73 (MV 181↔182/Y222), completa C3 e segue pelas conexões de B3 e A3. Os 61 encontros e as 24 portas foram anexados aos IDs anteriores. Posições, espécies, eixos e LOCK foram conferidos no MIF/INF. Doze grades PORTCULS usam provisoriamente as portas existentes. Cinco LOCK de B3 reutilizam a ação de forçar, conforme o nível declarado. [Fonte das alas leste](mapas/STONEKEEP_ALAS_LESTE_M02.json)
+A base 9c9b802 tinha 119 encontros e 46 portas. A extensão começa por C3 central/Y70–74, pela passagem seca MIF 30↔29/Y73 (MV 181↔182/Y222), completa C3 e segue pelas conexões de B3 e A3. Os 61 encontros e as 24 portas foram anexados aos IDs anteriores. Posições, espécies, eixos e LOCK foram conferidos no MIF/INF. As doze grades PORTCULS receberam exportação própria em 19/11; não são mais pendência de substituir porta comum. Cinco LOCK de B3 reutilizam a ação de forçar, conforme o nível declarado. [Fonte das alas leste](mapas/STONEKEEP_ALAS_LESTE_M02.json)
 
 A auditoria abre cada porta a partir de um lado já alcançável e respeita as fechaduras. Usa passabilidade nativa, considera as portas fechadas como bloqueios e desconsidera ocupação de patrulhas para medir a topologia. As rotas excluem volumes aquáticos incertos. Permanecem 12 encontros registrados num componente de A3 e três na sala C3 de MIF (14,77), (12,78) e (13,78), sem ligação comprovada no modelo atual. O grafo confirma a saída e o acesso ao pergaminho. A lista de IDs pendentes está no contrato das alas leste. As alturas e diagonais próximas precisam de evidência adicional antes de mudar colisões. O relato da porta sem localização continua aberto.
 

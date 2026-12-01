@@ -1,0 +1,99 @@
+{
+  "barrel": {
+    "file": "img/characters/!$Arena_Fang_barrel_V02.png",
+    "sha256": "f7470b55e7fc4bb27f5d7f571056b3915857e0a8bb0eb48c069973daea17a866",
+    "cell": [
+      64,
+      96
+    ],
+    "alphaBox": [
+      14,
+      52,
+      49,
+      94
+    ],
+    "sourceKind": {
+      "newMaster": "art/masters/fang-props-v02/barrel-source.png",
+      "sha256": "d522db96c7a1fe4e3fad91e8a8a36488a77e891a327b8d075a5c3f3038841208"
+    },
+    "static": true
+  },
+  "torch": {
+    "file": "img/characters/!$Arena_Fang_torch_V02.png",
+    "sha256": "14b533bbc26d7eb4e7b45d7e23b1e8509e1a794bdba1e3abef9e36f344b7ca50",
+    "cell": [
+      64,
+      96
+    ],
+    "alphaBox": [
+      8,
+      38,
+      56,
+      94
+    ],
+    "sourceKind": {
+      "newMaster": "art/masters/fang-props-v02/torch-source.png",
+      "sha256": "783987a1845898116ab84e1899b93ea68e01a1053dedd9df337f8a7a9f0d2c5e"
+    },
+    "static": true
+  },
+  "equipment": {
+    "file": "img/characters/!$Arena_Fang_equipment_V02.png",
+    "sha256": "b8099a6ecb7879ac686381e81f11a3c3e791e4df0665278595c2c17bbaac3f0a",
+    "cell": [
+      64,
+      96
+    ],
+    "alphaBox": [
+      12,
+      56,
+      51,
+      94
+    ],
+    "sourceKind": {
+      "newMaster": "art/masters/fang-props-v02/equipment-source.png",
+      "sha256": "10f52b6d6ad6157c8bbdb4d5b81495726b49c4b0d5eb658f9b2bf573b9871f56"
+    },
+    "static": true
+  },
+  "brazier": {
+    "file": "img/characters/!$Arena_Fang_brazier_V02.png",
+    "sha256": "a0111184c3148179723ba5ff757838498968e6b4d1b47c3f67b9be1c39719eeb",
+    "cell": [
+      64,
+      96
+    ],
+    "alphaBox": [
+      14,
+      58,
+      50,
+      94
+    ],
+    "sourceKind": {
+      "reuse": "RIHAD_INTERIORES_EXPORTS_V01.objects.brazier / tile538"
+    },
+    "static": true
+  },
+  "baggage": {
+    "file": "img/characters/!$Arena_Fang_baggage_V02.png",
+    "sha256": "3ae9412df4da149b96e03029c9287531de08c39e2dac189dc9e8db0be6a4ff51",
+    "cell": [
+      64,
+      96
+    ],
+    "alphaBox": [
+      2,
+      52,
+      62,
+      94
+    ],
+    "sourceKind": {
+      "reuse": [
+        "hammerfell-facades-v01/sacks",
+        "hammerfell-facades-v01/crates"
+      ],
+      "adaptation": "Existing canvas sacks and wooden cases stand for the brown luggage cluster; original exact leather/trunk detail not claimed."
+    },
+    "static": true
+  }
+}

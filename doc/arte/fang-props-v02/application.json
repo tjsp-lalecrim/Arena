@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-01",
+  "mapId": 13,
+  "transform": "MIF base-zero -> MV(3+3*(99-X),3+3*Y)",
+  "sourceMifSha256": "582f039f79a5c428d94a838a8c8ffc0124b35c742dacd41d911d6400e16b02e7",
+  "entries": [
+    {
+      "id": "fang.brace.mif19.83",
+      "eventId": 900,
+      "original": [
+        19,
+        83
+      ],
+      "origin": [
+        243,
+        252
+      ],
+      "file": "!$Arena_Mine_Brace_V01",
+      "direction": 2,
+      "source": "BRACE.IMG / MAP1 0x9138",
+      "kind": "brace",
+      "collision": "passable",
+      "adaptation": "Visual support only; preserved source height/roof and existing collision. Does not open the unresolved raised geometry.",
+      "status": "pending-placement",
+      "currentRegion": 1,
+      "dependency": "Source support confirmed, but current projection has no usable floor here. Existing brace asset is available; do not render floating or open geometry by assumption."
+    },
+    {
+      "id": "fang.brace.mif9.87",
+      "eventId": 901,
+      "original": [
+        9,
+        87
+      ],
+      "origin": [
+        273,
+        264
+      ],
+      "file": "!$Arena_Mine_Brace_V01",
+      "direction": 2,
+      "source": "BRACE.IMG / MAP1 0x9138",
+      "kind": "brace",
+      "collision": "passable",
+      "adaptation": "Visual support only; preserved source height/roof and existing collision. Does not open the unresolved raised geometry.",
+      "status": "pending-placement",
+      "currentRegion": 1,
+      "dependency": "Source support confirmed, but current projection has no usable floor here. Existing brace asset is available; do not render floating or open geometry by assumption."
+    },
+    {
+      "id": "fang.brace.mif9.90",
+      "eventId": 902,
+      "original": [
+        9,
+        90
+      ],
+      "origin": [
+        273,
+        273
+      ],
+      "file": "!$Arena_Mine_Brace_V01",
+      "direction": 2,
+      "source": "BRACE.IMG / MAP1 0x9138",
+      "kind": "brace",
+      "collision": "passable",
+      "adaptation": "Visual support only; preserved source height/roof and existing collision. Does not open the unresolved raised geometry.",
+      "status": "pending-placement",
+      "currentRegion": 1,
+      "dependency": "Source support confirmed, but current projection has no usable floor here. Existing brace asset is available; do not render floating or open geometry by assumption."
+    },
+    {
+      "id": "fang.prop.brazier.mif70.72",
+      "eventId": 903,
+      "original": [
+        70,
+        72
+      ],
+      "origin": [
+        90,
+        219
+      ],
+      "file": "!$Arena_Fang_brazier_V02",
+      "direction": 2,
+      "source": "brazier.dfa     S:3",
+      "kind": "brazier",
+      "collision": "solid",
+      "function": "Static scene prop; one MV tile physical base is an adaptation, not the entire visual extent",
+      "status": "integrated"
+    },
+    {
+      "id": "fang.prop.baggage.mif70.76",
+      "eventId": 904,
+      "original": [
+        70,
+        76
+      ],
+      "origin": [
+        90,
+        231
+      ],
+      "file": "!$Arena_Fang_baggage_V02",
+      "direction": 2,
+      "source": "bagage1.img     F:1",
+      "kind": "baggage",
+      "collision": "solid",
+      "function": "Static scene prop; one MV tile physical base is an adaptation, not the entire visual extent",
+      "status": "integrated"
+    },
+    {
+      "id": "fang.prop.baggage.mif68.86",
+      "eventId": 905,
+      "original": [
+        68,
+        86
+      ],
+      "origin": [
+        96,
+        261
+      ],
+      "file": "!$Arena_Fang_baggage_V02",
+      "direction": 2,
+      "source": "bagage1.img     F:1",
+      "kind": "baggage",
+      "collision": "solid",
+      "function": "Static scene prop; one MV tile physical base is an adaptation, not the entire visual extent",
+      "status": "integrated"
+    },
+    {
+      "id": "fang.prop.torch.mif70.88",
+      "eventId": 906,
+      "original": [
+        70,
+        88
+      ],
+      "origin": [
+        90,
+        267
+      ],
+      "file": "!$Arena_Fang_torch_V02",
+      "direction": 2,
+      "source": "torchpst.dfa    S:4",
+      "kind": "torch",
+      "collision": "solid",
+      "function": "Static scene prop; one MV tile physical base is an adaptation, not the entire visual extent",
+      "status": "integrated"
+    },
+    {
+      "id": "fang.prop.baggage.mif72.92",
+      "eventId": 907,
+      "original": [
+        72,
+        92
+      ],
+      "origin": [
+        84,
+        279
+      ],
+      "file": "!$Arena_Fang_baggage_V02",
+      "direction": 2,
+      "source": "bagage1.img     F:1",
+      "kind": "baggage",
+      "collision": "solid",
+      "function": "Static scene prop; one MV tile physical base is an adaptation, not the entire visual extent",
+      "status": "integrated"
+    },
+    {
+      "id": "fang.prop.torch.mif64.92",
+      "eventId": 908,
+      "original": [
+        64,
+        92
+      ],
+      "origin": [
+        108,
+        279
+      ],
+      "file": "!$Arena_Fang_torch_V02",
+      "direction": 2,
+      "source": "torchpst.dfa    S:4",
+      "kind": "torch",
+      "collision": "solid",
+      "function": "Static scene prop; one MV tile physical base is an adaptation, not the entire visual extent",
+      "status": "integrated"
+    },
+    {
+      "id": "fang.prop.equipment.mif50.84",
+      "eventId": 909,
+      "original": [
+        50,
+        84
+      ],
+      "origin": [
+        150,
+        255
+      ],
+      "file": "!$Arena_Fang_equipment_V02",
+      "direction": 2,
+      "source": "equipmen.img",
+      "kind": "equipment",
+      "collision": "flat",
+      "function": "Visual only; no quest/loot effect inferred",
+      "status": "integrated"
+    },
+    {
+      "id": "fang.prop.torch.mif51.86",
+      "eventId": 910,
+      "original": [
+        51,
+        86
+      ],
+      "origin": [
+        147,
+        261
+      ],
+      "file": "!$Arena_Fang_torch_V02",
+      "direction": 2,
+      "source": "torchpst.dfa    S:4",
+      "kind": "torch",
+      "collision": "solid",
+      "function": "Static scene prop; one MV tile physical base is an adaptation, not the entire visual extent",
+      "status": "integrated"
+    },
+    {
+      "id": "fang.prop.baggage.mif55.87",
+      "eventId": 911,
+      "original": [
+        55,
+        87
+      ],
+      "origin": [
+        135,
+        264
+      ],
+      "file": "!$Arena_Fang_baggage_V02",
+      "direction": 2,
+      "source": "bagage1.img     F:1",
+      "kind": "baggage",
+      "collision": "solid",
+      "function": "Static scene prop; one MV tile physical base is an adaptation, not the entire visual extent",
+      "status": "integrated"
+    },
+    {
+      "id": "fang.prop.barrel.mif54.92",
+      "eventId": 912,
+      "original": [
+        54,
+        92
+      ],
+      "origin": [
+        138,
+        279
+      ],
+      "file": "!$Arena_Fang_barrel_V02",
+      "direction": 2,
+      "source": "barrel.img",
+      "kind": "barrel",
+      "collision": "solid",
+      "function": "Static scene prop; one MV tile physical base is an adaptation, not the entire visual extent",
+      "status": "integrated"
+    },
+    {
+      "id": "fang.prop.baggage.mif59.85",
+      "eventId": 913,
+      "original": [
+        59,
+        85
+      ],
+      "origin": [
+        123,
+        258
+      ],
+      "file": "!$Arena_Fang_baggage_V02",
+      "direction": 2,
+      "source": "bagage1.img     F:1",
+      "kind": "baggage",
+      "collision": "solid",
+      "function": "Static scene prop; one MV tile physical base is an adaptation, not the entire visual extent",
+      "status": "integrated"
+    },
+    {
+      "id": "fang.prop.barrel.mif46.91",
+      "eventId": 914,
+      "original": [
+        46,
+        91
+      ],
+      "origin": [
+        162,
+        276
+      ],
+      "file": "!$Arena_Fang_barrel_V02",
+      "direction": 2,
+      "source": "barrel.img",
+      "kind": "barrel",
+      "collision": "solid",
+      "function": "Static scene prop; one MV tile physical base is an adaptation, not the entire visual extent",
+      "status": "integrated"
+    },
+    {
+      "id": "fang.prop.barrel.mif45.91",
+      "eventId": 915,
+      "original": [
+        45,
+        91
+      ],
+      "origin": [
+        165,
+        276
+      ],
+      "file": "!$Arena_Fang_barrel_V02",
+      "direction": 2,
+      "source": "barrel.img",
+      "kind": "barrel",
+      "collision": "solid",
+      "function": "Static scene prop; one MV tile physical base is an adaptation, not the entire visual extent",
+      "status": "integrated"
+    },
+    {
+      "id": "fang.prop.torch.mif44.93",
+      "eventId": 916,
+      "original": [
+        44,
+        93
+      ],
+      "origin": [
+        168,
+        282
+      ],
+      "file": "!$Arena_Fang_torch_V02",
+      "direction": 2,
+      "source": "torchpst.dfa    S:4",
+      "kind": "torch",
+      "collision": "solid",
+      "function": "Static scene prop; one MV tile physical base is an adaptation, not the entire visual extent",
+      "status": "integrated"
+    },
+    {
+      "id": "fang.prop.torch.mif38.90",
+      "eventId": 917,
+      "original": [
+        38,
+        90
+      ],
+      "origin": [
+        186,
+        273
+      ],
+      "file": "!$Arena_Fang_torch_V02",
+      "direction": 2,
+      "source": "torchpst.dfa    S:4",
+      "kind": "torch",
+      "collision": "solid",
+      "function": "Static scene prop; one MV tile physical base is an adaptation, not the entire visual extent",
+      "status": "integrated"
+    },
+    {
+      "id": "fang.prop.barrel.mif24.89",
+      "eventId": 918,
+      "original": [
+        24,
+        89
+      ],
+      "origin": [
+        228,
+        270
+      ],
+      "file": "!$Arena_Fang_barrel_V02",
+      "direction": 2,
+      "source": "barrel.img",
+      "kind": "barrel",
+      "collision": "solid",
+      "function": "Static scene prop; one MV tile physical base is an adaptation, not the entire visual extent",
+      "status": "integrated"
+    },
+    {
+      "id": "fang.prop.torch.mif25.90",
+      "eventId": 919,
+      "original": [
+        25,
+        90
+      ],
+      "origin": [
+        225,
+        273
+      ],
+      "file": "!$Arena_Fang_torch_V02",
+      "direction": 2,
+      "source": "torchpst.dfa    S:4",
+      "kind": "torch",
+      "collision": "solid",
+      "function": "Static scene prop; one MV tile physical base is an adaptation, not the entire visual extent",
+      "status": "integrated"
+    },
+    {
+      "id": "fang.prop.barrel.mif24.90",
+      "eventId": 920,
+      "original": [
+        24,
+        90
+      ],
+      "origin": [
+        228,
+        273
+      ],
+      "file": "!$Arena_Fang_barrel_V02",
+      "direction": 2,
+      "source": "barrel.img",
+      "kind": "barrel",
+      "collision": "solid",
+      "function": "Static scene prop; one MV tile physical base is an adaptation, not the entire visual extent",
+      "status": "integrated"
+    },
+    {
+      "id": "fang.prop.barrel.mif24.91",
+      "eventId": 921,
+      "original": [
+        24,
+        91
+      ],
+      "origin": [
+        228,
+        276
+      ],
+      "file": "!$Arena_Fang_barrel_V02",
+      "direction": 2,
+      "source": "barrel.img",
+      "kind": "barrel",
+      "collision": "solid",
+      "function": "Static scene prop; one MV tile physical base is an adaptation, not the entire visual extent",
+      "status": "integrated"
+    }
+  ],
+  "functionPending": [
+    {
+      "resource": "EQUIPMEN.IMG",
+      "original": [
+        50,
+        84
+      ],
+      "scope": "Appearance and position confirmed; no collection implemented without source evidence."
+    }
+  ],
+  "preserved": "No geometry, architectural perspective, quests, loot, encounters, lava or namespaces changed.",
+  "integrated": 19,
+  "pendingPlacement": 3
+}

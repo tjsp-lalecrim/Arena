@@ -1,4 +1,16 @@
-# M02-03A — primeira chegada a Rihad
+# Rihad — cobertura urbana e histórico do M02
+
+## Revisão de fechamento — 01/12/2026
+
+**Cobertura urbana vigente:** CITYW1 e 32 quarteirões, planta 128×128 → Map009 388×388; pousada TAVERN4/Map018 79×79 e corte PALACE2/Map011 154×154. Percurso portão → esplanada → pousada/corte, Arredores e viagens a Stonekeep/Fang Lair funcionam na campanha. Os 30 arcos de jardim têm passagem; os vãos MIF (52,8) e (57,72) terminam em volumes sólidos confirmados, não são duas conexões ainda por abrir. Serviços/interiores sem função de campanha podem continuar fechados conforme o escopo aprovado, preservando edifícios e acessos.
+
+**Arquitetura aceita provisoriamente:** 380 fachadas recebem a construção de quatro orientações; não equivale a converter todos os interiores. O portão exterior da corte, Map009 (360,384), e dez limiares laterais estreitos (oito na pousada, dois na corte) conservam montagem anterior por falta de espessura útil. Demais molduras internas não convertidas permanecem identificadas no registro do componente. Preservar planta, ruas, transferências e acesso à cama/Blubamka; acabamento/perspectiva no item único REF08/QUALIDADE-01. As exceções são ressalvas propostas, não novas aprovações estéticas.
+
+**Fonte ainda sem confirmação específica:** ocorrência do print em Map009 (351,177), MIF (11,58), evento 1066; correção centralizada nas 25ocorrências, base física2×2 e deslocamento visual de24 px. Regressão focal de aproximação teclado/clique, profundidade norte/sul e retomada de posição salva permanece válida. O responsável ainda não confirmou especificamente essa correção; não declarar aprovação. Se reaparecer passagem pela bacia/pedestal, tratar como defeito físico, não acabamento futuro.
+
+Cama e visão de Ria foram posteriormente confirmadas funcionais; o antigo relato da cama inacessível é histórico, não o estado atual. Audiência/entrega e respostas curtas de orientação têm os aceites funcionais relatados, sem inferir save/load de toda versão ou avaliação visual dos novos conjuntos. Informante, Blubamka, NPCs Redguard, interiores, decoração e entradas já têm arquivos próprios; avaliação agrupada continua pendente. [Matriz de revisão](BACKLOG_M02.md#matriz-de-pendências-e-decisão-de-fechamento) · [um único roteiro manual](MQ02_ESPECIFICACAO.md#roteiro-integrado-de-mq02-no-chrome).
+
+As seções datadas abaixo registram revisões anteriores; a exceção arquitetônica e os números atuais prevalecem sobre montagens históricas.
 
 ## Fonte e leitura arquitetônica —26/11/2026
 
