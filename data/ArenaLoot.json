@@ -648,6 +648,45 @@
       },
       "difficulty": "isolated battle pilot only",
       "source": "Empty only in the isolated Warrior asset inspection; campaign reward configuration is absent, not zero."
+    },
+    "15": {
+      "gold": {
+        "chance": 0,
+        "min": 0,
+        "max": 0
+      },
+      "potions": {
+        "chance": 0,
+        "min": 1,
+        "max": 1,
+        "entries": []
+      },
+      "gearChance": 0,
+      "equipment": {
+        "chance": 0,
+        "min": 1,
+        "max": 1,
+        "entries": []
+      },
+      "weapons": {
+        "chance": 0,
+        "min": 1,
+        "max": 1,
+        "entries": []
+      },
+      "questSources": [],
+      "rare": {
+        "chance": 0,
+        "variants": {},
+        "items": {
+          "chance": 0,
+          "min": 1,
+          "max": 1,
+          "entries": []
+        }
+      },
+      "difficulty": "isolated battle pilot only",
+      "source": "Empty only in isolated Wraith asset inspection; future campaign reward configuration absent, not zero."
     }
   },
   "technical": {

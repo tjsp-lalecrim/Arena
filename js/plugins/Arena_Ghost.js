@@ -1,34 +1,36 @@
 /*:
- * @plugindesc v0.4.0 Inspeção RAM: Fantasma, Lobo da Neve, Golem de Gelo e Warrior.
+ * @plugindesc v0.5.0 Inspeção RAM: Fantasma e exemplares de assets M03.
  * @author Codex
  * @help Após DebugHub/Continuation/Encounters/Battle. Reutiliza a sala RAM Map016.
  * Fantasma de campanha tem EXP própria; os exemplares de M03 não têm distribuição.
  */
-var ArenaGhost,ArenaSnowWolf,ArenaIceGolem,ArenaWarrior;
+var ArenaGhost,ArenaSnowWolf,ArenaIceGolem,ArenaWarrior,ArenaWraith;
 (function(){'use strict';
  DataManager._databaseFiles.push({name:'$arenaGhost',src:'ArenaGhost.json'});
  DataManager._databaseFiles.push({name:'$arenaSnowWolf',src:'ArenaSnowWolf.json'});
  DataManager._databaseFiles.push({name:'$arenaIceGolem',src:'ArenaIceGolem.json'});
  DataManager._databaseFiles.push({name:'$arenaWarrior',src:'ArenaWarrior.json'});
+ DataManager._databaseFiles.push({name:'$arenaWraith',src:'ArenaWraith.json'});
  var pending=false,boot=DataManager.isDatabaseLoaded;
- function config(){return $gameSystem&&$gameSystem._arenaWarriorSession?$arenaWarrior:$gameSystem&&$gameSystem._arenaIceGolemSession?$arenaIceGolem:$gameSystem&&$gameSystem._arenaSnowWolfSession?$arenaSnowWolf:$arenaGhost;}
- function active(){return !!($gameSystem&&($gameSystem._arenaGhostSession||$gameSystem._arenaSnowWolfSession||$gameSystem._arenaIceGolemSession||$gameSystem._arenaWarriorSession)&&ArenaContinuation.labActive());}
+ function config(){return $gameSystem&&$gameSystem._arenaWraithSession?$arenaWraith:$gameSystem&&$gameSystem._arenaWarriorSession?$arenaWarrior:$gameSystem&&$gameSystem._arenaIceGolemSession?$arenaIceGolem:$gameSystem&&$gameSystem._arenaSnowWolfSession?$arenaSnowWolf:$arenaGhost;}
+ function active(){return !!($gameSystem&&($gameSystem._arenaGhostSession||$gameSystem._arenaSnowWolfSession||$gameSystem._arenaIceGolemSession||$gameSystem._arenaWarriorSession||$gameSystem._arenaWraithSession)&&ArenaContinuation.labActive());}
  function here(){return active()&&$gameMap.mapId()===config().entry.mapId;}
  DataManager.isDatabaseLoaded=function(){
   if(!boot.apply(this,arguments))return false;
-  [$arenaGhost,$arenaSnowWolf,$arenaIceGolem,$arenaWarrior].forEach(function(c){var t=c&&$dataTroops[c.troopId];
+  [$arenaGhost,$arenaSnowWolf,$arenaIceGolem,$arenaWarrior,$arenaWraith].forEach(function(c){var t=c&&$dataTroops[c.troopId];
    if(!c||!$dataEnemies[c.enemyId]||!t||t.members.length!==1||t.members[0].enemyId!==c.enemyId||!$arenaBattleMotion.enemies[c.enemyId]||!$arenaLoot.enemies[c.enemyId]||!$dataMapInfos[c.entry.mapId]||c.encounters.entries.length!==1)throw Error('Inspeção de assets: vínculos inválidos no cadastro '+(c&&c.name||'ausente')+'; reconstruir os cadastros.');
   });
   return true;
  };
- function begin(kind){var c=kind==='warrior'?$arenaWarrior:kind==='ice'?$arenaIceGolem:kind==='snow'?$arenaSnowWolf:$arenaGhost;
+ function begin(kind){var c=kind==='wraith'?$arenaWraith:kind==='warrior'?$arenaWarrior:kind==='ice'?$arenaIceGolem:kind==='snow'?$arenaSnowWolf:$arenaGhost;
   if(!ArenaContinuation.previewArrival(c.entry,true))return false;
-  $gameSystem._arenaGhostSession=kind==='ghost';$gameSystem._arenaSnowWolfSession=kind==='snow';$gameSystem._arenaIceGolemSession=kind==='ice';$gameSystem._arenaWarriorSession=kind==='warrior';$gameActors.actor(1).changeLevel(2,false);pending=true;return true;
+  $gameSystem._arenaGhostSession=kind==='ghost';$gameSystem._arenaSnowWolfSession=kind==='snow';$gameSystem._arenaIceGolemSession=kind==='ice';$gameSystem._arenaWarriorSession=kind==='warrior';$gameSystem._arenaWraithSession=kind==='wraith';$gameActors.actor(1).changeLevel(2,false);pending=true;return true;
  }
  ArenaGhost={active:function(){return active()&&!!$gameSystem._arenaGhostSession;},start:function(){return begin('ghost');}};
  ArenaSnowWolf={active:function(){return active()&&!!$gameSystem._arenaSnowWolfSession;},start:function(){return begin('snow');}};
  ArenaIceGolem={active:function(){return active()&&!!$gameSystem._arenaIceGolemSession;},start:function(){return begin('ice');}};
  ArenaWarrior={active:function(){return active()&&!!$gameSystem._arenaWarriorSession;},start:function(){return begin('warrior');}};
+ ArenaWraith={active:function(){return active()&&!!$gameSystem._arenaWraithSession;},start:function(){return begin('wraith');}};
  var forMap=ArenaCampaignConfig.forMap,encounters=ArenaCampaignConfig.encounters;
  ArenaCampaignConfig.forMap=function(mapId){var c=config();return active()&&mapId===c.entry.mapId?{ok:true,config:{id:c.encounters.areaId,questId:'MQ02',mapId:mapId,encounters:c.encounters}}:forMap.apply(this,arguments);};
  ArenaCampaignConfig.encounters=function(areaId){var c=config();return here()&&areaId===c.encounters.areaId?{ok:true,config:c.encounters}:encounters.apply(this,arguments);};
@@ -52,4 +54,5 @@ var ArenaGhost,ArenaSnowWolf,ArenaIceGolem,ArenaWarrior;
  ArenaDebugHub.register({symbol:'arenaSnowWolf',name:'M03 · Lobo da Neve (RAM)',category:'combat',description:'Um exemplar: caminhada, patrulha e contato. Ataque físico provisório; Ice Bolt e configuração de campanha aguardam MQ03. Sem EXP ou loot.',saving:'Somente RAM · Guardar/Carregar teste · slots normais bloqueados'},ArenaSnowWolf.start);
  ArenaDebugHub.register({symbol:'arenaIceGolem',name:'M03 · Golem de Gelo (RAM)',category:'combat',description:'Um exemplar: deslocamento, contato e combate. Sem imunidade de armas ou efeitos elementais no piloto; regras originais aguardam MQ03. Sem EXP ou loot.',saving:'Somente RAM · Guardar/Carregar teste · slots normais bloqueados'},ArenaIceGolem.start);
  ArenaDebugHub.register({symbol:'arenaWarrior',name:'M03 · Warrior (RAM)',category:'combat',description:'Um exemplar humano: espada e escudo, caminhada e contato. Atributos fixos provisórios; classes, recompensas e distribuição aguardam MQ03. Sem EXP ou loot.',saving:'Somente RAM · Guardar/Carregar teste · slots normais bloqueados'},ArenaWarrior.start);
+ ArenaDebugHub.register({symbol:'arenaWraith',name:'M03 · Wraith (RAM)',category:'combat',description:'Um exemplar espectral de Labyrinthian: quatro direções, patrulha e contato. Ataque próximo provisório; Fireball, voo e detecção aguardam MQ03. Sem EXP ou loot.',saving:'Somente RAM · Guardar/Carregar teste · slots normais bloqueados'},ArenaWraith.start);
 })();

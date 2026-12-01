@@ -1,0 +1,139 @@
+{
+  "enemyId": 15,
+  "troopId": 16,
+  "name": "Wraith",
+  "params": [
+    70,
+    0,
+    12,
+    4,
+    0,
+    7,
+    14,
+    6
+  ],
+  "hit": 0.9,
+  "exp": 0,
+  "source": "LABRNTH2.INF flat38 WRAITH.DFA / ITEM46; ACD.EXE index14 wraith@.cfa; MIF(10,9)/(84,90). RAM asset specimen only: existing Ghost provisional physical stats HP70/ATQ12/DEF4/MDF7/AGI14/SOR6, no direct original HP80–110/damage10–35 conversion. No Fireball, invisibility detection, new flight collision rules or campaign configuration.",
+  "scale": 1,
+  "mapVisual": {
+    "file": "$Arena_wraith_float_v01",
+    "cell": [
+      96,
+      96
+    ],
+    "ground": 90,
+    "animationWait": 12
+  },
+  "entry": {
+    "id": "technical.m03.wraith.arrival",
+    "mapId": 16,
+    "x": 4,
+    "y": 9,
+    "direction": 8
+  },
+  "roomSourceEventNote": "ArenaEncounter:technical.stonekeep.orc.walk.01",
+  "labLoot": {
+    "gold": {
+      "chance": 0,
+      "min": 0,
+      "max": 0
+    },
+    "potions": {
+      "chance": 0,
+      "min": 1,
+      "max": 1,
+      "entries": []
+    },
+    "gearChance": 0,
+    "equipment": {
+      "chance": 0,
+      "min": 1,
+      "max": 1,
+      "entries": []
+    },
+    "weapons": {
+      "chance": 0,
+      "min": 1,
+      "max": 1,
+      "entries": []
+    },
+    "questSources": [],
+    "rare": {
+      "chance": 0,
+      "variants": {},
+      "items": {
+        "chance": 0,
+        "min": 1,
+        "max": 1,
+        "entries": []
+      }
+    },
+    "difficulty": "isolated battle pilot only",
+    "source": "Empty only in isolated Wraith asset inspection; future campaign reward configuration absent, not zero."
+  },
+  "encounters": {
+    "schemaVersion": 1,
+    "mapId": 16,
+    "areaId": "technical.m03.wraith",
+    "completionQuestId": "MQ02",
+    "mapVisuals": {
+      "15": {
+        "file": "$Arena_wraith_float_v01",
+        "cell": [
+          96,
+          96
+        ],
+        "ground": 90,
+        "animationWait": 12
+      }
+    },
+    "entries": [
+      {
+        "id": "technical.m03.wraith.01",
+        "eventId": 1,
+        "enemyId": 15,
+        "troopId": 16,
+        "origin": [
+          9,
+          6
+        ],
+        "sourceFlat": "LABRNTH2 flat38 WRAITH.DFA / ITEM46 identity; Map016 RAM specimen only, not a Labyrinthian quest actor or placement.",
+        "questSpecific": true,
+        "radius": 3,
+        "interval": 90,
+        "regions": [
+          4
+        ],
+        "scale": 1
+      }
+    ]
+  },
+  "campaign": null,
+  "originalAbilities": {
+    "hitPoints": [
+      80,
+      110
+    ],
+    "damage": [
+      10,
+      35
+    ],
+    "attributes": {
+      "STR": 50,
+      "INT": 50,
+      "WIL": 70,
+      "AGI": 85,
+      "END": 60,
+      "PER": 50,
+      "SPD": 70,
+      "LUC": 50
+    },
+    "flight": "Original flight documented. Visual hovering only here; existing floor/region/wall collisions preserved.",
+    "spellcasting": "Player Guide PDF89/printed81 and Monsters PDF24–25 confirm dead mage spirit/spellcaster. Wiki describes Fireball and possible self splash damage, no direct turn-based implementation in this asset pilot.",
+    "seesInvisible": true,
+    "experience": "HP*45+5000 (8600–9950)",
+    "loot": "Unknown in local wiki; no invented item, gold or gear table.",
+    "pendingAdaptation": "MQ03 Fireball/area damage/self-damage applicability, movement rules, detection, attributes and campaign rewards assessed separately. No new spell, status or immunity added."
+  }
+}
