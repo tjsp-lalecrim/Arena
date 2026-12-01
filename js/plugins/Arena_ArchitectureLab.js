@@ -1,7 +1,7 @@
 /*:
- * @plugindesc v0.2.0 Arquitetura RAM e amostra de materiais da Fortress of Ice.
+ * @plugindesc v0.3.0 Arquitetura RAM e materiais de Fortress of Ice/Labyrinthian.
  * @author Codex
- * @help Após DebugHub/Continuation. Somente Map019/020/022 com sessão RAM ativa.
+ * @help Após DebugHub/Continuation. Somente Map019/020/022/023 com sessão RAM ativa.
  * Texturas existentes em planos geométricos; nenhuma pintura/asset de Zelda.
  * Esc: pontos, RAM e título. Não modifica mapas/saves/regras da campanha.
  */
@@ -9,8 +9,9 @@ var ArenaArchitectureLab;
 (function(){'use strict';
  DataManager._databaseFiles.push({name:'$arenaArchitectureLab',src:'ArenaArchitectureLab.json'});
  var database=DataManager.isDatabaseLoaded;DataManager.isDatabaseLoaded=function(){if(!database.apply(this,arguments))return false;
-  var c=$arenaArchitectureLab;if(!c||c.version!==1||c.mapIds.join(',')!=='19,20,22'||!$dataMapInfos[19]||!$dataMapInfos[20]||!$dataTilesets[12]||!c.materials||c.materials.threshold!==268||c.entry.mapId!==19)throw Error('Arquitetura RAM: configuração/mapas técnicos inválidos.');
-  if(!c.fortress||c.fortress.version!==1||c.fortress.mapId!==22||c.fortress.tilesetId!==14||c.fortress.entry.mapId!==22||!$dataMapInfos[22]||!$dataTilesets[14]||$dataTilesets[14].tilesetNames[6]!=='Arena_Fortress_Ice_V01_C')throw Error('Fortress RAM: Map022/Tileset14/configuração incompatíveis.');return true;
+  var c=$arenaArchitectureLab;if(!c||c.version!==1||c.mapIds.join(',')!=='19,20,22,23'||!$dataMapInfos[19]||!$dataMapInfos[20]||!$dataTilesets[12]||!c.materials||c.materials.threshold!==268||c.entry.mapId!==19)throw Error('Arquitetura RAM: configuração/mapas técnicos inválidos.');
+  if(!c.fortress||c.fortress.version!==1||c.fortress.mapId!==22||c.fortress.tilesetId!==14||c.fortress.entry.mapId!==22||!$dataMapInfos[22]||!$dataTilesets[14]||$dataTilesets[14].tilesetNames[6]!=='Arena_Fortress_Ice_V01_C')throw Error('Fortress RAM: Map022/Tileset14/configuração incompatíveis.');
+  if(!c.labyrinthian||c.labyrinthian.version!==1||c.labyrinthian.mapId!==23||c.labyrinthian.tilesetId!==15||c.labyrinthian.entry.mapId!==23||!$dataMapInfos[23]||!$dataTilesets[15]||$dataTilesets[15].tilesetNames[6]!=='Arena_Labyrinthian_V01_C')throw Error('Labyrinthian RAM: Map023/Tileset15/configuração incompatíveis.');return true;
  };
  function here(){return window.$gameMap&&window.$arenaArchitectureLab&&ArenaContinuation.labActive()&&$arenaArchitectureLab.mapIds.indexOf($gameMap.mapId())>=0;}
  function state(){return $gameSystem._arenaArchitectureDoors||($gameSystem._arenaArchitectureDoors={});}
@@ -22,6 +23,7 @@ var ArenaArchitectureLab;
  ArenaArchitectureLab={active:here,
   start:function(){return ArenaDebugHub.enabled()&&ArenaContinuation.previewArrival($arenaArchitectureLab.entry,true);},
   startFortress:function(){return ArenaDebugHub.enabled()&&ArenaContinuation.previewArrival($arenaArchitectureLab.fortress.entry,true);},
+  startLabyrinthian:function(){return ArenaDebugHub.enabled()&&ArenaContinuation.previewArrival($arenaArchitectureLab.labyrinthian.entry,true);},
   toggle:function(id){if(!here())return false;var d=spec().doors.filter(function(d){return d.id===id;})[0];if(!d)return false;
    var r=d.rect;if(state()[id]&&$gamePlayer.x>=r[0]&&$gamePlayer.x<r[2]&&$gamePlayer.y>=r[1]&&$gamePlayer.y<r[3]){SoundManager.playBuzzer();return false;}
    state()[id]=!state()[id];sync();SoundManager.playOk();return true;},
@@ -138,4 +140,5 @@ var ArenaArchitectureLab;
  };
  ArenaDebugHub.register({symbol:'arenaArchitectureLab',name:'Rihad · arquitetura 4 direções (RAM)',category:'campaign',description:'Paredes e portas na mesma projeção; exterior e cópia das duas fachadas laterais. Esc: pontos e RAM. Não altera a campanha.',saving:'Somente RAM · slots pessoais bloqueados'},ArenaArchitectureLab.start);
  ArenaDebugHub.register({symbol:'arenaFortressMaterials',name:'M03 · Fortress of Ice · materiais (RAM)',category:'campaign',description:'Aposento/corredor do N1 e detalhe do poço seco do N2. Esc: pontos, RAM e título. Sem campanha MQ03 ou novos combates.',saving:'Somente RAM · slots pessoais bloqueados'},ArenaArchitectureLab.startFortress);
+ ArenaDebugHub.register({symbol:'arenaLabyrinthianMaterials',name:'M03 · Labyrinthian · materiais (RAM)',category:'campaign',description:'Recortes do N2 com entrada frontal/lateral e materiais básicos dos dois níveis. Esc: pontos e RAM; sem ativar MQ03.',saving:'Somente RAM · slots pessoais bloqueados'},ArenaArchitectureLab.startLabyrinthian);
 })();

@@ -21,5 +21,6 @@ null,
 {"id":19,"name":"Arquitetura — quatro orientações (RAM)","order":19,"parentId":0,"expanded":true,"scrollX":0,"scrollY":0},
 {"id":20,"name":"Rihad — cópia de fachadas (RAM)","order":20,"parentId":0,"expanded":true,"scrollX":0,"scrollY":0},
 {"id":21,"expanded":true,"name":"Fang Lair — lava (geometria RAM)","order":21,"parentId":0,"scrollX":0,"scrollY":0},
-{"id":22,"name":"Fortress of Ice — materiais (RAM)","order":22,"parentId":0,"expanded":true,"scrollX":0,"scrollY":0}
+{"id":22,"name":"Fortress of Ice — materiais (RAM)","order":22,"parentId":0,"expanded":true,"scrollX":0,"scrollY":0},
+{"id":23,"name":"Labyrinthian — materiais (RAM)","order":23,"parentId":0,"expanded":true,"scrollX":0,"scrollY":0}
 ]
