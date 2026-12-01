@@ -1,0 +1,22 @@
+{
+  "baseline": "16c0f45",
+  "browser": "158.0.8127.89",
+  "maps": [
+    24,
+    25
+  ],
+  "tileset": 17,
+  "checks": [
+    "Original offset0x0B6A resolves MAGE5; ground hall and generic wizard anchor confirmed.",
+    "Map001–023 and campaign/quests/items/battle/loot preserved; Map024 geometry/assets unchanged, only Guild handler/metadata replaced.",
+    "Six generator paths stable.",
+    "Actual debug hub; native entrance by keyboard, return and reentry by pointer; no accidental bounce.",
+    "Native route entry→Thelen walked; portrait/pagination, keyboard/pointer and actor/shelf collision checked.",
+    "RAM restores position and actor/quest/inventory, normal saves blocked; isolated localStorage unchanged.",
+    "No effects/rewards/knowledge added to MQ03 or MQ02."
+  ],
+  "nativeStepsToThelen": 47,
+  "errors": [],
+  "missing": [],
+  "limits": "Stationary south actor, no walk animation claimed; four candles, secondary MU variants and connected MQ03 quest remain pending; visual review deferred, M02 open."
+}
