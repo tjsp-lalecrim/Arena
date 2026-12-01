@@ -1,0 +1,1006 @@
+{
+  "method": "Read-only installation/GLOBAL.BSA, existing MIF/INF/CFA decoders. No new DOS gameplay observation. Original images stay ignored, not packaged.",
+  "files": [
+    {
+      "name": "41418704.MIF",
+      "bytes": 11821,
+      "sha256": "e9e56471ab423a2cc35e5475ea761524ae0c480b491b9fdb34a3d29002071cc3"
+    },
+    {
+      "name": "LABRNTH1.INF",
+      "bytes": 4401,
+      "sha256": "5a97e0a76f0ee265071018a90b70ed54e9ca7175b927fb692085b81fc3253a44"
+    },
+    {
+      "name": "LABRNTH2.INF",
+      "bytes": 3631,
+      "sha256": "026e26dd1a2c4e76ee59410ec5141dc146d01c40d01595453747944420a82cec"
+    },
+    {
+      "name": "WRAITH1.CFA",
+      "bytes": 32399,
+      "sha256": "73da69eecfc2e46ff6b31c28c67837c6ff95256fa117769a27ad830156a518c0"
+    },
+    {
+      "name": "WRAITH2.CFA",
+      "bytes": 17103,
+      "sha256": "47ba3bafb3f78077515d7fda3be895d2ad9484566f0dcf180f9510b2c9df36a5"
+    },
+    {
+      "name": "WRAITH3.CFA",
+      "bytes": 16271,
+      "sha256": "b0c3b94d9b8a102824f24bcfe151f803c5a3e9d8a3516389b54684a99a2e7101"
+    },
+    {
+      "name": "WRAITH4.CFA",
+      "bytes": 17113,
+      "sha256": "45c8f2ff4ff7b2c324e842966fbedc0379e9f18af7a26fcb1161fb3e55535eda"
+    },
+    {
+      "name": "WRAITH5.CFA",
+      "bytes": 15967,
+      "sha256": "516beabcb7185f74661f114edc17cf28e8c3b9edd1778671724f34cbebacf057"
+    },
+    {
+      "name": "WRAITH6.CFA",
+      "bytes": 8199,
+      "sha256": "b0ec63a94f7415eb864e67beba6978baf271c6c707564162ae7ed1ade3c01d5e"
+    },
+    {
+      "name": "GHOST1.CFA",
+      "bytes": 25142,
+      "sha256": "fcf20d97b4fc25be3012e0472e4884662becf14fb2188d8dc8af457f5e163a80"
+    },
+    {
+      "name": "GHOST2.CFA",
+      "bytes": 16139,
+      "sha256": "f866fb31272cb6416f75e74375265721905f1e2ad5d08b1bb63fadcd0d329dfc"
+    },
+    {
+      "name": "GHOST3.CFA",
+      "bytes": 13506,
+      "sha256": "4f7abd553d8c95f52888d4529dcfda63645b8d589a238518e4ef73b1334c4784"
+    },
+    {
+      "name": "GHOST4.CFA",
+      "bytes": 15509,
+      "sha256": "5e9b9ce5289b6486114dee7f9665f359491cddb4b7b91e286dc6c0b6eea9df90"
+    },
+    {
+      "name": "GHOST5.CFA",
+      "bytes": 16291,
+      "sha256": "253e5e5e6aff88ed84f4e7c5726050db7fbdcc37ed661292a06331ce758df164"
+    },
+    {
+      "name": "GHOST6.CFA",
+      "bytes": 4701,
+      "sha256": "80f02db19cc6f25910b68b5a52289abeccf5efbfe86427421d045c565551a4b9"
+    },
+    {
+      "name": "PAL.COL",
+      "bytes": 776,
+      "sha256": "e2ac903f3580024ed5a50b03066786a52d48558f2a326d898693803c9044641a"
+    }
+  ],
+  "animations": [
+    {
+      "name": "WRAITH1.CFA",
+      "size": [
+        65,
+        120
+      ],
+      "frames": 12,
+      "bpp": 8
+    },
+    {
+      "name": "WRAITH2.CFA",
+      "size": [
+        58,
+        98
+      ],
+      "frames": 8,
+      "bpp": 8
+    },
+    {
+      "name": "WRAITH3.CFA",
+      "size": [
+        76,
+        96
+      ],
+      "frames": 8,
+      "bpp": 8
+    },
+    {
+      "name": "WRAITH4.CFA",
+      "size": [
+        71,
+        97
+      ],
+      "frames": 8,
+      "bpp": 8
+    },
+    {
+      "name": "WRAITH5.CFA",
+      "size": [
+        54,
+        100
+      ],
+      "frames": 8,
+      "bpp": 8
+    },
+    {
+      "name": "WRAITH6.CFA",
+      "size": [
+        58,
+        160
+      ],
+      "frames": 3,
+      "bpp": 8
+    },
+    {
+      "name": "GHOST1.CFA",
+      "size": [
+        100,
+        99
+      ],
+      "frames": 12,
+      "bpp": 8
+    },
+    {
+      "name": "GHOST2.CFA",
+      "size": [
+        75,
+        98
+      ],
+      "frames": 8,
+      "bpp": 8
+    },
+    {
+      "name": "GHOST3.CFA",
+      "size": [
+        58,
+        93
+      ],
+      "frames": 8,
+      "bpp": 8
+    },
+    {
+      "name": "GHOST4.CFA",
+      "size": [
+        74,
+        95
+      ],
+      "frames": 8,
+      "bpp": 8
+    },
+    {
+      "name": "GHOST5.CFA",
+      "size": [
+        76,
+        101
+      ],
+      "frames": 8,
+      "bpp": 8
+    },
+    {
+      "name": "GHOST6.CFA",
+      "size": [
+        41,
+        97
+      ],
+      "frames": 3,
+      "bpp": 8
+    }
+  ],
+  "labyrinthian": [
+    {
+      "level": 1,
+      "size": [
+        100,
+        100
+      ],
+      "INFO": "LABRNTH1.INF",
+      "records": [
+        {
+          "flat": 27,
+          "file": "WOLF.DFA",
+          "ITEM": 35,
+          "count": 6,
+          "positions": [
+            [
+              41,
+              25
+            ],
+            [
+              58,
+              25
+            ],
+            [
+              42,
+              26
+            ],
+            [
+              57,
+              26
+            ],
+            [
+              69,
+              37
+            ],
+            [
+              68,
+              38
+            ]
+          ]
+        },
+        {
+          "flat": 28,
+          "file": "SNOWWOLF.DFA",
+          "ITEM": 36,
+          "count": 6,
+          "positions": [
+            [
+              68,
+              55
+            ],
+            [
+              70,
+              56
+            ],
+            [
+              61,
+              65
+            ],
+            [
+              54,
+              66
+            ],
+            [
+              56,
+              67
+            ],
+            [
+              54,
+              68
+            ]
+          ]
+        },
+        {
+          "flat": 30,
+          "file": "SKELETON.DFA",
+          "ITEM": 38,
+          "count": 3,
+          "positions": [
+            [
+              31,
+              50
+            ],
+            [
+              32,
+              51
+            ],
+            [
+              31,
+              52
+            ]
+          ]
+        },
+        {
+          "flat": 32,
+          "file": "SPIDER.DFA",
+          "ITEM": 40,
+          "count": 28,
+          "positions": [
+            [
+              47,
+              4
+            ],
+            [
+              53,
+              4
+            ],
+            [
+              45,
+              13
+            ],
+            [
+              55,
+              13
+            ],
+            [
+              74,
+              23
+            ],
+            [
+              74,
+              24
+            ],
+            [
+              74,
+              31
+            ],
+            [
+              74,
+              33
+            ],
+            [
+              46,
+              34
+            ],
+            [
+              23,
+              35
+            ],
+            [
+              24,
+              36
+            ],
+            [
+              36,
+              39
+            ],
+            [
+              44,
+              39
+            ],
+            [
+              56,
+              39
+            ],
+            [
+              38,
+              47
+            ],
+            [
+              65,
+              47
+            ],
+            [
+              52,
+              52
+            ],
+            [
+              45,
+              54
+            ],
+            [
+              51,
+              60
+            ],
+            [
+              52,
+              60
+            ],
+            [
+              36,
+              62
+            ],
+            [
+              37,
+              63
+            ],
+            [
+              73,
+              69
+            ],
+            [
+              74,
+              70
+            ],
+            [
+              32,
+              73
+            ],
+            [
+              32,
+              75
+            ],
+            [
+              68,
+              76
+            ],
+            [
+              68,
+              77
+            ]
+          ]
+        },
+        {
+          "flat": 34,
+          "file": "HELLHOUN.DFA",
+          "ITEM": 42,
+          "count": 8,
+          "positions": [
+            [
+              64,
+              20
+            ],
+            [
+              66,
+              20
+            ],
+            [
+              31,
+              25
+            ],
+            [
+              30,
+              27
+            ],
+            [
+              77,
+              39
+            ],
+            [
+              77,
+              41
+            ],
+            [
+              41,
+              78
+            ],
+            [
+              44,
+              78
+            ]
+          ]
+        },
+        {
+          "flat": 35,
+          "file": "GHOST.DFA",
+          "ITEM": 43,
+          "count": 2,
+          "positions": [
+            [
+              49,
+              8
+            ],
+            [
+              51,
+              8
+            ]
+          ]
+        }
+      ],
+      "textures": [
+        "FLOORB.SET",
+        "FLOOR_B1.IMG",
+        "R2FLOORB.SET",
+        "RFLOORD.SET",
+        "RFLOORC.SET",
+        "DNG2PIT.IMG",
+        "DNG2WATR.IMG",
+        "DNG2LAVA.IMG",
+        "DOOR1D2.IMG",
+        "DOOR2D2.IMG",
+        "DOOR3D2.IMG",
+        "DOOR4D2.IMG",
+        "DOOR5D2.IMG",
+        "DOOR6D2.IMG",
+        "DWA02.SET",
+        "DWB02.SET",
+        "DWC02.SET",
+        "STRDWN2.IMG",
+        "STRUP2.IMG",
+        "CELDOOR2.IMG",
+        "DWD02.SET",
+        "DWE02.SET",
+        "DWF02.SET",
+        "DWG02.SET",
+        "DWH02.SET",
+        "DWI02.SET",
+        "DWJ02.SET",
+        "DWK02.SET",
+        "DWL02.SET",
+        "DWO02.SET",
+        "DWN02.SET",
+        "DWP02.SET",
+        "DWQ02.SET",
+        "DWR02.SET",
+        "DWS02.SET"
+      ]
+    },
+    {
+      "level": 2,
+      "size": [
+        100,
+        100
+      ],
+      "INFO": "LABRNTH2.INF",
+      "records": [
+        {
+          "flat": 25,
+          "file": "GOBLIN.DFA",
+          "ITEM": 33,
+          "count": 9,
+          "positions": [
+            [
+              35,
+              17
+            ],
+            [
+              48,
+              19
+            ],
+            [
+              43,
+              20
+            ],
+            [
+              28,
+              21
+            ],
+            [
+              28,
+              22
+            ],
+            [
+              47,
+              22
+            ],
+            [
+              18,
+              39
+            ],
+            [
+              21,
+              81
+            ],
+            [
+              21,
+              82
+            ]
+          ]
+        },
+        {
+          "flat": 27,
+          "file": "WOLF.DFA",
+          "ITEM": 35,
+          "count": 6,
+          "positions": [
+            [
+              42,
+              9
+            ],
+            [
+              42,
+              10
+            ],
+            [
+              16,
+              48
+            ],
+            [
+              16,
+              49
+            ],
+            [
+              22,
+              52
+            ],
+            [
+              22,
+              53
+            ]
+          ]
+        },
+        {
+          "flat": 32,
+          "file": "SPIDER.DFA",
+          "ITEM": 40,
+          "count": 19,
+          "positions": [
+            [
+              20,
+              13
+            ],
+            [
+              56,
+              25
+            ],
+            [
+              56,
+              26
+            ],
+            [
+              78,
+              26
+            ],
+            [
+              72,
+              39
+            ],
+            [
+              88,
+              40
+            ],
+            [
+              84,
+              44
+            ],
+            [
+              45,
+              47
+            ],
+            [
+              46,
+              52
+            ],
+            [
+              74,
+              54
+            ],
+            [
+              83,
+              60
+            ],
+            [
+              57,
+              61
+            ],
+            [
+              70,
+              61
+            ],
+            [
+              33,
+              81
+            ],
+            [
+              33,
+              82
+            ],
+            [
+              33,
+              83
+            ],
+            [
+              77,
+              85
+            ],
+            [
+              76,
+              86
+            ],
+            [
+              26,
+              88
+            ]
+          ]
+        },
+        {
+          "flat": 33,
+          "file": "GHOUL.DFA",
+          "ITEM": 41,
+          "count": 12,
+          "positions": [
+            [
+              39,
+              29
+            ],
+            [
+              39,
+              30
+            ],
+            [
+              30,
+              42
+            ],
+            [
+              30,
+              43
+            ],
+            [
+              61,
+              65
+            ],
+            [
+              60,
+              66
+            ],
+            [
+              31,
+              68
+            ],
+            [
+              31,
+              69
+            ],
+            [
+              55,
+              78
+            ],
+            [
+              55,
+              79
+            ],
+            [
+              71,
+              79
+            ],
+            [
+              71,
+              80
+            ]
+          ]
+        },
+        {
+          "flat": 34,
+          "file": "HELLHOUN.DFA",
+          "ITEM": 42,
+          "count": 12,
+          "positions": [
+            [
+              17,
+              26
+            ],
+            [
+              17,
+              27
+            ],
+            [
+              92,
+              56
+            ],
+            [
+              92,
+              57
+            ],
+            [
+              78,
+              65
+            ],
+            [
+              78,
+              66
+            ],
+            [
+              18,
+              70
+            ],
+            [
+              18,
+              71
+            ],
+            [
+              95,
+              72
+            ],
+            [
+              95,
+              73
+            ],
+            [
+              88,
+              76
+            ],
+            [
+              88,
+              77
+            ]
+          ]
+        },
+        {
+          "flat": 35,
+          "file": "GHOST.DFA",
+          "ITEM": 43,
+          "count": 6,
+          "positions": [
+            [
+              28,
+              8
+            ],
+            [
+              28,
+              13
+            ],
+            [
+              10,
+              38
+            ],
+            [
+              36,
+              54
+            ],
+            [
+              43,
+              75
+            ],
+            [
+              16,
+              92
+            ]
+          ]
+        },
+        {
+          "flat": 36,
+          "file": "ZOMBIE.DFA",
+          "ITEM": 44,
+          "count": 7,
+          "positions": [
+            [
+              73,
+              31
+            ],
+            [
+              73,
+              32
+            ],
+            [
+              96,
+              32
+            ],
+            [
+              96,
+              33
+            ],
+            [
+              54,
+              88
+            ],
+            [
+              61,
+              90
+            ],
+            [
+              61,
+              91
+            ]
+          ]
+        },
+        {
+          "flat": 37,
+          "file": "TROLL.DFA",
+          "ITEM": 45,
+          "count": 6,
+          "positions": [
+            [
+              20,
+              3
+            ],
+            [
+              61,
+              11
+            ],
+            [
+              61,
+              12
+            ],
+            [
+              40,
+              60
+            ],
+            [
+              42,
+              86
+            ],
+            [
+              42,
+              93
+            ]
+          ]
+        },
+        {
+          "flat": 38,
+          "file": "WRAITH.DFA",
+          "ITEM": 46,
+          "count": 2,
+          "positions": [
+            [
+              10,
+              9
+            ],
+            [
+              84,
+              90
+            ]
+          ]
+        },
+        {
+          "flat": 42,
+          "file": "IRONGOLE.DFA",
+          "ITEM": 50,
+          "count": 2,
+          "positions": [
+            [
+              92,
+              10
+            ],
+            [
+              33,
+              33
+            ]
+          ]
+        }
+      ],
+      "textures": [
+        "RFLOORD.SET",
+        "R2FLOORB.SET",
+        "FLOORB.SET",
+        "FLOOR_B1.IMG",
+        "RFLOORC.SET",
+        "DNG2PIT.IMG",
+        "DNG2WATR.IMG",
+        "DNG2LAVA.IMG",
+        "DOOR1D2.IMG",
+        "DOOR2D2.IMG",
+        "DOOR3D2.IMG",
+        "DOOR4D2.IMG",
+        "DOOR5D2.IMG",
+        "DOOR6D2.IMG",
+        "DWA02.SET",
+        "DWB02.SET",
+        "DWC02.SET",
+        "STRDWN2.IMG",
+        "STRUP2.IMG",
+        "CELDOOR2.IMG",
+        "DWL02.SET",
+        "DWE02.SET",
+        "DWF02.SET",
+        "DWG02.SET",
+        "DWH02.SET",
+        "DWI02.SET",
+        "DWJ02.SET",
+        "DWK02.SET"
+      ]
+    }
+  ],
+  "coordinates": "Raw MIF zero-based X=index%100,Y=floor(index/100); no adapted map, placement or reachability claimed.",
+  "binding": {
+    "alias": "WRAITH.DFA",
+    "flat": 38,
+    "ITEM": 46,
+    "creatureIndex": 14,
+    "pattern": "wraith@.cfa",
+    "map1": "0x8026",
+    "level": 2,
+    "positions": [
+      [
+        10,
+        9
+      ],
+      [
+        84,
+        90
+      ]
+    ],
+    "identity": "Original executable creature names and animation table agree with INF; alias is a logical resource, not a missing exported DFA."
+  },
+  "ghostComparison": {
+    "ITEM": 43,
+    "creatureIndex": 11,
+    "pattern": "ghost@.cfa",
+    "shared": "Floating and technical contracts, fixed canvas/profile, spectral alpha isolation and RAM room. Existing Ghost assets/stats/campaign left intact.",
+    "different": "Ghost: smooth gray hairless humanoid, red eyes, tapered single lower body. Wraith: angular gaunt head/shoulders, jagged short head rim, long dark robe/belt with ragged lower ends, pale angular hand motif. Not a recolor or Ghost alias."
+  },
+  "palette": "PAL.COL raw lookup yields false rainbow effect colors. Gray/black and red eyes supported by embedded rendered Monsters PDF25 image; no claim to have reproduced the original renderer.",
+  "sources": [
+    {
+      "file": "doc/wiki/Arena_Monsters - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf",
+      "pages": [
+        24,
+        25
+      ],
+      "purpose": "Rendered appearance, spirit mage, Fireball/self splash, flight/sees invisible and original stats; loot unknown."
+    },
+    {
+      "file": "doc/wiki/Arena_Labyrinthian - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf",
+      "pages": [
+        4,
+        5
+      ],
+      "purpose": "Mogrus/Kanen wraith forms and wrong-answer hostility. No named variants or quest implementation in asset pilot."
+    },
+    {
+      "file": "D:/SteamLibrary/steamapps/common/The Elder Scrolls Arena/Docs/Player Guide.pdf",
+      "pages": [
+        89
+      ],
+      "printedPages": [
+        81
+      ],
+      "purpose": "Wraith as spirit of dead mage, guard/patrol/spellcasting, sees invisible."
+    }
+  ],
+  "appearanceInterpretation": "Readable dark-fantasy clothlike lower fragments/folds, tiny jagged caplike head outline and pale conjuring motif follow source silhouette. Pale hand shape identity not proven as a separate prop; no weapon or inventory item inferred."
+}
