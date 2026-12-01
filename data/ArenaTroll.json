@@ -1,0 +1,138 @@
+{
+  "enemyId": 17,
+  "troopId": 18,
+  "name": "Troll",
+  "params": [
+    90,
+    0,
+    12,
+    5,
+    0,
+    5,
+    9,
+    5
+  ],
+  "hit": 0.9,
+  "exp": 0,
+  "source": "LABRNTH2 flat37 TROLL.DFA / ITEM45; ACD.EXE creature13 troll@.cfa; six original MIF records. RAM only: HP90 within original75–100; existing Minotaur ATQ12/DEF5/MDF5/AGI9/LUC5 physical scaffold. No direct original attribute conversion, regeneration/subdual/magical-kill or campaign rewards configured.",
+  "scale": 1,
+  "mapVisual": {
+    "file": "$Arena_troll_walk_v01",
+    "cell": [
+      96,
+      96
+    ],
+    "ground": 94,
+    "animationWait": 14
+  },
+  "entry": {
+    "id": "technical.m03.troll.arrival",
+    "mapId": 16,
+    "x": 4,
+    "y": 9,
+    "direction": 8
+  },
+  "roomSourceEventNote": "ArenaEncounter:technical.stonekeep.orc.walk.01",
+  "labLoot": {
+    "gold": {
+      "chance": 0,
+      "min": 0,
+      "max": 0
+    },
+    "potions": {
+      "chance": 0,
+      "min": 1,
+      "max": 1,
+      "entries": []
+    },
+    "gearChance": 0,
+    "equipment": {
+      "chance": 0,
+      "min": 1,
+      "max": 1,
+      "entries": []
+    },
+    "weapons": {
+      "chance": 0,
+      "min": 1,
+      "max": 1,
+      "entries": []
+    },
+    "questSources": [],
+    "rare": {
+      "chance": 0,
+      "variants": {},
+      "items": {
+        "chance": 0,
+        "min": 1,
+        "max": 1,
+        "entries": []
+      }
+    },
+    "difficulty": "isolated battle pilot only",
+    "source": "Empty only in isolated Troll asset inspection; future campaign reward configuration absent, not zero."
+  },
+  "encounters": {
+    "schemaVersion": 1,
+    "mapId": 16,
+    "areaId": "technical.m03.troll",
+    "completionQuestId": "MQ02",
+    "mapVisuals": {
+      "17": {
+        "file": "$Arena_troll_walk_v01",
+        "cell": [
+          96,
+          96
+        ],
+        "ground": 94,
+        "animationWait": 14
+      }
+    },
+    "entries": [
+      {
+        "id": "technical.m03.troll.01",
+        "eventId": 1,
+        "enemyId": 17,
+        "troopId": 18,
+        "origin": [
+          9,
+          6
+        ],
+        "sourceFlat": "LABRNTH2 flat37 TROLL.DFA / ITEM45 identity; existing Map016 RAM specimen, no Labyrinthian encounter placement.",
+        "questSpecific": true,
+        "radius": 3,
+        "interval": 120,
+        "regions": [
+          4
+        ],
+        "scale": 1
+      }
+    ]
+  },
+  "campaign": null,
+  "originalAbilities": {
+    "hitPoints": [
+      75,
+      100
+    ],
+    "damage": [
+      10,
+      30
+    ],
+    "attributes": {
+      "STR": 80,
+      "INT": 40,
+      "WIL": 60,
+      "AGI": 80,
+      "END": 90,
+      "PER": 30,
+      "SPD": 50,
+      "LUC": 50
+    },
+    "regeneration": "Wiki describes weapon subdual followed by regeneration; magic can kill outright. Physical-only subdual without true death gives zero EXP; paralysis can delay return. No rate/timer invented or implemented in the asset pilot.",
+    "experience": "HP*35+2500 (5125–6000), subject to original true-death distinction.",
+    "loot": "Unknown in local wiki; no invented campaign gold/items.",
+    "equipment": "Original sprite visibly carries spiked mace, rusty mane, olive skin, pale shoulder/shin bands. Fine material/modeling interpretation documented, not imported from later games.",
+    "pendingAdaptation": "MQ03 must assess regeneration, subdued versus dead state, available magic/counters, persistence/rewards and resource pacing. Pilot uses standard physical victory/defeat only; do not silently treat it as canonical final campaign rules."
+  }
+}
