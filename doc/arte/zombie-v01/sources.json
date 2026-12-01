@@ -1,0 +1,277 @@
+{
+  "method": "Read-only original installation/GLOBAL.BSA with existing MIF/INF/CFA decoders. No new DOS gameplay observation or map distribution. Original images/extractions stay ignored, not packaged.",
+  "files": [
+    {
+      "name": "41418704.MIF",
+      "bytes": 11821,
+      "sha256": "e9e56471ab423a2cc35e5475ea761524ae0c480b491b9fdb34a3d29002071cc3"
+    },
+    {
+      "name": "LABRNTH2.INF",
+      "bytes": 3631,
+      "sha256": "026e26dd1a2c4e76ee59410ec5141dc146d01c40d01595453747944420a82cec"
+    },
+    {
+      "name": "ZOMBIE1.CFA",
+      "bytes": 21489,
+      "sha256": "f8b628e10945d4fc9eac0a0782b0eb84e73d6efe43c099019ccf80d40e8d50dc"
+    },
+    {
+      "name": "ZOMBIE2.CFA",
+      "bytes": 11944,
+      "sha256": "082c964bef7f3a73fcf49905f48669797ef41094e7a9938b5bc74bcf62e1636e"
+    },
+    {
+      "name": "ZOMBIE3.CFA",
+      "bytes": 11172,
+      "sha256": "c6a3fa29f61f828bf60d0a8ebdc5a1a812173f7a3cf30bff3f93a2590a3717ef"
+    },
+    {
+      "name": "ZOMBIE4.CFA",
+      "bytes": 12902,
+      "sha256": "cec3f29122cf0253e385574fa024a0a92fd6ed5f9e9dc506b0007abcd72f88f8"
+    },
+    {
+      "name": "ZOMBIE5.CFA",
+      "bytes": 14285,
+      "sha256": "cecb08b4526b751f763634e2f68319487410a6d11460d18f6c11ffd234d93aa2"
+    },
+    {
+      "name": "ZOMBIE6.CFA",
+      "bytes": 3436,
+      "sha256": "a5379146e2655ce6a92b7df50edff7d57ff319a5a4e5d944e593d3c9c4f29005"
+    },
+    {
+      "name": "GHOUL1.CFA",
+      "bytes": 20606,
+      "sha256": "d7963a48b88daacd03e9644c906f3c7471f66653cc504c192ae09aeb6612f1bf"
+    },
+    {
+      "name": "GHOUL2.CFA",
+      "bytes": 13046,
+      "sha256": "e08eecc1455cb8b2d5fa8c4161ed459578f52e8d9ef3c571ef625d7950bca999"
+    },
+    {
+      "name": "GHOUL3.CFA",
+      "bytes": 13163,
+      "sha256": "bfd6ae87292d96c657d76146bcfdc293e7326340776f424fd4b4e81f297db8ab"
+    },
+    {
+      "name": "GHOUL4.CFA",
+      "bytes": 12615,
+      "sha256": "5357d39cb1fe7d58d21519b4b3550151047f14813b4781e12c5ad651cd5f4027"
+    },
+    {
+      "name": "GHOUL5.CFA",
+      "bytes": 13343,
+      "sha256": "4db9763372c8b7a5b1ab22c5f2fa022e78f9c9011ae29e42f7f33e6e9f5bd0ec"
+    },
+    {
+      "name": "GHOUL6.CFA",
+      "bytes": 3295,
+      "sha256": "0ad36a442bff82ad6157c748801aa44502f69eadce2be767010371bec27b9810"
+    },
+    {
+      "name": "PAL.COL",
+      "bytes": 776,
+      "sha256": "e2ac903f3580024ed5a50b03066786a52d48558f2a326d898693803c9044641a"
+    }
+  ],
+  "animations": [
+    {
+      "name": "ZOMBIE1.CFA",
+      "size": [
+        98,
+        96
+      ],
+      "frames": 12,
+      "bpp": 6
+    },
+    {
+      "name": "ZOMBIE2.CFA",
+      "size": [
+        61,
+        90
+      ],
+      "frames": 8,
+      "bpp": 6
+    },
+    {
+      "name": "ZOMBIE3.CFA",
+      "size": [
+        68,
+        90
+      ],
+      "frames": 8,
+      "bpp": 6
+    },
+    {
+      "name": "ZOMBIE4.CFA",
+      "size": [
+        71,
+        94
+      ],
+      "frames": 8,
+      "bpp": 6
+    },
+    {
+      "name": "ZOMBIE5.CFA",
+      "size": [
+        74,
+        96
+      ],
+      "frames": 8,
+      "bpp": 6
+    },
+    {
+      "name": "ZOMBIE6.CFA",
+      "size": [
+        75,
+        84
+      ],
+      "frames": 3,
+      "bpp": 6
+    },
+    {
+      "name": "GHOUL1.CFA",
+      "size": [
+        101,
+        108
+      ],
+      "frames": 12,
+      "bpp": 6
+    },
+    {
+      "name": "GHOUL2.CFA",
+      "size": [
+        94,
+        102
+      ],
+      "frames": 8,
+      "bpp": 6
+    },
+    {
+      "name": "GHOUL3.CFA",
+      "size": [
+        106,
+        104
+      ],
+      "frames": 8,
+      "bpp": 6
+    },
+    {
+      "name": "GHOUL4.CFA",
+      "size": [
+        94,
+        104
+      ],
+      "frames": 8,
+      "bpp": 6
+    },
+    {
+      "name": "GHOUL5.CFA",
+      "size": [
+        68,
+        102
+      ],
+      "frames": 8,
+      "bpp": 6
+    },
+    {
+      "name": "GHOUL6.CFA",
+      "size": [
+        87,
+        91
+      ],
+      "frames": 3,
+      "bpp": 5
+    }
+  ],
+  "records": [
+    {
+      "level": 2,
+      "mapSize": [
+        100,
+        100
+      ],
+      "INF": "LABRNTH2.INF",
+      "flat": 36,
+      "alias": "ZOMBIE.DFA",
+      "ITEM": 44,
+      "positions": [
+        [
+          73,
+          31
+        ],
+        [
+          73,
+          32
+        ],
+        [
+          96,
+          32
+        ],
+        [
+          96,
+          33
+        ],
+        [
+          54,
+          88
+        ],
+        [
+          61,
+          90
+        ],
+        [
+          61,
+          91
+        ]
+      ]
+    }
+  ],
+  "coordinates": "Raw MIF zero-based X=index%100,Y=floor(index/100); no adapted map placement or access asserted.",
+  "executable": {
+    "creatureIndex": 12,
+    "name": "Zombie",
+    "animationPattern": "zombie@.cfa",
+    "hitPoints": [
+      70,
+      90
+    ],
+    "damage": [
+      5,
+      30
+    ]
+  },
+  "ghoulComparison": {
+    "ITEM": 41,
+    "creatureIndex": 9,
+    "pattern": "ghoul@.cfa",
+    "source": "Original CFA side/front/back plus Monsters PDF5; approved project battle/walk unchanged.",
+    "difference": "Ghoul: green/olive, hunched stockier carrion-eater with long arms and club. Zombie: gaunt pale-gray upright/slack humanoid, long bare shins/feet, ochre-brown torn clothing, empty hands. Shared undead classification is not permission to recolor the ghoul."
+  },
+  "palette": "PAL.COL decoded Zombie/Ghoul colors cross-checked with embedded rendered Monsters PDF26/5 images.",
+  "sources": [
+    {
+      "file": "doc/wiki/Arena_Monsters - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf",
+      "pages": [
+        25,
+        26
+      ],
+      "purpose": "Slow moving undead, disease, stats, gold chance and rendered original Zombie appearance."
+    },
+    {
+      "file": "doc/wiki/Arena_Monsters - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf",
+      "pages": [
+        5
+      ],
+      "purpose": "Ghoul visual/attributes comparison; not the Zombie identity."
+    },
+    {
+      "file": "doc/arte/wraith-v01/sources.json",
+      "purpose": "Prior bounded Labyrinthian MAP1 census: seven Zombie/six Troll/two Iron Golem records, not campaign distribution."
+    }
+  ],
+  "interpretation": "Finely painted gray skin, ochre-brown distressed garments, restrained small dry-red patches and anatomical phases preserve the source silhouette. No added weapon, monster fangs, glowing eyes, disease effect or graphic gore."
+}

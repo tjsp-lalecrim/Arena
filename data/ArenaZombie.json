@@ -1,0 +1,138 @@
+{
+  "enemyId": 16,
+  "troopId": 17,
+  "name": "Zumbi",
+  "params": [
+    80,
+    0,
+    11,
+    5,
+    0,
+    5,
+    8,
+    5
+  ],
+  "hit": 0.9,
+  "exp": 0,
+  "source": "LABRNTH2 flat36 ZOMBIE.DFA / ITEM44; ACD.EXE index12 zombie@.cfa; seven raw MIF positions. RAM specimen only: HP80 within original70–90; ATQ11/DEF5/MDF5/LUC5 reuse existing Ghoul test scale, AGI8 provisional; no direct original attribute conversion. Disease and campaign reward configuration deferred to MQ03.",
+  "scale": 1,
+  "mapVisual": {
+    "file": "$Arena_zombie_walk_v01",
+    "cell": [
+      64,
+      80
+    ],
+    "ground": 78,
+    "animationWait": 16
+  },
+  "entry": {
+    "id": "technical.m03.zombie.arrival",
+    "mapId": 16,
+    "x": 4,
+    "y": 9,
+    "direction": 8
+  },
+  "roomSourceEventNote": "ArenaEncounter:technical.stonekeep.orc.walk.01",
+  "labLoot": {
+    "gold": {
+      "chance": 0,
+      "min": 0,
+      "max": 0
+    },
+    "potions": {
+      "chance": 0,
+      "min": 1,
+      "max": 1,
+      "entries": []
+    },
+    "gearChance": 0,
+    "equipment": {
+      "chance": 0,
+      "min": 1,
+      "max": 1,
+      "entries": []
+    },
+    "weapons": {
+      "chance": 0,
+      "min": 1,
+      "max": 1,
+      "entries": []
+    },
+    "questSources": [],
+    "rare": {
+      "chance": 0,
+      "variants": {},
+      "items": {
+        "chance": 0,
+        "min": 1,
+        "max": 1,
+        "entries": []
+      }
+    },
+    "difficulty": "isolated battle pilot only",
+    "source": "Empty only in isolated Zombie asset inspection; future campaign reward configuration absent, not zero."
+  },
+  "encounters": {
+    "schemaVersion": 1,
+    "mapId": 16,
+    "areaId": "technical.m03.zombie",
+    "completionQuestId": "MQ02",
+    "mapVisuals": {
+      "16": {
+        "file": "$Arena_zombie_walk_v01",
+        "cell": [
+          64,
+          80
+        ],
+        "ground": 78,
+        "animationWait": 16
+      }
+    },
+    "entries": [
+      {
+        "id": "technical.m03.zombie.01",
+        "eventId": 1,
+        "enemyId": 16,
+        "troopId": 17,
+        "origin": [
+          9,
+          6
+        ],
+        "sourceFlat": "LABRNTH2 flat36 ZOMBIE.DFA / ITEM44 identity; existing Map016 RAM specimen, no Labyrinthian encounter placement.",
+        "questSpecific": true,
+        "radius": 3,
+        "interval": 120,
+        "regions": [
+          4
+        ],
+        "scale": 1
+      }
+    ]
+  },
+  "campaign": null,
+  "originalAbilities": {
+    "hitPoints": [
+      70,
+      90
+    ],
+    "damage": [
+      5,
+      30
+    ],
+    "attributes": {
+      "STR": 70,
+      "INT": 30,
+      "WIL": 70,
+      "AGI": 75,
+      "END": 50,
+      "PER": 20,
+      "SPD": 40,
+      "LUC": 50
+    },
+    "disease": "Original disease transmission confirmed in Monsters PDF25–26 and Player Guide; not added automatically to the visual specimen.",
+    "experience": "HP*35+2000 (4450–5150)",
+    "loot": "Wiki:25percent chance of9–90gold. Source only, no campaign reward configuration in this delivery.",
+    "gait": "Wiki describes slow moving enemy; stiff shamble and slower visual cadence adapted to existing movement, not copied original attribute values.",
+    "pendingAdaptation": "MQ03 parameters, disease/avoidability/cure availability and campaign rewards require separate implementation/assessment. No added status, resistance, loot or formula."
+  }
+}
