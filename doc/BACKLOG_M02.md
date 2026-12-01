@@ -10,7 +10,7 @@
 
 ## Referências vigentes
 
-Preparação paralela M03: [materiais básicos da Fortress of Ice](FORTRESS_CENARIO_M03.md) disponíveis no hub RAM, sem ativar MQ03 ou ampliar a cobertura da campanha. Atlas/folha de porta, recorte N1 e detalhe de poço N2 verificados tecnicamente; avaliação visual adiada junto aos sete conjuntos de criaturas. Nenhuma pendência de fechamento do M02 foi removida por esta preparação.
+Preparação paralela M03: materiais básicos de [Fortress of Ice](FORTRESS_CENARIO_M03.md) e [Labyrinthian](LABYRINTHIAN_CENARIO_M03.md) disponíveis no hub RAM, sem ativar MQ03 ou ampliar a cobertura da campanha. Dois atlas/folhas de porta e amostras de materiais verificados tecnicamente; avaliação visual adiada junto aos sete conjuntos de criaturas. Labyrinthian registra reuso e paredes compartilhadas que exigirão tratamento localizado, não alargamento geral da planta. Nenhuma pendência de fechamento do M02 foi removida por esta preparação.
 
 | Referência | Estado conferido |
 | --- | --- |

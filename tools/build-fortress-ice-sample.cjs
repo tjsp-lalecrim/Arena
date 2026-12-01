@@ -41,5 +41,6 @@ module.exports=function(){
  write('data/Map022.json',m);infos[22]={id:22,name:'Fortress of Ice — materiais (RAM)',order:22,parentId:0,expanded:true,scrollX:0,scrollY:0};fs.writeFileSync(path.join(R,'data/MapInfos.json'),'[\n'+infos.map(v=>JSON.stringify(v)).join(',\n')+'\n]\n');
  lab.mapIds=[19,20,22];lab.fortress={version:1,mapId:22,tilesetId:14,entry:{id:'technical.fortress.materials.arrival',mapId:22,x:16,y:13,direction:6}};write('data/ArenaArchitectureLab.json',lab);
  console.log('Fortress Map022/tileset14, existing architecture RAM service. No campaign maps/destinations modified.');
+ require('./build-labyrinthian-sample.cjs')();
 };
 if(require.main===module)module.exports();

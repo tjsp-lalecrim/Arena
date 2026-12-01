@@ -1,0 +1,143 @@
+{
+  "tileSize": 48,
+  "sheet": "Arena_Labyrinthian_V01_C",
+  "tilesetId": 15,
+  "cells": [
+    "slab.0",
+    "slab.1",
+    "slab.2",
+    "slab.3",
+    "mottled.0",
+    "mottled.1",
+    "mottled.2",
+    "mottled.3",
+    "cobble.0",
+    "cobble.1",
+    "cobble.2",
+    "cobble.3",
+    "pit.0",
+    "pit.1",
+    "pit.2",
+    "pit.3",
+    "o.cap.plain",
+    "o.cap.left",
+    "o.cap.right",
+    "o.upper.plain",
+    "o.upper.left",
+    "o.upper.right",
+    "o.lower.plain",
+    "o.lower.left",
+    "o.lower.right",
+    "l.cap.plain",
+    "l.cap.left",
+    "l.cap.right",
+    "l.upper.plain",
+    "l.upper.left",
+    "l.upper.right",
+    "l.lower.plain",
+    "l.lower.left",
+    "l.lower.right",
+    "d.cap.plain",
+    "d.cap.left",
+    "d.cap.right",
+    "d.upper.plain",
+    "d.upper.left",
+    "d.upper.right",
+    "d.lower.plain",
+    "d.lower.left",
+    "d.lower.right"
+  ],
+  "tiles": {
+    "slab.0": 256,
+    "slab.1": 257,
+    "slab.2": 258,
+    "slab.3": 259,
+    "mottled.0": 260,
+    "mottled.1": 261,
+    "mottled.2": 262,
+    "mottled.3": 263,
+    "cobble.0": 264,
+    "cobble.1": 265,
+    "cobble.2": 266,
+    "cobble.3": 267,
+    "pit.0": 268,
+    "pit.1": 269,
+    "pit.2": 270,
+    "pit.3": 271,
+    "o.cap.plain": 272,
+    "o.cap.left": 273,
+    "o.cap.right": 274,
+    "o.upper.plain": 275,
+    "o.upper.left": 276,
+    "o.upper.right": 277,
+    "o.lower.plain": 278,
+    "o.lower.left": 279,
+    "o.lower.right": 280,
+    "l.cap.plain": 281,
+    "l.cap.left": 282,
+    "l.cap.right": 283,
+    "l.upper.plain": 284,
+    "l.upper.left": 285,
+    "l.upper.right": 286,
+    "l.lower.plain": 287,
+    "l.lower.left": 288,
+    "l.lower.right": 289,
+    "d.cap.plain": 290,
+    "d.cap.left": 291,
+    "d.cap.right": 292,
+    "d.upper.plain": 293,
+    "d.upper.left": 294,
+    "d.upper.right": 295,
+    "d.lower.plain": 296,
+    "d.lower.left": 297,
+    "d.lower.right": 298,
+    "solid": 383
+  },
+  "sampling": "3x2 master,2.5% inset, uniform96x96 material sampling; central48x96 wall strip, existing periodic exporter; no square-to-tall texture deformation. Leaf adapted to3tile aperture.",
+  "reuse": {
+    "cobble": "Fang C260–263/earth, source FLOORD01 == RFLOORD#0",
+    "pit": "Stonekeep KL D520/521/528/529, dark CASK masonry96x96; artistic provisional interpretation of DNG2PIT, not same original resource"
+  },
+  "files": [
+    {
+      "path": "art/masters/labyrinthian-v01/materials-source.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "d9dc67fe29e64e813eab24676bdf3368ecfe0036736ddf5e9231d565680dabaa"
+    },
+    {
+      "path": "img/tilesets/Arena_Labyrinthian_V01_C.png",
+      "size": [
+        384,
+        768
+      ],
+      "sha256": "71e82ec0d03067565a43b77bdb751902e96d18b08549c9dc0914a728609e601a"
+    },
+    {
+      "path": "img/characters/!$Arena_Labyrinthian_Door_V01.png",
+      "size": [
+        144,
+        144
+      ],
+      "sha256": "d6f832bcac52f1cf9e43d0fd02e5d94249330fe2ed0f6d6b455673eec82ba9ce"
+    },
+    {
+      "path": "img/tilesets/Arena_Fang_Mine_V01_C.png",
+      "size": [
+        384,
+        768
+      ],
+      "sha256": "290b3c72cf618a82d693dce5fd12ad6dbaf14e6104cae13c367d56a451784ddb"
+    },
+    {
+      "path": "img/tilesets/Arena_Stonekeep_KL_V01_D.png",
+      "size": [
+        384,
+        768
+      ],
+      "sha256": "6c6535107750a0ba7b6e6303b8695be784efce47b9b5f716b5925dc25ec23e49"
+    }
+  ]
+}
