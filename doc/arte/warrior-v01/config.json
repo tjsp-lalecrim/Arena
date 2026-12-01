@@ -1,0 +1,121 @@
+{
+  "enemyId": 14,
+  "troopId": 15,
+  "name": "Warrior",
+  "params": [
+    40,
+    0,
+    10,
+    5,
+    0,
+    3,
+    8,
+    5
+  ],
+  "hit": 0.9,
+  "exp": 0,
+  "source": "FORTI1/2.INF flat85 / ITEM71 / class16 Warrior; ACD.EXE PLT human template. RAM only: existing Orc HP40/ATQ10/DEF5/MDF3/AGI8/SOR5 physical test scaffold, not a level-scaled original human conversion; sword+shield is one visual selection. No campaign rewards or race/class mechanics.",
+  "scale": 1,
+  "mapVisual": {
+    "file": "$Arena_warrior_walk_v01",
+    "cell": [
+      64,
+      80
+    ],
+    "ground": 78,
+    "animationWait": 12
+  },
+  "entry": {
+    "id": "technical.m03.warrior.arrival",
+    "mapId": 16,
+    "x": 4,
+    "y": 9,
+    "direction": 8
+  },
+  "roomSourceEventNote": "ArenaEncounter:technical.stonekeep.orc.walk.01",
+  "labLoot": {
+    "gold": {
+      "chance": 0,
+      "min": 0,
+      "max": 0
+    },
+    "potions": {
+      "chance": 0,
+      "min": 1,
+      "max": 1,
+      "entries": []
+    },
+    "gearChance": 0,
+    "equipment": {
+      "chance": 0,
+      "min": 1,
+      "max": 1,
+      "entries": []
+    },
+    "weapons": {
+      "chance": 0,
+      "min": 1,
+      "max": 1,
+      "entries": []
+    },
+    "questSources": [],
+    "rare": {
+      "chance": 0,
+      "variants": {},
+      "items": {
+        "chance": 0,
+        "min": 1,
+        "max": 1,
+        "entries": []
+      }
+    },
+    "difficulty": "isolated battle pilot only",
+    "source": "Empty only in the isolated Warrior asset inspection; campaign reward configuration is absent, not zero."
+  },
+  "encounters": {
+    "schemaVersion": 1,
+    "mapId": 16,
+    "areaId": "technical.m03.warrior",
+    "completionQuestId": "MQ02",
+    "mapVisuals": {
+      "14": {
+        "file": "$Arena_warrior_walk_v01",
+        "cell": [
+          64,
+          80
+        ],
+        "ground": 78,
+        "animationWait": 12
+      }
+    },
+    "entries": [
+      {
+        "id": "technical.m03.warrior.01",
+        "eventId": 1,
+        "enemyId": 14,
+        "troopId": 15,
+        "origin": [
+          9,
+          6
+        ],
+        "sourceFlat": "FORTI1/2 flat85 / ITEM71; Map016 RAM specimen, not a Fortress placement.",
+        "questSpecific": true,
+        "radius": 3,
+        "interval": 90,
+        "regions": [
+          4
+        ],
+        "scale": 1
+      }
+    ]
+  },
+  "campaign": null,
+  "originalAbilities": {
+    "identity": "Human enemy class Warrior (16), distinct from Knight (17 / ITEM72).",
+    "equipment": "PLT human body with separate sword/shield overlay resources; chosen sword/shield is one project exemplar, not a unique canonical loadout.",
+    "scaling": "Wiki: quest dungeon human level matches player; not implemented by the fixed RAM specimen.",
+    "raceClass": "Original human enemies use race/class abilities. No race selected or new ability implemented here.",
+    "loot": "Wiki human table: gold, level/class-dependent armor and random weapon/shield. No generated campaign gear or treasure table in this asset delivery.",
+    "pendingAdaptation": "MQ03 campaign parameters/rewards, human class/equipment/level rules and encounter placement require separate configuration."
+  }
+}

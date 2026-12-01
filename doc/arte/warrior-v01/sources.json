@@ -1,0 +1,420 @@
+{
+  "method": "Read-only installation and GLOBAL.BSA existing decoders; no original gameplay observation. Original images/extractions remain ignored under tmp/warrior and are not distributed.",
+  "files": [
+    {
+      "name": "42110737.MIF",
+      "bytes": 7038,
+      "sha256": "4e2e4cba4be225de57ef02fa7a76929c1e7d210b3cdd508feb28d92542786a7c"
+    },
+    {
+      "name": "FORTI1.INF",
+      "bytes": 3116,
+      "sha256": "edc52895f398a49fde703804b206eb8ee3daee070089886e558a997577383d42"
+    },
+    {
+      "name": "FORTI2.INF",
+      "bytes": 3629,
+      "sha256": "deef0200a592ddca30c6777db76e8100e0935faf35d05dbde6270c824e79c053"
+    },
+    {
+      "name": "01PLTWLK.CFA",
+      "bytes": 15685,
+      "sha256": "ba5e7d189a85c25b2ce99d1bee38a1514a2431ab85d2c39d852a0c6ab44a1efe"
+    },
+    {
+      "name": "02PLTWLK.CFA",
+      "bytes": 14153,
+      "sha256": "8c2cfd908be33553123a5e061bfceef94fad80f2abf004f954c0e3f92a5f6f5e"
+    },
+    {
+      "name": "03PLTWLK.CFA",
+      "bytes": 12552,
+      "sha256": "e422d9e989ef13788b9553745e3aad57c8c4107d0879d6fc0d961409cbfe1b88"
+    },
+    {
+      "name": "04PLTWLK.CFA",
+      "bytes": 15053,
+      "sha256": "aa2680f351d94bb064b081f78930371f6cc9d737461f9614e262480bbe82aacc"
+    },
+    {
+      "name": "05PLTWLK.CFA",
+      "bytes": 16709,
+      "sha256": "043e7e1bf121d7f7fcd3db31596cbe880e0c8ef18cc8c0b3e1b9b058d87eabc9"
+    },
+    {
+      "name": "01PLTATT.CFA",
+      "bytes": 9419,
+      "sha256": "560d9e98f86bc7925aab98523436d4f9ed7da91361244cca9b3a0c697fc8a426"
+    },
+    {
+      "name": "01PSWORD.CFA",
+      "bytes": 893,
+      "sha256": "abbd00e46e3773ca84dc707978d715e48d620ddeff935f3500a5b8f564ac41cb"
+    },
+    {
+      "name": "01PSHLD.CFA",
+      "bytes": 1861,
+      "sha256": "234cb5c623ba442d3a1adcb056cfcabbfc62e16a22bbf6df787123d8924fe313"
+    },
+    {
+      "name": "PAL.COL",
+      "bytes": 776,
+      "sha256": "e2ac903f3580024ed5a50b03066786a52d48558f2a326d898693803c9044641a"
+    }
+  ],
+  "decodedCFA": [
+    {
+      "name": "01PLTWLK.CFA",
+      "size": [
+        52,
+        102
+      ],
+      "frames": 6,
+      "offset": [
+        0,
+        0
+      ],
+      "bpp": 7
+    },
+    {
+      "name": "02PLTWLK.CFA",
+      "size": [
+        60,
+        102
+      ],
+      "frames": 6,
+      "offset": [
+        0,
+        0
+      ],
+      "bpp": 7
+    },
+    {
+      "name": "03PLTWLK.CFA",
+      "size": [
+        66,
+        102
+      ],
+      "frames": 6,
+      "offset": [
+        0,
+        0
+      ],
+      "bpp": 7
+    },
+    {
+      "name": "04PLTWLK.CFA",
+      "size": [
+        55,
+        106
+      ],
+      "frames": 6,
+      "offset": [
+        0,
+        0
+      ],
+      "bpp": 7
+    },
+    {
+      "name": "05PLTWLK.CFA",
+      "size": [
+        53,
+        107
+      ],
+      "frames": 6,
+      "offset": [
+        0,
+        0
+      ],
+      "bpp": 7
+    },
+    {
+      "name": "01PLTATT.CFA",
+      "size": [
+        71,
+        107
+      ],
+      "frames": 3,
+      "offset": [
+        123,
+        46
+      ],
+      "bpp": 7
+    },
+    {
+      "name": "01PSWORD.CFA",
+      "size": [
+        72,
+        72
+      ],
+      "frames": 3,
+      "offset": [
+        121,
+        36
+      ],
+      "bpp": 6
+    },
+    {
+      "name": "01PSHLD.CFA",
+      "size": [
+        30,
+        42
+      ],
+      "frames": 3,
+      "offset": [
+        170,
+        67
+      ],
+      "bpp": 7
+    }
+  ],
+  "bindings": {
+    "Warrior": {
+      "flat": 85,
+      "ITEM": 71,
+      "classIndex": 16
+    },
+    "Knight": {
+      "flat": 86,
+      "ITEM": 72,
+      "classIndex": 17
+    }
+  },
+  "executable": {
+    "classNames": "0x3E462: classes16 Warrior,17 Knight",
+    "HumanFilenameTypes": "0x4239A: plt/chn/ltr/una/mag/mnk/bar",
+    "HumanFilenameTemplates": "0x423B6:0@XXXwlk.cfa,0@XXXatt.cfa,0@XXXbow.cfa",
+    "allowedArmor": "0x36404: Warrior/Knight both0; plate-capable human rendering shares PLT. Source-code interpretation cross-checked against original images, not proof of a unique sword/shield loadout."
+  },
+  "wiki": [
+    {
+      "file": "doc/wiki/Arena_Fortress of Ice - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf",
+      "pages": [
+        1,
+        2
+      ],
+      "use": "Guild caravan raided by knights, placeholders called Warriors; map data has two distinct classes."
+    },
+    {
+      "file": "doc/wiki/Arena_Monsters - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf",
+      "pages": [
+        26
+      ],
+      "use": "Human class/race abilities, quest dungeon level scaling, variable equipment/loot; not converted directly into RAM parameters."
+    }
+  ],
+  "positions": [
+    {
+      "level": 1,
+      "name": "Warrior",
+      "coordinates": "raw MIF zero-based x=index%96,y=floor(index/96); not a campaign placement or declared reachable route",
+      "mapSize": [
+        96,
+        80
+      ],
+      "positions": [
+        [
+          60,
+          11
+        ],
+        [
+          60,
+          12
+        ],
+        [
+          60,
+          32
+        ],
+        [
+          54,
+          35
+        ],
+        [
+          60,
+          35
+        ],
+        [
+          60,
+          38
+        ],
+        [
+          60,
+          44
+        ],
+        [
+          54,
+          45
+        ],
+        [
+          60,
+          45
+        ],
+        [
+          60,
+          50
+        ],
+        [
+          60,
+          51
+        ],
+        [
+          21,
+          52
+        ],
+        [
+          45,
+          52
+        ],
+        [
+          54,
+          52
+        ],
+        [
+          30,
+          55
+        ],
+        [
+          21,
+          56
+        ],
+        [
+          60,
+          57
+        ]
+      ]
+    },
+    {
+      "level": 1,
+      "name": "Knight",
+      "coordinates": "raw MIF zero-based x=index%96,y=floor(index/96); not a campaign placement or declared reachable route",
+      "mapSize": [
+        96,
+        80
+      ],
+      "positions": [
+        [
+          20,
+          8
+        ],
+        [
+          20,
+          9
+        ],
+        [
+          20,
+          16
+        ],
+        [
+          20,
+          17
+        ],
+        [
+          8,
+          18
+        ],
+        [
+          8,
+          19
+        ],
+        [
+          61,
+          19
+        ],
+        [
+          61,
+          20
+        ],
+        [
+          60,
+          26
+        ],
+        [
+          61,
+          26
+        ],
+        [
+          60,
+          47
+        ],
+        [
+          26,
+          64
+        ],
+        [
+          27,
+          64
+        ],
+        [
+          59,
+          70
+        ],
+        [
+          60,
+          71
+        ],
+        [
+          59,
+          72
+        ],
+        [
+          30,
+          76
+        ]
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Warrior",
+      "coordinates": "raw MIF zero-based x=index%96,y=floor(index/96); not a campaign placement or declared reachable route",
+      "mapSize": [
+        96,
+        80
+      ],
+      "positions": [
+        [
+          16,
+          11
+        ],
+        [
+          15,
+          12
+        ],
+        [
+          16,
+          13
+        ],
+        [
+          34,
+          15
+        ],
+        [
+          33,
+          16
+        ],
+        [
+          35,
+          16
+        ],
+        [
+          54,
+          18
+        ],
+        [
+          53,
+          19
+        ]
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Knight",
+      "coordinates": "raw MIF zero-based x=index%96,y=floor(index/96); not a campaign placement or declared reachable route",
+      "mapSize": [
+        96,
+        80
+      ],
+      "positions": []
+    }
+  ],
+  "interpretation": "Closed silver plate human, helmet visor and dark joints from originals. Sword+shield selection, restrained burgundy shield face/brass trim, lateral battle camera, overhead walk, dark-fantasy finish, hurt/defeat staging and frame pacing are project adaptations. No fixed race/face, allegiance emblem, scaling or skill inferred."
+}
