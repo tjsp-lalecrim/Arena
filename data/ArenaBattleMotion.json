@@ -13414,6 +13414,186 @@
           "impact": null
         }
       }
+    },
+    "18": {
+      "file": "Arena_Combat_iron_golem_v01",
+      "cell": [
+        256,
+        192
+      ],
+      "ground": 184,
+      "version": "iron-golem-v01",
+      "actionMotion": "strike",
+      "motions": {
+        "idle": {
+          "frames": [
+            {
+              "rect": [
+                0,
+                0,
+                256,
+                192
+              ],
+              "duration": 24
+            },
+            {
+              "rect": [
+                256,
+                0,
+                256,
+                192
+              ],
+              "duration": 24
+            },
+            {
+              "rect": [
+                512,
+                0,
+                256,
+                192
+              ],
+              "duration": 24
+            },
+            {
+              "rect": [
+                768,
+                0,
+                256,
+                192
+              ],
+              "duration": 24
+            }
+          ],
+          "loop": true,
+          "impact": null
+        },
+        "strike": {
+          "frames": [
+            {
+              "rect": [
+                0,
+                192,
+                256,
+                192
+              ],
+              "duration": 12
+            },
+            {
+              "rect": [
+                256,
+                192,
+                256,
+                192
+              ],
+              "duration": 12
+            },
+            {
+              "rect": [
+                512,
+                192,
+                256,
+                192
+              ],
+              "duration": 10
+            },
+            {
+              "rect": [
+                768,
+                192,
+                256,
+                192
+              ],
+              "duration": 14
+            }
+          ],
+          "loop": false,
+          "impact": 2
+        },
+        "hurt": {
+          "frames": [
+            {
+              "rect": [
+                0,
+                384,
+                256,
+                192
+              ],
+              "duration": 7
+            },
+            {
+              "rect": [
+                256,
+                384,
+                256,
+                192
+              ],
+              "duration": 8
+            },
+            {
+              "rect": [
+                512,
+                384,
+                256,
+                192
+              ],
+              "duration": 9
+            },
+            {
+              "rect": [
+                768,
+                384,
+                256,
+                192
+              ],
+              "duration": 10
+            }
+          ],
+          "loop": false,
+          "impact": null
+        },
+        "defeat": {
+          "frames": [
+            {
+              "rect": [
+                0,
+                576,
+                256,
+                192
+              ],
+              "duration": 12
+            },
+            {
+              "rect": [
+                256,
+                576,
+                256,
+                192
+              ],
+              "duration": 14
+            },
+            {
+              "rect": [
+                512,
+                576,
+                256,
+                192
+              ],
+              "duration": 16
+            },
+            {
+              "rect": [
+                768,
+                576,
+                256,
+                192
+              ],
+              "duration": 22
+            }
+          ],
+          "loop": false,
+          "impact": null
+        }
+      }
     }
   },
   "weapons": {

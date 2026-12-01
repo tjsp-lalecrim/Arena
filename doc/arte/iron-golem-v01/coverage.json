@@ -1,0 +1,620 @@
+{
+  "date": "2026-12-01",
+  "scope": "MAP1 declared fixed creature/human records in two original quest dungeons; not campaign distribution, access proof, random-spawn or entire MQ03 census.",
+  "maps": [
+    {
+      "map": "41418704.MIF",
+      "level": 1,
+      "mapSize": [
+        100,
+        100
+      ],
+      "INF": "LABRNTH1.INF",
+      "records": [
+        {
+          "flat": 27,
+          "alias": "WOLF.DFA",
+          "ITEM": 35,
+          "count": 6
+        },
+        {
+          "flat": 28,
+          "alias": "SNOWWOLF.DFA",
+          "ITEM": 36,
+          "count": 6
+        },
+        {
+          "flat": 30,
+          "alias": "SKELETON.DFA",
+          "ITEM": 38,
+          "count": 3
+        },
+        {
+          "flat": 32,
+          "alias": "SPIDER.DFA",
+          "ITEM": 40,
+          "count": 28
+        },
+        {
+          "flat": 34,
+          "alias": "HELLHOUN.DFA",
+          "ITEM": 42,
+          "count": 8
+        },
+        {
+          "flat": 35,
+          "alias": "GHOST.DFA",
+          "ITEM": 43,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "map": "41418704.MIF",
+      "level": 2,
+      "mapSize": [
+        100,
+        100
+      ],
+      "INF": "LABRNTH2.INF",
+      "records": [
+        {
+          "flat": 25,
+          "alias": "GOBLIN.DFA",
+          "ITEM": 33,
+          "count": 9
+        },
+        {
+          "flat": 27,
+          "alias": "WOLF.DFA",
+          "ITEM": 35,
+          "count": 6
+        },
+        {
+          "flat": 32,
+          "alias": "SPIDER.DFA",
+          "ITEM": 40,
+          "count": 19
+        },
+        {
+          "flat": 33,
+          "alias": "GHOUL.DFA",
+          "ITEM": 41,
+          "count": 12
+        },
+        {
+          "flat": 34,
+          "alias": "HELLHOUN.DFA",
+          "ITEM": 42,
+          "count": 12
+        },
+        {
+          "flat": 35,
+          "alias": "GHOST.DFA",
+          "ITEM": 43,
+          "count": 6
+        },
+        {
+          "flat": 36,
+          "alias": "ZOMBIE.DFA",
+          "ITEM": 44,
+          "count": 7
+        },
+        {
+          "flat": 37,
+          "alias": "TROLL.DFA",
+          "ITEM": 45,
+          "count": 6
+        },
+        {
+          "flat": 38,
+          "alias": "WRAITH.DFA",
+          "ITEM": 46,
+          "count": 2
+        },
+        {
+          "flat": 42,
+          "alias": "IRONGOLE.DFA",
+          "ITEM": 50,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "map": "42110737.MIF",
+      "level": 1,
+      "mapSize": [
+        96,
+        80
+      ],
+      "INF": "FORTI1.INF",
+      "records": [
+        {
+          "flat": 50,
+          "alias": "SNOWWOLF.DFA",
+          "ITEM": 36,
+          "count": 58
+        },
+        {
+          "flat": 62,
+          "alias": "ICEGOLEM.DFA",
+          "ITEM": 48,
+          "count": 8
+        },
+        {
+          "flat": 85,
+          "alias": "WARRIOR",
+          "ITEM": 71,
+          "count": 17
+        },
+        {
+          "flat": 86,
+          "alias": "KNIGHT",
+          "ITEM": 72,
+          "count": 17
+        }
+      ]
+    },
+    {
+      "map": "42110737.MIF",
+      "level": 2,
+      "mapSize": [
+        96,
+        80
+      ],
+      "INF": "FORTI2.INF",
+      "records": [
+        {
+          "flat": 49,
+          "alias": "WOLF.DFA",
+          "ITEM": 35,
+          "count": 26
+        },
+        {
+          "flat": 50,
+          "alias": "SNOWWOLF.DFA",
+          "ITEM": 36,
+          "count": 32
+        },
+        {
+          "flat": 56,
+          "alias": "HELLHOUN.DFA",
+          "ITEM": 42,
+          "count": 3
+        },
+        {
+          "flat": 62,
+          "alias": "ICEGOLEM.DFA",
+          "ITEM": 48,
+          "count": 5
+        },
+        {
+          "flat": 85,
+          "alias": "WARRIOR",
+          "ITEM": 71,
+          "count": 8
+        }
+      ]
+    }
+  ],
+  "catalog": [
+    {
+      "alias": "WOLF.DFA",
+      "enemyVisualId": 6,
+      "FortressOfIce": 26,
+      "Labyrinthian": 12,
+      "battle": {
+        "file": "img/enemies/Arena_Combat_wolf_v01.png",
+        "size": [
+          1152,
+          512
+        ],
+        "sha256": "fac82d590cadcde7374e0c9617daf554d22e33b6d6813d191c73a6d4532784fb",
+        "transparentAlpha": true
+      },
+      "walk": {
+        "file": "img/characters/$Arena_wolf_walk_v01.png",
+        "size": [
+          192,
+          256
+        ],
+        "sha256": "2fc180d133dc3f5582658587e8f8c5bd192aeaee68c628f22fbfe4d80860fa99",
+        "transparentAlpha": true
+      },
+      "origin": "reuse M02",
+      "classConfigurationPending": false,
+      "note": "Assets available; MQ03 placement/configuration and pending visual assessment are separate."
+    },
+    {
+      "alias": "SNOWWOLF.DFA",
+      "enemyVisualId": 12,
+      "FortressOfIce": 90,
+      "Labyrinthian": 6,
+      "battle": {
+        "file": "img/enemies/Arena_Combat_snow_wolf_v01.png",
+        "size": [
+          768,
+          512
+        ],
+        "sha256": "f45cbc0f669aff4e9e53bce789d8a043dff615348c865ac59daf1a9b811d8ac2",
+        "transparentAlpha": true
+      },
+      "walk": {
+        "file": "img/characters/$Arena_snow_wolf_walk_v01.png",
+        "size": [
+          192,
+          256
+        ],
+        "sha256": "54e24d35b348a7ffc2aee5b4386abceead9280d85cfbf7174bf04b5862baed17",
+        "transparentAlpha": true
+      },
+      "origin": "33024af",
+      "classConfigurationPending": false,
+      "note": "Assets available; MQ03 placement/configuration and pending visual assessment are separate."
+    },
+    {
+      "alias": "SKELETON.DFA",
+      "enemyVisualId": 4,
+      "FortressOfIce": 0,
+      "Labyrinthian": 3,
+      "battle": {
+        "file": "img/enemies/Arena_Combat_skeleton_v01.png",
+        "size": [
+          1152,
+          512
+        ],
+        "sha256": "04aadc9af05bffe82e5251f8f4a672f29c7eb9724aba1118be18cc835c496dca",
+        "transparentAlpha": true
+      },
+      "walk": {
+        "file": "img/characters/$Arena_skeleton_walk_v01.png",
+        "size": [
+          192,
+          256
+        ],
+        "sha256": "e5aea50aaf77ec52cce5e7b6b00311329acdee4287bbb3f6eafa9558dae531d8",
+        "transparentAlpha": true
+      },
+      "origin": "reuse M02",
+      "classConfigurationPending": false,
+      "note": "Assets available; MQ03 placement/configuration and pending visual assessment are separate."
+    },
+    {
+      "alias": "SPIDER.DFA",
+      "enemyVisualId": 9,
+      "FortressOfIce": 0,
+      "Labyrinthian": 47,
+      "battle": {
+        "file": "img/enemies/Arena_Combat_spider_v01.png",
+        "size": [
+          896,
+          640
+        ],
+        "sha256": "8146a4cdec7b81118cc8d1a671d6ee3b16209d1c0989f703888a201982ddae8c",
+        "transparentAlpha": true
+      },
+      "walk": {
+        "file": "img/characters/$Arena_spider_walk_v01.png",
+        "size": [
+          288,
+          384
+        ],
+        "sha256": "a7f68305be9b7a302c746f7a31ae7a743c2c04fdeea2da690eef7071c685b1ff",
+        "transparentAlpha": true
+      },
+      "origin": "reuse M02",
+      "classConfigurationPending": false,
+      "note": "Assets available; MQ03 placement/configuration and pending visual assessment are separate."
+    },
+    {
+      "alias": "HELLHOUN.DFA",
+      "enemyVisualId": 10,
+      "FortressOfIce": 3,
+      "Labyrinthian": 20,
+      "battle": {
+        "file": "img/enemies/Arena_Combat_hell_hound_v01.png",
+        "size": [
+          768,
+          512
+        ],
+        "sha256": "3c64165fe49ccf89d4209ae783ef910a0c21989089031e5ca6b17f9191e2acc8",
+        "transparentAlpha": true
+      },
+      "walk": {
+        "file": "img/characters/$Arena_hell_hound_walk_v01.png",
+        "size": [
+          240,
+          320
+        ],
+        "sha256": "1761428ef26bbe7d1cdb6d2dacd700bfcec2af7b65a1bda8e621f183db61ab2a",
+        "transparentAlpha": true
+      },
+      "origin": "reuse M02",
+      "classConfigurationPending": false,
+      "note": "Assets available; MQ03 placement/configuration and pending visual assessment are separate."
+    },
+    {
+      "alias": "GHOST.DFA",
+      "enemyVisualId": 11,
+      "FortressOfIce": 0,
+      "Labyrinthian": 8,
+      "battle": {
+        "file": "img/enemies/Arena_Combat_ghost_v01.png",
+        "size": [
+          768,
+          640
+        ],
+        "sha256": "1de4712f437483745926dfd2f49ab233039c8dc86bb711d5b49a31cbbc45fe65",
+        "transparentAlpha": true
+      },
+      "walk": {
+        "file": "img/characters/$Arena_ghost_float_v01.png",
+        "size": [
+          288,
+          384
+        ],
+        "sha256": "e9756e33847af09e08fd4e2734d355bd259126bf9d758970cdbb2bd540f52f77",
+        "transparentAlpha": true
+      },
+      "origin": "reuse M02",
+      "classConfigurationPending": false,
+      "note": "Assets available; MQ03 placement/configuration and pending visual assessment are separate."
+    },
+    {
+      "alias": "GOBLIN.DFA",
+      "enemyVisualId": 2,
+      "FortressOfIce": 0,
+      "Labyrinthian": 9,
+      "battle": {
+        "file": "img/enemies/Arena_Combat_enemy_2_r01.png",
+        "size": [
+          576,
+          448
+        ],
+        "sha256": "e8f6db65e2fb1fbfa527713454619d326083f1433cee6a369cfc65e10a8cece4",
+        "transparentAlpha": true
+      },
+      "walk": {
+        "file": "img/characters/$Arena_goblin_walk_r02.png",
+        "size": [
+          192,
+          256
+        ],
+        "sha256": "ad925a8d469e4f118f3588ddaca744fe6ab78b34dec1be11334a9c7cb562d724",
+        "transparentAlpha": true
+      },
+      "origin": "reuse M02",
+      "classConfigurationPending": false,
+      "note": "Assets available; MQ03 placement/configuration and pending visual assessment are separate."
+    },
+    {
+      "alias": "GHOUL.DFA",
+      "enemyVisualId": 5,
+      "FortressOfIce": 0,
+      "Labyrinthian": 12,
+      "battle": {
+        "file": "img/enemies/Arena_Combat_ghoul_v01.png",
+        "size": [
+          1152,
+          512
+        ],
+        "sha256": "93d099b3c957667bc89dacb58d3c11c661341a33094627b40c7ac92cd6e72c53",
+        "transparentAlpha": true
+      },
+      "walk": {
+        "file": "img/characters/$Arena_ghoul_walk_v01.png",
+        "size": [
+          192,
+          256
+        ],
+        "sha256": "f0ad48a6010a6aab9d13ae6d7a384bc11a1b274b825669a06422df74257cd16b",
+        "transparentAlpha": true
+      },
+      "origin": "reuse M02",
+      "classConfigurationPending": false,
+      "note": "Assets available; MQ03 placement/configuration and pending visual assessment are separate."
+    },
+    {
+      "alias": "ZOMBIE.DFA",
+      "enemyVisualId": 16,
+      "FortressOfIce": 0,
+      "Labyrinthian": 7,
+      "battle": {
+        "file": "img/enemies/Arena_Combat_zombie_v01.png",
+        "size": [
+          768,
+          640
+        ],
+        "sha256": "61a6314e3345aa3f1103f853d1875f1cb759f32cfd96812fedc13cc91dc5a793",
+        "transparentAlpha": true
+      },
+      "walk": {
+        "file": "img/characters/$Arena_zombie_walk_v01.png",
+        "size": [
+          192,
+          320
+        ],
+        "sha256": "17214af410884c516a7207c47a61c4e934453f7371835c4a6dad497c68f45208",
+        "transparentAlpha": true
+      },
+      "origin": "ca19a31",
+      "classConfigurationPending": false,
+      "note": "Assets available; MQ03 placement/configuration and pending visual assessment are separate."
+    },
+    {
+      "alias": "TROLL.DFA",
+      "enemyVisualId": 17,
+      "FortressOfIce": 0,
+      "Labyrinthian": 6,
+      "battle": {
+        "file": "img/enemies/Arena_Combat_troll_v01.png",
+        "size": [
+          1024,
+          704
+        ],
+        "sha256": "f83206f52f1079a60ba99dcb5f1d86f457b2114559fb00e7aca3195ac8437f2a",
+        "transparentAlpha": true
+      },
+      "walk": {
+        "file": "img/characters/$Arena_troll_walk_v01.png",
+        "size": [
+          288,
+          384
+        ],
+        "sha256": "1f856812d69dfabeec9a44633ea276fe702979fb63f1b30c94944eeacc50b63b",
+        "transparentAlpha": true
+      },
+      "origin": "c038b60",
+      "classConfigurationPending": false,
+      "note": "Assets available; MQ03 placement/configuration and pending visual assessment are separate."
+    },
+    {
+      "alias": "WRAITH.DFA",
+      "enemyVisualId": 15,
+      "FortressOfIce": 0,
+      "Labyrinthian": 2,
+      "battle": {
+        "file": "img/enemies/Arena_Combat_wraith_v01.png",
+        "size": [
+          768,
+          640
+        ],
+        "sha256": "b1ed8fb27c0a2e97f73fa376285185ccb287c35049098618e32c3ae2c177f798",
+        "transparentAlpha": true
+      },
+      "walk": {
+        "file": "img/characters/$Arena_wraith_float_v01.png",
+        "size": [
+          288,
+          384
+        ],
+        "sha256": "1335b9c8f5a4ca4e76b8b95a8011115f3794852df2856535f27f4b9d5a8e06f7",
+        "transparentAlpha": true
+      },
+      "origin": "a4fdb26",
+      "classConfigurationPending": false,
+      "note": "Assets available; MQ03 placement/configuration and pending visual assessment are separate."
+    },
+    {
+      "alias": "IRONGOLE.DFA",
+      "enemyVisualId": 18,
+      "FortressOfIce": 0,
+      "Labyrinthian": 2,
+      "battle": {
+        "file": "img/enemies/Arena_Combat_iron_golem_v01.png",
+        "size": [
+          1024,
+          768
+        ],
+        "sha256": "68974372eda7c565f9d869be282553268ada8017ab4ce84f7dba44c3bf8450e8",
+        "transparentAlpha": true
+      },
+      "walk": {
+        "file": "img/characters/$Arena_iron_golem_walk_v01.png",
+        "size": [
+          288,
+          384
+        ],
+        "sha256": "c6a10b298ad8d959a0f3bcef97a14582e48633ff38884b01179eec4e358088df",
+        "transparentAlpha": true
+      },
+      "origin": "current delivery",
+      "classConfigurationPending": false,
+      "note": "Assets available; MQ03 placement/configuration and pending visual assessment are separate."
+    },
+    {
+      "alias": "ICEGOLEM.DFA",
+      "enemyVisualId": 13,
+      "FortressOfIce": 13,
+      "Labyrinthian": 0,
+      "battle": {
+        "file": "img/enemies/Arena_Combat_ice_golem_v01.png",
+        "size": [
+          896,
+          640
+        ],
+        "sha256": "ed925cb882ee77f0e2dbae8240d7fb054a172c01b242d302253f6e65bfbef775",
+        "transparentAlpha": true
+      },
+      "walk": {
+        "file": "img/characters/$Arena_ice_golem_walk_v01.png",
+        "size": [
+          240,
+          384
+        ],
+        "sha256": "9b3c749276a9eae741c5898f59b1abf11385f3bb2a1474d3a293c130bb1de23c",
+        "transparentAlpha": true
+      },
+      "origin": "2b67f74",
+      "classConfigurationPending": false,
+      "note": "Assets available; MQ03 placement/configuration and pending visual assessment are separate."
+    },
+    {
+      "alias": "WARRIOR",
+      "enemyVisualId": 14,
+      "FortressOfIce": 25,
+      "Labyrinthian": 0,
+      "battle": {
+        "file": "img/enemies/Arena_Combat_warrior_v01.png",
+        "size": [
+          768,
+          640
+        ],
+        "sha256": "23f3b8ae660d952cb6440dce1a37b2d7adf91ac98203453627a51f5b8473ac40",
+        "transparentAlpha": true
+      },
+      "walk": {
+        "file": "img/characters/$Arena_warrior_walk_v01.png",
+        "size": [
+          192,
+          320
+        ],
+        "sha256": "fe1e004703b5b4fc77931f9ad20417c796e227dc46480e519613c0c65bae98e2",
+        "transparentAlpha": true
+      },
+      "origin": "972d463",
+      "classConfigurationPending": true,
+      "note": "Visual reuse only: Knight class17 / ITEM72 and Warrior class16 / ITEM71 remain separate logical consumers of shared PLT exemplar."
+    },
+    {
+      "alias": "KNIGHT",
+      "enemyVisualId": 14,
+      "FortressOfIce": 17,
+      "Labyrinthian": 0,
+      "battle": {
+        "file": "img/enemies/Arena_Combat_warrior_v01.png",
+        "size": [
+          768,
+          640
+        ],
+        "sha256": "23f3b8ae660d952cb6440dce1a37b2d7adf91ac98203453627a51f5b8473ac40",
+        "transparentAlpha": true
+      },
+      "walk": {
+        "file": "img/characters/$Arena_warrior_walk_v01.png",
+        "size": [
+          192,
+          320
+        ],
+        "sha256": "fe1e004703b5b4fc77931f9ad20417c796e227dc46480e519613c0c65bae98e2",
+        "transparentAlpha": true
+      },
+      "origin": "972d463",
+      "classConfigurationPending": true,
+      "note": "Visual reuse only: Knight class17 / ITEM72 and Warrior class16 / ITEM71 remain separate logical consumers of shared PLT exemplar."
+    }
+  ],
+  "totals": {
+    "FortressOfIceRecords": 174,
+    "FortressOfIceTypes": 6,
+    "FortressOfIceVisualSets": 5,
+    "LabyrinthianRecords": 134,
+    "LabyrinthianSpecies": 12,
+    "LabyrinthianPreparedVisualSets": 12,
+    "combinedOriginalTypes": 15,
+    "combinedDistinctVisualSets": 14,
+    "missingFromTheseRecords": []
+  },
+  "humanReuse": "ACD.EXE class16 Warrior and17 Knight have same allowed armor category0 and PLT sprite family. One existing sword/shield plate exemplar reused visually; no class/stat/equipment/receipt IDs merged. Future MQ03 class/equipment configuration required.",
+  "validation": "All14 unique battle/map PNG pairs exist with RGBA transparent alpha; dimensions/hashes recorded, existing sets not regenerated."
+}

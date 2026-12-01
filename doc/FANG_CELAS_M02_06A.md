@@ -284,7 +284,7 @@ As11espécies confirmadas do M02 possuem os dois conjuntos; não falta novo best
 
 ## Preparação de assets do M03 — 01/12/2026
 
-Preparação autorizada enquanto o teste integrado do M02 permanece adiado; **MQ03 aguarda implementação funcional**. Não fecha M02 nem adia suas correções obrigatórias. As11espécies do M02 continuam próprias desse inventário; Lobo da Neve, Golem de Gelo, Warrior, Wraith, Zumbi e Troll são os 12º/13º/14º/15º/16º/17º conjuntos reutilizáveis **técnicos**, sem distribuição de campanha. Warrior é humano/classe, não uma nova espécie biológica. [Lobo](LOBO_DA_NEVE_M03.md), [Golem](GOLEM_DE_GELO_M03.md), [Warrior e fontes](WARRIOR_M03.md), [Wraith e fontes](WRAITH_M03.md), [Zumbi e fontes](ZUMBI_M03.md), [Troll e fontes](TROLL_M03.md).
+Preparação autorizada enquanto o teste integrado do M02 permanece adiado; **MQ03 aguarda implementação funcional**. Não fecha M02 nem adia suas correções obrigatórias. As11espécies do M02 continuam próprias desse inventário; Lobo da Neve, Golem de Gelo, Warrior, Wraith, Zumbi, Troll e Golem de Ferro são os 12º/13º/14º/15º/16º/17º/18º conjuntos reutilizáveis **técnicos**, sem distribuição de campanha. Warrior é humano/classe, não uma nova espécie biológica. [Lobo](LOBO_DA_NEVE_M03.md), [Golem](GOLEM_DE_GELO_M03.md), [Warrior e fontes](WARRIOR_M03.md), [Wraith e fontes](WRAITH_M03.md), [Zumbi e fontes](ZUMBI_M03.md), [Troll e fontes](TROLL_M03.md), [Golem de Ferro e consolidação](GOLEM_DE_FERRO_M03.md).
 
 | Local / conjunto seguinte | Reuso possível | Arte nova confirmada / referência ainda pendente |
 | --- | --- | --- |
@@ -295,30 +295,40 @@ Preparação autorizada enquanto o teste integrado do M02 permanece adiado; **MQ
 | Fortress of Ice / Warrior e Knight | Família humana PLT compartilhada; sistema de combate/patrulha e sala RAM | **Warrior: combate16poses e caminhada12poses produzidos**, [exemplar RAM](WARRIOR_M03.md), avaliação visual adiada. MIF42110737/FORTI1–2: flat85/ITEM71/classe16 =25Warriors; flat86/ITEM72/classe17 =17Knights. Classes distintas, reuso visual PLT compatível; equipamento único/atributos/raça não inferidos. Nenhum encontro de MQ03 distribuído |
 | Fortress of Ice / materiais e demais participantes | Lobo comum e Hell Hound têm combate/patrulha disponíveis; portas, tesouros e objetos compatíveis reaproveitáveis | Fonte PDF1–4 confirma uso de neve/gelo e mostra outras cores de paredes; ICEA–N existem no arquivo, mas existência não prova uso de todos no local. Confrontar INF/camadas/prints antes de propor atlas; passagens/desníveis também exigem levantamento |
 | Labyrinthian / Wraith | Núcleos do Fantasma e sala RAM, sem reutilizar sua identidade visual | **Combate16poses e deslocamento12poses produzidos**, [Wraith RAM](WRAITH_M03.md). MIF41418704/LABRNTH2: flat38/ITEM46, índice14, WRAITH1–6.CFA, duas posições. Aparência distinta de Ghost conferida; avaliação visual adiada. Conjuração/voo/detecção, enigmas e distribuição aguardam MQ03 |
-| Labyrinthian / demais criaturas e materiais |11das12espécies dos registros têm combate/deslocamento disponíveis após Troll; ver tabela abaixo | **Golem de Ferro permanece ausente**, sem substituir por espécie existente. Zumbi/Troll disponíveis RAM; doença/regeneração e configuração MQ03 pendentes. Materiais DWA02–DWS02/FLOORB/RFLOOR, acesso, portais, chaves/segundo fragmento e seu uso localizado ainda precisam levantamento; não contar atlas apenas pela declaração INF |
+| Labyrinthian / Golem de Ferro | Contratos do Golem de Gelo e sala RAM, identidade e arma próprias | **Combate16poses e deslocamento12poses disponíveis RAM**, [fontes e exemplar](GOLEM_DE_FERRO_M03.md). IRONGOLE/ITEM50/índice18, dois registros. Material de armas/resistência mágica/choque e distribuição aguardam MQ03; avaliação visual adiada |
+| Labyrinthian / demais criaturas e materiais |12das12espécies dos registros têm combate/deslocamento disponíveis; ver consolidação abaixo | Nenhuma família visual ausente nesses registros MAP1; configuração e distribuição MQ03 pendentes. Materiais DWA02–DWS02/FLOORB/RFLOOR, acesso, portais, chaves/segundo fragmento e seu uso localizado ainda precisam levantamento; não contar atlas apenas pela declaração INF |
 
 Contagem delimitada revisada pelos dados: Fortress of Ice contém **seis tipos de participante**, não seis espécies ou encontros: Snow Wolf, Ice Golem, Warrior, Knight, Wolf e Hell Hound. O resumo anterior da wiki agrupava os humanos como Warriors; o MIF confirma duas classes. Lobo comum e Hell Hound já são reutilizáveis; Snow Wolf, Ice Golem e um Warrior têm combate/patrulha RAM. Knight pode compartilhar a família visual PLT após conferir o cadastro de campanha, sem gerar outra armadura por associação. Há **25 registros Warrior e17 Knight** nos dois níveis, não42exemplares novos a produzir; posições brutas e limites da associação em WARRIOR_M03.
 
-**Labyrinthian — cobertura de assets, não distribuição.** Conferência delimitada de MAP1 nos dois níveis100×100 de41418704.MIF, INF correspondente, posições brutas e hashes em [fontes do Wraith](arte/wraith-v01/sources.json). Há53registros no nível1 e81no nível2 (**134**, incluindo os dois Wraiths); isso não comprova rotas, gatilhos ou encontros obrigatórios. Não inclui geração aleatória.
+**Consolidação de criaturas — assets disponíveis, não distribuição.** Reconferidos os dois níveis de cada MIF: Fortress of Ice42110737 (96×80) e Labyrinthian41418704 (100×100). [Registros por nível, caminhos/medidas/hashes dos PNGs e verificação de alfa](arte/iron-golem-v01/coverage.json). N1/N2 são contagens originais MAP1, não encontros implementados, acessibilidade ou população aleatória.
 
-| Espécie / alias original | Registros N1 / N2 | Combate e deslocamento |
-| --- | --- | --- |
-| Lobo / WOLF |6 /6 |Ambos disponíveis, reuso M02 |
-| Lobo da Neve / SNOWWOLF |6 /0 |Ambos disponíveis RAM; avaliação visual adiada |
-| Esqueleto / SKELETON |3 /0 |Ambos disponíveis, reuso M02 |
-| Aranha / SPIDER |28 /19 |Ambos disponíveis; ressalva artística existente preservada |
-| Hell Hound / HELLHOUN |8 /12 |Ambos disponíveis, reuso M02; avaliação agrupada pendente |
-| Fantasma / GHOST |2 /6 |Ambos disponíveis, reuso M02; não substituir Wraith |
-| Goblin / GOBLIN |0 /9 |Ambos disponíveis, reuso M02 |
-| Ghoul / GHOUL |0 /12 |Ambos disponíveis, reuso M02 |
-| Zumbi / ZOMBIE |0 /7 |**Combate16poses e caminhada12poses disponíveis RAM**, [fontes e parâmetros](ZUMBI_M03.md); flat36/ITEM44/índice12 e ZOMBIE1–6 confirmados. Avaliação visual adiada; doença/configuração/distribuição MQ03 pendentes |
-| Troll / TROLL |0 /6 |**Combate16poses e caminhada12poses disponíveis RAM**, [fontes/parâmetros](TROLL_M03.md); flat37/ITEM45/índice13 e TROLL1–6 confirmados. Avaliação visual adiada; regeneração/subjugação/morte por magia e distribuição aguardam MQ03 |
-| Wraith / WRAITH |0 /2 |**Ambos disponíveis RAM nesta entrega**; índice14/ITEM46, avaliação visual adiada; conjuração/configuração e distribuição pendentes |
-| Golem de Ferro / IRONGOLE |0 /2 |**Combate e deslocamento ausentes**; identidade/material e requisitos originais a conferir, não recolorir Golem de Gelo por associação |
+| Participante / alias original | Fortress N1 / N2 | Labyrinthian N1 / N2 | Combate e deslocamento preparados |
+| --- | --- | --- | --- |
+| Lobo / WOLF |0 /26 |6 /6 |Reuso M02 |
+| Lobo da Neve / SNOWWOLF |58 /32 |6 /0 |[Novo M03, RAM](LOBO_DA_NEVE_M03.md) |
+| Golem de Gelo / ICEGOLEM |8 /5 |0 /0 |[Novo M03, RAM](GOLEM_DE_GELO_M03.md) |
+| Warrior / WARRIOR |17 /8 |0 /0 |[Novo M03, exemplar humano PLT](WARRIOR_M03.md) |
+| Knight / KNIGHT |17 /0 |0 /0 |**Reuso do mesmo PLT de Warrior**, sem novo PNG; classe17/ITEM72 continua distinta de classe16/ITEM71 |
+| Esqueleto / SKELETON |0 /0 |3 /0 |Reuso M02 |
+| Aranha / SPIDER |0 /0 |28 /19 |Reuso M02; ressalva artística existente preservada |
+| Hell Hound / HELLHOUN |0 /3 |8 /12 |Reuso M02; avaliação agrupada anterior pendente |
+| Fantasma / GHOST |0 /0 |2 /6 |Reuso M02; identidade distinta de Wraith |
+| Goblin / GOBLIN |0 /0 |0 /9 |Reuso M02 |
+| Ghoul / GHOUL |0 /0 |0 /12 |Reuso M02 |
+| Zumbi / ZOMBIE |0 /0 |0 /7 |[Novo M03, RAM](ZUMBI_M03.md) |
+| Troll / TROLL |0 /0 |0 /6 |[Novo M03, RAM](TROLL_M03.md) |
+| Wraith / WRAITH |0 /0 |0 /2 |[Novo M03, RAM](WRAITH_M03.md) |
+| Golem de Ferro / IRONGOLE |0 /0 |0 /2 |[Novo M03, RAM](GOLEM_DE_FERRO_M03.md) |
 
-Cobertura delimitada: **11/12espécies de Labyrinthian com ambos os conjuntos**. **Golem de Ferro é a última espécie sem assets entre essas12**, dois registros, flat42/ITEM50, sem cadastro ou arquivos de combate/caminhada próprios na conferência atual. Próxima preparação: confirmar aparência/material/regras originais do Golem de Ferro, sem assumir recoloração do Golem de Gelo. Troll preparado RAM, regeneração e morte de campanha ainda não configuradas. Fortress tem os seis tipos de participante acima, com reuso visual de Knight a partir da família PLT; configuração de classe/encontros continua pendente. Não há censo fechado de toda a população, retaliações e demais recursos do M03 nem quantidade fundamentada de novos atlas. Avaliações de Snow Wolf, Ice Golem, Warrior, Wraith, Zumbi e Troll continuam adiadas, sem aprovação por avanço. Levantamento integral de acesso e configuração precede a distribuição.
+Totais conferidos: **Fortress174registros (100/74),6tipos/5conjuntos visuais; Labyrinthian134registros (53/81),12espécies/12conjuntos. União15tipos/14conjuntos visuais**, todos com PNG de combate e mapa existentes, alfa transparente, dimensões e hashes registrados. Nenhuma espécie permanece sem assets nesses registros. Os18conjuntos do catálogo global incluem quatro conjuntos M02 não presentes nestes MIFs; não confundir o catálogo global com a união das duas dungeons.
 
-Textos/ilustrações continuam no inventário por bloco de CAMPANHA_PRINCIPAL: apresentar blocos e fontes, receber orientação visual e produzir uma ilustração por vez. Nenhuma imagem narrativa gerada nesta preparação. As alterações de objetos, Lobo da Neve, Golem de Gelo, Warrior, Wraith, Zumbi e Troll aguardam a próxima prévia agrupada; Pages permanece na fonte7798d590 e a release do M02 pendente.
+**Warrior/Knight:** ambos renderizam a família humana PLT; o exemplar atual espada/escudo é um reuso visual compatível, não equivalência de classe, atributos, equipamento aleatório, IDs lógicos ou recibos. Configuração individual de MQ03 ainda necessária. Não produzir outra armadura só pela diferença de nome nem declarar ambas as classes funcionalmente implementadas.
+
+**Sete novos conjuntos M03:** Lobo da Neve, Golem de Gelo, Warrior, Wraith, Zumbi, Troll e Golem de Ferro; avaliações visuais adiadas e configuração/distribuição pendentes. **Sete reusos M02:** Goblin, Esqueleto, Ghoul, Lobo, Aranha, Hell Hound e Fantasma; aprovações/ressalvas anteriores preservadas. Ice Bolt, requisitos de arma dos golems, resistência/choque, magias do Wraith, doença do Zumbi e regeneração/subjugação/morte do Troll permanecem decisões funcionais de MQ03, não efeitos concedidos pela arte.
+
+Esta conferência não fecha o censo de toda MQ03, suas retaliações, população, rotas ou materiais. Mapas, NPCs, interiores, regras de acesso e configuração precedem a distribuição. Nenhum novo conjunto de criatura é iniciado automaticamente por concluir esta preparação.
+
+Textos/ilustrações continuam no inventário por bloco de CAMPANHA_PRINCIPAL: apresentar blocos e fontes, receber orientação visual e produzir uma ilustração por vez. Nenhuma imagem narrativa gerada nesta preparação. As alterações de objetos, Lobo da Neve, Golem de Gelo, Warrior, Wraith, Zumbi, Troll e Golem de Ferro aguardam a próxima prévia agrupada; Pages permanece na fonte7798d590 e a release do M02 pendente.
 
 02/11/2026. Feature `feature/m02-fang-lair-celas`, dependências preservadas sobre **f27e9a9**. Núcleo de enigma/chave/portal implementado, **aguardando avaliação da amostra**. O encontro condicionado das aranhas ainda não está implementado; portanto M02-06A não está integralmente concluído. Testes manuais dos grupos de Stonekeep continuam adiados para integração; REF17/contraste continua em QUALIDADE-01.
 
