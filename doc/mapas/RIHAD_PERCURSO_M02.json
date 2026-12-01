@@ -464,5 +464,27 @@
     ],
     "reachableFromArrivalBefore": 7357,
     "reachableFromArrivalAfter": 7795
+  },
+  "closingReview": {
+    "date": "2026-12-01",
+    "referenceMain": "e3265edc93d34d49f085ab617685660a9821b866",
+    "record": "../BACKLOG_M02.md",
+    "architectureExceptions": {
+      "exteriorCourtGate": [
+        360,
+        384
+      ],
+      "narrowInteriorThresholds": 10
+    },
+    "fountainManualConfirmationPending": {
+      "mapId": 9,
+      "eventId": 1066,
+      "position": [
+        351,
+        177
+      ]
+    },
+    "riaVisionManuallyConfirmed": true,
+    "status": "Urban route integrated; aesthetic caveats and specific fountain confirmation remain separate"
   }
 }

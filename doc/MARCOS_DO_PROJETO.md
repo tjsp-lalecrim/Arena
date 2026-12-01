@@ -31,6 +31,8 @@ Os detalhes narrativos e eventos completos de cada marco devem ser especificados
 
 O fechamento do primeiro marco está em BACKLOG_M01.md e ENTREGA_M01.md (tag m01). O escopo mínimo do [M02](BACKLOG_M02.md) foi aprovado; [M02-01](MQ02_ESPECIFICACAO.md) especifica estados/viagens/saves; implementação e cobertura parciais registradas no backlog; demais marcos receberão seus backlogs ao entrar no planejamento.
 
+**Revisão do M02 em 01/12/2026:** percurso principal implementado até a vitória sobre o Servo de Tharn e retorno a Rihad, sem fechamento automático. Restam 15 acessos de encontros em Stonekeep, comprovação final de geometria/função em Fang Lair e M02-BAL; teste da ilha de lava explicitamente adiado. [Matriz única de requisitos, ressalvas propostas e qualidade](BACKLOG_M02.md#matriz-de-pendências-e-decisão-de-fechamento). Contagens de entidades e aprovação de assets não substituem os critérios abaixo.
+
 ## Marco técnico independente — MOBILE-01
 
 **MOBILE-01 — adaptação mobile e APK Android**, planejado com execução a planejar. Escopo, dependências de entrada e critérios subordinados em [MOBILE_01.md](MOBILE_01.md); sem tecnologia de empacotamento escolhida. Não renumera a campanha, não bloqueia M01 desktop nem exige aparelho/Pages a cada entrega.

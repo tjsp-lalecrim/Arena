@@ -1,0 +1,500 @@
+{
+  "date": "2026-12-01",
+  "browser": "158.0.8127.37",
+  "base": "9678e18",
+  "checks": [
+    "No access regression across76contact positions in the same fixture/gate state;18new one-tile bases block all four directions and remain approachable; all map layers and old events unchanged",
+    "Old serialized event list gains exactly19objects; normal save/load at new baggage base repairs only position by a legal adjacent step, safe save stays put; MQ01/MQ02/Ria/inventory/resources/receipts unchanged"
+  ],
+  "topology": {
+    "reachable": 32941,
+    "contacts": [
+      {
+        "id": "fang.1.enemy.mif24.2",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif24.4",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif97.5",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif38.6",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif18.7",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif19.7",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif70.7",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif76.9",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif72.20",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif79.20",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif16.21",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif17.22",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif33.22",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif42.24",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif82.24",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif87.24",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif78.25",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif77.26",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif56.27",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif76.27",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif87.27",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif9.28",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif8.29",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif76.31",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif88.31",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif86.33",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif91.33",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif41.34",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif78.34",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif64.36",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif76.40",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif93.41",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif79.44",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif40.46",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif28.47",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif3.49",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif28.49",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif19.52",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif95.54",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif33.57",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif40.57",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif14.59",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif63.59",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif14.60",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif59.60",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif64.60",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif72.63",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif72.64",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif28.67",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif11.68",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif8.70",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif9.70",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif19.74",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif71.74",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif20.75",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif66.77",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif65.78",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif66.78",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif44.79",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif71.79",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif29.81",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif77.81",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif74.83",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.cells.spider.02",
+        "ok": false,
+        "before": false
+      },
+      {
+        "id": "fang.cells.spider.01",
+        "ok": false,
+        "before": false
+      },
+      {
+        "id": "fang.1.enemy.mif12.85",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif11.86",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.cells.spider.04",
+        "ok": false,
+        "before": false
+      },
+      {
+        "id": "fang.cells.spider.03",
+        "ok": false,
+        "before": false
+      },
+      {
+        "id": "fang.1.enemy.mif31.89",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif32.89",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif18.92",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif20.94",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif21.94",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif64.94",
+        "ok": true,
+        "before": true
+      },
+      {
+        "id": "fang.1.enemy.mif64.95",
+        "ok": true,
+        "before": true
+      }
+    ],
+    "solid": [
+      {
+        "id": "fang.prop.brazier.mif70.72",
+        "blocked": true,
+        "adjacent": true
+      },
+      {
+        "id": "fang.prop.baggage.mif70.76",
+        "blocked": true,
+        "adjacent": true
+      },
+      {
+        "id": "fang.prop.baggage.mif68.86",
+        "blocked": true,
+        "adjacent": true
+      },
+      {
+        "id": "fang.prop.torch.mif70.88",
+        "blocked": true,
+        "adjacent": true
+      },
+      {
+        "id": "fang.prop.baggage.mif72.92",
+        "blocked": true,
+        "adjacent": true
+      },
+      {
+        "id": "fang.prop.torch.mif64.92",
+        "blocked": true,
+        "adjacent": true
+      },
+      {
+        "id": "fang.prop.torch.mif51.86",
+        "blocked": true,
+        "adjacent": true
+      },
+      {
+        "id": "fang.prop.baggage.mif55.87",
+        "blocked": true,
+        "adjacent": true
+      },
+      {
+        "id": "fang.prop.barrel.mif54.92",
+        "blocked": true,
+        "adjacent": true
+      },
+      {
+        "id": "fang.prop.baggage.mif59.85",
+        "blocked": true,
+        "adjacent": true
+      },
+      {
+        "id": "fang.prop.barrel.mif46.91",
+        "blocked": true,
+        "adjacent": true
+      },
+      {
+        "id": "fang.prop.barrel.mif45.91",
+        "blocked": true,
+        "adjacent": true
+      },
+      {
+        "id": "fang.prop.torch.mif44.93",
+        "blocked": true,
+        "adjacent": true
+      },
+      {
+        "id": "fang.prop.torch.mif38.90",
+        "blocked": true,
+        "adjacent": true
+      },
+      {
+        "id": "fang.prop.barrel.mif24.89",
+        "blocked": true,
+        "adjacent": true
+      },
+      {
+        "id": "fang.prop.torch.mif25.90",
+        "blocked": true,
+        "adjacent": true
+      },
+      {
+        "id": "fang.prop.barrel.mif24.90",
+        "blocked": true,
+        "adjacent": true
+      },
+      {
+        "id": "fang.prop.barrel.mif24.91",
+        "blocked": true,
+        "adjacent": true
+      }
+    ]
+  },
+  "repair": {
+    "mapId": 13,
+    "from": [
+      90,
+      231
+    ],
+    "to": [
+      90,
+      232
+    ]
+  },
+  "errors": [],
+  "missing": [],
+  "limits": "Disposable Chrome/RAM and synthetic normal slot19; no personal saves, campaign replay, balance assessment or manual acceptance. Original quest-door conditions retained in the same before/after graph; movement of non-delta events ignored only for this object delta. Three source braces remain pending geometry, not drawn floating."
+}

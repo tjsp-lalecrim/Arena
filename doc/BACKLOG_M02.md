@@ -1,4 +1,82 @@
-# Estado operacional do M02 — cobertura completa
+# M02 — revisão de fechamento (01/12/2026)
+
+**Recomendação: não fechar o M02 ainda.** MQ02 está implementada de ponta a ponta e publicada para avaliação, mas a conclusão do percurso não comprova os mapas completos exigidos pelo [escopo vigente](MARCOS_DO_PROJETO.md#escopo-mínimo-funcional-vigente--decisão-de02112026). Restam acesso de Stonekeep, delimitação final da geometria/objetos de Fang Lair e M02-BAL. Não criar tag/release ou iniciar M03 por esta revisão. **O responsável adiou o teste da ilha de lava e autorizou esta revisão; teste pendente, sem aprovação presumida.**
+
+## Assets enquanto os testes estão adiados
+
+[Objetos de Fang Lair](FANG_CELAS_M02_06A.md#objetos-das-salas-centrosul--01122026):19representações, três suportes com colocação pendente, nenhuma nova recompensa ou correção presumida de geometria. Avaliações manuais/visuais continuam adiadas. A preparação autorizada de assets M03 não inicia MQ03 nem elimina os requisitos de fechamento do M02.
+
+## Referências vigentes
+
+| Referência | Estado conferido |
+| --- | --- |
+| Código auditado na revisão9678e18 | `e3265edc93d34d49f085ab617685660a9821b866`; develop `bf9eff6ae497fe89a8c239f31b689dc4c8c2d254` contém a integração |
+| Jogo efetivamente no Pages | `7798d59081993cda97c7fae948c86c2c4243eb3f`, [execução 46532428047](https://github.com/tjsp-lalecrim/Arena/actions/runs/46532428047), build/deploy aprovados; [jogar](https://tjsp-lalecrim.github.io/Arena/) |
+| Infraestrutura da publicação | `8f3ed48dbbe3c74c945ccb51fa3d35e367adba76`, workflow manual `pages-preview.yml`; a revisão de infraestrutura difere da fonte do jogo selecionada explicitamente |
+| Manifesto/pacote | `cdc4c8a8670ca71113a1e7d5967d76feeb84065db364804febe5fb05211efc94`, 454 arquivos; rótulo herdado `m01-rc1` não é candidata final M02. Na auditoria9678e18, main diferia só fora do runtime; os novos objetos ainda aguardam a próxima prévia |
+| Saves | Mesma origem e `arena:m01:save-v1`; preservar saves pessoais. Retomadas de desenvolvimento cobertas nos casos documentados, sem promessa de compatibilidade universal |
+
+[Conferência de revisões 01/12](evidencias/m02-revisao-fechamento/revisoes.json) reutiliza a [verificação pública integral 30/11](evidencias/fang-ilha-pages/resultado.json); não houve novo deploy, arte ou alteração de gameplay nesta revisão. M01/tag e ressalvas preservados.
+
+## Percurso e cobertura real
+
+**MQ02:** chegada10 → descanso autorizado/Ria20 → informante 30 → pedido de Blubamka40 → pergaminho50 → entrega/recibo60 → celas/chave/portal70–80 → segundo enigma90 → fragmento100 → visão e Servo de Tharn → vitória110/conclusão e retorno a Rihad. Transições, diário, fontes/recibos e save/load têm evidências focais; o [roteiro único](MQ02_ESPECIFICACAO.md#roteiro-integrado-de-mq02-no-chrome) concentra apenas a avaliação manual restante. Arredores, ilha e alas opcionais não exigem matar todos para a quest.
+
+| Mapa | Cobertura comprovada | Lacuna que os números não resolvem |
+| --- | --- | --- |
+| Rihad / Map009 | Planta128×128 reconstruída em 388×388;32 quarteirões,30 arcos atravessáveis e2 vãos sem travessia confirmados; percurso portão/esplanada/corte e viagens. Pousada Map018/TAVERN4 e corte Map011/PALACE2 integradas | Interiores urbanos sem função de campanha fechados por escopo autorizado, não cidade incompleta por esse motivo. Arquitetura nova em380 fachadas; portão exterior da corte e10 limiares internos estreitos mantêm solução anterior. Fonte corrigida tecnicamente, sem confirmação manual específica |
+| Stonekeep / Map015 | Planta90×90 em 274×274 contínua;180/180 encontros cadastrados, **165/180 com contato alcançável no grafo**;70/70 portas alcançadas/abertas pelas condições implementadas; pergaminho/retorno conectados | **15 acessos ainda pendentes**:12 em A3 e 3 em C3.17 fontes de tesouro acessíveis,4 em A3pendentes; chave de ferro opcional sem vínculo específico confirmado.6 refúgios autorizados acessíveis e candidato(50,60) pendente. Não declarar mapa completo |
+| Fang Lair / Map013 e017 | **76/76 +19/19 encontros,13/13 +6/6 tesouros** integrados; celas, dois enigmas, escadas, fragmento, retaliação e retorno. Passagens inferiores delimitadas e ilha por poção |95/95 e 19/19 são registros inventariados, não auditoria integral de geometria. Volumes/diagonais/poços preservados ainda sem classificação final;41/44 suportes projetados; os19props das salas novas foram representados, mantendo a função de EQUIPMEN(50,84) incerta. Avaliação manual adiada |
+
+Fontes: [Stonekeep/matriz e15 IDs](STONEKEEP_M02_04.md#matriz-vigente), [Rihad](CHEGADA_RIHAD_M02_03A.md), [Fang Lair/matriz](mapas/FANG_COBERTURA_M02.json). A única nova verificação de jogo foi o [grafo focal de Stonekeep01/12](evidencias/m02-revisao-fechamento/stonekeep-acesso.json), necessário para saber se o diagnóstico antigo ainda valia. Perfil Chrome/RAM isolado, sem batalhas, campanha repetida ou saves pessoais; as águas incertas continuam excluídas.
+
+## Matriz de pendências e decisão de fechamento
+
+**B:** impede demonstrar um requisito vigente; não pode ser deslocado para qualidade por conveniência. **R:** ressalva proposta, depende de decisão explícita no fechamento; avanço/publicação não equivalem a esse aceite. **Q/outro:** refinamento ou escopo futuro já separado, sem bloqueio automático. Falta de teste manual não é defeito técnico confirmado.
+
+| Pendência | Classe / fundamento / ação mínima |
+| --- | --- |
+|15 encontros sem acesso em Stonekeep | **B — mapas completos/todos os encontros.** Resolver as conexões A3/C3 pelas fontes, revalidar o grafo e manter IDs/recompensas; não aceitar180cadastros como 180acessos nem abrir água por suposição |
+| Geometria restante de Fang Lair | **B de comprovação de cobertura.** Concluir triagem delimitada: distinguir paredes/volumes legitimamente sólidos, passagens/alas realmente ausentes e diferenças de projeção. Corrigir somente lacunas funcionais confirmadas. Não transformar todo bloco sólido em passagem nem presumir geometria completa pelos 95 encontros |
+| M02-BAL sem rodada de percurso registrada | **B — critério explícito de avaliação por marco.** Registrar uma construção representativa e três paradas no percurso, avaliar e obter decisão; ajustar somente se surgir problema e houver autorização. Manter números provisórios não dispensa essa avaliação |
+| Avaliação integrada de MQ02 e ilha adiada | **R de cobertura manual para decisão do responsável**, com automação válida identificada. Ria, audiência e entrega já confirmadas não precisam nova prova isolada. O adiamento não aprova ilha, equilíbrio ou quest inteira; qualquer defeito reproduzido que impeça prosseguir passa a B |
+| Fonte de Rihad Map009 (351,177), evento 1066 | Correção física e profundidade têm regressão focal válida, mas o relato de defeito anterior ainda carece de confirmação específica. **R de validação pendente**, nunca “resolvido pelo responsável”; se bacia/pedestal continuarem atravessáveis ou fecharem acesso necessário, **B a corrigir**, não QUALIDADE-01 |
+| Porta de Stonekeep relatada sem localização | **R de diagnóstico ainda aberto**, não causa identificada ou correção presumida.70 portas passam no grafo com a regra atual. Capturar entorno/mensagem quando encontrada; bloqueio real de passagem necessária passa a B |
+| Arquitetura da corte/10 limiares estreitos e acabamento dos vãos | **R + REF08/QUALIDADE-01.** A solução foi aceita provisoriamente; exceções preservam planta/passagem e têm testes de interação. Não impor reconstrução arquitetônica geral para fechar; aceitar nominalmente as exceções, sem declarar conversão integral |
+|4 tesouros A3, chave opcional e sétimo repouso candidato | A circulação da ala é B pelos encontros. As fontes/atividade opcionais podem ser **R explícita**, conforme adiamento de eventos não necessários à quest;6 refúgios+pousada já funcionam. Não inventar uso da chave, declarar o candidato implementado ou esconder loot ainda não alcançável |
+|3 suportes e função dos props de Fang Lair | **Atualização posterior à revisão9678e18:**19representações integradas; três suportes têm asset disponível, mas colocação depende da geometria. Separar decoração de geometria/função. **R proposta** para ausência decorativa comprovada; BAGAGE/F:1 tem base mínima adaptada/validada; EQUIPMEN(50,84) ainda precisa classificação de função na triagem, sem inventar loot ou chamá-los decorativos por falta de evidência. Se alterarem circulação obrigatória, B |
+| Dragon gate exterior e vagonetes | Referência/vínculo ainda incertos; MSU interno, portas, grades e trilhos disponíveis. **R de fidelidade visual/pesquisa delimitada**, enquanto nenhuma função de campanha esteja demonstrada; não gerar por suposição nem contar recursos ausentes como entregues |
+| Servo de Tharn e baú da ilha | **R:** esqueleto existente como Servo foi autorizado provisoriamente, espécie original não identificada; CHESTC/CHESTO confirmados, quadro de baú aberto reaproveitado. Não falta arquivo para o fluxo. Arte definitiva em recorte posterior, após identidade/orientação |
+| Ilustrações e composição narrativa | **Q — REF07**, já classificadas como futuras e não bloqueantes para a corte/campanha. Textos funcionais em PT-BR e largura total sem imagem; piloto de Ria aprovado não autoriza variantes. Blocos em CAMPANHA_PRINCIPAL primeiro, orientação do responsável, uma ilustração por entrega |
+| Aranha, contraste do piso/lobo, modernização do título e fundos genéricos | **Q — registros únicos em QUALIDADE-01/REF07–09/16/17 e REF03.** Preservar ativos/aceites e duas gerações da aranha. Não criar nova janela ilimitada de polimento |
+| Mobile/APK, sincronização de saves e novas mecânicas gerais | **Outro marco:** MOBILE-01 e decisões futuras. Desktop Chrome obrigatório; não exigir smartphone, autoimportar saves, migrar motor ou promover E05 |
+
+## Aprovações e adaptações que permanecem válidas
+
+- Ria `ad4af0e`: funcionamento/direção do piloto aprovados; relato posterior confirmou apresentação da visão e cama funcionando. Não inferir novos testes de persistência ou pedir releitura completa. Audiência `fe99ac3` e entrega `4357999` confirmadas no escopo relatado; não aprovam placeholders/novos interiores esteticamente.
+- Materiais de Stonekeep e exemplares/patrulhas têm aceites individuais nas fontes; a construção recebeu avaliação preliminar satisfatória, não certificação integral de colisões/encontros/persistência.11 espécies com combate/patrulha disponíveis; Fantasma/Hell Hounds e conjuntos visuais recentes mantêm avaliações agrupadas pendentes. Aranha aprovada com ressalva; abertura/título aprovados; perspectiva arquitetônica aceita provisoriamente.
+- Viagem condensada/chegada a Rihad, visão completa nível 2+, retaliação única controlada e adiamento de serviços opcionais são decisões autorizadas. Gate exige nível 2 provisoriamente; Arredores mantêm4 ratos×15 EXP e recuperação delimitada de save esgotado abaixo do nível 2, sem EXP grátis. A evidência garante acesso inicial ao nível 2, **não a progressão equilibrada de todo M02**.
+- Quarto gratuito com recuperação integral por interação, natação e passagens inferiores sem novos custos, Forçar a porta determinístico/sem consumo (LOCK como dificuldade, sem chave fictícia), Servo provisório e viagem rápida sem custo/cura/tempo adicional são adaptações documentadas. **Forçar a porta ainda aguarda avaliação no teste integrado.**
+- Poção da ilha: nome/função-base originais; fonte garantida gratuita, uso de uma unidade e proteção ambiental **persistente/local**, ida/volta/revisitas sem expiração e sem resistência de combate, são adaptações ao projeto. Implementação/publicação autorizadas; teste da ilha e aceite final dessa ressalva continuam pendentes.
+
+## M02-BAL e decisões ainda abertas
+
+Não há registro quantitativo de um percurso real completo de M02 nem faixa final de nível/equipamentos aceita. Fixtures nível 2, dano letal controlado para conferir recibos/retorno, percursos acelerados e loot fornecido a testes **não medem dificuldade, aquisição natural de equipamento, consumo ou diversão**. O único dado inicial específico é a suficiência50 EXP→nível 2/60 EXP dos quatro ratos; não generalizar a curva pelo sucesso dos laboratórios. As primeiras somas de EXP da amostra tampouco representam180+95 encontros opcionais. Não exigir derrotar todos para avaliar.
+
+Manter fórmula atual,3 pontos de+1/nível e balanceamento como provisórios, E05 isolado. A avaliação recorrente é obrigatória; ajustes não são automáticos. Usar o [processo existente](AVALIACAO_BALANCEAMENTO_POR_MARCO.md) no mesmo [roteiro manual](MQ02_ESPECIFICACAO.md#roteiro-integrado-de-mq02-no-chrome): chegada, entrega do pergaminho e retorno após Tharn, registrando desconhecidos como “não registrado”.
+
+Antes do fechamento, o responsável decide as ressalvas R nominalmente e o alcance de avaliação manual adiada; isso não altera por silêncio os requisitos B. Confirmar também a referência oficial a partir da qual a preservação de saves antigos passa a ser obrigatória. Retomadas testadas continuam válidas; não prometer todas as versões de desenvolvimento. Release deverá definir rótulo/pacote M02 próprio, commit aprovado/tag anotada e notas; não mover m01, nem usar o rótulo herdado da prévia como aprovação do marco.
+
+## Próximo trabalho enquanto os testes estão adiados
+
+**M02-04C — resolver acessos restantes de Stonekeep**, começando pela sala C3 com três homens-lagarto em MIF (14,77)/(12,78)/(13,78), depois A3 (12 encontros e quatro tesouros). Reutilizar fontes/alturas e sistemas disponíveis, sem arte nova ou liberação especulativa de volumes aquáticos. É independente da avaliação manual da ilha e atende diretamente ao requisito cartográfico. Em seguida, concluir a triagem geométrica/props de Fang Lair. Preparar o formulário/foco de M02-BAL é possível, mas não inventar seus resultados. Esta revisão **não inicia** essas implementações nem QUALIDADE-01.
+
+## Histórico de entregas e planejamento
+
+Os registros a seguir preservam versões, decisões e links. Expressões “atual”, “vigente” ou “próximo” dentro deles referem-se à época da entrega; a revisão e a matriz acima substituem esses resumos como entrada operacional.
+
+<details>
+<summary>Histórico de entregas e planejamento até 30/11/2026</summary>
 
 **Publicação da ilha concluída30/11:** [execução e verificação pública](PAGES_INFRA.md#ilha-de-lava-protegida-de-fang-lair--publicada-e-verificada30112026), fonte `7798d59081993cda97c7fae948c86c2c4243eb3f`. Build/deploy e 454 checksums aprovados; poção/passagem, dois ghouls e seis fontes servidos. Totais da matriz **95/95 encontros e 19/19 tesouros**; avaliação manual/visual e geometria/props restantes continuam pendentes. A confirmação explícita resolveu o bloqueio automático anterior. Release somente no fechamento.
 
@@ -243,3 +321,5 @@ Recomendar **no máximo dois recortes não bloqueantes**: REF03 (uma amostra de 
 ## Diretriz urbana posterior à amostra de Rihad
 
 Preservar topologia original e limitar por eventos/interiores acessíveis, conforme [diretiva de mapas](DIRETIVA_DE_MAPAS.md#cidades-topologia-original-e-recorte-de-eventos). A adequação de Map009/Rihad é dependência antes de ampliar seu conteúdo urbano, não parte da expansão de materiais de Stonekeep; não altera retroativamente a cobertura funcional aprovada da chegada/audiência.
+
+</details>
