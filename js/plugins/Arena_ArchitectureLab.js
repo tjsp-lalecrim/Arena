@@ -1,7 +1,7 @@
 /*:
- * @plugindesc v0.1.2 Protótipo RAM: canal horizontal único, revelos e batentes.
+ * @plugindesc v0.2.0 Arquitetura RAM e amostra de materiais da Fortress of Ice.
  * @author Codex
- * @help Após DebugHub/Continuation. Somente Map019/020 com sessão RAM ativa.
+ * @help Após DebugHub/Continuation. Somente Map019/020/022 com sessão RAM ativa.
  * Texturas existentes em planos geométricos; nenhuma pintura/asset de Zelda.
  * Esc: pontos, RAM e título. Não modifica mapas/saves/regras da campanha.
  */
@@ -9,19 +9,23 @@ var ArenaArchitectureLab;
 (function(){'use strict';
  DataManager._databaseFiles.push({name:'$arenaArchitectureLab',src:'ArenaArchitectureLab.json'});
  var database=DataManager.isDatabaseLoaded;DataManager.isDatabaseLoaded=function(){if(!database.apply(this,arguments))return false;
-  var c=$arenaArchitectureLab;if(!c||c.version!==1||c.mapIds.join(',')!=='19,20'||!$dataMapInfos[19]||!$dataMapInfos[20]||!$dataTilesets[12]||!c.materials||c.materials.threshold!==268||c.entry.mapId!==19)throw Error('Arquitetura RAM: configuração/mapas técnicos inválidos.');return true;
+  var c=$arenaArchitectureLab;if(!c||c.version!==1||c.mapIds.join(',')!=='19,20,22'||!$dataMapInfos[19]||!$dataMapInfos[20]||!$dataTilesets[12]||!c.materials||c.materials.threshold!==268||c.entry.mapId!==19)throw Error('Arquitetura RAM: configuração/mapas técnicos inválidos.');
+  if(!c.fortress||c.fortress.version!==1||c.fortress.mapId!==22||c.fortress.tilesetId!==14||c.fortress.entry.mapId!==22||!$dataMapInfos[22]||!$dataTilesets[14]||$dataTilesets[14].tilesetNames[6]!=='Arena_Fortress_Ice_V01_C')throw Error('Fortress RAM: Map022/Tileset14/configuração incompatíveis.');return true;
  };
  function here(){return window.$gameMap&&window.$arenaArchitectureLab&&ArenaContinuation.labActive()&&$arenaArchitectureLab.mapIds.indexOf($gameMap.mapId())>=0;}
  function state(){return $gameSystem._arenaArchitectureDoors||($gameSystem._arenaArchitectureDoors={});}
  function spec(){return $dataMap.arenaArchitecture;}
+ function materials(){return spec().materials||$arenaArchitectureLab.materials;}
+ function points(){return spec().inspectionPoints||$arenaArchitectureLab.points;}
  function neutral(){Input.clear();TouchInput.clear();$gameTemp.clearDestination();$gameTemp._arenaNarrativeFence={until:Date.now()+180};}
  function sync(){if(here())spec().doors.forEach(function(d){d.events.forEach(function(id){$gameMap.event(id).setThrough(!!state()[d.id]);});});}
  ArenaArchitectureLab={active:here,
   start:function(){return ArenaDebugHub.enabled()&&ArenaContinuation.previewArrival($arenaArchitectureLab.entry,true);},
+  startFortress:function(){return ArenaDebugHub.enabled()&&ArenaContinuation.previewArrival($arenaArchitectureLab.fortress.entry,true);},
   toggle:function(id){if(!here())return false;var d=spec().doors.filter(function(d){return d.id===id;})[0];if(!d)return false;
    var r=d.rect;if(state()[id]&&$gamePlayer.x>=r[0]&&$gamePlayer.x<r[2]&&$gamePlayer.y>=r[1]&&$gamePlayer.y<r[3]){SoundManager.playBuzzer();return false;}
    state()[id]=!state()[id];sync();SoundManager.playOk();return true;},
-  point:function(i){if(!here()||!$arenaArchitectureLab.points[i])return false;var p=$arenaArchitectureLab.points[i];neutral();$gamePlayer.reserveTransfer(p.mapId,p.x,p.y,p.direction,2);return true;},
+  point:function(i){if(!here()||!points()[i])return false;var p=points()[i];neutral();$gamePlayer.reserveTransfer(p.mapId,p.x,p.y,p.direction,2);return true;},
   store:function(){return here()&&ArenaContinuation.memorySave();},
   load:function(){if(!here()||!ArenaContinuation.memoryLoad())return false;neutral();SceneManager.goto(Scene_Map);return true;},
   leave:function(){if(here()){neutral();ArenaContinuation.leaveLab();return true;}return false;}
@@ -38,25 +42,26 @@ var ArenaArchitectureLab;
  function Builder(tilemap){this.map=$dataMap;this.floor=new Layer(0.5);this.wall=new Layer(1);this.beam=new Layer(4);this.roofs=[];this.key=null;
   tilemap.addChild(this.floor);tilemap.addChild(this.wall);tilemap.addChild(this.beam);var self=this;
   spec().buildings.forEach(function(b){var roof=new Layer(4);roof._building=b;self.roofs.push(roof);tilemap.addChild(roof);});
-  var m=$arenaArchitectureLab.materials;this.atlas=ImageManager.loadTileset(m.wallAtlas);this.door=ImageManager.loadCharacter(m.door);this.urban=ImageManager.loadTileset(m.urbanAtlas);
+  var m=materials();this.atlas=ImageManager.loadTileset(m.wallAtlas);this.door=ImageManager.loadCharacter(m.door);this.urban=ImageManager.loadTileset(m.urbanAtlas);
  }
  Builder.prototype.update=function(){var key=JSON.stringify(state())+'|'+!!$gameTemp._arenaArchitectureSurfaceColors;if(this.key!==key&&this.atlas.isReady()&&this.door.isReady()&&this.urban.isReady()){this.paint();this.key=key;}
   this.roofs.forEach(function(s){var r=s._building.rect,inside=$gamePlayer.x>=r[0]&&$gamePlayer.x<r[2]&&$gamePlayer.y>=r[1]&&$gamePlayer.y<r[3];s.alpha=inside?0.16:1;});
  };
  Builder.prototype.destroy=function(){[this.floor,this.wall,this.beam].concat(this.roofs).forEach(function(s){dispose(s.bitmap);});};
- Builder.prototype.paint=function(){var self=this,m=$arenaArchitectureLab.materials,wall=this.wall.bitmap,beams=this.beam.bitmap,floor=this.floor.bitmap;floor.clear();wall.clear();beams.clear();this.roofs.forEach(function(s){s.bitmap.clear();});
+ Builder.prototype.paint=function(){var self=this,m=materials(),wall=this.wall.bitmap,beams=this.beam.bitmap,floor=this.floor.bitmap;floor.clear();wall.clear();beams.clear();this.roofs.forEach(function(s){s.bitmap.clear();});
   // Internal diagnostic only, not a new player control or a persistent setting.
   var colors=!!$gameTemp._arenaArchitectureSurfaceColors;
   var texture=new Bitmap(48,96),cap=new Bitmap(48,48),threshold=new Bitmap(96,96);tile(texture,this.atlas,m.upper,0,0);tile(texture,this.atlas,m.lower,0,48);tile(cap,this.atlas,m.cap,0,0);
   for(var ty=0;ty<2;ty++)for(var tx=0;tx<2;tx++)tile(threshold,this.atlas,m.threshold+tx+ty*2,tx*48,ty*48);
   if(colors){texture.fillAll('#ac6756');cap.fillAll('#78619b');threshold.fillAll('#547b63');}
-  var surfaces={};
-  function render(s,out){var r=s.rect,l=r[0],t=r[1],x=r[2],y=r[3];surfaces[s.id]={s:s,out:out,faces:{}};
+  var surfaces={},localTextures=[];
+  function render(s,out){var r=s.rect,l=r[0],t=r[1],x=r[2],y=r[3],texture=selfTexture(s),cap=texture.cap;surfaces[s.id]={s:s,out:out,faces:{},texture:texture};
    if(!out){field(wall._context,cap,[l-3,t-3,x+3,t-2]);field(wall._context,cap,[l-3,y+2,x+3,y+3]);field(wall._context,cap,[l-3,t-2,l-2,y+2]);field(wall._context,cap,[x+2,t-2,x+3,y+2]);}
    ['N','E','S','W'].forEach(function(side){var q=face(r,side,out),len=(side==='N'||side==='S'?x-l:y-t)*48,b=new Bitmap(len,96);for(var dx=0;dx<len;dx+=48)b.blt(texture,0,0,48,96,dx,0);surfaces[s.id].faces[side]=q;warp(wall._context,b,q);
     var shade=new Bitmap(len,96);shade.fillAll(side==='E'?'rgba(8,12,18,.18)':side==='S'?'rgba(8,12,18,.12)':'rgba(235,215,175,.025)');warp(wall._context,shade,q);dispose(b);dispose(shade);
    });
   }
+  function selfTexture(s){if(!s.material){texture.cap=cap;return texture;}var b=new Bitmap(48,96),c=new Bitmap(48,48);tile(b,self.atlas,s.material.upper,0,0);tile(b,self.atlas,s.material.lower,0,48);tile(c,self.atlas,s.material.cap,0,0);b.cap=c;localTextures.push(b,c);return b;}
   spec().rooms.forEach(function(r){render(r,false);});spec().buildings.forEach(function(r){render(r,true);});
   this.roofs.forEach(function(s){var r=s._building.rect;field(s.bitmap._context,cap,[r[0]+2,r[1]+2,r[2]-2,r[3]-2]);});
   var frames=[];this.portalModels=[];
@@ -76,7 +81,7 @@ var ArenaArchitectureLab;
    // Internal wall faces explain thickness OUTSIDE the horizontal clear width.
    model.reveals.forEach(function(r){if(colors)wall.fillRect(r[0],r[1],r[2]-r[0],r[3]-r[1],'#397c9d');else field(wall._context,texture,r.map(function(v){return v/48;}));});
   });
-  frames.forEach(function(f){var d=f.door,seg=f.segment,q=f.q,w=f.width,hole=f.hole,frame=new Bitmap(w,96);
+  frames.forEach(function(f){var d=f.door,seg=f.segment,q=f.q,w=f.width,hole=f.hole,frame=new Bitmap(w,96),texture=surfaces[seg.surface].texture;
     if(!state()[d.id]&&!seg.frameOnly){frame.fillRect(8,0,hole,96,'#171615');if(d.width===1)frame.blt(self.urban,384,0,48,96,8,0);else frame.blt(self.door,0,48,144,96,8,0);}
     if(colors&&!state()[d.id]&&!seg.frameOnly)frame.fillRect(8,0,hole,96,'#c97163');
     // Jambs and folded leaf keep fixed anchors. The sill belongs to the floor,
@@ -90,11 +95,16 @@ var ArenaArchitectureLab;
     var beam=new Bitmap(w,10);if(!seg.frameOnly){beam.blt(texture,0,0,48,10,0,0,w,10);if(colors)beam.fillAll('#78619b');warp(beams._context,beam,sub(q,0,1,0,10/96));}
     dispose(frame);dispose(beam);
   });
-  [floor,wall,beams].concat(this.roofs.map(function(s){return s.bitmap;})).forEach(function(b){b._setDirty();});dispose(texture);dispose(cap);dispose(threshold);
+  // Dry-pit detail only: inset rock faces remain INSIDE its blocked footprint.
+  // This is not a fall, jump, swimming or Passwall implementation.
+  (spec().pits||[]).forEach(function(p){var r=p.rect.map(function(v){return v*48;}),a=12,cut=new Bitmap(48,48);tile(cut,self.atlas,m.pit,0,0);floor.fillRect(r[0],r[1],r[2]-r[0],r[3]-r[1],'#121820');
+   var quads=[[[r[0],r[1]],[r[2],r[1]],[r[2]-a,r[1]+a],[r[0]+a,r[1]+a]],[[r[2],r[1]],[r[2],r[3]],[r[2]-a,r[3]-a],[r[2]-a,r[1]+a]],[[r[2],r[3]],[r[0],r[3]],[r[0]+a,r[3]-a],[r[2]-a,r[3]-a]],[[r[0],r[3]],[r[0],r[1]],[r[0]+a,r[1]+a],[r[0]+a,r[3]-a]]];quads.forEach(function(q){warp(floor._context,cut,q);});dispose(cut);
+  });
+  [floor,wall,beams].concat(this.roofs.map(function(s){return s.bitmap;})).forEach(function(b){b._setDirty();});localTextures.forEach(dispose);dispose(texture);dispose(cap);dispose(threshold);
  };
  var loaded=Scene_Map.prototype.onMapLoaded;Scene_Map.prototype.onMapLoaded=function(){loaded.apply(this,arguments);sync();};
  var display=Scene_Map.prototype.createDisplayObjects;Scene_Map.prototype.createDisplayObjects=function(){display.apply(this,arguments);if(here()){
-  this._architectureBuilder=new Builder(this._spriteset._tilemap);this._architectureHUD=new Sprite(new Bitmap(Graphics.boxWidth,68));var b=this._architectureHUD.bitmap;b.fillAll('rgba(12,16,20,.90)');b.fontSize=21;b.textColor='#ead8b3';b.drawText('Arquitetura · solução aceita com ressalvas',14,2,b.width-28,30);b.fontSize=17;b.drawText('Enter/clique: porta · Esc: pontos / guardar RAM / título',14,34,b.width-28,26);this.addChild(this._architectureHUD);
+  this._architectureBuilder=new Builder(this._spriteset._tilemap);this._architectureHUD=new Sprite(new Bitmap(Graphics.boxWidth,68));var b=this._architectureHUD.bitmap;b.fillAll('rgba(12,16,20,.90)');b.fontSize=21;b.textColor='#ead8b3';b.drawText(spec().title||'Arquitetura · solução aceita com ressalvas',14,2,b.width-28,30);b.fontSize=17;b.drawText('Enter/clique: porta · Esc: pontos / guardar RAM / título',14,34,b.width-28,26);this.addChild(this._architectureHUD);
  }};
  var touch=Scene_Map.prototype.processMapTouch;Scene_Map.prototype.processMapTouch=function(){
   if(!here())return touch.apply(this,arguments);
@@ -121,10 +131,11 @@ var ArenaArchitectureLab;
  var menu=Scene_Map.prototype.callMenu;Scene_Map.prototype.callMenu=function(){if(here()){neutral();SceneManager.push(Menu);}else menu.apply(this,arguments);};
  function Commands(){this.initialize.apply(this,arguments);}Commands.prototype=Object.create(Window_Command.prototype);Commands.prototype.constructor=Commands;
  Commands.prototype.windowWidth=function(){return Graphics.boxWidth-48;};Commands.prototype.standardFontSize=function(){return 20;};Commands.prototype.itemHeight=function(){return 34;};
- Commands.prototype.makeCommandList=function(){$arenaArchitectureLab.points.forEach(function(p,i){this.addCommand(p.name,'point',true,i);},this);this.addCommand('Guardar teste em RAM','store');this.addCommand('Carregar teste da RAM','load');this.addCommand('Continuar inspeção','cancel');this.addCommand('Sair → título','leave');};
+ Commands.prototype.makeCommandList=function(){points().forEach(function(p,i){this.addCommand(p.name,'point',true,i);},this);this.addCommand('Guardar teste em RAM','store');this.addCommand('Carregar teste da RAM','load');this.addCommand('Continuar inspeção','cancel');this.addCommand('Sair → título','leave');};
  function Menu(){this.initialize.apply(this,arguments);}Menu.prototype=Object.create(Scene_MenuBase.prototype);Menu.prototype.constructor=Menu;
  Menu.prototype.create=function(){Scene_MenuBase.prototype.create.call(this);var w=new Commands(24,24),self=this;function act(f){if(f()){neutral();SceneManager.pop();}else{SoundManager.playBuzzer();w.activate();}}
   w.setHandler('point',function(){act(function(){return ArenaArchitectureLab.point(w.currentExt());});});w.setHandler('store',function(){act(ArenaArchitectureLab.store);});w.setHandler('load',function(){if(!ArenaArchitectureLab.load())w.activate();});w.setHandler('leave',ArenaArchitectureLab.leave);w.setHandler('cancel',function(){neutral();SceneManager.pop();});this.addWindow(w);this._commands=w;
  };
  ArenaDebugHub.register({symbol:'arenaArchitectureLab',name:'Rihad · arquitetura 4 direções (RAM)',category:'campaign',description:'Paredes e portas na mesma projeção; exterior e cópia das duas fachadas laterais. Esc: pontos e RAM. Não altera a campanha.',saving:'Somente RAM · slots pessoais bloqueados'},ArenaArchitectureLab.start);
+ ArenaDebugHub.register({symbol:'arenaFortressMaterials',name:'M03 · Fortress of Ice · materiais (RAM)',category:'campaign',description:'Aposento/corredor do N1 e detalhe do poço seco do N2. Esc: pontos, RAM e título. Sem campanha MQ03 ou novos combates.',saving:'Somente RAM · slots pessoais bloqueados'},ArenaArchitectureLab.startFortress);
 })();

@@ -1,0 +1,21 @@
+{
+  "tool": "Built-in image_gen",
+  "master": "art/masters/fortress-ice-v01/materials-source.png",
+  "prompt": "Create ONE production texture master for Arena Fortress of Ice, dark fantasy hand-painted realistic materials, NOT a finished dungeon scene. Reference image1 is the extracted original material contact sheet: preserve the colors and material identities in EXACT matching grid positions. Reference images2/3 show original room context only, do not reproduce perspective. Output one perfectly regular FOUR columns by THREE rows grid of 12 square swatches, no gutters, no labels, no text, no surrounding background. Each swatch completely fills its equal cell; every texture is a FLAT orthographic material sample, neutral even diffuse lighting, no cast shadow, no perspective, no isometric, no added objects or architectural frames. Strong readable shapes intended for 48px game tiles, refined dark fantasy finish without darkening the white frost or turning all materials into generic stone. Row1 left to right: (1) FLOORA1 white and charcoal-gray frost veins on cracked exposed ice/stone, (2) FLOORB1 fine pale granular snow with sparse warm gray flecks, (3) FLOORC1 pale steel-blue cloudy ice with irregular darker small fissures, (4) FLOORD1 deep emerald-green flat mineral floor with broad diagonal brighter green streaks matching reference, NOT grass. Row2: (5) FLOORE1 white frost with dense diagonal gray exposed veins, (6) FLOORF1 medium cool gray granular speckled stone, (7) ICEM white frosted wall surface over broken irregular gray angular ice, no masonry grid, (8) ICEN denser white frost over a fractured gray substrate, distinguish from ICEM, no masonry grid. Row3: (9) ICEI plain gray staggered rectangular cut-stone blocks with subtle pale frost deposits and narrow joints, no heraldry, (10) ICEA dark teal-blue rectangular cut blocks with strong cyan diagonal ice veins, no symbols, (11) IPIT dark graphite rough exposed vertical rock cut, top to bottom uniformly filled, NOT black void, (12) IDOOR5 a SINGLE flat azure-blue ice/metal door LEAF with diagonal dark blue veins, subtle rectangular inset panel, small square dark latch on right about two thirds down; leaf fills entire square, NO frame, NO floor, NO wall, NO perspective. This final cell is an independent door leaf image, all other 11 cells are repeating textures with good edge continuity. Do not depict snow drifts, icicles protruding, crystals, torches, creatures, ornaments or stairs in these samples. Moderate microdetail, stable broad structure, crisp clean edges, retain light floors and gray/teal separation.",
+  "references": [
+    {
+      "path": "tmp/fortress-materials/basic-reference.png",
+      "role": "Original extracted 12 material samples, matching grid; consultation only"
+    },
+    {
+      "path": "tmp/fortress-materials/wiki-page4-5.png",
+      "role": "Original room context, white panels/frost floor"
+    },
+    {
+      "path": "tmp/fortress-materials/wiki-page4-8.png",
+      "role": "Original gray masonry room/frost floor"
+    }
+  ],
+  "approval": "Visual evaluation deferred, no presumed approval",
+  "adaptation": "New textures; source palette and material families retained. Orthogonal 48px exports; separate leaf and wall geometry. Ornamental panels, stairs and other objects are not a completed atlas."
+}

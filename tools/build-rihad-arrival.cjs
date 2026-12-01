@@ -76,3 +76,4 @@ require('./build-wraith.cjs')();
 require('./build-zombie.cjs')();
 require('./build-troll.cjs')();
 require('./build-iron-golem.cjs')();
+require('./build-fortress-ice-sample.cjs')();
