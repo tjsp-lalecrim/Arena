@@ -1,0 +1,19 @@
+{
+  "baseline": "d6009b4",
+  "browser": "158.0.8127.89",
+  "tileSize": 48,
+  "mapId": 22,
+  "tilesetId": 14,
+  "checks": [
+    "Previous maps1–21/configs/items/enemies/loot/quests unchanged; existing tilesets0–13 preserved.",
+    "Direct, architecture and parent rebuilds reproduce same sample/config/tilesets/MapInfos.",
+    "Actual hub entry; native keyboard and pointer leaf opening; fixed door geometry; crossing both directions; cannot close over player.",
+    "Room/corridor clear-floor boundaries and dry-pit edges blocked; no fall/jump/quest mechanics introduced.",
+    "Snow Wolf/Ice Golem original PNGs reused as noninteractive scale references.",
+    "RAM restores position/door; actors/quest/items/gold unchanged; normal saves blocked; fresh-context localStorage untouched.",
+    "Old architecture route uses original atlas and door state independently; no page/resource errors."
+  ],
+  "errors": [],
+  "missing": [],
+  "limits": "Small detached source-based material specimen, not full Fortress geometry, MQ03 activation or campaign distribution. Shared-wall3→5 tile technical adaptation documented. Source pit is nontraversable, no assertion of original traversal/risk. Visual approval deferred; M02 remains open."
+}

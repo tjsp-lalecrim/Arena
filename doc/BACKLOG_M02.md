@@ -10,6 +10,8 @@
 
 ## Referências vigentes
 
+Preparação paralela M03: [materiais básicos da Fortress of Ice](FORTRESS_CENARIO_M03.md) disponíveis no hub RAM, sem ativar MQ03 ou ampliar a cobertura da campanha. Atlas/folha de porta, recorte N1 e detalhe de poço N2 verificados tecnicamente; avaliação visual adiada junto aos sete conjuntos de criaturas. Nenhuma pendência de fechamento do M02 foi removida por esta preparação.
+
 | Referência | Estado conferido |
 | --- | --- |
 | Código auditado na revisão9678e18 | `e3265edc93d34d49f085ab617685660a9821b866`; develop `bf9eff6ae497fe89a8c239f31b689dc4c8c2d254` contém a integração |
