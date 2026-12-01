@@ -1,0 +1,762 @@
+{
+  "battle": {
+    "source": "art/masters/iron-golem-v01/battle-source.png",
+    "sourceSha256": "4d267d63118ba4abc8bc2521cccbab54823934d81c895d83f0c087bb80ce5bcb",
+    "output": "img/enemies/Arena_Combat_iron_golem_v01.png",
+    "outputSha256": "68974372eda7c565f9d869be282553268ada8017ab4ce84f7dba44c3bf8450e8",
+    "scale": 0.4186046511627907,
+    "cell": [
+      256,
+      192
+    ],
+    "ground": 184,
+    "sourcePartition": {
+      "battleAttackSplitFraction": 0.795,
+      "reason": "Keep the extended flail ball with strike pose rather than the following recovery; source figures remain disjoint."
+    },
+    "frames": [
+      {
+        "row": 0,
+        "pattern": 0,
+        "sourceRect": [
+          50,
+          30,
+          278,
+          288
+        ],
+        "placement": [
+          86,
+          76
+        ],
+        "alphaBox": [
+          86,
+          76,
+          181,
+          184
+        ],
+        "sha256": "52150c3f10fb7f383c8bab9df5a7b7f758488f72f92f731d2133823960257ce6"
+      },
+      {
+        "row": 0,
+        "pattern": 1,
+        "sourceRect": [
+          364,
+          32,
+          570,
+          288
+        ],
+        "placement": [
+          92,
+          77
+        ],
+        "alphaBox": [
+          92,
+          77,
+          178,
+          184
+        ],
+        "sha256": "bf919595dc9b4c481b3e392c43be6554df57cf1b5720056cc75c9a0f3d5c7c3b"
+      },
+      {
+        "row": 0,
+        "pattern": 2,
+        "sourceRect": [
+          660,
+          31,
+          870,
+          288
+        ],
+        "placement": [
+          91,
+          76
+        ],
+        "alphaBox": [
+          91,
+          76,
+          179,
+          184
+        ],
+        "sha256": "82fa318f669d0eb95531e9b69f4fe8dc3c936569b7eeb124daa66176f1d1e517"
+      },
+      {
+        "row": 0,
+        "pattern": 3,
+        "sourceRect": [
+          960,
+          31,
+          1172,
+          288
+        ],
+        "placement": [
+          91,
+          76
+        ],
+        "alphaBox": [
+          91,
+          76,
+          180,
+          184
+        ],
+        "sha256": "4fc4ccd803f3a5af8fb71fefbe55a5bc4a199ee2536f493dafa3cd02dc81c6d7"
+      },
+      {
+        "row": 1,
+        "pattern": 0,
+        "sourceRect": [
+          22,
+          364,
+          272,
+          616
+        ],
+        "placement": [
+          74,
+          79
+        ],
+        "alphaBox": [
+          74,
+          79,
+          179,
+          184
+        ],
+        "sha256": "26cfabfdeda7bbc3f6c501b8b384e7616aae482261a2f66ebef7b39199aa549c"
+      },
+      {
+        "row": 1,
+        "pattern": 1,
+        "sourceRect": [
+          305,
+          356,
+          564,
+          616
+        ],
+        "placement": [
+          67,
+          75
+        ],
+        "alphaBox": [
+          67,
+          75,
+          175,
+          184
+        ],
+        "sha256": "b3a2eb48fe6184af8761c8b35552eff6eff94daf4a1b486b254062feba552503"
+      },
+      {
+        "row": 1,
+        "pattern": 2,
+        "sourceRect": [
+          613,
+          365,
+          949,
+          615
+        ],
+        "placement": [
+          71,
+          79
+        ],
+        "alphaBox": [
+          71,
+          79,
+          212,
+          184
+        ],
+        "sha256": "26cc2c91f6885391d47fcc927b24a9fc046667bdcf793f1a092cf23761142f4d"
+      },
+      {
+        "row": 1,
+        "pattern": 3,
+        "sourceRect": [
+          957,
+          363,
+          1171,
+          616
+        ],
+        "placement": [
+          89,
+          78
+        ],
+        "alphaBox": [
+          89,
+          78,
+          179,
+          184
+        ],
+        "sha256": "ba081582e4a4140259669defea873bfd8480214614daa4b51c5304170ef928e1"
+      },
+      {
+        "row": 2,
+        "pattern": 0,
+        "sourceRect": [
+          41,
+          686,
+          277,
+          941
+        ],
+        "placement": [
+          82,
+          77
+        ],
+        "alphaBox": [
+          82,
+          77,
+          181,
+          184
+        ],
+        "sha256": "799bf3f8f9e31b07c9541d181841555eba0daf7072b5597d477ec5b706e332d1"
+      },
+      {
+        "row": 2,
+        "pattern": 1,
+        "sourceRect": [
+          339,
+          688,
+          580,
+          942
+        ],
+        "placement": [
+          82,
+          78
+        ],
+        "alphaBox": [
+          82,
+          78,
+          183,
+          184
+        ],
+        "sha256": "9c8458e69347d5a0430c82fbee0d0ebe0908ad08e7ae28efd064395b2f420f1f"
+      },
+      {
+        "row": 2,
+        "pattern": 2,
+        "sourceRect": [
+          647,
+          694,
+          867,
+          943
+        ],
+        "placement": [
+          85,
+          80
+        ],
+        "alphaBox": [
+          85,
+          80,
+          177,
+          184
+        ],
+        "sha256": "7d71c29e7a2e8072eda43573b630911865f9ac0d0123b30c6b0f49595d00522c"
+      },
+      {
+        "row": 2,
+        "pattern": 3,
+        "sourceRect": [
+          948,
+          689,
+          1169,
+          944
+        ],
+        "placement": [
+          86,
+          77
+        ],
+        "alphaBox": [
+          86,
+          77,
+          179,
+          184
+        ],
+        "sha256": "5a3f9f76f1774d5476a6babfb9a95d129b454bf777fb03f6417749c11eb8e488"
+      },
+      {
+        "row": 3,
+        "pattern": 0,
+        "sourceRect": [
+          48,
+          1009,
+          268,
+          1283
+        ],
+        "placement": [
+          85,
+          69
+        ],
+        "alphaBox": [
+          85,
+          69,
+          177,
+          184
+        ],
+        "sha256": "f693fa7c0078e9626a430a8812c3d06614f4149eecf497b33625cc07a9428f6c"
+      },
+      {
+        "row": 3,
+        "pattern": 1,
+        "sourceRect": [
+          337,
+          1005,
+          568,
+          1283
+        ],
+        "placement": [
+          81,
+          68
+        ],
+        "alphaBox": [
+          81,
+          68,
+          178,
+          184
+        ],
+        "sha256": "b22c7459c4e9a4503f7648b04bf43582fca457edc9f50ae546463cb59945f9b2"
+      },
+      {
+        "row": 3,
+        "pattern": 2,
+        "sourceRect": [
+          633,
+          999,
+          864,
+          1283
+        ],
+        "placement": [
+          79,
+          65
+        ],
+        "alphaBox": [
+          79,
+          65,
+          176,
+          184
+        ],
+        "sha256": "32e555a845556a1c8f8d8796bd70d47359c19c3b55f5fc29025c730e51e5aa20"
+      },
+      {
+        "row": 3,
+        "pattern": 3,
+        "sourceRect": [
+          923,
+          1011,
+          1157,
+          1284
+        ],
+        "placement": [
+          75,
+          70
+        ],
+        "alphaBox": [
+          75,
+          70,
+          173,
+          184
+        ],
+        "sha256": "6324be4df3686c4131a3b3f51cb81a6a220c300509de421fab6e3b8f2bebc22a"
+      }
+    ],
+    "alpha": "Generated alpha retained with cell-local component mask; significant separate flail/chain/defeat components preserved in ALL rows, tiny disconnected islands discarded without cross-cell assignment. No repaint, per-frame scaling, reflected directions or static pose translation."
+  },
+  "walk": {
+    "source": "art/masters/iron-golem-v01/walk-source.png",
+    "sourceSha256": "f4a83e21db6719ecb1e2f44489c11152afe86992c0bbf9251e26aceee0ea3e0d",
+    "output": "img/characters/$Arena_iron_golem_walk_v01.png",
+    "outputSha256": "c6a10b298ad8d959a0f3bcef97a14582e48633ff38884b01179eec4e358088df",
+    "scale": 0.24836601307189543,
+    "cell": [
+      96,
+      96
+    ],
+    "ground": 94,
+    "sourcePartition": {
+      "battleAttackSplitFraction": 0.795,
+      "reason": "Keep the extended flail ball with strike pose rather than the following recovery; source figures remain disjoint."
+    },
+    "frames": [
+      {
+        "row": 0,
+        "pattern": 0,
+        "sourceRect": [
+          69,
+          46,
+          311,
+          334
+        ],
+        "placement": [
+          18,
+          22
+        ],
+        "alphaBox": [
+          18,
+          22,
+          78,
+          94
+        ],
+        "sha256": "4afd19598b8ea9cc1501e26d17ed6905388febd2572d29bf37f0260a1a7fa45e"
+      },
+      {
+        "row": 0,
+        "pattern": 1,
+        "sourceRect": [
+          420,
+          46,
+          661,
+          328
+        ],
+        "placement": [
+          18,
+          22
+        ],
+        "alphaBox": [
+          18,
+          22,
+          78,
+          92
+        ],
+        "sha256": "2499dcfc1c6d99537bfe05e0223ac2a5a1284993b985d9935eef8536524cfd85"
+      },
+      {
+        "row": 0,
+        "pattern": 2,
+        "sourceRect": [
+          764,
+          47,
+          1013,
+          336
+        ],
+        "placement": [
+          18,
+          22
+        ],
+        "alphaBox": [
+          18,
+          22,
+          80,
+          94
+        ],
+        "sha256": "fd8c6148e4448c2f756cc167cbba73d43646cba9514690948740b6a6738ee6a0"
+      },
+      {
+        "row": 1,
+        "pattern": 0,
+        "sourceRect": [
+          50,
+          396,
+          309,
+          677
+        ],
+        "placement": [
+          12,
+          24
+        ],
+        "alphaBox": [
+          12,
+          24,
+          76,
+          94
+        ],
+        "sha256": "ba5ef33791cae63392f54bac5855eb964b775362f238e4fe47853b4458e85fb4"
+      },
+      {
+        "row": 1,
+        "pattern": 1,
+        "sourceRect": [
+          438,
+          393,
+          636,
+          677
+        ],
+        "placement": [
+          22,
+          23
+        ],
+        "alphaBox": [
+          22,
+          23,
+          71,
+          94
+        ],
+        "sha256": "4b913019029f11ce8f92c73a08e3a3283ceaebfb34265bdcac148f846c9cc800"
+      },
+      {
+        "row": 1,
+        "pattern": 2,
+        "sourceRect": [
+          780,
+          393,
+          1016,
+          677
+        ],
+        "placement": [
+          18,
+          23
+        ],
+        "alphaBox": [
+          18,
+          23,
+          77,
+          94
+        ],
+        "sha256": "03c78c56bb35696def2bf29076eb5e49f14935613fb81b847ddf259b29e51196"
+      },
+      {
+        "row": 2,
+        "pattern": 0,
+        "sourceRect": [
+          78,
+          744,
+          321,
+          1029
+        ],
+        "placement": [
+          21,
+          21
+        ],
+        "alphaBox": [
+          21,
+          21,
+          81,
+          92
+        ],
+        "sha256": "d11635ceab61d9d65d0f208123781f3bd73ee614266b653be44aeb73a9b734b4"
+      },
+      {
+        "row": 2,
+        "pattern": 1,
+        "sourceRect": [
+          442,
+          747,
+          625,
+          1039
+        ],
+        "placement": [
+          26,
+          21
+        ],
+        "alphaBox": [
+          26,
+          21,
+          71,
+          94
+        ],
+        "sha256": "ca36eed26a70dee8a8d66df70d82598cafaefadf996e8b42a00433b74f5dad3c"
+      },
+      {
+        "row": 2,
+        "pattern": 2,
+        "sourceRect": [
+          780,
+          747,
+          1012,
+          1027
+        ],
+        "placement": [
+          20,
+          21
+        ],
+        "alphaBox": [
+          20,
+          21,
+          78,
+          91
+        ],
+        "sha256": "1b5c1dd01d19c3609f56a8105e129a3908ebdbe09f0f382562371912e435542b"
+      },
+      {
+        "row": 3,
+        "pattern": 0,
+        "sourceRect": [
+          65,
+          1101,
+          295,
+          1402
+        ],
+        "placement": [
+          19,
+          18
+        ],
+        "alphaBox": [
+          19,
+          18,
+          76,
+          93
+        ],
+        "sha256": "f3ed6917ccffcd8f7d37b9a7f77ed2579e869f08acd090069a9d72829331c470"
+      },
+      {
+        "row": 3,
+        "pattern": 1,
+        "sourceRect": [
+          423,
+          1105,
+          655,
+          1406
+        ],
+        "placement": [
+          19,
+          18
+        ],
+        "alphaBox": [
+          19,
+          18,
+          77,
+          93
+        ],
+        "sha256": "0740f3c0186b4f8e3ad4612e228096dd54d8adbe7b4b6b34bfbff283ca50ef2c"
+      },
+      {
+        "row": 3,
+        "pattern": 2,
+        "sourceRect": [
+          773,
+          1103,
+          1018,
+          1409
+        ],
+        "placement": [
+          17,
+          18
+        ],
+        "alphaBox": [
+          17,
+          18,
+          78,
+          94
+        ],
+        "sha256": "259dc2d5a8516fa9d5ea017647548bc7658f707374f877ba762431c59da71826"
+      }
+    ],
+    "alpha": "Generated alpha retained with cell-local component mask; significant separate flail/chain/defeat components preserved in ALL rows, tiny disconnected islands discarded without cross-cell assignment. No repaint, per-frame scaling, reflected directions or static pose translation."
+  },
+  "contrast": [
+    {
+      "direction": 2,
+      "background": "#777568",
+      "opaquePixels": 2535,
+      "medianRGB": [
+        102.0,
+        100.0,
+        99.0
+      ],
+      "note": "Diagnostic only; final game readability inspected separately."
+    },
+    {
+      "direction": 2,
+      "background": "#4b4339",
+      "opaquePixels": 2535,
+      "medianRGB": [
+        102.0,
+        100.0,
+        99.0
+      ],
+      "note": "Diagnostic only; final game readability inspected separately."
+    },
+    {
+      "direction": 2,
+      "background": "#242b32",
+      "opaquePixels": 2535,
+      "medianRGB": [
+        102.0,
+        100.0,
+        99.0
+      ],
+      "note": "Diagnostic only; final game readability inspected separately."
+    },
+    {
+      "direction": 4,
+      "background": "#777568",
+      "opaquePixels": 1988,
+      "medianRGB": [
+        97.0,
+        95.0,
+        94.0
+      ],
+      "note": "Diagnostic only; final game readability inspected separately."
+    },
+    {
+      "direction": 4,
+      "background": "#4b4339",
+      "opaquePixels": 1988,
+      "medianRGB": [
+        97.0,
+        95.0,
+        94.0
+      ],
+      "note": "Diagnostic only; final game readability inspected separately."
+    },
+    {
+      "direction": 4,
+      "background": "#242b32",
+      "opaquePixels": 1988,
+      "medianRGB": [
+        97.0,
+        95.0,
+        94.0
+      ],
+      "note": "Diagnostic only; final game readability inspected separately."
+    },
+    {
+      "direction": 6,
+      "background": "#777568",
+      "opaquePixels": 2048,
+      "medianRGB": [
+        102.0,
+        99.0,
+        99.0
+      ],
+      "note": "Diagnostic only; final game readability inspected separately."
+    },
+    {
+      "direction": 6,
+      "background": "#4b4339",
+      "opaquePixels": 2048,
+      "medianRGB": [
+        102.0,
+        99.0,
+        99.0
+      ],
+      "note": "Diagnostic only; final game readability inspected separately."
+    },
+    {
+      "direction": 6,
+      "background": "#242b32",
+      "opaquePixels": 2048,
+      "medianRGB": [
+        102.0,
+        99.0,
+        99.0
+      ],
+      "note": "Diagnostic only; final game readability inspected separately."
+    },
+    {
+      "direction": 8,
+      "background": "#777568",
+      "opaquePixels": 2550,
+      "medianRGB": [
+        102.0,
+        99.0,
+        100.0
+      ],
+      "note": "Diagnostic only; final game readability inspected separately."
+    },
+    {
+      "direction": 8,
+      "background": "#4b4339",
+      "opaquePixels": 2550,
+      "medianRGB": [
+        102.0,
+        99.0,
+        100.0
+      ],
+      "note": "Diagnostic only; final game readability inspected separately."
+    },
+    {
+      "direction": 8,
+      "background": "#242b32",
+      "opaquePixels": 2550,
+      "medianRGB": [
+        102.0,
+        99.0,
+        100.0
+      ],
+      "note": "Diagnostic only; final game readability inspected separately."
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "enemyId": 18,
+  "troopId": 19,
+  "name": "Golem de Ferro",
+  "params": [
+    60,
+    0,
+    12,
+    5,
+    0,
+    5,
+    9,
+    5
+  ],
+  "hit": 0.9,
+  "exp": 0,
+  "source": "LABRNTH2 flat42 IRONGOLE.DFA / ITEM50; ACD.EXE creature18 iron@.cfa; MIF(92,10)/(33,33). RAM asset specimen only: reuse Ice Golem physical HP60/ATQ12/DEF5/MDF5/AGI9/LUC5 scaffold, not original HP200–300/damage10–40 conversion. Mithril threshold, spell resistance and shock healing deferred; no campaign placement or rewards.",
+  "scale": 1,
+  "mapVisual": {
+    "file": "$Arena_iron_golem_walk_v01",
+    "cell": [
+      96,
+      96
+    ],
+    "ground": 94,
+    "animationWait": 16
+  },
+  "entry": {
+    "id": "technical.m03.iron-golem.arrival",
+    "mapId": 16,
+    "x": 4,
+    "y": 9,
+    "direction": 8
+  },
+  "roomSourceEventNote": "ArenaEncounter:technical.stonekeep.orc.walk.01",
+  "labLoot": {
+    "gold": {
+      "chance": 0,
+      "min": 0,
+      "max": 0
+    },
+    "potions": {
+      "chance": 0,
+      "min": 1,
+      "max": 1,
+      "entries": []
+    },
+    "gearChance": 0,
+    "equipment": {
+      "chance": 0,
+      "min": 1,
+      "max": 1,
+      "entries": []
+    },
+    "weapons": {
+      "chance": 0,
+      "min": 1,
+      "max": 1,
+      "entries": []
+    },
+    "questSources": [],
+    "rare": {
+      "chance": 0,
+      "variants": {},
+      "items": {
+        "chance": 0,
+        "min": 1,
+        "max": 1,
+        "entries": []
+      }
+    },
+    "difficulty": "isolated battle pilot only",
+    "source": "Empty only in isolated Iron Golem asset inspection; future campaign reward configuration absent, not zero."
+  },
+  "encounters": {
+    "schemaVersion": 1,
+    "mapId": 16,
+    "areaId": "technical.m03.iron-golem",
+    "completionQuestId": "MQ02",
+    "mapVisuals": {
+      "18": {
+        "file": "$Arena_iron_golem_walk_v01",
+        "cell": [
+          96,
+          96
+        ],
+        "ground": 94,
+        "animationWait": 16
+      }
+    },
+    "entries": [
+      {
+        "id": "technical.m03.iron-golem.01",
+        "eventId": 1,
+        "enemyId": 18,
+        "troopId": 19,
+        "origin": [
+          9,
+          6
+        ],
+        "sourceFlat": "LABRNTH2 flat42 IRONGOLE.DFA / ITEM50 identity; Map016 RAM specimen only, no Labyrinthian encounter placement.",
+        "questSpecific": true,
+        "radius": 3,
+        "interval": 120,
+        "regions": [
+          4
+        ],
+        "scale": 1
+      }
+    ]
+  },
+  "campaign": null,
+  "originalAbilities": {
+    "hitPoints": [
+      200,
+      300
+    ],
+    "damage": [
+      10,
+      40
+    ],
+    "attributes": {
+      "STR": 100,
+      "INT": 70,
+      "WIL": 70,
+      "AGI": 90,
+      "END": 90,
+      "PER": 50,
+      "SPD": 70,
+      "LUC": 50
+    },
+    "weaponRule": "Wiki prose: immune to weapons below Mithril; table summarizes mundane-weapon immunity. No unarmed exception inferred from Ice Golem. Not applied to visual pilot.",
+    "spellResistance": "Source confirms resistance to spells, numerical coefficient not established here.",
+    "shock": "Wiki says shock magic recovers damage. No multiplier, heal conversion or new elemental trait applied.",
+    "rangedAttack": false,
+    "experience": "HP*65+15000 (28000–34500)",
+    "loot": "Wiki9percent chance16–160gold, source only.",
+    "equipment": "One chained spiked ball visible in IRON1–5/attack frames, helmet red brow, opaque plates and dark recessed joints. No inventory weapon or new action added.",
+    "pendingAdaptation": "MQ03 must assess material availability/counters, spell resistance and shock recovery, original evasion/attributes and campaign resource/reward pacing. This physical RAM fixture is not definitive combat balancing."
+  }
+}
