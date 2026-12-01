@@ -3287,5 +3287,26 @@
     "namespace": "arena:m01:save-v1",
     "evidence": "doc/evidencias/fang-ilha-pages/resultado.json",
     "status": "published and public checksums/Chrome opening verified; owner manual campaign evaluation pending"
+  },
+  "closingReview": {
+    "date": "2026-12-01",
+    "referenceMain": "e3265edc93d34d49f085ab617685660a9821b866",
+    "record": "../BACKLOG_M02.md",
+    "integratedEncountersByLevel": [
+      76,
+      19
+    ],
+    "integratedTreasuresByLevel": [
+      13,
+      6
+    ],
+    "geometryCompleteClaimed": false,
+    "remainingProps": {
+      "representedBraces": 41,
+      "inventoriedBraces": 44,
+      "centralSouthUnrepresentedObjects": 19
+    },
+    "lavaIslandManualTest": "postponed by owner; review authorized, no approval inferred",
+    "status": "Entity coverage complete; bounded geometry/function triage required for map closure"
   }
 }

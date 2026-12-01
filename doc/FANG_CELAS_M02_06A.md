@@ -1,4 +1,27 @@
-# Fang Lair — amostra funcional das celas (M02-06A)
+# Fang Lair — cobertura funcional e histórico do M02
+
+## Revisão de fechamento — 01/12/2026
+
+**Percurso principal implementado:** entrada/celas/chave/portal → segundo enigma → fragmento → visão/Servo de Tharn → conclusão 110 e retorno a Rihad. Map013 tem76/76 encontros e 13/13 tesouros; Map017 tem19/19 e 6/6: **95/95 e 19/19 integrados**. Isso não declara todos os volumes, alturas, objetos ou materiais finais concluídos. O responsável adiou o teste da ilha de lava e autorizou a revisão; não há aprovação manual presumida da travessia ou do conjunto da dungeon.
+
+### Geometria e objetos ainda por delimitar
+
+O primeiro nível projeta o recorte100×99 em 304×301, com 3.970 células-fonte de piso parcial/integral; o segundo projeta40×46 em 124×142, com 690 células secas e 20 células-fonte da passagem condicional de lava. Os encontros/tesouros inventariados têm acesso técnico; esses totais não certificam cada célula dos níveis originais. A [matriz](mapas/FANG_COBERTURA_M02.json) mantém `geometry.complete=false` e registros `passages.unresolved`.
+
+| Conjunto | Evidência / tratamento pendente |
+| --- | --- |
+| Oeste/sul | Parede comum(18,77) preservada; diagonais(9,71),(7,77),(7,79),(13,80),(18,80),(17,85),(18,90) e volumes elevados(9,87),(9,90),(18,83) não liberados por aparência. Distinguir bloqueio legítimo de conexão ainda ausente |
+| Nordeste/leste | Paredes comuns(67,4),(67,43),(92,38) preservadas. Volumes(87,21)/(88,21), perto de trilho, continuam candidatos sem identificação de vagonete/passagem |
+| Centro/sul | Paredes(73,80),(22,88),(23,88) preservadas; poço(72,72)/(73,73–76) não utilizado pela rota validada. Acesso aos seis encontros não comprova todos os detalhes da sala |
+| Objetos não projetados | **41/44 suportes** representados. Nas salas centro/sul faltam19 props registrados: BRAZIER(70,72); BAGAGE/F:1(70,76),(68,86),(72,92),(55,87),(59,85); TORCHPST(70,88),(64,92),(51,86),(44,93),(38,90),(25,90); BARREL(54,92),(46,91),(45,91),(24,89),(24,90),(24,91); EQUIPMEN(50,84) |
+
+Não abrir todos esses sólidos nem declarar todas essas ocorrências obrigatórias por contagem. Concluir triagem delimitada de geometria/função antes do fechamento: circulação ausente comprovada é requisito funcional; ausência decorativa comprovada pode ser ressalva explícita. O teste das salas centro/sul manteve os cinco BAGAGE/F:1 como bloqueios conservadores e ainda alcançou os encontros, mas isso **não identifica sua função original**, nem resolve EQUIPMEN como loot. Não inventar tesouro adicional a partir do nome.
+
+**Assets:** onze espécies disponíveis com combate e patrulha, incluindo Fantasma alcançável MIF (3,49) e dois Hell Hounds opcionais. Não falta gerar novamente interiores, Blubamka, Fantasma, Hell Hounds, lava, painéis/carpetes ou objetos principais de missão. Decorativos restantes, dragon gate exterior/vagonetes sem vínculo confirmado e Servo definitivo permanecem distintos; detalhamento no inventário abaixo. Ilustrações por bloco e revisão da aranha são futuras, não novo bloqueio de gameplay. [Classificação única de pendências](BACKLOG_M02.md#matriz-de-pendências-e-decisão-de-fechamento).
+
+**Adaptação da ilha:** uma Poção de resistência ao fogo de fonte determinística é consumida para proteção ambiental **persistente e local**, cobrindo ida, volta, combate, save/load e revisitas sem expiração ou efeito de resistência em combate. Fonte gratuita e duração diferem do original. Implementação/publicação autorizadas, avaliação manual adiada e ressalva final ainda por decidir. A geometria inferior é interpretação/adaptação fundamentada nas camadas; não houve observação da travessia DOS. [Roteiro integrado com saves intermediários](MQ02_ESPECIFICACAO.md#roteiro-integrado-de-mq02-no-chrome).
+
+Publicação vigente: fonte 7798d59081993cda97c7fae948c86c2c4243eb3f; registros anteriores de93/95, ilha bloqueada ou Fantasma inacessível são históricos, substituídos por esta revisão e pela entrega da ilha abaixo.
 
 ## Ilha de lava na campanha — proteção por item (30/11/2026)
 
@@ -202,7 +225,7 @@ Exportar com `python tools/export-m02-scenery.py` (Pillow), depois `node tools/b
 
 **Continuam separados:** costa e outros detalhes sem ocorrência/material fechado; dragon gate, vagonetes e Servo definitivo com dependências de referência/decisão; ilustrações narrativas por bloco, dependentes de orientação do responsável. Painéis/carpetes/adereços acima e os três objetos não são mais produção ausente. Revisão de aranha/título permanece em qualidade.
 
-## Inventário auditado de assets do M02 — 20/11/2026
+## Inventário auditado de assets do M02 — atualizado em 01/12/2026
 
 Conferência de arquivos, configurações e ocorrências, sem geração nem aprovação visual nova. **Não são mais pendências de produção:**
 
@@ -211,16 +234,16 @@ Conferência de arquivos, configurações e ocorrências, sem geração nem apro
 | Pousada e corte | Map018/tileset9 e Map011/tileset10 usam `Arena_Rihad_Interiors_V01_C/D`; cama E reutilizada; pisos, paredes, tetos, molduras, tapetes, degraus, mesas/balcão, trono e ornamentos em `RIHAD_INTERIORES_EXPORTS_V01.json` | Avaliação integrada; ornamentos geométricos são interpretação, não heráldica confirmada. Não pedir novamente um atlas interior completo |
 | Blubamka | Evento2 de Map011, `$Arena_Blubamka_V01` e retrato `Arena_Blubamka_V01` | Avaliação visual, sem ilustrações narrativas produzidas por consequência |
 | Informante de Rihad | Map009/evento1, `$Arena_Rihad_Informant_V01` e retrato `Arena_Rihad_Informant_V01`; [registro](CHEGADA_RIHAD_M02_03A.md#informante-v01--23112026) | Produzido e integrado; avaliação visual agrupada pendente. Personagem funcional adaptado, aparência interpretada; não substitui ilustrações narrativas |
-| Trio regional Redguard | Pousadeira Map018/3, guarda Map009/900 e moradora Map009/901; três retratos e quatro direções, moradora com12quadros | [Integração/avaliação pendente](CHEGADA_RIHAD_M02_03A.md#trio-regional-redguard--23112026); informante e Blubamka preservados, sem novos assets de combate |
+| Trio regional Redguard | Pousadeira Map018/3, guarda Map009/900 e moradora Map009/901; três retratos e quatro direções, moradora com12quadros | [Integração concluída, avaliação pendente](CHEGADA_RIHAD_M02_03A.md#trio-regional-redguard--23112026); informante e Blubamka preservados, sem novos assets de combate |
 | Variantes de Hammerfell | Map009/902–905: idoso, artesã, viajante e guarda; quatro retratos,32poses de mapa (12+12+4+4), reutilizáveis | [Integração](CHEGADA_RIHAD_M02_03A.md#quatro-variantes-de-hammerfell--23112026); avaliação visual agrupada pendente, sem novos inimigos/serviços |
-| Fachadas/adereços de Hammerfell | Atlas D exclusivo,12módulos e21colocações explícitas na pousada/casas do percurso | [Produzidos/integrados](CHEGADA_RIHAD_M02_03A.md#fachadas-e-adereços-de-hammerfell-v01--23112026); portas e adereços naturais reaproveitados; avaliação visual e próxima publicação agrupadas pendentes |
+| Fachadas/adereços de Hammerfell | Atlas D exclusivo,12módulos e21colocações explícitas na pousada/casas do percurso | [Produzidos/integrados](CHEGADA_RIHAD_M02_03A.md#fachadas-e-adereços-de-hammerfell-v01--23112026); portas e adereços naturais reaproveitados; avaliação visual pendente; já incluído na prévia7798d590 |
 | Complemento de interiores Hammerfell | Tapeçaria, caminho de mesa, luminárias S/E, bandeja e jarro;6módulos/11colocações | [Pousada/corte](CHEGADA_RIHAD_M02_03A.md#complemento-dos-interiores-de-hammerfell--23112026), mobiliário/colisão preservados; avaliação visual agrupada pendente |
-| Entradas laterais de Rihad |6módulos em189ocorrências, atlas D próprios estendidos | [Fontes e integração](CHEGADA_RIHAD_M02_03A.md#entradas-laterais-v01--23112026), portas indisponíveis/vãos abertos preservados; avaliação agrupada pendente |
-| Cenário de combate dos Arredores | `Arena_Rihad_Outskirts_Battle_V01`, uma imagem ambiental, seleção por origem | [Fontes e integração](ARREDORES_RIHAD_M02_03B.md#cenário-de-batalha-costeiro-v01--23112026); avaliação visual e próxima publicação agrupada pendentes; padrão global preservado |
-| Fantasma | `$Arena_ghost_float_v01` e `Arena_Combat_ghost_v01`, configuração e exemplar RAM | Câmara MIF(3,49) ainda sem acesso comprovado; isto é dependência de geometria, **não falta de combate/patrulha** |
+| Entradas laterais de Rihad | V01:6módulos em189ocorrências, atlas D próprios; posteriormente380fachadas recebem arquitetura de quatro orientações, com exceções internas descritas na revisão de Rihad | [Fontes e integração](CHEGADA_RIHAD_M02_03A.md#entradas-laterais-v01--23112026), portas indisponíveis/vãos abertos preservados; avaliação agrupada pendente |
+| Cenário de combate dos Arredores | `Arena_Rihad_Outskirts_Battle_V01`, uma imagem ambiental, seleção por origem | [Fontes e integração](ARREDORES_RIHAD_M02_03B.md#cenário-de-batalha-costeiro-v01--23112026); avaliação visual pendente; já incluído na prévia7798d590; padrão global preservado |
+| Fantasma | `$Arena_ghost_float_v01` e `Arena_Combat_ghost_v01`, configuração e exemplar RAM | Câmara MIF(3,49) acessível por passagem inferior e encontro integrado; avaliação visual/manual pendente, **não falta de combate/patrulha ou acesso desse encontro** |
 | Hell Hound | Dois encontros Map017(90,66)/(84,66), sprite e atlas lateral existentes | Avaliação visual/balanceamento; não são bloqueio de coleta do fragmento |
 | Lava | Map017/tileset11, `Arena_Fang_Lava_V01_A1`,3fases | Passagem inferior condicional por poção e ilha integradas30/11; avaliação manual/visual pendente |
-| Grades/portais/estruturas | Contrato `M02_OBJETOS_DUNGEONS.json`:12grades de Stonekeep; Fang13 com12portas (11grades+portal),24suportes e364células de trilho; Fang17 com1portal | Outras ocorrências dependem da cobertura dos mapas, não de regenerar o conjunto disponível |
+| Grades/portais/estruturas | Contrato `M02_OBJETOS_DUNGEONS.json`:12grades de Stonekeep; Fang13 com12portas (11grades+portal),41/44suportes projetados e531células de trilho; Fang17 com1portal | Outras ocorrências dependem da cobertura dos mapas, não de regenerar o conjunto disponível |
 
 **O que ainda demanda arte ou decisão antes de gerar:**
 
@@ -229,7 +252,7 @@ Conferência de arquivos, configurações e ocorrências, sem geração nem apro
 | Painéis ornamentados de Stonekeep | `CASF.SET#3` confirmado; `STONEKEEP_MATERIAIS_M02.json` usa base castanha sem ornamento e `stonekeep-sector-a2e.cjs` mantém esse contrato | **Entregue** CASF#3 e CASK#2 nas94faces representáveis acima; demais decoração exige ocorrência/fonte própria |
 | Carpete REDRUG de Stonekeep | Recurso confirmado; trechos ainda usam piso de suporte | **Reutilizado e aplicado** em1.431tiles; não exige nova geração |
 | Costa e adereços específicos de Rihad | SEAWALLD/NWELL/PALM/CACTUS e demais famílias declaradas em DCN, inventário urbano existente | 117ocorrências de poço/cacto/palmeira/fonte atendidas; fonte reutilizada. Costa e outros objetos continuam separados, sem duplicar os já produzidos |
-| Objetos de missão no mapa | Pergaminho Map015/evento2, chave Map013/evento3 e fragmento Map017/evento5 usam eventos sem imagem de personagem e apresentação funcional por marcadores | **Entregues** conforme PARCHFLT/KEY/CHAOS1; fontes e IDs preservados, sem nova pendência de geração desses três objetos |
+| Objetos de missão no mapa | Pergaminho Map015/evento2, chave Map013/evento3 e fragmento Map017/evento5 têm representação integrada conforme PARCHFLT/KEY/CHAOS1 | **Entregues** conforme PARCHFLT/KEY/CHAOS1; fontes e IDs preservados, sem nova pendência de geração desses três objetos |
 | Dragon gate | Nome confirmado no texto, mas FANG1/2 não declaram DGATE; saída existente associada a MSU.IMG em(4,1) | **Exterior ainda incerto**. Face interna MSU confirmada e integrada acima; DGATE/WDUNGDR não têm vínculo exterior comprovado com Fang Lair |
 | Vagonetes | Wiki cita trams; NCART1/SCART1 não associados às ocorrências dos blocos atuais | **Ainda não produzidos**: conferir volumes MIF(87,21)/(88,21) junto ao trilho(88,20); NCART/SCART não vinculados a Fang. Trilhos/suportes já estão entregues |
 | Servo de Tharn definitivo | `ArenaFangCells.json.retaliation.encounter`: enemy4/troop5, **esqueleto existente** apresentado como Servo. Identidade da espécie não estabelecida por TEMPLATE#1392/wiki | Escolha provisória funcional autorizada; identificação ou orientação artística antes de criar conjunto próprio. Não contar como12ªespécie original confirmada |
@@ -244,7 +267,7 @@ As11espécies confirmadas possuem os dois conjuntos; não falta novo bestiário 
 
 Map013 e Map017 compartilham o mesmo atlas C de 48 px nas áreas já jogáveis. `FANG1.INF` e `FANG2.INF` ligam `FLOR` às famílias MFLOORA/MFLOORD e `MAP1` às famílias MINEA–F. A classificação é feita com a tabela do nível correspondente, pois a ordem de MINEB/MINED difere entre os dois arquivos. As famílias MINEA1–C1 orientam variações minerais sem brilho de lava. Os pisos mais claros distinguem a circulação da rocha alta. Coroamentos e cortes são adaptações ortogonais da estratificação, com material secundário mais escuro nas células sem face minerária atribuível.
 
-Os pisos e as faces foram aplicados à entrada, alas secas, celas, patamares e sala do fragmento. Escadas têm marca visual nas mesmas células de transferência. As portas, grades, tesouros e o atlas A1 existente foram reaproveitados. Os dois enigmas, as posições de patrulha, a colisão e as áreas atualmente inacessíveis não mudaram. A lava animada V01 foi integrada posteriormente, conforme registro abaixo; travessia e acesso aos ghouls da ilha continuam pendentes.
+Os pisos e as faces foram aplicados à entrada, alas secas, celas, patamares e sala do fragmento. Escadas têm marca visual nas mesmas células de transferência. As portas, grades, tesouros e o atlas A1 existente foram reaproveitados. Os dois enigmas, as posições de patrulha, a colisão e as áreas atualmente inacessíveis não mudaram. A lava animada V01 e a passagem condicional por poção foram integradas posteriormente; os dois ghouls e seis tesouros da ilha estão disponíveis, com teste manual adiado conforme a revisão vigente.
 
 **Exportação.** Na raiz, execute `python tools/export-m02-surface-atlas.py fang` com Pillow e depois `node tools/build-rihad-arrival.cjs`. O arquivo C é gerado com pisos em período 2×2, corte de rocha, coroamento, duas fileiras de face e cantos. [Mestre, prompt e fontes](arte/m02-tilesets/sources-fang.json) · [Peças, hash e exportação](arte/m02-tilesets/exports-fang.json) · [Classificação dos dois níveis](mapas/FANG_MATERIAIS_M02.json).
 
