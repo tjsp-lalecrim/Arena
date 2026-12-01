@@ -1,0 +1,11 @@
+{
+  "browser": "158.0.8127.89",
+  "change": "Explicit source rectangles replace assumed4column grid. Neighbouring objects/lowalpha noise no longer shrink bookshelf/beakers/Thelen.",
+  "reusedEvidence": "resultado.json: complete native route, transfers, collision, pagination, RAM and six reconstruction paths.",
+  "checks": [
+    "Real Chrome entry/return context; no mocks or personal saves.",
+    "Recaptured hall, west shelves, completed portrait pages and smaller desktop viewport.",
+    "Quest/actor/inventory/gold unchanged."
+  ],
+  "errors": []
+}

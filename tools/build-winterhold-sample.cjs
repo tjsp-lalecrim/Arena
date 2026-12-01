@@ -65,5 +65,6 @@ module.exports=function(){
  write('data/Map024.json',m);infos[24]={id:24,name:'Winterhold — exterior (RAM)',order:24,parentId:0,expanded:true,scrollX:0,scrollY:0};
  for(const[f,v]of [['Tilesets',sets],['MapInfos',infos]])fs.writeFileSync(path.join(R,'data/'+f+'.json'),'[\n'+v.map(x=>JSON.stringify(x)).join(',\n')+'\n]\n');
  lab.mapIds=[19,20,22,23,24];lab.winterhold={version:1,mapId:24,tilesetId:16,entry:{id:'technical.winterhold.exterior.arrival',mapId:24,x:guild.x,y:guild.y,direction:guild.direction}};write('data/ArenaArchitectureLab.json',lab);console.log('Winterhold Map024/Tileset16, confirmed Guild clip + variant board; MQ03 inactive.');
+ require('./build-winterhold-guild.cjs')();
 };
 if(require.main===module)module.exports();

@@ -1,0 +1,23 @@
+{
+  "stable": true,
+  "sideShelfAlphaBounds": [
+    3,
+    4,
+    45,
+    144
+  ],
+  "thelenSouthBounds": [
+    13,
+    2,
+    35,
+    62
+  ],
+  "unusedDirectionsEmpty": true,
+  "hashes": {
+    "img/tilesets/Arena_Winterhold_Guild_V01_C.png": "3144d8ad9094ec0b06091167f7dca15c105318ddb0fb6cbd81a18c9ebda247f3",
+    "img/tilesets/Arena_Winterhold_Guild_V01_D.png": "f5813880cc7f5454f7e54909b9d42054b8ab1a8d63ea485e14f58944ba78a213",
+    "img/characters/$Arena_Thelen_V01.png": "11cea03d7057762d6f7a14486eca3c80671ec57e5a4d941465ed24a4d8b96658",
+    "img/faces/Arena_Thelen_V01.png": "02ec4540e98378af4260a2cc4592437651ef9f84d84868c588beac2b4f9c330b",
+    "doc/arte/winterhold-guild-v01/exports.json": "2a93df270d91a4c6e1f22a09c04149176a27fd00a25b9cea9179741e4afc6ed8"
+  }
+}

@@ -24,7 +24,7 @@ fs.mkdirSync(O,{recursive:true});
  await p.evaluate(()=>SceneManager._scene._commandWindow.selectSymbol('arenaDebugHub'));await key('Enter');await p.waitForFunction(()=>SceneManager._scene._entries&&SceneManager._scene._categories);await p.evaluate(()=>{const q=SceneManager._scene;q._categories.select(2);q.changeCategory();q.focusEntries();q._entries.select(q._entries._list.findIndex(e=>e.symbol==='arenaWinterholdExterior'));});await shot('hub');await key('Enter');await ready();
  assert.equal(await p.evaluate(()=>DataManager.saveGame(19)),false);assert.equal(await p.evaluate(()=>StorageManager.save(19,'blocked')),false);
  const actor=await p.evaluate(()=>JsonEx.stringify({actors:$gameActors,items:$gameParty._items,gold:$gameParty.gold(),state:$gameSystem._persistentState}));
- for(const[i,name]of [[0,'guilda'],[1,'frontal'],[2,'lateral']]){
+ for(const[i,name]of [[1,'frontal'],[2,'lateral']]){
   await point(i);const before=await pos(),pt=m.arenaArchitecture.inspectionPoints[i];await shot(name);await step(pt.direction);assert.deepEqual(await pos(),before,'Wall/closed entrance collision');await key('Enter');await p.waitForFunction(()=>$gameMessage.isBusy());await shot(name+'-interacao');await dismiss();await ready();assert.deepEqual(await pos(),before,'No transfer to absent interior');
   const d=m.arenaArchitectureEntries.find(e=>e.source.original.join()===pt.source.original.join());await click(d.x,d.y);await p.waitForFunction(()=>$gameMessage.isBusy());await dismiss();await ready();assert.deepEqual(await pos(),before,'Pointer reaches valid interaction side');cases.push({original:pt.source.original,side:d.side,approach:before,keyboard:true,pointer:true,blockedInterior:true});
  }
