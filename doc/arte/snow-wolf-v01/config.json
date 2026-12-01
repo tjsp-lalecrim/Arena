@@ -1,0 +1,128 @@
+{
+  "enemyId": 12,
+  "troopId": 13,
+  "name": "Lobo da Neve",
+  "params": [
+    30,
+    0,
+    9,
+    3,
+    0,
+    4,
+    13,
+    5
+  ],
+  "hit": 0.9,
+  "exp": 0,
+  "source": "Snow Wolf: ACD.EXE creature index4 / swolf0@.cfa; Fortress of Ice local PDF1–3; Monsters PDF18–19. HP30 (original15–30), physical ATQ9/DEF3/MDF4/AGI13/SOR5 provisional RAM scale. Only physical attack in this asset pilot; original Ice Bolt(level6 caster) and campaign rewards await MQ03 design.",
+  "scale": 1,
+  "mapVisual": {
+    "file": "$Arena_snow_wolf_walk_v01",
+    "cell": [
+      64,
+      64
+    ],
+    "ground": 62,
+    "animationWait": 12
+  },
+  "entry": {
+    "id": "technical.m03.snow-wolf.arrival",
+    "mapId": 16,
+    "x": 4,
+    "y": 9,
+    "direction": 8
+  },
+  "roomSourceEventNote": "ArenaEncounter:technical.stonekeep.orc.walk.01",
+  "labLoot": {
+    "gold": {
+      "chance": 0,
+      "min": 0,
+      "max": 0
+    },
+    "potions": {
+      "chance": 0,
+      "min": 1,
+      "max": 1,
+      "entries": []
+    },
+    "gearChance": 0,
+    "equipment": {
+      "chance": 0,
+      "min": 1,
+      "max": 1,
+      "entries": []
+    },
+    "weapons": {
+      "chance": 0,
+      "min": 1,
+      "max": 1,
+      "entries": []
+    },
+    "questSources": [],
+    "rare": {
+      "chance": 0,
+      "variants": {},
+      "items": {
+        "chance": 0,
+        "min": 1,
+        "max": 1,
+        "entries": []
+      }
+    },
+    "difficulty": "isolated battle pilot only",
+    "source": "Empty only in the isolated Snow Wolf asset inspection. No campaign EXP/loot configuration implied."
+  },
+  "encounters": {
+    "schemaVersion": 1,
+    "mapId": 16,
+    "areaId": "technical.m03.snow-wolf",
+    "completionQuestId": "MQ02",
+    "mapVisuals": {
+      "12": {
+        "file": "$Arena_snow_wolf_walk_v01",
+        "cell": [
+          64,
+          64
+        ],
+        "ground": 62,
+        "animationWait": 12
+      }
+    },
+    "entries": [
+      {
+        "id": "technical.m03.snow-wolf.01",
+        "eventId": 1,
+        "enemyId": 12,
+        "troopId": 13,
+        "origin": [
+          9,
+          6
+        ],
+        "sourceFlat": "Snow Wolf identity confirmed; no Fortress of Ice encounter positions distributed. RAM Map016 is existing inspection geometry, not a new M03 map.",
+        "questSpecific": true,
+        "radius": 3,
+        "interval": 90,
+        "regions": [
+          4
+        ],
+        "scale": 1
+      }
+    ]
+  },
+  "campaign": null,
+  "originalAbilities": {
+    "hitPoints": [
+      15,
+      30
+    ],
+    "damage": [
+      1,
+      12
+    ],
+    "spell": "Ice Bolt",
+    "casterLevel": 6,
+    "experience": "HP*10+150 (300–450)",
+    "loot": "unknown in available source",
+    "pendingAdaptation": "Ice action/animation, Mana/tempo/cold protection and campaign rewards assessed with the MQ03 combat configuration; no spell or resistance silently imported."
+  }
+}
