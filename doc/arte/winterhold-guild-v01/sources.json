@@ -1,0 +1,503 @@
+{
+  "variant": {
+    "doorOriginal": [
+      53,
+      11
+    ],
+    "menu": 2,
+    "prefix": "MAGE",
+    "offset": "0xb6a",
+    "rotateRight16": "0xa0b6",
+    "index": 5
+  },
+  "method": "Original door coordinates, ArenaLevelUtils.getDoorVoxelMifName / getDoorVoxelOffset; same rule as Rihad TAVERN4. No DOS observation.",
+  "url": "https://github.com/afritz1/OpenTESArena/blob/main/OpenTESArena/src/World/ArenaLevelUtils.cpp",
+  "MIF": "MAGE5.MIF",
+  "size": [
+    25,
+    25
+  ],
+  "registry": [
+    [
+      0,
+      "IFLOOR1.IMG"
+    ],
+    [
+      1,
+      "IFLOOR2.IMG"
+    ],
+    [
+      2,
+      "REDRUG.IMG"
+    ],
+    [
+      3,
+      "IFLOOR4.IMG"
+    ],
+    [
+      4,
+      "IFLOOR5.IMG"
+    ],
+    [
+      5,
+      "IFLOOR6.IMG"
+    ],
+    [
+      6,
+      "DORI1.IMG"
+    ],
+    [
+      7,
+      "DORI2.IMG"
+    ],
+    [
+      8,
+      "BED.IMG"
+    ],
+    [
+      9,
+      "ISDN.IMG"
+    ],
+    [
+      10,
+      "ISUP.IMG"
+    ],
+    [
+      11,
+      "INTA.SET"
+    ],
+    [
+      12,
+      "INTA.SET"
+    ],
+    [
+      13,
+      "INTA.SET"
+    ],
+    [
+      14,
+      "INTB.SET"
+    ],
+    [
+      15,
+      "INTB.SET"
+    ],
+    [
+      16,
+      "INTB.SET"
+    ],
+    [
+      17,
+      "INTC.SET"
+    ],
+    [
+      18,
+      "INTC.SET"
+    ],
+    [
+      19,
+      "EQA.SET"
+    ],
+    [
+      20,
+      "EQA.SET"
+    ],
+    [
+      21,
+      "EQA.SET"
+    ],
+    [
+      22,
+      "EQB.SET"
+    ],
+    [
+      23,
+      "EQB.SET"
+    ],
+    [
+      24,
+      "EQB.SET"
+    ],
+    [
+      25,
+      "EQB.SET"
+    ],
+    [
+      26,
+      "MU.SET"
+    ],
+    [
+      27,
+      "MU.SET"
+    ],
+    [
+      28,
+      "MU.SET"
+    ],
+    [
+      29,
+      "MU.SET"
+    ],
+    [
+      30,
+      "MU.SET"
+    ],
+    [
+      31,
+      "MU.SET"
+    ],
+    [
+      32,
+      "NOBA.SET"
+    ],
+    [
+      33,
+      "NOBA.SET"
+    ],
+    [
+      34,
+      "NOBB.IMG"
+    ],
+    [
+      35,
+      "NOBC.SET"
+    ],
+    [
+      36,
+      "NOBC.SET"
+    ],
+    [
+      37,
+      "NOBC.SET"
+    ],
+    [
+      38,
+      "NOBD.SET"
+    ],
+    [
+      39,
+      "NOBD.SET"
+    ],
+    [
+      40,
+      "TAVA.SET"
+    ],
+    [
+      41,
+      "TAVA.SET"
+    ],
+    [
+      42,
+      "TAVA.SET"
+    ],
+    [
+      43,
+      "TAVB.SET"
+    ],
+    [
+      44,
+      "TAVB.SET"
+    ],
+    [
+      45,
+      "TAVB.SET"
+    ],
+    [
+      46,
+      "TEPA.SET"
+    ],
+    [
+      47,
+      "TEPA.SET"
+    ],
+    [
+      48,
+      "TEPA.SET"
+    ],
+    [
+      49,
+      "OVEN.IMG"
+    ],
+    [
+      50,
+      "SHELF1.IMG"
+    ],
+    [
+      51,
+      "SHELF2.IMG"
+    ],
+    [
+      52,
+      "TABLE.IMG"
+    ],
+    [
+      53,
+      "BS_ADOOR.IMG"
+    ],
+    [
+      54,
+      "BS_BDOOR.IMG"
+    ],
+    [
+      55,
+      "BS_CDOOR.IMG"
+    ],
+    [
+      56,
+      "EQ_DOOR.IMG"
+    ],
+    [
+      57,
+      "MU_DOOR.IMG"
+    ],
+    [
+      58,
+      "TAV_DOOR.IMG"
+    ],
+    [
+      59,
+      "TEP_DOOR.IMG"
+    ]
+  ],
+  "floorCounts": {
+    "1": 619,
+    "2": 6
+  },
+  "wallCounts": {
+    "0x700a": 95,
+    "0x1c1c": 73,
+    "0x1b1b": 69,
+    "0x2020": 75,
+    "0x1e1e": 77,
+    "0x1f1f": 80,
+    "0x1d1d": 59,
+    "0x2836": 7,
+    "0x3333": 4,
+    "0x3434": 3,
+    "0x3a3a": 1
+  },
+  "objects": [
+    {
+      "original": [
+        14,
+        6
+      ],
+      "view": [
+        10,
+        6
+      ],
+      "flat": 4,
+      "resource": "BRAZIER.DFA",
+      "item": null
+    },
+    {
+      "original": [
+        8,
+        6
+      ],
+      "view": [
+        16,
+        6
+      ],
+      "flat": 4,
+      "resource": "BRAZIER.DFA",
+      "item": null
+    },
+    {
+      "original": [
+        14,
+        7
+      ],
+      "view": [
+        10,
+        7
+      ],
+      "flat": 2,
+      "resource": "BEAKERS3.IMG",
+      "item": null
+    },
+    {
+      "original": [
+        12,
+        8
+      ],
+      "view": [
+        12,
+        8
+      ],
+      "flat": 44,
+      "resource": "WIZZ1.DFA",
+      "item": 15
+    },
+    {
+      "original": [
+        12,
+        10
+      ],
+      "view": [
+        12,
+        10
+      ],
+      "flat": 5,
+      "resource": "CANDLE.DFA",
+      "item": null
+    },
+    {
+      "original": [
+        10,
+        10
+      ],
+      "view": [
+        14,
+        10
+      ],
+      "flat": 5,
+      "resource": "CANDLE.DFA",
+      "item": null
+    },
+    {
+      "original": [
+        14,
+        12
+      ],
+      "view": [
+        10,
+        12
+      ],
+      "flat": 4,
+      "resource": "BRAZIER.DFA",
+      "item": null
+    },
+    {
+      "original": [
+        8,
+        12
+      ],
+      "view": [
+        16,
+        12
+      ],
+      "flat": 4,
+      "resource": "BRAZIER.DFA",
+      "item": null
+    },
+    {
+      "original": [
+        12,
+        13
+      ],
+      "view": [
+        12,
+        13
+      ],
+      "flat": 5,
+      "resource": "CANDLE.DFA",
+      "item": null
+    },
+    {
+      "original": [
+        10,
+        13
+      ],
+      "view": [
+        14,
+        13
+      ],
+      "flat": 5,
+      "resource": "CANDLE.DFA",
+      "item": null
+    },
+    {
+      "original": [
+        12,
+        18
+      ],
+      "view": [
+        12,
+        18
+      ],
+      "flat": 4,
+      "resource": "BRAZIER.DFA",
+      "item": null
+    },
+    {
+      "original": [
+        10,
+        18
+      ],
+      "view": [
+        14,
+        18
+      ],
+      "flat": 4,
+      "resource": "BRAZIER.DFA",
+      "item": null
+    }
+  ],
+  "emptyUpper": true,
+  "characterEvidence": {
+    "generic": "WIZZ1.DFA/ITEM15 at(12,8)",
+    "role": "Leader of Winterhold Mages Guild, asks for tablet and reveals Labyrinthian on return; local Arena_Labyrinthian PDF2–3",
+    "appearance": "No personal race/face/age/costume established; all such choices are artistic interpretation."
+  },
+  "files": [
+    {
+      "file": "MAGE5.MIF",
+      "sha256": "80eb7958da2e61de0b7572afa25bf7e9691fda368bf34328ca7b988f5593eadf"
+    },
+    {
+      "file": "MAGE.INF",
+      "sha256": "6d2e4067db671dce0dc23b002280b7fc0f41aa38a56adf1a0d270a674aacab30"
+    },
+    {
+      "file": "MU.SET",
+      "sha256": "27c7fde8203b6d1a731d5e5f87ef83043d7921f8a36e37c40113a31c51f49066"
+    },
+    {
+      "file": "IFLOOR2.IMG",
+      "sha256": "98657de48cb790d9a4e065bcef66d667e29e9351ef869859414314bbb465e450"
+    },
+    {
+      "file": "IFLOOR1.IMG",
+      "sha256": "2d27ebcdd6a56cbd3461030237126671398024db9a5f950ee45a6f491e8f1b74"
+    },
+    {
+      "file": "REDRUG.IMG",
+      "sha256": "1cca20dcfcf769f03c78b5761549304076e9e8edddcf60b097a084f92ff5ba66"
+    },
+    {
+      "file": "SHELF1.IMG",
+      "sha256": "05bb7f199ed0775d18a927fa872cb9b1c2d93f5c23c54347afaf8682c3ac1113"
+    },
+    {
+      "file": "SHELF2.IMG",
+      "sha256": "8ee31efc467c4af39908801e97485ca50228d409ff1d5d6df8b322c42d5b9a10"
+    },
+    {
+      "file": "TABLE.IMG",
+      "sha256": "b4ba89ac777e638a1f3de4572016c028cce07e69d8df172152cb813876bf0107"
+    },
+    {
+      "file": "BEAKERS3.IMG",
+      "sha256": "67544aca6f28680d54576ae50306bf4f3893d44eee25b2c8698b40a3c0f0e5ff"
+    },
+    {
+      "file": "WIZZ1.DFA",
+      "sha256": "741b28db817e7959a0d985a9721b362b2e7699db1a815bfd95bf71b7a3cc46ee"
+    },
+    {
+      "file": "MU_DOOR.IMG",
+      "sha256": "87932c5a1990b642c60d8c8ef1827890bccdb00ad721ef22090799425974d768"
+    },
+    {
+      "file": "NOBA.SET",
+      "sha256": "f484018c902d727c23bc1d1f7f9d8276ed079b324fca197c9b88920c596924ff"
+    }
+  ],
+  "limits": [
+    "Second MIF level is empty MAP1/FLOR, not another playable storey.",
+    "Crop contains connected hall/entry and shelves; isolated original(2,10) niche is not connected or implemented.",
+    "WIZZ1 ITEM15 is generic service wizard, not a canonical portrait of Thelen.",
+    "0x2836 is raised furniture with BOXSIDE6/NOBA, not a newly invented wall or passage."
+  ]
+}
