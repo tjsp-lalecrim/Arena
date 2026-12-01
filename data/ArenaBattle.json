@@ -519,6 +519,21 @@
         "hurt": 2,
         "defeat": 3
       }
+    },
+    "17": {
+      "file": "Arena_Combat_troll_v01",
+      "cell": [
+        256,
+        176
+      ],
+      "ground": 168,
+      "speed": 8,
+      "rows": {
+        "wait": 0,
+        "action": 1,
+        "hurt": 2,
+        "defeat": 3
+      }
     }
   }
 }

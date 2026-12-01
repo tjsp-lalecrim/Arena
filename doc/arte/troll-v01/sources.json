@@ -1,0 +1,176 @@
+{
+  "method": "Read-only original installation/GLOBAL.BSA, existing MIF/INF/CFA readers. No new DOS gameplay observation; originals remain ignored and are not packaged.",
+  "files": [
+    {
+      "name": "41418704.MIF",
+      "bytes": 11821,
+      "sha256": "e9e56471ab423a2cc35e5475ea761524ae0c480b491b9fdb34a3d29002071cc3"
+    },
+    {
+      "name": "LABRNTH2.INF",
+      "bytes": 3631,
+      "sha256": "026e26dd1a2c4e76ee59410ec5141dc146d01c40d01595453747944420a82cec"
+    },
+    {
+      "name": "TROLL1.CFA",
+      "bytes": 48606,
+      "sha256": "e75c573ee7d374d5476bf3fffdf47c9ca39c13acd951cd114715e98b69507e87"
+    },
+    {
+      "name": "TROLL2.CFA",
+      "bytes": 29766,
+      "sha256": "21ca9407b714810030df894199d59f30d30c4d5a88a60eb800250f87c78e503d"
+    },
+    {
+      "name": "TROLL3.CFA",
+      "bytes": 23425,
+      "sha256": "0577929274787901f1cbeabfadf5721461028fb6455fc9b7f76288f820aad224"
+    },
+    {
+      "name": "TROLL4.CFA",
+      "bytes": 29646,
+      "sha256": "59cc841a2a06c1d5a231f5b09692a545c94558d24f0a59600d3f2d12c98b065d"
+    },
+    {
+      "name": "TROLL5.CFA",
+      "bytes": 28645,
+      "sha256": "3596c95ffc37783bc89c2ce23472f0ba4acf256a721c53bdca6e40f1e8fb0d75"
+    },
+    {
+      "name": "TROLL6.CFA",
+      "bytes": 8604,
+      "sha256": "087cf856c5da1990e8e759e3c0c2a0210aa56b6f8abf2ad1fbc6ec94fab67823"
+    },
+    {
+      "name": "PAL.COL",
+      "bytes": 776,
+      "sha256": "e2ac903f3580024ed5a50b03066786a52d48558f2a326d898693803c9044641a"
+    }
+  ],
+  "animations": [
+    {
+      "name": "TROLL1.CFA",
+      "size": [
+        146,
+        94
+      ],
+      "frames": 12,
+      "bpp": 6
+    },
+    {
+      "name": "TROLL2.CFA",
+      "size": [
+        105,
+        100
+      ],
+      "frames": 8,
+      "bpp": 6
+    },
+    {
+      "name": "TROLL3.CFA",
+      "size": [
+        110,
+        96
+      ],
+      "frames": 8,
+      "bpp": 6
+    },
+    {
+      "name": "TROLL4.CFA",
+      "size": [
+        117,
+        90
+      ],
+      "frames": 8,
+      "bpp": 6
+    },
+    {
+      "name": "TROLL5.CFA",
+      "size": [
+        109,
+        86
+      ],
+      "frames": 8,
+      "bpp": 6
+    },
+    {
+      "name": "TROLL6.CFA",
+      "size": [
+        132,
+        85
+      ],
+      "frames": 3,
+      "bpp": 6
+    }
+  ],
+  "records": [
+    {
+      "level": 2,
+      "mapSize": [
+        100,
+        100
+      ],
+      "INF": "LABRNTH2.INF",
+      "flat": 37,
+      "alias": "TROLL.DFA",
+      "ITEM": 45,
+      "positions": [
+        [
+          20,
+          3
+        ],
+        [
+          61,
+          11
+        ],
+        [
+          61,
+          12
+        ],
+        [
+          40,
+          60
+        ],
+        [
+          42,
+          86
+        ],
+        [
+          42,
+          93
+        ]
+      ]
+    }
+  ],
+  "coordinates": "Raw MIF zero-based X=index%100,Y=floor(index/100); no adapted placement or reachability claimed.",
+  "executable": {
+    "creatureIndex": 13,
+    "name": "Troll",
+    "animationPattern": "troll@.cfa",
+    "hitPoints": [
+      75,
+      100
+    ],
+    "damage": [
+      10,
+      30
+    ]
+  },
+  "sources": [
+    {
+      "file": "doc/wiki/Arena_Monsters - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf",
+      "pages": [
+        21,
+        22
+      ],
+      "purpose": "Rendered appearance, regeneration/subdual/magic death/paralysis and original stats; loot unknown."
+    },
+    {
+      "file": "doc/arte/wraith-v01/sources.json",
+      "purpose": "Prior bounded Labyrinthian MAP1 census: six Troll and two Iron Golem records. Asset availability does not establish map access or distribution."
+    }
+  ],
+  "visualEvidence": "Broad hunched olive-green body, low head, shaggy rusty mane, large forearms, bent legs, gray shoulder/shin details, reddish wrist/waist bands and spiked mace visible in CFA views and rendered wiki. No Skyrim/Redguard/other-game source imported.",
+  "interpretation": "Fine fur/skin, materials of gray bands/plates, hand/foot details, lateral/overhead cameras, motion timing and polished dark-fantasy finish are project adaptations. No claim of exact canonical metal/tribe/armor affiliation.",
+  "regenerationLimit": "Wiki distinguishes physical subdual from true magical death and EXP; no timer/rate inferred. Technical fixed physical victory is isolated and must not silently become campaign behavior."
+}
