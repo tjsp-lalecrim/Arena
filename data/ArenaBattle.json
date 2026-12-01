@@ -474,6 +474,21 @@
         "hurt": 2,
         "defeat": 3
       }
+    },
+    "14": {
+      "file": "Arena_Combat_warrior_v01",
+      "cell": [
+        192,
+        160
+      ],
+      "ground": 152,
+      "speed": 8,
+      "rows": {
+        "wait": 0,
+        "action": 1,
+        "hurt": 2,
+        "defeat": 3
+      }
     }
   }
 }

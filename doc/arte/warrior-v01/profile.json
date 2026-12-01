@@ -1,0 +1,180 @@
+{
+  "file": "Arena_Combat_warrior_v01",
+  "cell": [
+    192,
+    160
+  ],
+  "ground": 152,
+  "version": "warrior-v01",
+  "actionMotion": "strike",
+  "motions": {
+    "idle": {
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            192,
+            160
+          ],
+          "duration": 24
+        },
+        {
+          "rect": [
+            192,
+            0,
+            192,
+            160
+          ],
+          "duration": 24
+        },
+        {
+          "rect": [
+            384,
+            0,
+            192,
+            160
+          ],
+          "duration": 24
+        },
+        {
+          "rect": [
+            576,
+            0,
+            192,
+            160
+          ],
+          "duration": 24
+        }
+      ],
+      "loop": true,
+      "impact": null
+    },
+    "strike": {
+      "frames": [
+        {
+          "rect": [
+            0,
+            160,
+            192,
+            160
+          ],
+          "duration": 12
+        },
+        {
+          "rect": [
+            192,
+            160,
+            192,
+            160
+          ],
+          "duration": 12
+        },
+        {
+          "rect": [
+            384,
+            160,
+            192,
+            160
+          ],
+          "duration": 10
+        },
+        {
+          "rect": [
+            576,
+            160,
+            192,
+            160
+          ],
+          "duration": 14
+        }
+      ],
+      "loop": false,
+      "impact": 2
+    },
+    "hurt": {
+      "frames": [
+        {
+          "rect": [
+            0,
+            320,
+            192,
+            160
+          ],
+          "duration": 7
+        },
+        {
+          "rect": [
+            192,
+            320,
+            192,
+            160
+          ],
+          "duration": 8
+        },
+        {
+          "rect": [
+            384,
+            320,
+            192,
+            160
+          ],
+          "duration": 9
+        },
+        {
+          "rect": [
+            576,
+            320,
+            192,
+            160
+          ],
+          "duration": 10
+        }
+      ],
+      "loop": false,
+      "impact": null
+    },
+    "defeat": {
+      "frames": [
+        {
+          "rect": [
+            0,
+            480,
+            192,
+            160
+          ],
+          "duration": 12
+        },
+        {
+          "rect": [
+            192,
+            480,
+            192,
+            160
+          ],
+          "duration": 14
+        },
+        {
+          "rect": [
+            384,
+            480,
+            192,
+            160
+          ],
+          "duration": 16
+        },
+        {
+          "rect": [
+            576,
+            480,
+            192,
+            160
+          ],
+          "duration": 22
+        }
+      ],
+      "loop": false,
+      "impact": null
+    }
+  }
+}
