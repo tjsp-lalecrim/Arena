@@ -72,3 +72,4 @@ require('./build-fang-cells.cjs')();
 require('./build-snow-wolf.cjs')();
 require('./build-ice-golem.cjs')();
 require('./build-warrior.cjs')();
+require('./build-wraith.cjs')();
