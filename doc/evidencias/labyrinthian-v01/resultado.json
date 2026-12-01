@@ -1,0 +1,58 @@
+{
+  "baseline": "bea7576",
+  "browser": "158.0.8127.89",
+  "map": 23,
+  "tileset": 15,
+  "cases": [
+    {
+      "id": "labyrinthian.sample.31.9",
+      "bothDirections": true,
+      "closeOverPlayerBlocked": true,
+      "poses": [
+        [
+          17,
+          21
+        ],
+        [
+          14,
+          21
+        ],
+        [
+          10,
+          21
+        ]
+      ]
+    },
+    {
+      "id": "labyrinthian.sample.20.10",
+      "bothDirections": true,
+      "closeOverPlayerBlocked": true,
+      "poses": [
+        [
+          45,
+          22
+        ],
+        [
+          45,
+          25
+        ],
+        [
+          45,
+          29
+        ]
+      ]
+    }
+  ],
+  "checks": [
+    "Maps1–22, campaign/quest/items/enemies/loot and prior tilesets unchanged.",
+    "Four reconstruction entry points stable, including Fortress sample.",
+    "Actual hub route; both source doors by keyboard and pointer, both directions, independent states and no closing over player.",
+    "Four wall faces/corners and clear3tile hall boundaries collide coherently.",
+    "RAM restores position/doors/actor/quest/inventory; normal slots blocked, isolated storage untouched.",
+    "Wraith/Troll reused solely as scale/contrast references; no campaign placements or battle changes.",
+    "Existing Fortress/architecture routes retain their materials; no page/resource errors."
+  ],
+  "errors": [],
+  "missing": [],
+  "limits": "Two detached source clips and material board; crop boundaries are technical, not original solid walls. Shared walls3→5 only in sample. No MQ03 activation, chasm mechanics, quest door conditions or visual approval; M02 open."
+}
