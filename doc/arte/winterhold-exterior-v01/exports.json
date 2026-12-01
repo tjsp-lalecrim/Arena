@@ -1,0 +1,336 @@
+{
+  "tileSize": 48,
+  "sheet": "Arena_Winterhold_V01_C",
+  "props": "Arena_Winterhold_V01_D",
+  "tilesetId": 16,
+  "tiles": {
+    "road.0": 256,
+    "road.1": 257,
+    "road.2": 258,
+    "road.3": 259,
+    "walk.0": 260,
+    "walk.1": 261,
+    "walk.2": 262,
+    "walk.3": 263,
+    "grass.0": 264,
+    "grass.1": 265,
+    "grass.2": 266,
+    "grass.3": 267,
+    "snowwalk.0": 268,
+    "snowwalk.1": 269,
+    "snowwalk.2": 270,
+    "snowwalk.3": 271,
+    "snowgrass.0": 272,
+    "snowgrass.1": 273,
+    "snowgrass.2": 274,
+    "snowgrass.3": 275,
+    "snowroad.0": 276,
+    "snowroad.1": 277,
+    "snowroad.2": 278,
+    "snowroad.3": 279,
+    "timber.cap.plain": 280,
+    "timber.cap.left": 281,
+    "timber.cap.right": 282,
+    "timber.upper.plain": 283,
+    "timber.upper.left": 284,
+    "timber.upper.right": 285,
+    "timber.lower.plain": 286,
+    "timber.lower.left": 287,
+    "timber.lower.right": 288,
+    "plinth.cap.plain": 289,
+    "plinth.cap.left": 290,
+    "plinth.cap.right": 291,
+    "plinth.upper.plain": 292,
+    "plinth.upper.left": 293,
+    "plinth.upper.right": 294,
+    "plinth.lower.plain": 295,
+    "plinth.lower.left": 296,
+    "plinth.lower.right": 297,
+    "stone.cap.plain": 298,
+    "stone.cap.left": 299,
+    "stone.cap.right": 300,
+    "stone.upper.plain": 301,
+    "stone.upper.left": 302,
+    "stone.upper.right": 303,
+    "stone.lower.plain": 304,
+    "stone.lower.left": 305,
+    "stone.lower.right": 306,
+    "guild.cap.plain": 307,
+    "guild.cap.left": 308,
+    "guild.cap.right": 309,
+    "guild.upper.plain": 310,
+    "guild.upper.left": 311,
+    "guild.upper.right": 312,
+    "guild.lower.plain": 313,
+    "guild.lower.left": 314,
+    "guild.lower.right": 315,
+    "city.cap.plain": 316,
+    "city.cap.left": 317,
+    "city.cap.right": 318,
+    "city.upper.plain": 319,
+    "city.upper.left": 320,
+    "city.upper.right": 321,
+    "city.lower.plain": 322,
+    "city.lower.left": 323,
+    "city.lower.right": 324,
+    "solid": 383
+  },
+  "cells": [
+    "road.0",
+    "road.1",
+    "road.2",
+    "road.3",
+    "walk.0",
+    "walk.1",
+    "walk.2",
+    "walk.3",
+    "grass.0",
+    "grass.1",
+    "grass.2",
+    "grass.3",
+    "snowwalk.0",
+    "snowwalk.1",
+    "snowwalk.2",
+    "snowwalk.3",
+    "snowgrass.0",
+    "snowgrass.1",
+    "snowgrass.2",
+    "snowgrass.3",
+    "snowroad.0",
+    "snowroad.1",
+    "snowroad.2",
+    "snowroad.3",
+    "timber.cap.plain",
+    "timber.cap.left",
+    "timber.cap.right",
+    "timber.upper.plain",
+    "timber.upper.left",
+    "timber.upper.right",
+    "timber.lower.plain",
+    "timber.lower.left",
+    "timber.lower.right",
+    "plinth.cap.plain",
+    "plinth.cap.left",
+    "plinth.cap.right",
+    "plinth.upper.plain",
+    "plinth.upper.left",
+    "plinth.upper.right",
+    "plinth.lower.plain",
+    "plinth.lower.left",
+    "plinth.lower.right",
+    "stone.cap.plain",
+    "stone.cap.left",
+    "stone.cap.right",
+    "stone.upper.plain",
+    "stone.upper.left",
+    "stone.upper.right",
+    "stone.lower.plain",
+    "stone.lower.left",
+    "stone.lower.right",
+    "guild.cap.plain",
+    "guild.cap.left",
+    "guild.cap.right",
+    "guild.upper.plain",
+    "guild.upper.left",
+    "guild.upper.right",
+    "guild.lower.plain",
+    "guild.lower.left",
+    "guild.lower.right",
+    "city.cap.plain",
+    "city.cap.left",
+    "city.cap.right",
+    "city.upper.plain",
+    "city.upper.left",
+    "city.upper.right",
+    "city.lower.plain",
+    "city.lower.left",
+    "city.lower.right"
+  ],
+  "objects": {
+    "civilDoor": {
+      "rect": [
+        384,
+        0,
+        48,
+        96
+      ],
+      "masterCell": 0,
+      "alphaCrop": [
+        128,
+        27,
+        339,
+        418
+      ]
+    },
+    "guildDoor": {
+      "rect": [
+        480,
+        0,
+        48,
+        96
+      ],
+      "masterCell": 1,
+      "alphaCrop": [
+        112,
+        27,
+        332,
+        417
+      ]
+    },
+    "guildWindow": {
+      "rect": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "masterCell": 2,
+      "alphaCrop": [
+        33,
+        103,
+        411,
+        331
+      ]
+    },
+    "civilWindow": {
+      "rect": [
+        96,
+        0,
+        96,
+        96
+      ],
+      "masterCell": 3,
+      "alphaCrop": [
+        34,
+        105,
+        411,
+        331
+      ]
+    },
+    "closedWindow": {
+      "rect": [
+        192,
+        0,
+        96,
+        96
+      ],
+      "masterCell": 7,
+      "alphaCrop": [
+        71,
+        89,
+        374,
+        377
+      ]
+    },
+    "gateLeft": {
+      "rect": [
+        0,
+        144,
+        144,
+        144
+      ],
+      "masterCell": 4,
+      "alphaCrop": [
+        98,
+        41,
+        379,
+        416
+      ]
+    },
+    "gateRight": {
+      "rect": [
+        144,
+        144,
+        144,
+        144
+      ],
+      "masterCell": 5,
+      "alphaCrop": [
+        65,
+        42,
+        345,
+        416
+      ]
+    },
+    "guildBanner": {
+      "rect": [
+        288,
+        144,
+        96,
+        96
+      ],
+      "masterCell": 6,
+      "alphaCrop": [
+        40,
+        29,
+        402,
+        429
+      ]
+    },
+    "curbMasks": {
+      "rect": [
+        0,
+        336,
+        384,
+        96
+      ],
+      "bits": "N1,E2,S4,W8",
+      "method": "Deterministic independent edge overlay; no embedded floor, physical footprint or new generated material."
+    }
+  },
+  "reuse": {
+    "snow": "Fortress master cell1; new urban snow consumer, artistic compatibility only",
+    "cityWall": "Stonekeep CASK export; provisional compatible dark block wall, not exact CITYWALL original"
+  },
+  "sampling": "4x2 master,2.5% inset; periodic96x96 fields;48x96 wall strip; wood framing composed separately; caps derived from upper wall. Transparent fittings trimmed with12alpha threshold for bounds only, alpha preserved; aspect fitted without stretching.",
+  "files": [
+    {
+      "path": "art/masters/winterhold-exterior-v01/materials.png",
+      "sha256": "16b2397d25e4fbdf8bac45a28bedf84bda7d08c1a5c76f6226769195678e2489",
+      "size": [
+        1774,
+        887
+      ]
+    },
+    {
+      "path": "art/masters/winterhold-exterior-v01/fittings.png",
+      "sha256": "0d39f8722e1e4b36b9cc15f19d466fc338733502240930860d834d08542c58a2",
+      "size": [
+        1774,
+        887
+      ]
+    },
+    {
+      "path": "img/tilesets/Arena_Winterhold_V01_C.png",
+      "sha256": "08aa5e713da7d5c9f24a0c2a21d76ea8513519ef2de4ac75dbef6af9e78f268a",
+      "size": [
+        384,
+        768
+      ]
+    },
+    {
+      "path": "img/tilesets/Arena_Winterhold_V01_D.png",
+      "sha256": "18563f8e43e4e38aa62b09b767ba501e0f455a36e538f78c951b2a58f346d389",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "art/masters/fortress-ice-v01/materials-source.png",
+      "sha256": "7886271053629e41b7198b5bbb6ab6257171dc77b84bee3947d96c14dc8985fc",
+      "size": [
+        1448,
+        1086
+      ]
+    },
+    {
+      "path": "img/tilesets/Arena_Stonekeep_KL_V01_D.png",
+      "sha256": "6c6535107750a0ba7b6e6303b8695be784efce47b9b5f716b5925dc25ec23e49",
+      "size": [
+        384,
+        768
+      ]
+    }
+  ]
+}

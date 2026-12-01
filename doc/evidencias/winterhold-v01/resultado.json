@@ -1,0 +1,79 @@
+{
+  "baseline": "73e5973",
+  "browser": "158.0.8127.89",
+  "map": 24,
+  "tileset": 16,
+  "sourceCrop": [
+    60,
+    3,
+    84,
+    17
+  ],
+  "routeStepsOneWay": 23,
+  "cases": [
+    {
+      "original": [
+        53,
+        11
+      ],
+      "side": 8,
+      "approach": [
+        45,
+        25
+      ],
+      "keyboard": true,
+      "pointer": true,
+      "blockedInterior": true
+    },
+    {
+      "original": [
+        47,
+        8
+      ],
+      "side": 2,
+      "approach": [
+        63,
+        20
+      ],
+      "keyboard": true,
+      "pointer": true,
+      "blockedInterior": true
+    },
+    {
+      "original": [
+        65,
+        6
+      ],
+      "side": 4,
+      "approach": [
+        7,
+        12
+      ],
+      "keyboard": true,
+      "pointer": true,
+      "blockedInterior": true
+    }
+  ],
+  "checks": [
+    "Rihad reconstruction hash matches prior pipeline; Winterhold CITYW1/MCN/MCS/Guild DMU MENU2 verified from original bytes.",
+    "MAP1 solid footprints and3tile scale preserved; no street narrowing or invented city connections.",
+    "Five generator entry points idempotent; Map001–023, tilesets0–15 and campaign/quest/battle/items untouched.",
+    "Actual hub, front/lateral/Guild by keyboard and pointer; absent interiors clearly reported, no transfer.",
+    "Street route Guild/front walked in both directions at normal speed; material board, suspended emblem and wall collisions inspected.",
+    "RAM restores position/actor/quest/inventory; normal slots blocked, isolated localStorage untouched.",
+    "Desktop square/wide framing and full48px overview captured; previous three RAM routes retain materials."
+  ],
+  "thinWallExceptions": [
+    {
+      "view": [
+        63,
+        15
+      ],
+      "side": 2,
+      "reason": "Two opposed exposed sides in a3tile cell: cannot fit two2tile faces plus cap; keep provisional source footprint."
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "limits": "Source-based exterior clip and detached snow/gate board; no MQ03 activation, weather system, interior selection or visual approval. M02 stays open."
+}
