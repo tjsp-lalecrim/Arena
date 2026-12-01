@@ -1,0 +1,25 @@
+{
+  "tool": "Built-in ImageGen; deterministic Pillow export",
+  "status": "Avaliação visual adiada; MQ03 inativa; M02 aberto",
+  "prompts": [
+    {
+      "master": "art/masters/winterhold-exterior-v01/materials.png",
+      "reference": "tmp/winterhold-exterior/materials-reference.png",
+      "role": "Original material evidence, not an edit target",
+      "prompt": "Game asset texture master for The Elder Scrolls Arena Winterhold modular exterior, stylized-concept dark fantasy realistic painted material finish, high definition, NOT pixel art. Reference image is ORIGINAL TEXTURE EVIDENCE only; retain distinctive palette/materials. Produce exactly 8 SQUARE seamless material swatches in a mathematically regular FOUR COLUMN TWO ROW grid filling entire canvas, no padding, no labels, no borders, no scene, no objects, no perspective. Row1 left to right: (1) NROAD weathered grey uneven cobbled stone street, medium grey not black, (2) NSIDWALK large square grey paving slabs with narrow dark joints in a regular aligned grid, (3) NGRASS dark green coarse grass/earth with sparse ochre flecks, (4) SSIDWALK same large square slabs lightly snow covered, icy pale grey-blue but joints legible. Row2: (5) MBS1/MBS2 plain cool ivory rough plaster ONLY, no beams/window/door, (6) DBS1 warm dark reddish brown aged wooden planks grain, no iron hardware or door silhouette, (7) MBS3 charcoal grey long irregular masonry blocks with thin mortar and very sparse muted green crevice moss, (8) MMUGUILD deep teal-blue green rectangular dressed brick courses, subtle worn luminous blue flecks but NOT crystalline ice. Swatches perpendicular orthographic material elevations/top down as appropriate, uniform neutral diffuse lighting, no directional shadow gradients, no vignette, no spotlight, no raised edges. Scale consistent with 48px tile engine: masonry legible at 48px. No Nordic ruins, no thatched/shingle roofs, no snow covered walls, no characters, no text/symbols. Original source low resolution is not a quality limit. Each cell must tile in both directions. Layout exactly4x2, all cells equal."
+    },
+    {
+      "master": "art/masters/winterhold-exterior-v01/fittings.png",
+      "reference": "tmp/winterhold-exterior/fittings-reference.png",
+      "role": "Original fitting evidence, not an edit target",
+      "prompt": "Transparent 4 column x 2 row game asset MASTER SHEET, exactly eight SEPARATE non-touching frontal orthographic cutout fittings, uniform cells, generous transparent gutter and margins. Use provided original Arena MCN materials reference for identity, and dark fantasy finely painted realistic finish at high definition, not pixel art. No walls, no floor, no backdrop, NO labels or letters. View perpendicular front ELEVATION, no isometric perspective; runtime will project onto walls. TOP ROW left to right: (1) tall narrow warm reddish dark brown plank civilian door with three dark iron horizontal straps and simple iron ring; (2) tall narrow golden ochre four recessed panel Mages Guild door, reddish brown frame, tiny bottom brass slot, correct rectangular proportions from DMU; (3) square golden lattice leaded bright glass window with symmetric brown open wooden shutters from MMUGUILD#1; (4) square white diamond leaded window with blue-grey open shutters from MBS1#3. BOTTOM ROW left to right: (5) LEFT half of paired city gate: grey masonry arch half curving upward toward right, dark red-brown planked gate leaf below, iron strap, small abstract gold cross-like ornament matching DLGT, (6) RIGHT complementary half of same gate, matching arch depth/stone/leaf (DRGT), pair joins at center without inconsistent scale; (7) hanging deep burgundy pentagonal Mages Guild banner bearing the original stylized gold-and-dark EYE emblem with narrow gold scrolling horizontal hanger, no text, NOT a dragon, no invented runes (TMU); (8) a square pair of CLOSED brown timber window shutters with subtle horizontal slats and crossbar, no surrounding masonry, corresponding to MMUGUILD closed shutter variant. All assets consistent scale/style/materials neutral cool diffuse illumination, clean alpha edges and REAL transparent background. No new symbols, no characters, no Scandinavian ruin scenery, no crest not present in reference. Items centered individually with complete silhouette, eight objects only. Preserve open gaps, eight separate equal cells, transparent surroundings; don't draw checkerboard."
+    }
+  ],
+  "adaptations": [
+    "High definition dark fantasy interpretation; source pixel resolution is not retained.",
+    "No later ruined Skyrim city, no unproven pitched/shingled roofs or perennial snow.",
+    "Independent fittings projected with the accepted provisional four-direction geometry; source front elevation is not rotated into a side door.",
+    "Gate ornament shapes follow DLGT/DRGT; no race, religious meaning or ownership inferred.",
+    "Snow compatibility reuse from Fortress is artistic, not original resource equality."
+  ]
+}

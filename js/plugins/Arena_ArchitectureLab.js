@@ -1,7 +1,7 @@
 /*:
- * @plugindesc v0.3.0 Arquitetura RAM e materiais de Fortress of Ice/Labyrinthian.
+ * @plugindesc v0.4.0 Arquitetura RAM e materiais de Fortress/Labyrinthian/Winterhold.
  * @author Codex
- * @help Após DebugHub/Continuation. Somente Map019/020/022/023 com sessão RAM ativa.
+ * @help Após DebugHub/Continuation. Somente Map019/020/022/023/024 com sessão RAM ativa.
  * Texturas existentes em planos geométricos; nenhuma pintura/asset de Zelda.
  * Esc: pontos, RAM e título. Não modifica mapas/saves/regras da campanha.
  */
@@ -9,9 +9,10 @@ var ArenaArchitectureLab;
 (function(){'use strict';
  DataManager._databaseFiles.push({name:'$arenaArchitectureLab',src:'ArenaArchitectureLab.json'});
  var database=DataManager.isDatabaseLoaded;DataManager.isDatabaseLoaded=function(){if(!database.apply(this,arguments))return false;
-  var c=$arenaArchitectureLab;if(!c||c.version!==1||c.mapIds.join(',')!=='19,20,22,23'||!$dataMapInfos[19]||!$dataMapInfos[20]||!$dataTilesets[12]||!c.materials||c.materials.threshold!==268||c.entry.mapId!==19)throw Error('Arquitetura RAM: configuração/mapas técnicos inválidos.');
+  var c=$arenaArchitectureLab;if(!c||c.version!==1||c.mapIds.join(',')!=='19,20,22,23,24'||!$dataMapInfos[19]||!$dataMapInfos[20]||!$dataTilesets[12]||!c.materials||c.materials.threshold!==268||c.entry.mapId!==19)throw Error('Arquitetura RAM: configuração/mapas técnicos inválidos.');
   if(!c.fortress||c.fortress.version!==1||c.fortress.mapId!==22||c.fortress.tilesetId!==14||c.fortress.entry.mapId!==22||!$dataMapInfos[22]||!$dataTilesets[14]||$dataTilesets[14].tilesetNames[6]!=='Arena_Fortress_Ice_V01_C')throw Error('Fortress RAM: Map022/Tileset14/configuração incompatíveis.');
-  if(!c.labyrinthian||c.labyrinthian.version!==1||c.labyrinthian.mapId!==23||c.labyrinthian.tilesetId!==15||c.labyrinthian.entry.mapId!==23||!$dataMapInfos[23]||!$dataTilesets[15]||$dataTilesets[15].tilesetNames[6]!=='Arena_Labyrinthian_V01_C')throw Error('Labyrinthian RAM: Map023/Tileset15/configuração incompatíveis.');return true;
+  if(!c.labyrinthian||c.labyrinthian.version!==1||c.labyrinthian.mapId!==23||c.labyrinthian.tilesetId!==15||c.labyrinthian.entry.mapId!==23||!$dataMapInfos[23]||!$dataTilesets[15]||$dataTilesets[15].tilesetNames[6]!=='Arena_Labyrinthian_V01_C')throw Error('Labyrinthian RAM: Map023/Tileset15/configuração incompatíveis.');
+  if(!c.winterhold||c.winterhold.version!==1||c.winterhold.mapId!==24||c.winterhold.tilesetId!==16||c.winterhold.entry.mapId!==24||!$dataMapInfos[24]||!$dataTilesets[16]||$dataTilesets[16].tilesetNames[6]!=='Arena_Winterhold_V01_C'||$dataTilesets[16].tilesetNames[7]!=='Arena_Winterhold_V01_D')throw Error('Winterhold RAM: Map024/Tileset16/configuração incompatíveis.');return true;
  };
  function here(){return window.$gameMap&&window.$arenaArchitectureLab&&ArenaContinuation.labActive()&&$arenaArchitectureLab.mapIds.indexOf($gameMap.mapId())>=0;}
  function state(){return $gameSystem._arenaArchitectureDoors||($gameSystem._arenaArchitectureDoors={});}
@@ -24,6 +25,7 @@ var ArenaArchitectureLab;
   start:function(){return ArenaDebugHub.enabled()&&ArenaContinuation.previewArrival($arenaArchitectureLab.entry,true);},
   startFortress:function(){return ArenaDebugHub.enabled()&&ArenaContinuation.previewArrival($arenaArchitectureLab.fortress.entry,true);},
   startLabyrinthian:function(){return ArenaDebugHub.enabled()&&ArenaContinuation.previewArrival($arenaArchitectureLab.labyrinthian.entry,true);},
+  startWinterhold:function(){return ArenaDebugHub.enabled()&&ArenaContinuation.previewArrival($arenaArchitectureLab.winterhold.entry,true);},
   toggle:function(id){if(!here())return false;var d=spec().doors.filter(function(d){return d.id===id;})[0];if(!d)return false;
    var r=d.rect;if(state()[id]&&$gamePlayer.x>=r[0]&&$gamePlayer.x<r[2]&&$gamePlayer.y>=r[1]&&$gamePlayer.y<r[3]){SoundManager.playBuzzer();return false;}
    state()[id]=!state()[id];sync();SoundManager.playOk();return true;},
@@ -97,6 +99,14 @@ var ArenaArchitectureLab;
     var beam=new Bitmap(w,10);if(!seg.frameOnly){beam.blt(texture,0,0,48,10,0,0,w,10);if(colors)beam.fillAll('#78619b');warp(beams._context,beam,sub(q,0,1,0,10/96));}
     dispose(frame);dispose(beam);
   });
+  // Optional urban boundary consumer; continuous2row faces remain wholly in
+  // existing solids. Miter only at corners, not at every texture repetition.
+  (spec().winterholdFaces||[]).forEach(function(s){var tex=new Bitmap(48,96),panel=new Bitmap(144,96);tile(tex,self.atlas,s.upper,0,0);tile(tex,self.atlas,s.lower,0,48);for(var x=0;x<3;x++)panel.blt(tex,0,0,48,96,x*48,0);warp(wall._context,panel,s.q.map(function(p){return[p[0]*48,p[1]*48];}));dispose(tex);dispose(panel);});
+  // Window fittings share the wall's projection, never a cut floor/collider.
+  (spec().winterholdWindows||[]).forEach(function(s){var surface=(spec().winterholdFaces||[]).filter(function(f){return f.cell.join()===s.source.view.join()&&f.side===s.side;})[0];if(!surface)return;
+   var side={2:'S',4:'W',6:'E',8:'N'}[s.side],f={},r=s.rect,src=s.object,win=new Bitmap(64,96);f[side]=surface.q.map(function(p){return[p[0]*48,p[1]*48];});var q=MVArchitecturePlanes.entryPlane({faces:f},{side:side,center:(s.side===2||s.side===8?r[0]:r[1])+1.5},64);
+   win.blt(self.urban,src[0],src[1],src[2],src[3],4,8,56,72);warp(wall._context,win,q);dispose(win);
+  });
   // Dry-pit detail only: inset rock faces remain INSIDE its blocked footprint.
   // This is not a fall, jump, swimming or Passwall implementation.
   (spec().pits||[]).forEach(function(p){var r=p.rect.map(function(v){return v*48;}),a=12,cut=new Bitmap(48,48);tile(cut,self.atlas,m.pit,0,0);floor.fillRect(r[0],r[1],r[2]-r[0],r[3]-r[1],'#121820');
@@ -141,4 +151,5 @@ var ArenaArchitectureLab;
  ArenaDebugHub.register({symbol:'arenaArchitectureLab',name:'Rihad · arquitetura 4 direções (RAM)',category:'campaign',description:'Paredes e portas na mesma projeção; exterior e cópia das duas fachadas laterais. Esc: pontos e RAM. Não altera a campanha.',saving:'Somente RAM · slots pessoais bloqueados'},ArenaArchitectureLab.start);
  ArenaDebugHub.register({symbol:'arenaFortressMaterials',name:'M03 · Fortress of Ice · materiais (RAM)',category:'campaign',description:'Aposento/corredor do N1 e detalhe do poço seco do N2. Esc: pontos, RAM e título. Sem campanha MQ03 ou novos combates.',saving:'Somente RAM · slots pessoais bloqueados'},ArenaArchitectureLab.startFortress);
  ArenaDebugHub.register({symbol:'arenaLabyrinthianMaterials',name:'M03 · Labyrinthian · materiais (RAM)',category:'campaign',description:'Recortes do N2 com entrada frontal/lateral e materiais básicos dos dois níveis. Esc: pontos e RAM; sem ativar MQ03.',saving:'Somente RAM · slots pessoais bloqueados'},ArenaArchitectureLab.startLabyrinthian);
+ ArenaDebugHub.register({symbol:'arenaWinterholdExterior',name:'M03 · Winterhold · exterior (RAM)',category:'campaign',description:'Quarteirão original da Mages Guild: rua, fachadas e entradas. Esc: pontos, variantes de neve e RAM. MQ03 inativa.',saving:'Somente RAM · slots pessoais bloqueados'},ArenaArchitectureLab.startWinterhold);
 })();
