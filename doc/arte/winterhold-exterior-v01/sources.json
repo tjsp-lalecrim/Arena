@@ -1,0 +1,1206 @@
+{
+  "name": "Winterhold",
+  "province": 2,
+  "local": 2,
+  "globalID": 66,
+  "point": [
+    244,
+    17
+  ],
+  "worldPoint": [
+    182,
+    26
+  ],
+  "terrainPixel": 250,
+  "climate": "M",
+  "fallback": [
+    182,
+    36,
+    10
+  ],
+  "seed": 15990801,
+  "coastal": true,
+  "variant": 0,
+  "base": "CITYW1.MIF",
+  "size": [
+    128,
+    128
+  ],
+  "start": [
+    3,
+    3
+  ],
+  "reserved": [
+    29,
+    33,
+    34,
+    35
+  ],
+  "blocks": [
+    {
+      "slot": 0,
+      "type": "BS",
+      "file": "BSBD10C.MIF",
+      "offset": [
+        3,
+        3
+      ]
+    },
+    {
+      "slot": 1,
+      "type": "BS",
+      "file": "BSBD4B.MIF",
+      "offset": [
+        23,
+        3
+      ]
+    },
+    {
+      "slot": 2,
+      "type": "MG",
+      "file": "MGBD2A.MIF",
+      "offset": [
+        43,
+        3
+      ]
+    },
+    {
+      "slot": 3,
+      "type": "BS",
+      "file": "BSBD1C.MIF",
+      "offset": [
+        63,
+        3
+      ]
+    },
+    {
+      "slot": 4,
+      "type": "BS",
+      "file": "BSBD1B.MIF",
+      "offset": [
+        83,
+        3
+      ]
+    },
+    {
+      "slot": 5,
+      "type": "TS",
+      "file": "TSBD9D.MIF",
+      "offset": [
+        103,
+        3
+      ]
+    },
+    {
+      "slot": 6,
+      "type": "BS",
+      "file": "BSBD6D.MIF",
+      "offset": [
+        3,
+        23
+      ]
+    },
+    {
+      "slot": 7,
+      "type": "NB",
+      "file": "NBBD6D.MIF",
+      "offset": [
+        23,
+        23
+      ]
+    },
+    {
+      "slot": 8,
+      "type": "BS",
+      "file": "BSBD11A.MIF",
+      "offset": [
+        43,
+        23
+      ]
+    },
+    {
+      "slot": 9,
+      "type": "BS",
+      "file": "BSBD2D.MIF",
+      "offset": [
+        63,
+        23
+      ]
+    },
+    {
+      "slot": 10,
+      "type": "NB",
+      "file": "NBBD8B.MIF",
+      "offset": [
+        83,
+        23
+      ]
+    },
+    {
+      "slot": 11,
+      "type": "BS",
+      "file": "BSBD11A.MIF",
+      "offset": [
+        103,
+        23
+      ]
+    },
+    {
+      "slot": 12,
+      "type": "NB",
+      "file": "NBBD1D.MIF",
+      "offset": [
+        3,
+        43
+      ]
+    },
+    {
+      "slot": 13,
+      "type": "BS",
+      "file": "BSBD3D.MIF",
+      "offset": [
+        23,
+        43
+      ]
+    },
+    {
+      "slot": 14,
+      "type": "NB",
+      "file": "NBBD1C.MIF",
+      "offset": [
+        43,
+        43
+      ]
+    },
+    {
+      "slot": 15,
+      "type": "NB",
+      "file": "NBBD7D.MIF",
+      "offset": [
+        63,
+        43
+      ]
+    },
+    {
+      "slot": 16,
+      "type": "NB",
+      "file": "NBBD5D.MIF",
+      "offset": [
+        83,
+        43
+      ]
+    },
+    {
+      "slot": 17,
+      "type": "EQ",
+      "file": "EQBD6C.MIF",
+      "offset": [
+        103,
+        43
+      ]
+    },
+    {
+      "slot": 18,
+      "type": "BS",
+      "file": "BSBD15C.MIF",
+      "offset": [
+        3,
+        63
+      ]
+    },
+    {
+      "slot": 19,
+      "type": "BS",
+      "file": "BSBD17D.MIF",
+      "offset": [
+        23,
+        63
+      ]
+    },
+    {
+      "slot": 20,
+      "type": "TV",
+      "file": "TVBD10B.MIF",
+      "offset": [
+        43,
+        63
+      ]
+    },
+    {
+      "slot": 21,
+      "type": "TP",
+      "file": "TPBD7B.MIF",
+      "offset": [
+        63,
+        63
+      ]
+    },
+    {
+      "slot": 22,
+      "type": "BS",
+      "file": "BSBD2B.MIF",
+      "offset": [
+        83,
+        63
+      ]
+    },
+    {
+      "slot": 23,
+      "type": "TP",
+      "file": "TPBD8D.MIF",
+      "offset": [
+        103,
+        63
+      ]
+    },
+    {
+      "slot": 24,
+      "type": "TV",
+      "file": "TVBD1A.MIF",
+      "offset": [
+        3,
+        83
+      ]
+    },
+    {
+      "slot": 25,
+      "type": "BS",
+      "file": "BSBD15A.MIF",
+      "offset": [
+        23,
+        83
+      ]
+    },
+    {
+      "slot": 26,
+      "type": "BS",
+      "file": "BSBD4B.MIF",
+      "offset": [
+        43,
+        83
+      ]
+    },
+    {
+      "slot": 27,
+      "type": "TP",
+      "file": "TPBD2D.MIF",
+      "offset": [
+        63,
+        83
+      ]
+    },
+    {
+      "slot": 28,
+      "type": "BS",
+      "file": "BSBD16C.MIF",
+      "offset": [
+        83,
+        83
+      ]
+    },
+    {
+      "slot": 29,
+      "file": "reserved"
+    },
+    {
+      "slot": 30,
+      "type": "TP",
+      "file": "TPBD1B.MIF",
+      "offset": [
+        3,
+        103
+      ]
+    },
+    {
+      "slot": 31,
+      "type": "TV",
+      "file": "TVBD7B.MIF",
+      "offset": [
+        23,
+        103
+      ]
+    },
+    {
+      "slot": 32,
+      "type": "BS",
+      "file": "BSBD5B.MIF",
+      "offset": [
+        43,
+        103
+      ]
+    },
+    {
+      "slot": 33,
+      "file": "reserved"
+    },
+    {
+      "slot": 34,
+      "file": "reserved"
+    },
+    {
+      "slot": 35,
+      "file": "reserved"
+    }
+  ],
+  "method": "Rihad deterministic urban reconstruction cross-check; static installed bytes, no DOS observation. Climate fallback follows OpenTESArena WorldMapTerrain.getFailSafeAt, city filename selection ArenaCityUtils.",
+  "sourceURLs": [
+    "https://github.com/afritz1/OpenTESArena/blob/main/OpenTESArena/src/World/ArenaCityUtils.cpp",
+    "https://github.com/afritz1/OpenTESArena/blob/main/OpenTESArena/src/Assets/BinaryAssetLibrary.cpp"
+  ],
+  "registry": [
+    {
+      "resource": "NROAD.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "NSIDWALK.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "NGRASS.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "NGRATE.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "NBRIDGE.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "DEQ.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "TEQ.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "MEQUIP.SET",
+      "frame": 0
+    },
+    {
+      "resource": "MEQUIP.SET",
+      "frame": 1
+    },
+    {
+      "resource": "MEQUIP.SET",
+      "frame": 2
+    },
+    {
+      "resource": "DTAV.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "TTAV.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "SEAWALL.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "MTAVERN.SET",
+      "frame": 0
+    },
+    {
+      "resource": "MTAVERN.SET",
+      "frame": 1
+    },
+    {
+      "resource": "MTAVERN.SET",
+      "frame": 2
+    },
+    {
+      "resource": "DMU.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "TMU.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "MMUGUILD.SET",
+      "frame": 0
+    },
+    {
+      "resource": "MMUGUILD.SET",
+      "frame": 1
+    },
+    {
+      "resource": "MMUGUILD.SET",
+      "frame": 2
+    },
+    {
+      "resource": "MMUGUILD.SET",
+      "frame": 3
+    },
+    {
+      "resource": "MMUGUILD.SET",
+      "frame": 4
+    },
+    {
+      "resource": "DTEP.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "TTEP.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "MTEMPLE.SET",
+      "frame": 0
+    },
+    {
+      "resource": "MTEMPLE.SET",
+      "frame": 1
+    },
+    {
+      "resource": "MTEMPLE.SET",
+      "frame": 2
+    },
+    {
+      "resource": "MTEMPLE.SET",
+      "frame": 3
+    },
+    {
+      "resource": "MTEMPLE.SET",
+      "frame": 4
+    },
+    {
+      "resource": "DBS1.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "MBS1.SET",
+      "frame": 0
+    },
+    {
+      "resource": "MBS1.SET",
+      "frame": 1
+    },
+    {
+      "resource": "MBS1.SET",
+      "frame": 2
+    },
+    {
+      "resource": "MBS1.SET",
+      "frame": 3
+    },
+    {
+      "resource": "DBS2.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "MBS2.SET",
+      "frame": 0
+    },
+    {
+      "resource": "MBS2.SET",
+      "frame": 1
+    },
+    {
+      "resource": "MBS2.SET",
+      "frame": 2
+    },
+    {
+      "resource": "MBS2.SET",
+      "frame": 3
+    },
+    {
+      "resource": "DBS3.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "MBS3.SET",
+      "frame": 0
+    },
+    {
+      "resource": "MBS3.SET",
+      "frame": 1
+    },
+    {
+      "resource": "MBS3.SET",
+      "frame": 2
+    },
+    {
+      "resource": "DLGT.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "DRGT.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "CITYWALL.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "LAUNDRY.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "LAUNDRY1.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "LAUNDRY2.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "MGATE.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "BK01PAL.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "BK02PAL.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "DNB1.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "MNOBLE.SET",
+      "frame": 0
+    },
+    {
+      "resource": "MNOBLE.SET",
+      "frame": 1
+    },
+    {
+      "resource": "MNOBLE.SET",
+      "frame": 2
+    },
+    {
+      "resource": "NHEDGE.IMG",
+      "frame": 0
+    },
+    {
+      "resource": "GARDENGT.IMG",
+      "frame": 0
+    }
+  ],
+  "floorCounts": {
+    "0": 8625,
+    "2": 2467,
+    "1": 3186,
+    "13": 2106
+  },
+  "upperCounts": {
+    "46": 414,
+    "37": 144,
+    "39": 99,
+    "38": 96,
+    "43": 421,
+    "42": 533,
+    "41": 414,
+    "36": 98,
+    "31": 187,
+    "32": 271,
+    "34": 188,
+    "33": 204,
+    "21": 11,
+    "18": 13,
+    "20": 6,
+    "19": 10,
+    "22": 9,
+    "56": 83,
+    "55": 94,
+    "54": 66,
+    "9": 5,
+    "8": 7,
+    "7": 8,
+    "13": 50,
+    "14": 58,
+    "15": 56,
+    "28": 57,
+    "26": 57,
+    "25": 55,
+    "29": 51,
+    "27": 61
+  },
+  "guild": {
+    "original": [
+      53,
+      11
+    ],
+    "view": [
+      74,
+      11
+    ],
+    "menu": 2,
+    "texture": {
+      "resource": "DMU.IMG",
+      "frame": 0
+    },
+    "sides": [
+      8
+    ]
+  },
+  "cropView": [
+    60,
+    3,
+    84,
+    17
+  ],
+  "entriesInSample": [
+    {
+      "original": [
+        53,
+        4
+      ],
+      "view": [
+        74,
+        4
+      ],
+      "menu": 4,
+      "texture": {
+        "resource": "DBS1.IMG",
+        "frame": 0
+      },
+      "sides": [
+        8
+      ],
+      "side": 8,
+      "wall": "stone"
+    },
+    {
+      "original": [
+        45,
+        5
+      ],
+      "view": [
+        82,
+        5
+      ],
+      "menu": 4,
+      "texture": {
+        "resource": "DBS1.IMG",
+        "frame": 0
+      },
+      "sides": [
+        8
+      ],
+      "side": 8,
+      "wall": "stone"
+    },
+    {
+      "original": [
+        65,
+        6
+      ],
+      "view": [
+        62,
+        6
+      ],
+      "menu": 4,
+      "texture": {
+        "resource": "DBS1.IMG",
+        "frame": 0
+      },
+      "sides": [
+        4
+      ],
+      "side": 4,
+      "wall": "stone"
+    },
+    {
+      "original": [
+        47,
+        8
+      ],
+      "view": [
+        80,
+        8
+      ],
+      "menu": 4,
+      "texture": {
+        "resource": "DBS1.IMG",
+        "frame": 0
+      },
+      "sides": [
+        2
+      ],
+      "side": 2,
+      "wall": "stone"
+    },
+    {
+      "original": [
+        58,
+        10
+      ],
+      "view": [
+        69,
+        10
+      ],
+      "menu": 6,
+      "texture": {
+        "resource": "DBS3.IMG",
+        "frame": 0
+      },
+      "sides": [
+        2
+      ],
+      "side": 2,
+      "wall": "stone"
+    },
+    {
+      "original": [
+        65,
+        11
+      ],
+      "view": [
+        62,
+        11
+      ],
+      "menu": 6,
+      "texture": {
+        "resource": "DBS3.IMG",
+        "frame": 0
+      },
+      "sides": [
+        8
+      ],
+      "side": 8,
+      "wall": "stone"
+    },
+    {
+      "original": [
+        53,
+        11
+      ],
+      "view": [
+        74,
+        11
+      ],
+      "menu": 2,
+      "texture": {
+        "resource": "DMU.IMG",
+        "frame": 0
+      },
+      "sides": [
+        8
+      ],
+      "side": 8,
+      "wall": "guild"
+    },
+    {
+      "original": [
+        65,
+        13
+      ],
+      "view": [
+        62,
+        13
+      ],
+      "menu": 6,
+      "texture": {
+        "resource": "DBS3.IMG",
+        "frame": 0
+      },
+      "sides": [
+        4
+      ],
+      "side": 4,
+      "wall": "stone"
+    }
+  ],
+  "sourceHashes": [
+    {
+      "file": "CITYDATA.65",
+      "sha256": "db2dd184d96e7fb8df052d8e157b2bf2f15ccf6e37e53d8a943f0dd9a7ed5ab2"
+    },
+    {
+      "file": "TERRAIN.IMG",
+      "sha256": "b18766ac8cc242afb180b2360c206d70d532e4fbd02837311ab0be42e79d532f"
+    },
+    {
+      "file": "ACD.EXE",
+      "sha256": "40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d"
+    },
+    {
+      "file": "MCN.INF",
+      "sha256": "629f725c837e12b9fad81cc2473ca3de7fda85ab733fa1da41f8d397785beb35"
+    },
+    {
+      "file": "MCS.INF",
+      "sha256": "f0689f0413591af8b955025abba28c513367ce620aa0ed1b26c2b0e1460d63c9"
+    },
+    {
+      "file": "CITYW1.MIF",
+      "sha256": "0fb5bcdedf24b2a2c4ce45f8478d12c8f40bfa6c77d04cd8d70aff9e588630fb"
+    },
+    {
+      "file": "BSBD10C.MIF",
+      "sha256": "ca175cae5ec6f0586733b3446c712834468c77facb7d4f77e0c360f0ccdcaabd"
+    },
+    {
+      "file": "BSBD4B.MIF",
+      "sha256": "cfe9181b0652e91c7f1d1b94c72592b7f4b147e0d40a343505f08a37d546f098"
+    },
+    {
+      "file": "MGBD2A.MIF",
+      "sha256": "1272b991ab55377ef2cd090e16a734723a007bbd664fb4ccc358aa45de13eaa4"
+    },
+    {
+      "file": "BSBD1C.MIF",
+      "sha256": "73e7ec81315fd0f113afebaaf40301716e4f0d8539ed6f4e9afaa5cff63e2f21"
+    },
+    {
+      "file": "BSBD1B.MIF",
+      "sha256": "74a05ef700e2f6ec58413958dc8ca8c62c822e6a08e833fc24d54a450255a8f2"
+    },
+    {
+      "file": "TSBD9D.MIF",
+      "sha256": "5196d8035cf32acab76ef6aa41c8757c0cd331a97c3bc6580853aa242df105b3"
+    },
+    {
+      "file": "BSBD6D.MIF",
+      "sha256": "2443caa21fb1191316742f3fde883d70fd32208d1e8510bcebb8d8d4e6d542c1"
+    },
+    {
+      "file": "NBBD6D.MIF",
+      "sha256": "7927e24097604c4ec0380a58e52a9c973f02b15e36e33dd8af418bc681837c42"
+    },
+    {
+      "file": "BSBD11A.MIF",
+      "sha256": "245cbd456e4f7c1207979619edb586bf26257183cb47b2bc918f3c10b3b2cfae"
+    },
+    {
+      "file": "BSBD2D.MIF",
+      "sha256": "b1710dc38d7c3d0750aa6b63e26f9f3aaa0e966dea52134d23ad8849379aedef"
+    },
+    {
+      "file": "NBBD8B.MIF",
+      "sha256": "3b5986e0fb6b4a86fdbf1020c9fd7f0cd4d465b50c085b4bc0a3fe28b776838d"
+    },
+    {
+      "file": "NBBD1D.MIF",
+      "sha256": "8e1e41b5ea231484a332501e16d8493ccd4150bc577ae94b933138bef9faaf16"
+    },
+    {
+      "file": "BSBD3D.MIF",
+      "sha256": "cec7cc7e5e495bf0ddf88ac035b4613ecc85e072c0d7e541cae19612e42047b0"
+    },
+    {
+      "file": "NBBD1C.MIF",
+      "sha256": "3fdf492e280bfd573bc384bfb3918dc5cb10519531b2741ba962daf5bf57aff0"
+    },
+    {
+      "file": "NBBD7D.MIF",
+      "sha256": "3e5d263408a6b2e67525a2ca0cb16b87dfa40bd05641cb71747ca69df8494524"
+    },
+    {
+      "file": "NBBD5D.MIF",
+      "sha256": "59f81c7be914b1f4e79c0cbf4267aa68ea74c9f221db3d20e9c3f100a02a802b"
+    },
+    {
+      "file": "EQBD6C.MIF",
+      "sha256": "270f1a7999a3c3ed8932ada971e435a19b7ccb3bcaf9b4da23578154a426e51c"
+    },
+    {
+      "file": "BSBD15C.MIF",
+      "sha256": "907de67fe2423d0d65d7c391cc545cffc9fea4b111c58c452b27b2e811a1954d"
+    },
+    {
+      "file": "BSBD17D.MIF",
+      "sha256": "72d5afeb87b76ebde3324fbe8792613f0803d140c634f3dc51fd93991ca39180"
+    },
+    {
+      "file": "TVBD10B.MIF",
+      "sha256": "10ab0d70811680fa4ecdff2e31893c0c93b687e3c42f30fd5345ae7f886f6766"
+    },
+    {
+      "file": "TPBD7B.MIF",
+      "sha256": "dacfb8798b002f90a86e48ea7a301c4d5f5277309c31e9829920f4044e124831"
+    },
+    {
+      "file": "BSBD2B.MIF",
+      "sha256": "2627b0bff7d162adaf9d0fcb54190502104e4e1670b330985025cbbca5eff52e"
+    },
+    {
+      "file": "TPBD8D.MIF",
+      "sha256": "6c8e4e01edc07f0d93062a0a9bf098d32ebbfebf24a306cd500381f9649e793c"
+    },
+    {
+      "file": "TVBD1A.MIF",
+      "sha256": "dd595776802973b138a1e38b3da41f496563619b5b59c59714574893ee3b9858"
+    },
+    {
+      "file": "BSBD15A.MIF",
+      "sha256": "8e3137ec8e44551afa638ca580a56b438d57c8a5a409148d7bfd6bcabc9d03ee"
+    },
+    {
+      "file": "TPBD2D.MIF",
+      "sha256": "0cb8ebd6ce165a09b00080f00d4790c88ed3e22a7d810a9d5f12e0154b5bf9ab"
+    },
+    {
+      "file": "BSBD16C.MIF",
+      "sha256": "48bfaa25af06a587993238b2f8ffcb51effd570470de74128c15d427858cfe5b"
+    },
+    {
+      "file": "TPBD1B.MIF",
+      "sha256": "e0ebfef412b760ff2057a30fbfc95af7ccb24211f39324eb2ab620d80ee25d90"
+    },
+    {
+      "file": "TVBD7B.MIF",
+      "sha256": "0e8e70a24870d3cc74c7e2778e9f2e9ac07c382a39cfd1877f38e6cc8cf43b06"
+    },
+    {
+      "file": "BSBD5B.MIF",
+      "sha256": "f58d081426a25d5a4df8ba5c030987c630252f80874b4798cee4c6693bb441de"
+    },
+    {
+      "file": "NROAD.IMG",
+      "sha256": "9fe17d0f2c57b4a030a99751a07592f7f1a3918bc88fcdae78dbcd6684bdc848"
+    },
+    {
+      "file": "NSIDWALK.IMG",
+      "sha256": "f4198bbede95d1b50afe15e10a8cf40036de72198a5e414c5fa9f10c8375c539"
+    },
+    {
+      "file": "NGRASS.IMG",
+      "sha256": "544c69f2343d06c2eeb46ce5e8f43a62886134432c9c3f188ca9422fabe99c54"
+    },
+    {
+      "file": "NGRATE.IMG",
+      "sha256": "3fc52aa2136698b0b95abb537a6b6c49ca5a20cd3c15402829da1f9c7c90ac54"
+    },
+    {
+      "file": "NBRIDGE.IMG",
+      "sha256": "bd45d576a9ace721437325a8e89d63728eeeba438d2b067fac4e43aa76f4e2bd"
+    },
+    {
+      "file": "DEQ.IMG",
+      "sha256": "ff91389ea08b070d1ed630c351f34bff3a676f9ed2f35be2be23ec2726b6183a"
+    },
+    {
+      "file": "TEQ.IMG",
+      "sha256": "87fb9423da6da9242b6d7b651f152e452889e78f15a00af64f233ed0e784904c"
+    },
+    {
+      "file": "MEQUIP.SET",
+      "sha256": "9166800d9a90cfce564be1795ceda3e30a3040d01aa1bc9b804e79ad12924084"
+    },
+    {
+      "file": "DTAV.IMG",
+      "sha256": "7e99e59433fea48ebda1cd43e4751be4f9064282a051b12f5149d7f23c340c94"
+    },
+    {
+      "file": "TTAV.IMG",
+      "sha256": "bd49187d12f9b87f697d407c7dcd4cb1d4ef8c941b8eef7494b30fc0c1f7c818"
+    },
+    {
+      "file": "SEAWALL.IMG",
+      "sha256": "5b21d8bde124abaf47743a1c35fa1fb6520a8ca6a5e2551c562881a864f2ecc4"
+    },
+    {
+      "file": "MTAVERN.SET",
+      "sha256": "39b75a3a4863338e3265df779a680eb0286995ec97852fbe98f858cefe625832"
+    },
+    {
+      "file": "DMU.IMG",
+      "sha256": "8835df4c1114f9e3829f5a7934fc6dedb8ab1ed2bf3c1bea94ceb20547da9659"
+    },
+    {
+      "file": "TMU.IMG",
+      "sha256": "6b646810ced95b166643dd839a07359931ec474895e22fc47ab609c6b8c76ca1"
+    },
+    {
+      "file": "MMUGUILD.SET",
+      "sha256": "26442e08df08371650394783170106155973a34d8dce38bc09e2b3caafdea170"
+    },
+    {
+      "file": "DTEP.IMG",
+      "sha256": "281e64080d8d9037d15e33d6764738a1b7c8cfb46538dfa9afd950ff6ad0098f"
+    },
+    {
+      "file": "TTEP.IMG",
+      "sha256": "87c3be03d2cc2a93862994f9a763e6c14b13bd212b7cb443e98a91db2064d31f"
+    },
+    {
+      "file": "MTEMPLE.SET",
+      "sha256": "b9983201c8b8987dc5c722ff5b7642572ba4eb158e540990b017178fd6285062"
+    },
+    {
+      "file": "DBS1.IMG",
+      "sha256": "11c118a8873083e14347a2733daae558efa9b6f51bb037669a28828a64a45df3"
+    },
+    {
+      "file": "MBS1.SET",
+      "sha256": "73cb39f744373f6f056626ea6e999644d0eb85cc320cd63b9a3d3410c399bf09"
+    },
+    {
+      "file": "DBS2.IMG",
+      "sha256": "6be63cb065162ebe937b53165dfe300c872ec2d0fe25f39a449cc6fa7e6df5be"
+    },
+    {
+      "file": "MBS2.SET",
+      "sha256": "c9bb795180936dadc81631318514c043983e409135569d2f4a8f6084429c0eae"
+    },
+    {
+      "file": "DBS3.IMG",
+      "sha256": "16b05ccd2f551619e754e188ff5647bc50d37b9fab197ec9d9a35ec00ddb342f"
+    },
+    {
+      "file": "MBS3.SET",
+      "sha256": "9f63bfaf851bcf8be1cb0f5f836a36a3897a497a87364dfa8e75ce61dc5b8474"
+    },
+    {
+      "file": "DLGT.IMG",
+      "sha256": "e1e97b161f1ac2b428c0286bfbcde54b6a4fce6c3382e9b981829d06fae2abfd"
+    },
+    {
+      "file": "DRGT.IMG",
+      "sha256": "58916f570790d3299dfedd643963549b33ee450dc5e7712164dee9532a932756"
+    },
+    {
+      "file": "CITYWALL.IMG",
+      "sha256": "5688310570bf9decfe2b69fd2da8c6bcc2631c20812f30c50847a3ca04010c91"
+    },
+    {
+      "file": "LAUNDRY.IMG",
+      "sha256": "04f1a5c8754f990a448a970126952858068b679a847b0b4c6e4a5bcfee241adf"
+    },
+    {
+      "file": "LAUNDRY1.IMG",
+      "sha256": "07857993dff210db72df182254b77d6b3e3292a52ccbdd5bcab9f2442d93d943"
+    },
+    {
+      "file": "LAUNDRY2.IMG",
+      "sha256": "d62309a20b68d08f2352cfa8e6226d9eebb9cb1a055e5b4b9f4f783bb6ce8103"
+    },
+    {
+      "file": "MGATE.IMG",
+      "sha256": "8947e93a66a8ae8ba5ac3ef003d070399a7e07e20f7612582c4a12b8fb8b1808"
+    },
+    {
+      "file": "BK01PAL.IMG",
+      "sha256": "8e44837f3d6bedebc5cd3655b067b17b5f4b1e3c057f9358bc11e7cd02b4cde2"
+    },
+    {
+      "file": "BK02PAL.IMG",
+      "sha256": "ffbb36eb906647a73a4b6cddc82ca3ad711f1b91a072085df3ebe25a81fd7bf8"
+    },
+    {
+      "file": "DNB1.IMG",
+      "sha256": "e650edd97a183e59b7679364f24f5dfc08d4a3d1ffea2db55ea58f6babbf0923"
+    },
+    {
+      "file": "MNOBLE.SET",
+      "sha256": "3101ad93a56af91d0b0058e1ccdbcd7bad2f8c11a43cf361427e0a3b6665a728"
+    },
+    {
+      "file": "NHEDGE.IMG",
+      "sha256": "8b1a35b1860a4136c496d344feee289b2d69ed9be170653b145a7130710b20ea"
+    },
+    {
+      "file": "GARDENGT.IMG",
+      "sha256": "a9da4aa5f65937337e067a310276ec864eed946c70c50d79c032caa06c17b88d"
+    }
+  ],
+  "limits": [
+    "Counts include under volumes, not visible/access coverage.",
+    "MAP2 texture=(value&127)-1, never highbyte-1.",
+    "FLOR13 water uses WETCHASM SEAWALL, not MTAVERN. No ice floor observed.",
+    "MCS proves snow variants, not perpetual weather or snow on every roof.",
+    "MENU2 DMU is Guild; MGATE is palace MENU13.",
+    "Upper wall/cap condensed for orthogonal sample; pitched roof not established.",
+    "No Guild interior variant selected; MQ03 and urban services inactive."
+  ],
+  "exactResourceReuse": [
+    {
+      "resource": "LAUNDRY.IMG",
+      "frame": 0,
+      "matches": [
+        {
+          "INF": "DCN.INF",
+          "resource": "LAUNDRYD.IMG",
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "resource": "LAUNDRY1.IMG",
+      "frame": 0,
+      "matches": [
+        {
+          "INF": "DCN.INF",
+          "resource": "LAUND1D.IMG",
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "resource": "LAUNDRY2.IMG",
+      "frame": 0,
+      "matches": [
+        {
+          "INF": "DCN.INF",
+          "resource": "LAUND2D.IMG",
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "resource": "SEAWALL.IMG",
+      "frame": 0,
+      "matches": [
+        {
+          "INF": "DCN.INF",
+          "resource": "SEAWALLD.IMG",
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "resource": "TEQ.IMG",
+      "frame": 0,
+      "matches": [
+        {
+          "INF": "DCN.INF",
+          "resource": "TEQD.IMG",
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "resource": "TMU.IMG",
+      "frame": 0,
+      "matches": [
+        {
+          "INF": "DCN.INF",
+          "resource": "TMUD.IMG",
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "resource": "TTAV.IMG",
+      "frame": 0,
+      "matches": [
+        {
+          "INF": "DCN.INF",
+          "resource": "TTAVD.IMG",
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "resource": "TTEP.IMG",
+      "frame": 0,
+      "matches": [
+        {
+          "INF": "DCN.INF",
+          "resource": "TTEPD.IMG",
+          "frame": 0
+        }
+      ]
+    }
+  ]
+}

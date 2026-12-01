@@ -10,7 +10,7 @@
 
 ## Referências vigentes
 
-Preparação paralela M03: materiais básicos de [Fortress of Ice](FORTRESS_CENARIO_M03.md) e [Labyrinthian](LABYRINTHIAN_CENARIO_M03.md) disponíveis no hub RAM, sem ativar MQ03 ou ampliar a cobertura da campanha. Dois atlas/folhas de porta e amostras de materiais verificados tecnicamente; avaliação visual adiada junto aos sete conjuntos de criaturas. Labyrinthian registra reuso e paredes compartilhadas que exigirão tratamento localizado, não alargamento geral da planta. Nenhuma pendência de fechamento do M02 foi removida por esta preparação.
+Preparação paralela M03: materiais básicos de [Fortress of Ice](FORTRESS_CENARIO_M03.md), [Labyrinthian](LABYRINTHIAN_CENARIO_M03.md) e [exterior de Winterhold](WINTERHOLD_EXTERIOR_M03.md) disponíveis no hub RAM, sem ativar MQ03 ou ampliar a cobertura da campanha. Winterhold acrescenta C/D exclusivos e entrada confirmada da Mages Guild; interior/variante da Guilda, população e cobertura integral da cidade pendentes. Avaliação visual adiada junto aos sete conjuntos de criaturas. Exceções de paredes estreitas continuam localizadas, sem alargamento geral da planta. Nenhuma pendência de fechamento do M02 foi removida por esta preparação.
 
 | Referência | Estado conferido |
 | --- | --- |

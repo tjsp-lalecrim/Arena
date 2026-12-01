@@ -1,0 +1,3232 @@
+{
+  "version": 1,
+  "city": "Winterhold",
+  "cropView": [
+    60,
+    3,
+    84,
+    17
+  ],
+  "scale": 3,
+  "margin": 2,
+  "coordinates": "MIF/view base0; viewX=127-MIFX;Y unchanged;MV=(view-cropOrigin)*3+2",
+  "cells": [
+    [
+      {
+        "floor": 1,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 1,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 1,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 1,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 1,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      }
+    ],
+    [
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 33,
+        "upper": 31,
+        "raw": 8738
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 31,
+        "upper": 34,
+        "raw": 8224
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 33,
+        "upper": 32,
+        "raw": 8738
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 32,
+        "upper": 31,
+        "raw": 8481
+      },
+      {
+        "floor": 1,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 32817
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 34,
+        "upper": null,
+        "raw": 8995
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 30,
+        "upper": null,
+        "raw": 7967
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 31,
+        "upper": null,
+        "raw": 8224
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      }
+    ],
+    [
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 31,
+        "upper": 32,
+        "raw": 8224
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 32,
+        "upper": 32,
+        "raw": 8481
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 34,
+        "upper": 34,
+        "raw": 8995
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 31,
+        "upper": 34,
+        "raw": 8224
+      },
+      {
+        "floor": 1,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 34,
+        "upper": null,
+        "raw": 8995
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 33,
+        "upper": null,
+        "raw": 8738
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 33,
+        "upper": null,
+        "raw": 8738
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 34,
+        "upper": null,
+        "raw": 8995
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 34,
+        "upper": null,
+        "raw": 8995
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 33,
+        "upper": null,
+        "raw": 8738
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 30,
+        "upper": null,
+        "raw": 7967
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 33,
+        "upper": null,
+        "raw": 8738
+      }
+    ],
+    [
+      {
+        "floor": 0,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 30,
+        "upper": 32,
+        "raw": 7967
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 33,
+        "upper": 34,
+        "raw": 8738
+      },
+      {
+        "floor": 1,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 31,
+        "upper": null,
+        "raw": 8224
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 33,
+        "upper": null,
+        "raw": 8738
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 31,
+        "upper": null,
+        "raw": 8224
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 34,
+        "upper": null,
+        "raw": 8995
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 32,
+        "upper": null,
+        "raw": 8481
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 33,
+        "upper": null,
+        "raw": 8738
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 31,
+        "upper": null,
+        "raw": 8224
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 32,
+        "upper": null,
+        "raw": 8481
+      }
+    ],
+    [
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 31,
+        "upper": null,
+        "raw": 8224
+      },
+      {
+        "floor": 0,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 33,
+        "upper": 32,
+        "raw": 8738
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 31,
+        "upper": 33,
+        "raw": 8224
+      },
+      {
+        "floor": 1,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 42,
+        "upper": null,
+        "raw": 11051
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 41,
+        "upper": null,
+        "raw": 10794
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 43,
+        "upper": null,
+        "raw": 11308
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 41,
+        "upper": null,
+        "raw": 10794
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 42,
+        "upper": null,
+        "raw": 11051
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 32812
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 34,
+        "upper": null,
+        "raw": 8995
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 34,
+        "upper": null,
+        "raw": 8995
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 32,
+        "upper": null,
+        "raw": 8481
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 33,
+        "upper": null,
+        "raw": 8738
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 32,
+        "upper": null,
+        "raw": 8481
+      }
+    ],
+    [
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 32,
+        "upper": 33,
+        "raw": 8481
+      },
+      {
+        "floor": 0,
+        "solid": false,
+        "wall": "stone",
+        "lower": 47,
+        "upper": null,
+        "raw": 42160
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 31,
+        "upper": 34,
+        "raw": 8224
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 31,
+        "upper": 31,
+        "raw": 8224
+      },
+      {
+        "floor": 1,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 42,
+        "upper": 42,
+        "raw": 11051
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 42,
+        "upper": 43,
+        "raw": 11051
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 43,
+        "upper": null,
+        "raw": 11308
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 42,
+        "upper": null,
+        "raw": 11051
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 41,
+        "upper": null,
+        "raw": 10794
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 31,
+        "upper": null,
+        "raw": 8224
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 30,
+        "upper": null,
+        "raw": 7967
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 34,
+        "upper": null,
+        "raw": 8995
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 33,
+        "upper": null,
+        "raw": 8738
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 34,
+        "upper": null,
+        "raw": 8995
+      }
+    ],
+    [
+      {
+        "floor": 0,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 1,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 42,
+        "upper": 42,
+        "raw": 11051
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 42,
+        "upper": 43,
+        "raw": 11051
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 43,
+        "upper": null,
+        "raw": 11308
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 41,
+        "upper": null,
+        "raw": 10794
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 42,
+        "upper": null,
+        "raw": 11051
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 32797
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 32814
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      }
+    ],
+    [
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 42,
+        "upper": 41,
+        "raw": 11051
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 43,
+        "upper": 41,
+        "raw": 11308
+      },
+      {
+        "floor": 0,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 1,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 41,
+        "upper": null,
+        "raw": 10794
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 43,
+        "upper": null,
+        "raw": 11308
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 41,
+        "upper": null,
+        "raw": 10794
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 40,
+        "upper": null,
+        "raw": 10537
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 41,
+        "upper": null,
+        "raw": 10794
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "guild",
+        "lower": 17,
+        "upper": null,
+        "raw": 41554
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      }
+    ],
+    [
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 41,
+        "upper": 41,
+        "raw": 10794
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 42,
+        "upper": 42,
+        "raw": 11051
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 40,
+        "upper": 42,
+        "raw": 10537
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 41,
+        "upper": 42,
+        "raw": 10794
+      },
+      {
+        "floor": 1,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 21,
+        "upper": 18,
+        "raw": 5654
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 20,
+        "upper": 20,
+        "raw": 5397
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 16,
+        "upper": 18,
+        "raw": 4369
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 20,
+        "upper": 21,
+        "raw": 5397
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 18,
+        "upper": 21,
+        "raw": 4883
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 32816
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      }
+    ],
+    [
+      {
+        "floor": 0,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 41,
+        "upper": 42,
+        "raw": 10794
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 43,
+        "upper": 43,
+        "raw": 11308
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 43,
+        "upper": 43,
+        "raw": 11308
+      },
+      {
+        "floor": 1,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 20,
+        "upper": 19,
+        "raw": 5397
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 18,
+        "upper": 21,
+        "raw": 4883
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 21,
+        "upper": 19,
+        "raw": 5654
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 20,
+        "upper": 21,
+        "raw": 5397
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 19,
+        "upper": 18,
+        "raw": 5140
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      }
+    ],
+    [
+      {
+        "floor": 0,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 40,
+        "upper": 42,
+        "raw": 10537
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 41,
+        "upper": 43,
+        "raw": 10794
+      },
+      {
+        "floor": 1,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 21,
+        "upper": 21,
+        "raw": 5654
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 22,
+        "upper": 19,
+        "raw": 5911
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 18,
+        "upper": 18,
+        "raw": 4883
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 21,
+        "upper": 18,
+        "raw": 5654
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 18,
+        "upper": 21,
+        "raw": 4883
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 21,
+        "upper": 22,
+        "raw": 5654
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 22,
+        "upper": 21,
+        "raw": 5911
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 20,
+        "upper": 19,
+        "raw": 5397
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 18,
+        "upper": 22,
+        "raw": 4883
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 21,
+        "upper": 19,
+        "raw": 5654
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 20,
+        "upper": 22,
+        "raw": 5397
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 22,
+        "upper": 21,
+        "raw": 5911
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 20,
+        "upper": 19,
+        "raw": 5397
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      }
+    ],
+    [
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 32,
+        "upper": null,
+        "raw": 8481
+      },
+      {
+        "floor": 0,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 41,
+        "upper": 41,
+        "raw": 10794
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 43,
+        "upper": 43,
+        "raw": 11308
+      },
+      {
+        "floor": 1,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 18,
+        "upper": 20,
+        "raw": 4883
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 22,
+        "upper": 22,
+        "raw": 5911
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 18,
+        "upper": 18,
+        "raw": 4883
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 18,
+        "upper": 18,
+        "raw": 4883
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 19,
+        "upper": 21,
+        "raw": 5140
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 21,
+        "upper": 21,
+        "raw": 5654
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 19,
+        "upper": 18,
+        "raw": 5140
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 22,
+        "upper": 18,
+        "raw": 5911
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 21,
+        "upper": 19,
+        "raw": 5654
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 18,
+        "upper": 18,
+        "raw": 4883
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 22,
+        "upper": 20,
+        "raw": 5911
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 19,
+        "upper": 20,
+        "raw": 5140
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 19,
+        "upper": 19,
+        "raw": 5140
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      }
+    ],
+    [
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 31,
+        "upper": null,
+        "raw": 8224
+      },
+      {
+        "floor": 0,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "stone",
+        "lower": 42,
+        "upper": 43,
+        "raw": 11051
+      },
+      {
+        "floor": 1,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 20,
+        "upper": 18,
+        "raw": 5397
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 21,
+        "upper": 22,
+        "raw": 5654
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 21,
+        "upper": 18,
+        "raw": 5654
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 21,
+        "upper": 22,
+        "raw": 5654
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 21,
+        "upper": 22,
+        "raw": 5654
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 18,
+        "upper": 18,
+        "raw": 4883
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 20,
+        "upper": 22,
+        "raw": 5397
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 19,
+        "upper": 19,
+        "raw": 5140
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 22,
+        "upper": 21,
+        "raw": 5911
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 18,
+        "upper": 20,
+        "raw": 4883
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 18,
+        "upper": 19,
+        "raw": 4883
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 18,
+        "upper": 22,
+        "raw": 4883
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 21,
+        "upper": 20,
+        "raw": 5654
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 32816
+      }
+    ],
+    [
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 32,
+        "upper": null,
+        "raw": 8481
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "plinth",
+        "lower": 33,
+        "upper": null,
+        "raw": 8738
+      },
+      {
+        "floor": 0,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 1,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 0,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 36922
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 22,
+        "upper": null,
+        "raw": 5911
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 20,
+        "upper": null,
+        "raw": 5397
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 19,
+        "upper": null,
+        "raw": 5140
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 22,
+        "upper": null,
+        "raw": 5911
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 20,
+        "upper": null,
+        "raw": 5397
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 20,
+        "upper": null,
+        "raw": 5397
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 20,
+        "upper": null,
+        "raw": 5397
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 18,
+        "upper": null,
+        "raw": 4883
+      },
+      {
+        "floor": 0,
+        "solid": true,
+        "wall": "guild",
+        "lower": 18,
+        "upper": null,
+        "raw": 4883
+      },
+      {
+        "floor": 0,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 36922
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      },
+      {
+        "floor": 2,
+        "solid": false,
+        "wall": "stone",
+        "lower": -1,
+        "upper": null,
+        "raw": 0
+      }
+    ]
+  ],
+  "entries": [
+    {
+      "original": [
+        53,
+        4
+      ],
+      "view": [
+        74,
+        4
+      ],
+      "menu": 4,
+      "texture": {
+        "resource": "DBS1.IMG",
+        "frame": 0
+      },
+      "sides": [
+        8
+      ],
+      "side": 8,
+      "wall": "stone"
+    },
+    {
+      "original": [
+        45,
+        5
+      ],
+      "view": [
+        82,
+        5
+      ],
+      "menu": 4,
+      "texture": {
+        "resource": "DBS1.IMG",
+        "frame": 0
+      },
+      "sides": [
+        8
+      ],
+      "side": 8,
+      "wall": "stone"
+    },
+    {
+      "original": [
+        65,
+        6
+      ],
+      "view": [
+        62,
+        6
+      ],
+      "menu": 4,
+      "texture": {
+        "resource": "DBS1.IMG",
+        "frame": 0
+      },
+      "sides": [
+        4
+      ],
+      "side": 4,
+      "wall": "stone"
+    },
+    {
+      "original": [
+        47,
+        8
+      ],
+      "view": [
+        80,
+        8
+      ],
+      "menu": 4,
+      "texture": {
+        "resource": "DBS1.IMG",
+        "frame": 0
+      },
+      "sides": [
+        2
+      ],
+      "side": 2,
+      "wall": "stone"
+    },
+    {
+      "original": [
+        58,
+        10
+      ],
+      "view": [
+        69,
+        10
+      ],
+      "menu": 6,
+      "texture": {
+        "resource": "DBS3.IMG",
+        "frame": 0
+      },
+      "sides": [
+        2
+      ],
+      "side": 2,
+      "wall": "stone"
+    },
+    {
+      "original": [
+        65,
+        11
+      ],
+      "view": [
+        62,
+        11
+      ],
+      "menu": 6,
+      "texture": {
+        "resource": "DBS3.IMG",
+        "frame": 0
+      },
+      "sides": [
+        8
+      ],
+      "side": 8,
+      "wall": "stone"
+    },
+    {
+      "original": [
+        53,
+        11
+      ],
+      "view": [
+        74,
+        11
+      ],
+      "menu": 2,
+      "texture": {
+        "resource": "DMU.IMG",
+        "frame": 0
+      },
+      "sides": [
+        8
+      ],
+      "side": 8,
+      "wall": "guild"
+    },
+    {
+      "original": [
+        65,
+        13
+      ],
+      "view": [
+        62,
+        13
+      ],
+      "menu": 6,
+      "texture": {
+        "resource": "DBS3.IMG",
+        "frame": 0
+      },
+      "sides": [
+        4
+      ],
+      "side": 4,
+      "wall": "stone"
+    }
+  ],
+  "windows": [
+    {
+      "original": [
+        66,
+        4
+      ],
+      "view": [
+        61,
+        4
+      ],
+      "side": 8,
+      "texture": {
+        "resource": "MBS1.SET",
+        "frame": 3
+      },
+      "object": "civilWindow",
+      "wall": "plinth"
+    },
+    {
+      "original": [
+        64,
+        5
+      ],
+      "view": [
+        63,
+        5
+      ],
+      "side": 6,
+      "texture": {
+        "resource": "MBS1.SET",
+        "frame": 3
+      },
+      "object": "civilWindow",
+      "wall": "plinth"
+    },
+    {
+      "original": [
+        64,
+        6
+      ],
+      "view": [
+        63,
+        6
+      ],
+      "side": 6,
+      "texture": {
+        "resource": "MBS1.SET",
+        "frame": 3
+      },
+      "object": "civilWindow",
+      "wall": "plinth"
+    },
+    {
+      "original": [
+        65,
+        8
+      ],
+      "view": [
+        62,
+        8
+      ],
+      "side": 2,
+      "texture": {
+        "resource": "MBS1.SET",
+        "frame": 3
+      },
+      "object": "civilWindow",
+      "wall": "plinth"
+    },
+    {
+      "original": [
+        61,
+        8
+      ],
+      "view": [
+        66,
+        8
+      ],
+      "side": 4,
+      "texture": {
+        "resource": "MBS3.SET",
+        "frame": 1
+      },
+      "object": "civilWindow",
+      "wall": "stone"
+    },
+    {
+      "original": [
+        61,
+        9
+      ],
+      "view": [
+        66,
+        9
+      ],
+      "side": 4,
+      "texture": {
+        "resource": "MBS3.SET",
+        "frame": 1
+      },
+      "object": "civilWindow",
+      "wall": "stone"
+    },
+    {
+      "original": [
+        65,
+        11
+      ],
+      "view": [
+        62,
+        11
+      ],
+      "side": 8,
+      "texture": {
+        "resource": "MBS3.SET",
+        "frame": 1
+      },
+      "object": "civilWindow",
+      "wall": "stone"
+    },
+    {
+      "original": [
+        64,
+        11
+      ],
+      "view": [
+        63,
+        11
+      ],
+      "side": 6,
+      "texture": {
+        "resource": "MBS3.SET",
+        "frame": 1
+      },
+      "object": "civilWindow",
+      "wall": "stone"
+    },
+    {
+      "original": [
+        54,
+        11
+      ],
+      "view": [
+        73,
+        11
+      ],
+      "side": 8,
+      "texture": {
+        "resource": "MMUGUILD.SET",
+        "frame": 2
+      },
+      "object": "closedWindow",
+      "wall": "guild"
+    },
+    {
+      "original": [
+        66,
+        12
+      ],
+      "view": [
+        61,
+        12
+      ],
+      "side": 2,
+      "texture": {
+        "resource": "MBS3.SET",
+        "frame": 1
+      },
+      "object": "civilWindow",
+      "wall": "stone"
+    },
+    {
+      "original": [
+        55,
+        12
+      ],
+      "view": [
+        72,
+        12
+      ],
+      "side": 4,
+      "texture": {
+        "resource": "MMUGUILD.SET",
+        "frame": 1
+      },
+      "object": "guildWindow",
+      "wall": "guild"
+    },
+    {
+      "original": [
+        65,
+        13
+      ],
+      "view": [
+        62,
+        13
+      ],
+      "side": 4,
+      "texture": {
+        "resource": "MBS3.SET",
+        "frame": 1
+      },
+      "object": "civilWindow",
+      "wall": "stone"
+    },
+    {
+      "original": [
+        58,
+        13
+      ],
+      "view": [
+        69,
+        13
+      ],
+      "side": 8,
+      "texture": {
+        "resource": "MMUGUILD.SET",
+        "frame": 1
+      },
+      "object": "guildWindow",
+      "wall": "guild"
+    },
+    {
+      "original": [
+        50,
+        13
+      ],
+      "view": [
+        77,
+        13
+      ],
+      "side": 8,
+      "texture": {
+        "resource": "MMUGUILD.SET",
+        "frame": 1
+      },
+      "object": "guildWindow",
+      "wall": "guild"
+    },
+    {
+      "original": [
+        47,
+        13
+      ],
+      "view": [
+        80,
+        13
+      ],
+      "side": 6,
+      "texture": {
+        "resource": "MMUGUILD.SET",
+        "frame": 1
+      },
+      "object": "guildWindow",
+      "wall": "guild"
+    },
+    {
+      "original": [
+        59,
+        14
+      ],
+      "view": [
+        68,
+        14
+      ],
+      "side": 4,
+      "texture": {
+        "resource": "MMUGUILD.SET",
+        "frame": 2
+      },
+      "object": "closedWindow",
+      "wall": "guild"
+    },
+    {
+      "original": [
+        47,
+        14
+      ],
+      "view": [
+        80,
+        14
+      ],
+      "side": 6,
+      "texture": {
+        "resource": "MMUGUILD.SET",
+        "frame": 1
+      },
+      "object": "guildWindow",
+      "wall": "guild"
+    },
+    {
+      "original": [
+        47,
+        15
+      ],
+      "view": [
+        80,
+        15
+      ],
+      "side": 2,
+      "texture": {
+        "resource": "MMUGUILD.SET",
+        "frame": 2
+      },
+      "object": "closedWindow",
+      "wall": "guild"
+    }
+  ],
+  "banners": [
+    {
+      "original": [
+        53,
+        10
+      ],
+      "view": [
+        74,
+        10
+      ],
+      "walkthrough": true
+    }
+  ],
+  "guild": {
+    "original": [
+      53,
+      11
+    ],
+    "view": [
+      74,
+      11
+    ],
+    "menu": 2,
+    "texture": {
+      "resource": "DMU.IMG",
+      "frame": 0
+    },
+    "sides": [
+      8
+    ]
+  }
+}
