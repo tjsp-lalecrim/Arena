@@ -1,0 +1,268 @@
+{
+  "method": "Read-only original installation/GLOBAL.BSA, existing MIF/INF/CFA readers. No new DOS gameplay observation; original images stay ignored, not packaged.",
+  "files": [
+    {
+      "name": "41418704.MIF",
+      "bytes": 11821,
+      "sha256": "e9e56471ab423a2cc35e5475ea761524ae0c480b491b9fdb34a3d29002071cc3"
+    },
+    {
+      "name": "LABRNTH1.INF",
+      "bytes": 4401,
+      "sha256": "5a97e0a76f0ee265071018a90b70ed54e9ca7175b927fb692085b81fc3253a44"
+    },
+    {
+      "name": "LABRNTH2.INF",
+      "bytes": 3631,
+      "sha256": "026e26dd1a2c4e76ee59410ec5141dc146d01c40d01595453747944420a82cec"
+    },
+    {
+      "name": "42110737.MIF",
+      "bytes": 7038,
+      "sha256": "4e2e4cba4be225de57ef02fa7a76929c1e7d210b3cdd508feb28d92542786a7c"
+    },
+    {
+      "name": "FORTI1.INF",
+      "bytes": 3116,
+      "sha256": "edc52895f398a49fde703804b206eb8ee3daee070089886e558a997577383d42"
+    },
+    {
+      "name": "FORTI2.INF",
+      "bytes": 3629,
+      "sha256": "deef0200a592ddca30c6777db76e8100e0935faf35d05dbde6270c824e79c053"
+    },
+    {
+      "name": "IRON1.CFA",
+      "bytes": 62434,
+      "sha256": "f808687792e753b1ef8b2c47be63a4963332647a74bc513cf74bb6ad7b06bd9b"
+    },
+    {
+      "name": "IRON2.CFA",
+      "bytes": 39115,
+      "sha256": "dedf5ea6330f4735e804eb8ab6c0a5bb9fc9ea96cb706156da3709e7dd0778e8"
+    },
+    {
+      "name": "IRON3.CFA",
+      "bytes": 32190,
+      "sha256": "1d6df2bdbc4dadc1450d1faaf1134d978f93aff1304b53fa091ae48366a9d682"
+    },
+    {
+      "name": "IRON4.CFA",
+      "bytes": 32844,
+      "sha256": "d7fa9ceef11473de4832749a5e7b56ff39a559cb0a2c704879db8f146c1a1cdf"
+    },
+    {
+      "name": "IRON5.CFA",
+      "bytes": 37313,
+      "sha256": "7256f93dd0e4405c1742236666bf7de237cfccfe321bd92da837128b30a6b8d7"
+    },
+    {
+      "name": "IRON6.CFA",
+      "bytes": 22019,
+      "sha256": "920988ed60a7e8d91ef0468a194a10c0f3ad301c61e9097114cabdebbb097959"
+    },
+    {
+      "name": "ICE1.CFA",
+      "bytes": 35845,
+      "sha256": "cdbc8b925bae57770a9a50499944931785304d040c499d22bec71ac2faf3c42c"
+    },
+    {
+      "name": "ICE2.CFA",
+      "bytes": 20704,
+      "sha256": "a2ba0f7188fc0d0a9901c10ea6f802bd1bb8170f894b52c8f46f50ffcf2e41e0"
+    },
+    {
+      "name": "ICE3.CFA",
+      "bytes": 17868,
+      "sha256": "8fb246501883066b523038e03cb84d1b3572450cfb810d93b2d8768bc3b46144"
+    },
+    {
+      "name": "ICE4.CFA",
+      "bytes": 21164,
+      "sha256": "e093cf1376800387552680a19448c9b8c38865460ece7fdb0b34b7b399a91f3a"
+    },
+    {
+      "name": "ICE5.CFA",
+      "bytes": 22645,
+      "sha256": "6dc34a472e2cdfdd261c13b6fe32bc061899162618843b211fd34df7c193e8a3"
+    },
+    {
+      "name": "ICE6.CFA",
+      "bytes": 8956,
+      "sha256": "e02c68c19b314f98795bf710249bb0bf87571219aa1935ad4d27c7885652e67d"
+    },
+    {
+      "name": "PAL.COL",
+      "bytes": 776,
+      "sha256": "e2ac903f3580024ed5a50b03066786a52d48558f2a326d898693803c9044641a"
+    }
+  ],
+  "animations": [
+    {
+      "name": "IRON1.CFA",
+      "size": [
+        131,
+        110
+      ],
+      "frames": 12,
+      "bpp": 6
+    },
+    {
+      "name": "IRON2.CFA",
+      "size": [
+        123,
+        116
+      ],
+      "frames": 8,
+      "bpp": 6
+    },
+    {
+      "name": "IRON3.CFA",
+      "size": [
+        127,
+        114
+      ],
+      "frames": 8,
+      "bpp": 6
+    },
+    {
+      "name": "IRON4.CFA",
+      "size": [
+        124,
+        115
+      ],
+      "frames": 8,
+      "bpp": 5
+    },
+    {
+      "name": "IRON5.CFA",
+      "size": [
+        116,
+        114
+      ],
+      "frames": 8,
+      "bpp": 5
+    },
+    {
+      "name": "IRON6.CFA",
+      "size": [
+        124,
+        116
+      ],
+      "frames": 3,
+      "bpp": 8
+    },
+    {
+      "name": "ICE1.CFA",
+      "size": [
+        96,
+        90
+      ],
+      "frames": 12,
+      "bpp": 7
+    },
+    {
+      "name": "ICE2.CFA",
+      "size": [
+        74,
+        89
+      ],
+      "frames": 8,
+      "bpp": 7
+    },
+    {
+      "name": "ICE3.CFA",
+      "size": [
+        85,
+        88
+      ],
+      "frames": 8,
+      "bpp": 7
+    },
+    {
+      "name": "ICE4.CFA",
+      "size": [
+        86,
+        91
+      ],
+      "frames": 8,
+      "bpp": 7
+    },
+    {
+      "name": "ICE5.CFA",
+      "size": [
+        67,
+        90
+      ],
+      "frames": 8,
+      "bpp": 7
+    },
+    {
+      "name": "ICE6.CFA",
+      "size": [
+        96,
+        87
+      ],
+      "frames": 3,
+      "bpp": 6
+    }
+  ],
+  "records": [
+    {
+      "flat": 42,
+      "alias": "IRONGOLE.DFA",
+      "ITEM": 50,
+      "count": 2,
+      "map": "41418704.MIF",
+      "level": 2,
+      "mapSize": [
+        100,
+        100
+      ],
+      "INF": "LABRNTH2.INF",
+      "positions": [
+        [
+          92,
+          10
+        ],
+        [
+          33,
+          33
+        ]
+      ]
+    }
+  ],
+  "coordinates": "Raw MIF zero-based X=index%width,Y=floor(index/width); not adapted placements or reachability assertions.",
+  "executable": {
+    "creatureIndex": 18,
+    "name": "Iron Golem",
+    "animationPattern": "iron@.cfa",
+    "hitPoints": [
+      200,
+      300
+    ],
+    "damage": [
+      10,
+      40
+    ],
+    "originalScaleFieldIron": 340,
+    "originalScaleFieldIce": 320,
+    "scaleNote": "Raw source field only, not a direct conversion to MV pixel height."
+  },
+  "comparison": "Ice index16/ITEM48: cloudy icy body, blue face band, icy fingers and melting defeat. Iron index18/ITEM50: opaque formed plates, recessed dark joints, red helmet brow, flail and rupture in IRON6. Existing Ice assets unchanged; only technical contracts shared.",
+  "sources": [
+    {
+      "file": "doc/wiki/Arena_Monsters - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf",
+      "pages": [
+        9,
+        10
+      ],
+      "purpose": "Rendered appearance; Mithril threshold, lack of ranged attack, shock recovery, spell resistance and original stats."
+    },
+    {
+      "file": "doc/arte/warrior-v01/sources.json",
+      "purpose": "Warrior/Knight class identities, shared PLT human rendering, visual reuse not shared class/equipment state."
+    }
+  ],
+  "interpretation": "Worn iron modeling, exact material of joints/finger accents, camera conversion, restrained defeat burst and motion timing are dark-fantasy project adaptations. No biological interior, sci-fi reactor, ice recolor, new spell or equipment loot."
+}
