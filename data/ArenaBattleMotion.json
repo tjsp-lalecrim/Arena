@@ -12334,6 +12334,186 @@
           "impact": null
         }
       }
+    },
+    "12": {
+      "file": "Arena_Combat_snow_wolf_v01",
+      "cell": [
+        192,
+        128
+      ],
+      "ground": 120,
+      "version": "snow-wolf-v01",
+      "actionMotion": "strike",
+      "motions": {
+        "idle": {
+          "frames": [
+            {
+              "rect": [
+                0,
+                0,
+                192,
+                128
+              ],
+              "duration": 22
+            },
+            {
+              "rect": [
+                192,
+                0,
+                192,
+                128
+              ],
+              "duration": 22
+            },
+            {
+              "rect": [
+                384,
+                0,
+                192,
+                128
+              ],
+              "duration": 22
+            },
+            {
+              "rect": [
+                576,
+                0,
+                192,
+                128
+              ],
+              "duration": 22
+            }
+          ],
+          "loop": true,
+          "impact": null
+        },
+        "strike": {
+          "frames": [
+            {
+              "rect": [
+                0,
+                128,
+                192,
+                128
+              ],
+              "duration": 10
+            },
+            {
+              "rect": [
+                192,
+                128,
+                192,
+                128
+              ],
+              "duration": 10
+            },
+            {
+              "rect": [
+                384,
+                128,
+                192,
+                128
+              ],
+              "duration": 8
+            },
+            {
+              "rect": [
+                576,
+                128,
+                192,
+                128
+              ],
+              "duration": 12
+            }
+          ],
+          "loop": false,
+          "impact": 2
+        },
+        "hurt": {
+          "frames": [
+            {
+              "rect": [
+                0,
+                256,
+                192,
+                128
+              ],
+              "duration": 6
+            },
+            {
+              "rect": [
+                192,
+                256,
+                192,
+                128
+              ],
+              "duration": 7
+            },
+            {
+              "rect": [
+                384,
+                256,
+                192,
+                128
+              ],
+              "duration": 7
+            },
+            {
+              "rect": [
+                576,
+                256,
+                192,
+                128
+              ],
+              "duration": 8
+            }
+          ],
+          "loop": false,
+          "impact": null
+        },
+        "defeat": {
+          "frames": [
+            {
+              "rect": [
+                0,
+                384,
+                192,
+                128
+              ],
+              "duration": 10
+            },
+            {
+              "rect": [
+                192,
+                384,
+                192,
+                128
+              ],
+              "duration": 12
+            },
+            {
+              "rect": [
+                384,
+                384,
+                192,
+                128
+              ],
+              "duration": 14
+            },
+            {
+              "rect": [
+                576,
+                384,
+                192,
+                128
+              ],
+              "duration": 20
+            }
+          ],
+          "loop": false,
+          "impact": null
+        }
+      }
     }
   },
   "weapons": {
