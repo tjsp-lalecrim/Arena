@@ -1,0 +1,140 @@
+{
+  "enemyId": 13,
+  "troopId": 14,
+  "name": "Golem de Gelo",
+  "params": [
+    60,
+    0,
+    12,
+    5,
+    0,
+    5,
+    9,
+    5
+  ],
+  "hit": 0.9,
+  "exp": 0,
+  "source": "Ice Golem: ACD.EXE index16 / ice@.cfa; ICE1–6.CFA; Monsters PDF8–9. RAM only: reuse existing Minotaur HP60/ATQ12/DEF5/MDF5/AGI9/SOR5 and physical action, no direct conversion of original HP150–200/AGI85. Original weapon/cold/fire rules deliberately not applied before MQ03 assessment.",
+  "scale": 1,
+  "mapVisual": {
+    "file": "$Arena_ice_golem_walk_v01",
+    "cell": [
+      80,
+      96
+    ],
+    "ground": 94,
+    "animationWait": 16
+  },
+  "entry": {
+    "id": "technical.m03.ice-golem.arrival",
+    "mapId": 16,
+    "x": 4,
+    "y": 9,
+    "direction": 8
+  },
+  "roomSourceEventNote": "ArenaEncounter:technical.stonekeep.orc.walk.01",
+  "labLoot": {
+    "gold": {
+      "chance": 0,
+      "min": 0,
+      "max": 0
+    },
+    "potions": {
+      "chance": 0,
+      "min": 1,
+      "max": 1,
+      "entries": []
+    },
+    "gearChance": 0,
+    "equipment": {
+      "chance": 0,
+      "min": 1,
+      "max": 1,
+      "entries": []
+    },
+    "weapons": {
+      "chance": 0,
+      "min": 1,
+      "max": 1,
+      "entries": []
+    },
+    "questSources": [],
+    "rare": {
+      "chance": 0,
+      "variants": {},
+      "items": {
+        "chance": 0,
+        "min": 1,
+        "max": 1,
+        "entries": []
+      }
+    },
+    "difficulty": "isolated battle pilot only",
+    "source": "Empty only in the isolated Ice Golem asset inspection; no future campaign reward configuration implied."
+  },
+  "encounters": {
+    "schemaVersion": 1,
+    "mapId": 16,
+    "areaId": "technical.m03.ice-golem",
+    "completionQuestId": "MQ02",
+    "mapVisuals": {
+      "13": {
+        "file": "$Arena_ice_golem_walk_v01",
+        "cell": [
+          80,
+          96
+        ],
+        "ground": 94,
+        "animationWait": 16
+      }
+    },
+    "entries": [
+      {
+        "id": "technical.m03.ice-golem.01",
+        "eventId": 1,
+        "enemyId": 13,
+        "troopId": 14,
+        "origin": [
+          9,
+          6
+        ],
+        "sourceFlat": "Ice Golem identity confirmed; existing Map016 RAM room only. No Fortress of Ice or Labyrinthian encounter placement.",
+        "questSpecific": true,
+        "radius": 3,
+        "interval": 120,
+        "regions": [
+          4
+        ],
+        "scale": 1
+      }
+    ]
+  },
+  "campaign": null,
+  "originalAbilities": {
+    "hitPoints": [
+      150,
+      200
+    ],
+    "damage": [
+      10,
+      35
+    ],
+    "attributes": {
+      "STR": 80,
+      "INT": 50,
+      "WIL": 50,
+      "AGI": 85,
+      "SPD": 50,
+      "END": 70,
+      "PER": 50,
+      "LUC": 50
+    },
+    "rangedAttack": false,
+    "weaponRule": "Wiki prose: invulnerable to weapons below Elven; fists can hurt. Table says immune to mundane weapons; Fortress guide recommends at least Elvish. Do not silently reduce this to all physical damage immunity.",
+    "cold": "Resistance documented; numerical multiplier not established in this bounded review.",
+    "fire": "Vulnerability documented; numerical multiplier not established here.",
+    "experience": "HP*55+10000 (18250–21000)",
+    "loot": "Wiki:9percent chance of14–140gold",
+    "pendingAdaptation": "Weapon materials/availability, unarmed exception, cold/fire multipliers, accuracy/evasion, resource pacing and campaign rewards assessed with MQ03; all excluded from the visual pilot."
+  }
+}

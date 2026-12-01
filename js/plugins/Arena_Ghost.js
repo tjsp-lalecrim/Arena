@@ -1,30 +1,32 @@
 /*:
- * @plugindesc v0.2.0 Inspeção RAM: Fantasma e Lobo da Neve; campanhas separadas.
+ * @plugindesc v0.3.0 Inspeção RAM: Fantasma, Lobo da Neve e Golem de Gelo.
  * @author Codex
  * @help Após DebugHub/Continuation/Encounters/Battle. Reutiliza a sala RAM Map016.
- * Fantasma de campanha usa fang.1.enemy.mif3.49 e EXP própria; Snow Wolf sem distribuição.
+ * Fantasma de campanha tem EXP própria; os dois exemplares de M03 não têm distribuição.
  */
-var ArenaGhost,ArenaSnowWolf;
+var ArenaGhost,ArenaSnowWolf,ArenaIceGolem;
 (function(){'use strict';
  DataManager._databaseFiles.push({name:'$arenaGhost',src:'ArenaGhost.json'});
  DataManager._databaseFiles.push({name:'$arenaSnowWolf',src:'ArenaSnowWolf.json'});
+ DataManager._databaseFiles.push({name:'$arenaIceGolem',src:'ArenaIceGolem.json'});
  var pending=false,boot=DataManager.isDatabaseLoaded;
- function config(){return $gameSystem&&$gameSystem._arenaSnowWolfSession?$arenaSnowWolf:$arenaGhost;}
- function active(){return !!($gameSystem&&($gameSystem._arenaGhostSession||$gameSystem._arenaSnowWolfSession)&&ArenaContinuation.labActive());}
+ function config(){return $gameSystem&&$gameSystem._arenaIceGolemSession?$arenaIceGolem:$gameSystem&&$gameSystem._arenaSnowWolfSession?$arenaSnowWolf:$arenaGhost;}
+ function active(){return !!($gameSystem&&($gameSystem._arenaGhostSession||$gameSystem._arenaSnowWolfSession||$gameSystem._arenaIceGolemSession)&&ArenaContinuation.labActive());}
  function here(){return active()&&$gameMap.mapId()===config().entry.mapId;}
  DataManager.isDatabaseLoaded=function(){
   if(!boot.apply(this,arguments))return false;
-  [$arenaGhost,$arenaSnowWolf].forEach(function(c){var t=c&&$dataTroops[c.troopId];
-   if(!c||!$dataEnemies[c.enemyId]||!t||t.members.length!==1||t.members[0].enemyId!==c.enemyId||!$arenaBattleMotion.enemies[c.enemyId]||!$arenaLoot.enemies[c.enemyId]||!$dataMapInfos[c.entry.mapId]||c.encounters.entries.length!==1)throw Error('Inspeção de assets: vínculos inválidos em ArenaGhost/ArenaSnowWolf; reconstruir os cadastros.');
+  [$arenaGhost,$arenaSnowWolf,$arenaIceGolem].forEach(function(c){var t=c&&$dataTroops[c.troopId];
+   if(!c||!$dataEnemies[c.enemyId]||!t||t.members.length!==1||t.members[0].enemyId!==c.enemyId||!$arenaBattleMotion.enemies[c.enemyId]||!$arenaLoot.enemies[c.enemyId]||!$dataMapInfos[c.entry.mapId]||c.encounters.entries.length!==1)throw Error('Inspeção de assets: vínculos inválidos em ArenaGhost/ArenaSnowWolf/ArenaIceGolem; reconstruir os cadastros.');
   });
   return true;
  };
- function begin(snow){var c=snow?$arenaSnowWolf:$arenaGhost;
+ function begin(kind){var c=kind==='ice'?$arenaIceGolem:kind==='snow'?$arenaSnowWolf:$arenaGhost;
   if(!ArenaContinuation.previewArrival(c.entry,true))return false;
-  $gameSystem._arenaGhostSession=!snow;$gameSystem._arenaSnowWolfSession=!!snow;$gameActors.actor(1).changeLevel(2,false);pending=true;return true;
+  $gameSystem._arenaGhostSession=kind==='ghost';$gameSystem._arenaSnowWolfSession=kind==='snow';$gameSystem._arenaIceGolemSession=kind==='ice';$gameActors.actor(1).changeLevel(2,false);pending=true;return true;
  }
- ArenaGhost={active:function(){return active()&&!$gameSystem._arenaSnowWolfSession;},start:function(){return begin(false);}};
- ArenaSnowWolf={active:function(){return active()&&!!$gameSystem._arenaSnowWolfSession;},start:function(){return begin(true);}};
+ ArenaGhost={active:function(){return active()&&!!$gameSystem._arenaGhostSession;},start:function(){return begin('ghost');}};
+ ArenaSnowWolf={active:function(){return active()&&!!$gameSystem._arenaSnowWolfSession;},start:function(){return begin('snow');}};
+ ArenaIceGolem={active:function(){return active()&&!!$gameSystem._arenaIceGolemSession;},start:function(){return begin('ice');}};
  var forMap=ArenaCampaignConfig.forMap,encounters=ArenaCampaignConfig.encounters;
  ArenaCampaignConfig.forMap=function(mapId){var c=config();return active()&&mapId===c.entry.mapId?{ok:true,config:{id:c.encounters.areaId,questId:'MQ02',mapId:mapId,encounters:c.encounters}}:forMap.apply(this,arguments);};
  ArenaCampaignConfig.encounters=function(areaId){var c=config();return here()&&areaId===c.encounters.areaId?{ok:true,config:c.encounters}:encounters.apply(this,arguments);};
@@ -46,4 +48,5 @@ var ArenaGhost,ArenaSnowWolf;
  Scene_Map.prototype.start=function(){start.apply(this,arguments);if(pending&&here()&&!$gamePlayer.isTransferring()){pending=false;if(!ArenaBattle.prepare(config().entry.mapId))throw Error('Inspeção de assets: preparo RAM indisponível.');}};
  ArenaDebugHub.register({symbol:'arenaGhost',name:'Fang Lair · Fantasma (RAM)',category:'combat',description:'Um exemplar flutuante: quatro direções, patrulha e contato. Campanha: menu RAM das celas leva ao acesso inferior; parâmetros provisórios.',saving:'Somente RAM · Guardar/Carregar teste · slots normais bloqueados'},ArenaGhost.start);
  ArenaDebugHub.register({symbol:'arenaSnowWolf',name:'M03 · Lobo da Neve (RAM)',category:'combat',description:'Um exemplar: caminhada, patrulha e contato. Ataque físico provisório; Ice Bolt e configuração de campanha aguardam MQ03. Sem EXP ou loot.',saving:'Somente RAM · Guardar/Carregar teste · slots normais bloqueados'},ArenaSnowWolf.start);
+ ArenaDebugHub.register({symbol:'arenaIceGolem',name:'M03 · Golem de Gelo (RAM)',category:'combat',description:'Um exemplar: deslocamento, contato e combate. Sem imunidade de armas ou efeitos elementais no piloto; regras originais aguardam MQ03. Sem EXP ou loot.',saving:'Somente RAM · Guardar/Carregar teste · slots normais bloqueados'},ArenaIceGolem.start);
 })();

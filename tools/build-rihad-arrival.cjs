@@ -70,3 +70,4 @@ require('./build-stonekeep-sample.cjs')();
 require('./build-fang-cells.cjs')();
 // Reusable asset catalog only: no MQ03 maps, progression or placements.
 require('./build-snow-wolf.cjs')();
+require('./build-ice-golem.cjs')();
