@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-01",
+  "identity": {
+    "exeSha256": "40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d",
+    "unpackedSha256": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+    "namesOffset": "0x36DBE",
+    "animationsOffset": "0x3E7FF",
+    "index": 16,
+    "name": "Ice Golem",
+    "pattern": "ice@.cfa"
+  },
+  "resources": [
+    {
+      "resource": "ICE.CFA",
+      "archiveOffset": 6364280,
+      "sha256": "5f3270d172f52ea1c9e5c8f7c8bb7bb6713156cf0df8d2a0407b1c8e2f1f0714",
+      "dimensions": [
+        103,
+        60
+      ],
+      "frames": 9,
+      "bpp": 6,
+      "lookupOffset": 76
+    },
+    {
+      "resource": "ICE1.CFA",
+      "archiveOffset": 6377850,
+      "sha256": "cdbc8b925bae57770a9a50499944931785304d040c499d22bec71ac2faf3c42c",
+      "dimensions": [
+        96,
+        90
+      ],
+      "frames": 12,
+      "bpp": 7,
+      "lookupOffset": 76
+    },
+    {
+      "resource": "ICE2.CFA",
+      "archiveOffset": 6413695,
+      "sha256": "a2ba0f7188fc0d0a9901c10ea6f802bd1bb8170f894b52c8f46f50ffcf2e41e0",
+      "dimensions": [
+        74,
+        89
+      ],
+      "frames": 8,
+      "bpp": 7,
+      "lookupOffset": 76
+    },
+    {
+      "resource": "ICE3.CFA",
+      "archiveOffset": 6434399,
+      "sha256": "8fb246501883066b523038e03cb84d1b3572450cfb810d93b2d8768bc3b46144",
+      "dimensions": [
+        85,
+        88
+      ],
+      "frames": 8,
+      "bpp": 7,
+      "lookupOffset": 76
+    },
+    {
+      "resource": "ICE4.CFA",
+      "archiveOffset": 6452267,
+      "sha256": "e093cf1376800387552680a19448c9b8c38865460ece7fdb0b34b7b399a91f3a",
+      "dimensions": [
+        86,
+        91
+      ],
+      "frames": 8,
+      "bpp": 7,
+      "lookupOffset": 76
+    },
+    {
+      "resource": "ICE5.CFA",
+      "archiveOffset": 6473431,
+      "sha256": "6dc34a472e2cdfdd261c13b6fe32bc061899162618843b211fd34df7c193e8a3",
+      "dimensions": [
+        67,
+        90
+      ],
+      "frames": 8,
+      "bpp": 7,
+      "lookupOffset": 76
+    },
+    {
+      "resource": "ICE6.CFA",
+      "archiveOffset": 6496076,
+      "sha256": "e02c68c19b314f98795bf710249bb0bf87571219aa1935ad4d27c7885652e67d",
+      "dimensions": [
+        96,
+        87
+      ],
+      "frames": 3,
+      "bpp": 6,
+      "lookupOffset": 76
+    }
+  ],
+  "wiki": {
+    "bestiary": "doc/wiki/Arena_Monsters - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf, PDF8–9",
+    "dungeon": "doc/wiki/Arena_Fortress of Ice - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf, PDF1–3",
+    "questGuide": "doc/wiki/Arena_Labyrinthian - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf, PDF2"
+  },
+  "appearance": "Original gray/silver cloudy ice humanoid, broad low flattened shoulder ledges, sunk rounded head, blue eye band/face ridge, long arms and tapered icy fingers, broad feet; not the generic cyan crystal/armored robot interpretation.",
+  "artisticInterpretation": "Dark fantasy figurative ice facets/frost, clearer internal planes and contour on light terrain, overhead projection, articulated phases interpolated from original views. The original gray highlights are treated as ice, not evidence of metal clothing.",
+  "auxiliaryResource": "ICE.CFA (without digit) contains separate ground/effect frames. Creature pattern ice@.cfa identifies ICE1–6; no unverified flame/projectile imported.",
+  "originalCharacteristics": {
+    "hitPoints": [
+      150,
+      200
+    ],
+    "damage": [
+      10,
+      35
+    ],
+    "attributes": {
+      "STR": 80,
+      "INT": 50,
+      "WIL": 50,
+      "AGI": 85,
+      "SPD": 50,
+      "END": 70,
+      "PER": 50,
+      "LUC": 50
+    },
+    "rangedAttack": false,
+    "weaponRule": "Wiki prose: invulnerable to weapons below Elven; fists can hurt. Table says immune to mundane weapons; Fortress guide recommends at least Elvish. Do not silently reduce this to all physical damage immunity.",
+    "cold": "Resistance documented; numerical multiplier not established in this bounded review.",
+    "fire": "Vulnerability documented; numerical multiplier not established here.",
+    "experience": "HP*55+10000 (18250–21000)",
+    "loot": "Wiki:9percent chance of14–140gold",
+    "pendingAdaptation": "Weapon materials/availability, unarmed exception, cold/fire multipliers, accuracy/evasion, resource pacing and campaign rewards assessed with MQ03; all excluded from the visual pilot."
+  },
+  "limits": "Read-only original archive/palette/executable using existing readers. No DOS gameplay or census of M03 encounter positions. Extracted original imagery stays ignored, never packaged."
+}
