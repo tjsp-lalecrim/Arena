@@ -2,7 +2,7 @@
 
 ## Roteiro integrado de MQ02 no Chrome
 
-**Referência de 01/12/2026:** [prévia pública](https://tjsp-lalecrim.github.io/Arena/) com fonte `7798d59081993cda97c7fae948c86c2c4243eb3f`; main `e3265ed` tem o mesmo conteúdo funcional selecionado para o pacote. [Manifesto/revisões](evidencias/m02-revisao-fechamento/revisoes.json). O [backlog vigente](BACKLOG_M02.md) distingue requisitos não atendidos, ressalvas propostas e qualidade. Não há candidata final aprovada nesta revisão.
+**Referência de 01/12/2026:** [prévia pública](https://tjsp-lalecrim.github.io/Arena/) com fonte `7798d59081993cda97c7fae948c86c2c4243eb3f`; main auditada `e3265ed` tinha o mesmo conteúdo selecionado para o pacote. Os objetos acrescentados depois dessa revisão ainda aguardam publicação agrupada; não atribuir seus testes à prévia anterior. [Manifesto/revisões](evidencias/m02-revisao-fechamento/revisoes.json). O [backlog vigente](BACKLOG_M02.md) distingue requisitos não atendidos, ressalvas propostas e qualidade. Não há candidata final aprovada nesta revisão.
 
 **Situação manual:** cama e apresentação da visão de Ria já foram confirmadas; audiência e entrega têm relatos funcionais válidos. Não repetir esses testes isoladamente nem ampliar o relato para novos interiores, save/load ou balanceamento. O responsável adiou a avaliação integrada e, explicitamente, o teste da ilha de lava; o passo I permanece pendente, sem aprovação presumida. Os demais passos abaixo podem ser agrupados quando ele retomar a avaliação.
 

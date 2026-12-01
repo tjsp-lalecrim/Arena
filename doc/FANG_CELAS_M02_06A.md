@@ -1,5 +1,26 @@
 # Fang Lair — cobertura funcional e histórico do M02
 
+## Objetos das salas centro/sul — 01/12/2026
+
+Produção autorizada enquanto os testes manuais permanecem adiados. **19 ocorrências representadas**, sem aumentar95encontros/19tesouros nem declarar Fang Lair/M02 concluídos. [Cadastro e22posições conferidas](arte/fang-props-v02/application.json) · [recursos originais/hashes](arte/fang-props-v02/sources.json) · [prompts e referências](arte/fang-props-v02/generation.json) · [exportações](arte/fang-props-v02/exports.json).
+
+| Recurso original / ocorrências | Reuso ou geração / adaptação |
+| --- | --- |
+| BAGAGE1.IMG/F:1 — (70,76),(68,86),(72,92),(55,87),(59,85) | Reuso dos módulos de sacos e caixas de Hammerfell em composição pequena; representa o volume de bagagens castanhas, sem afirmar que a caixa de madeira reproduz exatamente o baú/couro original |
+| BRAZIER.DFA/S:3 — (70,72) | Braseiro do atlas de interiores reutilizado; chama estática nesta representação, sem novo sistema de luz/dano |
+| TORCHPST.DFA/S:4 — (70,88),(64,92),(51,86),(44,93),(38,90),(25,90) | Uma peça nova, suporte de três braços/chamas; projeção superior adaptada do objeto original |
+| BARREL.IMG — (54,92),(46,91),(45,91),(24,89),(24,90),(24,91) | Uma peça nova de barril castanho/aros metálicos, sem novo conteúdo coletável |
+| EQUIPMEN.IMG — (50,84) | Uma pilha nova preserva azul/verde, hastes e detalhes ocres da referência. **Aparência/posição confirmadas; função de coleta ainda incerta.** Representação plana atravessável, sem inventar recompensa, recipiente ou incremento de tesouros |
+| BRACE.IMG — (19,83),(9,87),(9,90) | Recurso/posições confirmados e asset anterior disponível. Os centros ainda são região1, sem piso utilizável na projeção vigente; tentativa de aplicação ficou flutuante. **Três colocações continuam pendentes de geometria**, não de geração. Preservadas41/44representações, paredes, alturas e as dúvidas de acesso |
+
+MIF base-zero → Map013 `MV=(3+3×(99−X),3+3×Y)`. Eventos903–921, IDs `fang.prop.<tipo>.mifX.Y`, independentes de fontes/recibos de quest. Dezoito bases físicas ocupam **um tile MV**, adaptação mínima que separa o volume visual do apoio e permite contornar; EQUIPMEN fica sob o personagem. Nenhuma camada/tile da planta ou evento anterior mudou. Arquitetura aceita com ressalvas preservada, sem nova rodada de acabamento.
+
+Reconstrução: `python tools/export-fang-props.py`, `node tools/build-fang-cells.cjs` (também pelo gerador pai). `Arena_M02DungeonObjects` acrescenta eventos ausentes no carregamento antigo e move somente a posição sobre uma nova base por um passo legal ao piso adjacente; não salva automaticamente nem altera personagem, quests, recursos, itens ou recibos. Sem namespace novo ou saves pessoais acessados.
+
+[Verificação focal](evidencias/fang-props-v02/resultado.json): Chrome158 isolado,22vínculos originais, comparação topológica antes/depois das76posições de contato no mesmo estado de portas,18bases bloqueadas pelas quatro direções e abordáveis; reconstrução estável, carga de eventos antigos, save/load com posição sobre bagagem e posição segura. As condições de enigmas e a campanha reutilizam evidências anteriores, sem repetir a quest ou afirmar avaliação manual. [Peças1:1](arte/fang-props-v02/review.png) · [bagagens](evidencias/fang-props-v02/bagagens.png) · [tochas](evidencias/fang-props-v02/tochas.png) · [barris](evidencias/fang-props-v02/barris.png) · [equipamento](evidencias/fang-props-v02/equipamento.png).
+
+Inspeção sem partida pessoal: **Testes / Debug → Campanha e mapas → Fang Lair · celas (RAM)**; usar os pontos inferiores já existentes para chegar às salas centro/sul. Na campanha, as posições acima ficam nas alas conectadas pela passagem da margem(75,83) e saída(63,93). Não há novo laboratório ou comando no título. Avaliação visual adiada para prévia agrupada; esta entrega não publica Pages. Ilha de lava,15acessos de Stonekeep, confirmação da fonte e M02-BAL continuam pendentes.
+
 ## Revisão de fechamento — 01/12/2026
 
 **Percurso principal implementado:** entrada/celas/chave/portal → segundo enigma → fragmento → visão/Servo de Tharn → conclusão 110 e retorno a Rihad. Map013 tem76/76 encontros e 13/13 tesouros; Map017 tem19/19 e 6/6: **95/95 e 19/19 integrados**. Isso não declara todos os volumes, alturas, objetos ou materiais finais concluídos. O responsável adiou o teste da ilha de lava e autorizou a revisão; não há aprovação manual presumida da travessia ou do conjunto da dungeon.
@@ -258,7 +279,7 @@ Conferência de arquivos, configurações e ocorrências, sem geração nem apro
 | Servo de Tharn definitivo | `ArenaFangCells.json.retaliation.encounter`: enemy4/troop5, **esqueleto existente** apresentado como Servo. Identidade da espécie não estabelecida por TEMPLATE#1392/wiki | Escolha provisória funcional autorizada; identificação ou orientação artística antes de criar conjunto próprio. Não contar como12ªespécie original confirmada |
 | Ilustrações narrativas | Blocos ordenados e fontes em [CAMPANHA_PRINCIPAL](CAMPANHA_PRINCIPAL.md#inventário-textual), incluindo Ria, audiência e retaliação | Apresentar texto e aguardar orientação visual de cada bloco; uma ilustração por entrega. Retrato de Blubamka não substitui esses blocos |
 
-As11espécies confirmadas possuem os dois conjuntos; não falta novo bestiário para corrigir este inventário. A revisão da aranha e modernização do título são melhorias futuras de qualidade, não assets ausentes do percurso. Contagens de desenhos/atlas restantes não são fechadas enquanto reuso, correspondências e orientação estiverem em aberto. Histórico abaixo é evidência datada, não lista vigente de pendências.
+As11espécies confirmadas do M02 possuem os dois conjuntos; não falta novo bestiário para corrigir este inventário. A revisão da aranha e modernização do título são melhorias futuras de qualidade, não assets ausentes do percurso. Contagens de desenhos/atlas restantes não são fechadas enquanto reuso, correspondências e orientação estiverem em aberto. Histórico abaixo é evidência datada, não lista vigente de pendências.
 
 
 02/11/2026. Feature `feature/m02-fang-lair-celas`, dependências preservadas sobre **f27e9a9**. Núcleo de enigma/chave/portal implementado, **aguardando avaliação da amostra**. O encontro condicionado das aranhas ainda não está implementado; portanto M02-06A não está integralmente concluído. Testes manuais dos grupos de Stonekeep continuam adiados para integração; REF17/contraste continua em QUALIDADE-01.

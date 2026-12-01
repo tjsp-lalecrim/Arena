@@ -1,0 +1,46 @@
+{
+  "source": "42068779.MIF first LEVL / MAP1; FANG1.INF lookup reused from prior decoded reference",
+  "mifSha256": "582f039f79a5c428d94a838a8c8ffc0124b35c742dacd41d911d6400e16b02e7",
+  "map1Sha256": "c0c049b88333f8ab6b413e965ae275c62dbc1141117cb31b049b91b35c3b92b7",
+  "resources": [
+    {
+      "name": "BRACE.IMG",
+      "archiveOffset": 1557361,
+      "bytes": 4096,
+      "sha256": "c14d60886a3546a1c522d5653e4000e01a7f6fcdbecdc098b5dfe51b786aae49"
+    },
+    {
+      "name": "BAGAGE1.IMG",
+      "archiveOffset": 1375018,
+      "bytes": 4765,
+      "sha256": "b98045643229bc59b12db93f99c72c89343a92f3bd0cd55fcdae0ba7452ed8ba"
+    },
+    {
+      "name": "BRAZIER.DFA",
+      "archiveOffset": 1562609,
+      "bytes": 3134,
+      "sha256": "04bd17ab6e60b77d728de61f3865d8ccaddd61089d2f4176679f63bc34fe5adf"
+    },
+    {
+      "name": "TORCHPST.DFA",
+      "archiveOffset": 13740050,
+      "bytes": 4548,
+      "sha256": "75575fc2ed7ae281a49dffc983a090eda07367317a4a4eb8cfbabf399523fbc5"
+    },
+    {
+      "name": "BARREL.IMG",
+      "archiveOffset": 1379783,
+      "bytes": 1816,
+      "sha256": "a28c65174c4faabd7be2a33b6bdba274c0b33aeeb8a1ed7b2ba7bd5aa6898311"
+    },
+    {
+      "name": "EQUIPMEN.IMG",
+      "archiveOffset": 3964356,
+      "bytes": 6060,
+      "sha256": "4b8580249be4314aafbed6f73b75e73392e293eb7b947b702e36674ca873948f"
+    }
+  ],
+  "confirmed": 22,
+  "equipmentFunction": "Not established by appearance, ITEM/resource name or lack of evidence; no collection invented.",
+  "limits": "Read-only installed source and existing readers; no new DOS traversal observation; original images remain ignored."
+}

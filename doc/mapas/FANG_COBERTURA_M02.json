@@ -2458,9 +2458,25 @@
           "representedBraces": 41,
           "sourceBraces": 44,
           "projectedTrackCells": 531,
-          "unrepresentedPropsInNewRooms": 19,
+          "unrepresentedPropsInNewRooms": 0,
           "audit": "doc/mapas/FANG_CENTRO_SUL_M02.json#objectsAudit",
-          "equipment50_84": "Visual and function not confirmed; not silently counted as an implemented treasure"
+          "equipment50_84": "Appearance represented; collection/function not confirmed, no reward invented",
+          "representedCentralSouthProps": 19,
+          "pendingBracePlacement": [
+            [
+              19,
+              83
+            ],
+            [
+              9,
+              87
+            ],
+            [
+              9,
+              90
+            ]
+          ],
+          "assetDelivery": "doc/arte/fang-props-v02/application.json"
         },
         "manualEvaluation": "pending integrated campaign test"
       }
@@ -3308,5 +3324,18 @@
     },
     "lavaIslandManualTest": "postponed by owner; review authorized, no approval inferred",
     "status": "Entity coverage complete; bounded geometry/function triage required for map closure"
+  },
+  "assetUpdate": {
+    "date": "2026-12-01",
+    "representedProps": 19,
+    "pendingBracePlacement": 3,
+    "pendingFunction": [
+      [
+        50,
+        84
+      ]
+    ],
+    "manualVisualEvaluation": "postponed; no approval inferred",
+    "geometryComplete": false
   }
 }
