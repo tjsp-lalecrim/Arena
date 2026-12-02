@@ -1,0 +1,103 @@
+{
+  "baseline": "b3ea524",
+  "browser": "158.0.8127.89",
+  "guild": {
+    "candles": [
+      [
+        15,
+        18
+      ],
+      [
+        21,
+        18
+      ],
+      [
+        15,
+        27
+      ],
+      [
+        21,
+        27
+      ]
+    ],
+    "patterns": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "windowCells": 4,
+    "windowFaces": 6,
+    "outsideNiche": [
+      2,
+      11
+    ]
+  },
+  "boards": [
+    {
+      "mapId": 22,
+      "events": [
+        {
+          "id": 18,
+          "x": 36,
+          "y": 25,
+          "step": false,
+          "direction": 2
+        }
+      ]
+    },
+    {
+      "mapId": 23,
+      "events": [
+        {
+          "id": 33,
+          "x": 13,
+          "y": 40,
+          "step": false,
+          "direction": 4
+        },
+        {
+          "id": 34,
+          "x": 20,
+          "y": 40,
+          "step": false,
+          "direction": 6
+        },
+        {
+          "id": 35,
+          "x": 27,
+          "y": 40,
+          "step": true,
+          "direction": 8
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "Installed MIF/INF bindings and Diamond/Sapphire text confirmed; key reuse preserves generic original representation.",
+    "Campaign maps, collision geometry, prior events/doors, Items/Inventory/quests/battle/loot unchanged.",
+    "Six generator entry points stable; no duplicate preview events or points.",
+    "Real hub/Guild entry; four candle cycles, all cardinal base collisions and adjacent circulation; MU2 wall clipping; Thelen portrait/pagination preserved.",
+    "Existing Fortress/Labyrinthian boards show scenario sprites + icon data compatible with itemIcons picture/rect; each interaction grants nothing, erases nothing and changes no quest/resource.",
+    "RAM restores positions/resources; personal slots blocked, isolated localStorage untouched."
+  ],
+  "errors": [],
+  "missing": [],
+  "limits": "Technical specimens only, no actual inventory items/collection or functional MQ03; source placements in descriptor are NOT the demonstration board positions. Visual review deferred; M02 open."
+}

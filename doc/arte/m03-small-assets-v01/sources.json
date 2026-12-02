@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-02",
+  "method": "Static installed MIF/INF/resource inspection using existing readers; no new DOS observation or full-map access claim.",
+  "guild": {
+    "candles": [
+      {
+        "original": [
+          10,
+          10
+        ],
+        "view": [
+          14,
+          10
+        ],
+        "flat": 5
+      },
+      {
+        "original": [
+          12,
+          10
+        ],
+        "view": [
+          12,
+          10
+        ],
+        "flat": 5
+      },
+      {
+        "original": [
+          10,
+          13
+        ],
+        "view": [
+          14,
+          13
+        ],
+        "flat": 5
+      },
+      {
+        "original": [
+          12,
+          13
+        ],
+        "view": [
+          12,
+          13
+        ],
+        "flat": 5
+      }
+    ],
+    "windowsMU2": [
+      {
+        "original": [
+          2,
+          11
+        ],
+        "view": [
+          22,
+          11
+        ],
+        "sidesInView": [
+          8
+        ],
+        "inSample": false
+      },
+      {
+        "original": [
+          15,
+          13
+        ],
+        "view": [
+          9,
+          13
+        ],
+        "sidesInView": [
+          6
+        ],
+        "inSample": true
+      },
+      {
+        "original": [
+          15,
+          14
+        ],
+        "view": [
+          9,
+          14
+        ],
+        "sidesInView": [
+          6
+        ],
+        "inSample": true
+      },
+      {
+        "original": [
+          9,
+          17
+        ],
+        "view": [
+          15,
+          17
+        ],
+        "sidesInView": [
+          8,
+          4
+        ],
+        "inSample": true
+      },
+      {
+        "original": [
+          13,
+          17
+        ],
+        "view": [
+          11,
+          17
+        ],
+        "sidesInView": [
+          8,
+          6
+        ],
+        "inSample": true
+      }
+    ],
+    "windowRegistry": 28,
+    "windowRaw": "0x1d1d",
+    "outside": "Original(2,11) faces the isolated(2,10) niche, outside the connected sample; no invented access."
+  },
+  "objects": [
+    {
+      "id": "mq03.tablet",
+      "name": "Tabuleta da Fortress of Ice",
+      "label": [
+        "Tabuleta",
+        "Fortress of Ice"
+      ],
+      "source": {
+        "mif": "42110737.MIF",
+        "level": 2,
+        "INF": "FORTI2.INF",
+        "original": [
+          43,
+          3
+        ],
+        "view": [
+          52,
+          3
+        ],
+        "raw": "0x8065",
+        "flat": 101,
+        "resource": "TABLET.IMG",
+        "ITEM": 13
+      },
+      "reuse": false
+    },
+    {
+      "id": "mq03.key.mogrus",
+      "name": "Chave de Diamante (Mogrus)",
+      "label": [
+        "Chave de Diamante",
+        "Mogrus"
+      ],
+      "source": {
+        "mif": "41418704.MIF",
+        "level": 2,
+        "INF": "LABRNTH2.INF",
+        "original": [
+          10,
+          12
+        ],
+        "view": [
+          89,
+          12
+        ],
+        "raw": "0x8005",
+        "flat": 5,
+        "resource": "KEY.IMG",
+        "ITEM": 1
+      },
+      "reuse": true
+    },
+    {
+      "id": "mq03.key.kanen",
+      "name": "Chave de Safira (Kanen)",
+      "label": [
+        "Chave de Safira",
+        "Kanen"
+      ],
+      "source": {
+        "mif": "41418704.MIF",
+        "level": 2,
+        "INF": "LABRNTH2.INF",
+        "original": [
+          84,
+          92
+        ],
+        "view": [
+          15,
+          92
+        ],
+        "raw": "0x8005",
+        "flat": 5,
+        "resource": "KEY.IMG",
+        "ITEM": 1
+      },
+      "reuse": true
+    },
+    {
+      "id": "mq03.staff.fragment02",
+      "name": "Segundo fragmento do Cajado do Caos",
+      "label": [
+        "Segundo fragmento",
+        "Cajado do Caos"
+      ],
+      "source": {
+        "mif": "41418704.MIF",
+        "level": 1,
+        "INF": "LABRNTH1.INF",
+        "original": [
+          50,
+          9
+        ],
+        "view": [
+          49,
+          9
+        ],
+        "raw": "0x802f",
+        "flat": 47,
+        "resource": "CHAOS2.DFA",
+        "ITEM": 13
+      },
+      "reuse": false
+    }
+  ],
+  "keyEvidence": [
+    "Both world placements use the same KEY.IMG/ITEM1/raw0x8005. No original unique gem/color sprite is demonstrated.",
+    "LABRNTH2 TEXT0/1 explicitly name Diamond Key and Sapphire Key; wiki Labyrinthian PDF4–5 confirms positions and roles.",
+    "Reuse generated gold key from !$Arena_QuestObjects_V01; distinguish by stable IDs/names, not invented gemstone shape."
+  ],
+  "fragmentDifference": "CHAOS2 has a dark narrow core and transverse bars, unlike CHAOS1 gold/pronged silhouette; new master needed.",
+  "scope": "ITEM13 is local to an INF: TABLET in FORTI2, CHAOS2 in LABRNTH1. These are not MV database item IDs. No new items/quest effects.",
+  "files": [
+    {
+      "name": "MAGE5.MIF",
+      "sha256": "80eb7958da2e61de0b7572afa25bf7e9691fda368bf34328ca7b988f5593eadf",
+      "bytes": 797
+    },
+    {
+      "name": "MAGE.INF",
+      "sha256": "6d2e4067db671dce0dc23b002280b7fc0f41aa38a56adf1a0d270a674aacab30",
+      "bytes": 3085
+    },
+    {
+      "name": "CANDLE.DFA",
+      "sha256": "0663018eab7f47bfb05af7d9cc4bfbe4846a15dccad52da6bc1009aaf8fd3f00",
+      "bytes": 411
+    },
+    {
+      "name": "MU.SET",
+      "sha256": "27c7fde8203b6d1a731d5e5f87ef83043d7921f8a36e37c40113a31c51f49066",
+      "bytes": 24576
+    },
+    {
+      "name": "TABLET.IMG",
+      "sha256": "da9abdb83ce117a76225c658dbda863b7a26e09f98bdc9591cbcc60c89efe365",
+      "bytes": 558
+    },
+    {
+      "name": "KEY.IMG",
+      "sha256": "fac3df5a1bd8e4ed00f98038f9ba93d77403035f4093a4fa6fa760de44a213e6",
+      "bytes": 159
+    },
+    {
+      "name": "CHAOS1.DFA",
+      "sha256": "9342fd87a3ef191d29a7c11620c2dc0617af72fd5d35bc72ea20a9b8e08953fb",
+      "bytes": 4980
+    },
+    {
+      "name": "CHAOS2.DFA",
+      "sha256": "35db868bb60779d5014458466ec502fb61b7302b5c8fc8c19e058d23077ff62b",
+      "bytes": 2483
+    },
+    {
+      "name": "42110737.MIF",
+      "sha256": "4e2e4cba4be225de57ef02fa7a76929c1e7d210b3cdd508feb28d92542786a7c",
+      "bytes": 7038
+    },
+    {
+      "name": "FORTI2.INF",
+      "sha256": "deef0200a592ddca30c6777db76e8100e0935faf35d05dbde6270c824e79c053",
+      "bytes": 3629
+    },
+    {
+      "name": "41418704.MIF",
+      "sha256": "e9e56471ab423a2cc35e5475ea761524ae0c480b491b9fdb34a3d29002071cc3",
+      "bytes": 11821
+    },
+    {
+      "name": "LABRNTH1.INF",
+      "sha256": "5a97e0a76f0ee265071018a90b70ed54e9ca7175b927fb692085b81fc3253a44",
+      "bytes": 4401
+    },
+    {
+      "name": "LABRNTH2.INF",
+      "sha256": "026e26dd1a2c4e76ee59410ec5141dc146d01c40d01595453747944420a82cec",
+      "bytes": 3631
+    }
+  ]
+}

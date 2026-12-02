@@ -1,0 +1,30 @@
+{
+  "tool": "Built-in ImageGen plus deterministic Pillow packing",
+  "status": "Avaliação visual adiada; M02 aberto; sem coleta/quest MQ03",
+  "prompts": [
+    {
+      "master": "art/masters/m03-small-assets-v01/guild-rejected-haze.png",
+      "reference": "tmp/m03-small-assets/guild-reference.png",
+      "prompt": "ONE transparent game asset MASTER, FOUR equal cells in one horizontal row, generous empty margins/gutters; no labels/text/background/floor. Dark fantasy refined painted material finish for Arena orthogonal48px RPG. Reference supplies original appearance only. CELLS1,2,3 are THREE animation frames of the SAME small CANDLE.DFA object: short narrow ivory/light grey candle on a squat broad flared grey support matching the source silhouette, tiny yellow flame. Camera elevated orthogonal map view (not isometric), crown visible, stable base at same baseline, identical support/wax/body/scale/proportions in ALL THREE CELLS; ONLY flame flexes: cell1 lean left, cell2 upright, cell3 lean right with real differing contours. No extra candles or holder variants, no smoke or dramatic glow cloud, no added gold candelabra. Body centered and support width about half total height as reference. CELL4: independent square-ish MU#2 window, blue dark glass panes in exactly4columns x3rows, thin ochre-gold lattice, red-brown wooden frame, small restrained gold corner fasteners. Perpendicular straight FRONT WALL elevation so runtime can project onto cardinal walls. NO shutters. NO surrounding masonry or grey bottom frieze, no wall/floor incorporated. Complete silhouettes, true alpha transparency with clean edges. Neutral diffuse consistent illumination, preserve blue/gold/red-brown palette, high definition not pixel art. Exactly4 non-touching objects with correct equal spacing. Do not crop any frame.",
+      "status": "Not exported: smoke/haze contradicted the intended silhouette."
+    },
+    {
+      "master": "art/masters/m03-small-assets-v01/guild.png",
+      "editTarget": "guild-rejected-haze.png",
+      "prompt": "EDIT this exact transparent four-cell sheet. Preserve the window entirely unchanged. For ALL THREE candle frames remove EVERY surrounding grey/white smoke cloud, haze, colored halo, background fleck and shadow fog. Clean transparent empty air around body and flame. Only solid grey support, ivory wax, black wick and a SMALL crisp yellow flame may remain. Keep identical support/body geometry and baseline in all3 frames; use the middle frame support/body exactly as identity reference. Flame1 leans left, flame2 upright, flame3 leans RIGHT (different outline from frame1). Keep candle scale/locations and the 4x1 organization. Do not add anything or enlarge flame. Real clean alpha transparency, not a checkerboard painted background. Window blue glass/gold grid/brown frame unchanged.",
+      "status": "Selected corrected master; no new variant batch."
+    },
+    {
+      "master": "art/masters/m03-small-assets-v01/quest.png",
+      "reference": "tmp/m03-small-assets/quest-reference.png",
+      "prompt": "ONE transparent production MASTER sheet, FOUR distinct separated cells in ONE horizontal row, equal cell spacing and generous clear margins, no labels or text. Dark fantasy high definition painted game objects for The Elder Scrolls Arena; original reference provides identity/silhouette/colors, NOT pixel-art target. CELL1 TABLET.IMG: a SMALL elongated low flat grey stone tablet/slab lying horizontally, length-to-width about3.2:1, irregular worn bevel/chipped edges and subtle shallow unreadable incisions/mottling, no readable text, no invented map solution, no gold frame, no pedestal/floor. Camera high overhead orthogonal. CELLS2,3,4: three animation frames of the SAME SECOND fragment of Staff of Chaos from CHAOS2.DFA. Narrow dark charcoal/blue-black straight upright central rod with thin aged bronze edging and short horizontal crosspieces at BOTH top and bottom, a modest side nub halfway, matching original H-like silhouette (NOT the golden forked first piece, NOT the complete staff). Small scarlet-red flame filaments cling around it and above the top. Dark core and crosspieces MUST remain EXACTLY fixed, same scale/shape/anchor/position in all3cells. ONLY red flame contours fluctuate between frames with different real silhouettes. No green gemstone, no polished gold weapon, no fireball, no invented rune or characters. No environment or base, no dramatic cast shadow. Perpendicular front elevation for magical floating fragment in orthogonal map. Keep colors readable at44px sprite height, no cropping, clean real alpha transparency around each object, no checkerboard."
+    }
+  ],
+  "adaptations": [
+    "Independent window without surrounding wall/frieze; wall keeps its own material and collision.",
+    "Grey candle support material not canonically identified; no added candelabrum or dynamic light system.",
+    "Stone tablet weathering/unreadable marks and bronze-looking fragment trim are artistic interpretation of original pixels, not puzzle solutions.",
+    "Two keys reuse the existing generated KEY representation; source Diamond/Sapphire names do not establish two different world sprites.",
+    "Icons derive from the same sprites; original inventory artwork/UI is not claimed. No MV item IDs allocated."
+  ]
+}

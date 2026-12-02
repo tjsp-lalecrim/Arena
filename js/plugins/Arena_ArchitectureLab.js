@@ -1,5 +1,5 @@
 /*:
- * @plugindesc v0.5.0 Arquitetura RAM e materiais de Fortress/Labyrinthian/Winterhold.
+ * @plugindesc v0.6.0 Arquitetura RAM, materiais e objetos de inspeção M03.
  * @author Codex
  * @help Após DebugHub/Continuation. Somente Map019/020/022/023/024/025 com sessão RAM ativa.
  * Texturas existentes em planos geométricos; nenhuma pintura/asset de Zelda.
@@ -8,12 +8,14 @@
 var ArenaArchitectureLab;
 (function(){'use strict';
  DataManager._databaseFiles.push({name:'$arenaArchitectureLab',src:'ArenaArchitectureLab.json'});
+ DataManager._databaseFiles.push({name:'$arenaM03Objects',src:'ArenaM03Objects.json'});
  var database=DataManager.isDatabaseLoaded;DataManager.isDatabaseLoaded=function(){if(!database.apply(this,arguments))return false;
   var c=$arenaArchitectureLab;if(!c||c.version!==1||c.mapIds.join(',')!=='19,20,22,23,24,25'||!$dataMapInfos[19]||!$dataMapInfos[20]||!$dataTilesets[12]||!c.materials||c.materials.threshold!==268||c.entry.mapId!==19)throw Error('Arquitetura RAM: configuração/mapas técnicos inválidos.');
   if(!c.fortress||c.fortress.version!==1||c.fortress.mapId!==22||c.fortress.tilesetId!==14||c.fortress.entry.mapId!==22||!$dataMapInfos[22]||!$dataTilesets[14]||$dataTilesets[14].tilesetNames[6]!=='Arena_Fortress_Ice_V01_C')throw Error('Fortress RAM: Map022/Tileset14/configuração incompatíveis.');
   if(!c.labyrinthian||c.labyrinthian.version!==1||c.labyrinthian.mapId!==23||c.labyrinthian.tilesetId!==15||c.labyrinthian.entry.mapId!==23||!$dataMapInfos[23]||!$dataTilesets[15]||$dataTilesets[15].tilesetNames[6]!=='Arena_Labyrinthian_V01_C')throw Error('Labyrinthian RAM: Map023/Tileset15/configuração incompatíveis.');
   if(!c.winterhold||c.winterhold.version!==1||c.winterhold.mapId!==24||c.winterhold.tilesetId!==16||c.winterhold.entry.mapId!==24||!$dataMapInfos[24]||!$dataTilesets[16]||$dataTilesets[16].tilesetNames[6]!=='Arena_Winterhold_V01_C'||$dataTilesets[16].tilesetNames[7]!=='Arena_Winterhold_V01_D')throw Error('Winterhold RAM: Map024/Tileset16/configuração incompatíveis.');
-  if(!c.guild||c.guild.mapId!==25||c.guild.tilesetId!==17||!$dataMapInfos[25]||!$dataTilesets[17]||$dataTilesets[17].tilesetNames[6]!=='Arena_Winterhold_Guild_V01_C')throw Error('Guilda RAM: Map025/Tileset17/configuração incompatíveis.');return true;
+  if(!c.guild||c.guild.mapId!==25||c.guild.tilesetId!==17||!$dataMapInfos[25]||!$dataTilesets[17]||$dataTilesets[17].tilesetNames[6]!=='Arena_Winterhold_Guild_V01_C')throw Error('Guilda RAM: Map025/Tileset17/configuração incompatíveis.');
+  var o=$arenaM03Objects,ids=['mq03.tablet','mq03.key.mogrus','mq03.key.kanen','mq03.staff.fragment02'];if(!o||o.version!==1||!o.candle||!o.window||!Array.isArray(o.items)||o.items.length!==4||ids.some(function(id,i){var v=o.items[i];return !v||v.id!==id||!v.character||!v.icon||!v.icon.picture||v.icon.rect.length!==4||v.mapId!==(i===0?22:23);}))throw Error('M03 RAM: descritores de objetos/ícones incompatíveis.');return true;
  };
  function here(){return window.$gameMap&&window.$arenaArchitectureLab&&ArenaContinuation.labActive()&&$arenaArchitectureLab.mapIds.indexOf($gameMap.mapId())>=0;}
  function state(){return $gameSystem._arenaArchitectureDoors||($gameSystem._arenaArchitectureDoors={});}
@@ -30,6 +32,7 @@ var ArenaArchitectureLab;
   guildEnter:function(){if(!here()||$gameMap.mapId()!==24)return false;var p=$arenaArchitectureLab.guild.entry;neutral();$gamePlayer.reserveTransfer(p.mapId,p.x,p.y,p.direction,0);return true;},
   guildExit:function(){if(!here()||$gameMap.mapId()!==25)return false;var p=$arenaArchitectureLab.guild.exterior;neutral();$gamePlayer.reserveTransfer(p.mapId,p.x,p.y,p.direction,0);return true;},
   guildTalk:function(i){if(!here()||$gameMap.mapId()!==25)return false;return ArenaCourt.show(i,$arenaArchitectureLab.guild.blocks.map(function(b){return b.text;}),{name:$arenaArchitectureLab.guild.portrait,index:0});},
+  inspectObject:function(i,id){if(!here())return false;var o=$arenaM03Objects.items.filter(function(o){return o.id===id&&o.mapId===$gameMap.mapId();})[0];if(!o)return false;return ArenaCourt.show(i,[o.name+'. '+o.description]);},
   toggle:function(id){if(!here())return false;var d=spec().doors.filter(function(d){return d.id===id;})[0];if(!d)return false;
    var r=d.rect;if(state()[id]&&$gamePlayer.x>=r[0]&&$gamePlayer.x<r[2]&&$gamePlayer.y>=r[1]&&$gamePlayer.y<r[3]){SoundManager.playBuzzer();return false;}
    state()[id]=!state()[id];sync();SoundManager.playOk();return true;},
@@ -109,7 +112,7 @@ var ArenaArchitectureLab;
   // Window fittings share the wall's projection, never a cut floor/collider.
   (spec().winterholdWindows||[]).forEach(function(s){var surface=(spec().winterholdFaces||[]).filter(function(f){return f.cell.join()===s.source.view.join()&&f.side===s.side;})[0];if(!surface)return;
    var side={2:'S',4:'W',6:'E',8:'N'}[s.side],f={},r=s.rect,src=s.object,win=new Bitmap(64,96);f[side]=surface.q.map(function(p){return[p[0]*48,p[1]*48];});var q=MVArchitecturePlanes.entryPlane({faces:f},{side:side,center:(s.side===2||s.side===8?r[0]:r[1])+1.5},64);
-   win.blt(self.urban,src[0],src[1],src[2],src[3],4,8,56,72);warp(wall._context,win,q);dispose(win);
+   var scale=s.keepAspect?Math.min(56/src[2],72/src[3]):null,dw=scale?src[2]*scale:56,dh=scale?src[3]*scale:72;win.blt(self.urban,src[0],src[1],src[2],src[3],(64-dw)/2,8+(72-dh)/2,dw,dh);warp(wall._context,win,q);dispose(win);
   });
   // Dry-pit detail only: inset rock faces remain INSIDE its blocked footprint.
   // This is not a fall, jump, swimming or Passwall implementation.
@@ -121,6 +124,7 @@ var ArenaArchitectureLab;
  var loaded=Scene_Map.prototype.onMapLoaded;Scene_Map.prototype.onMapLoaded=function(){loaded.apply(this,arguments);sync();};
  var display=Scene_Map.prototype.createDisplayObjects;Scene_Map.prototype.createDisplayObjects=function(){display.apply(this,arguments);if(here()){
   this._architectureBuilder=new Builder(this._spriteset._tilemap);this._architectureHUD=new Sprite(new Bitmap(Graphics.boxWidth,68));var b=this._architectureHUD.bitmap;b.fillAll('rgba(12,16,20,.90)');b.fontSize=21;b.textColor='#ead8b3';b.drawText(spec().title||'Arquitetura · solução aceita com ressalvas',14,2,b.width-28,30);b.fontSize=17;b.drawText('Enter/clique: porta · Esc: pontos / guardar RAM / título',14,34,b.width-28,26);this.addChild(this._architectureHUD);
+  if(spec().objectPreview){this._objectPreview=new Sprite(new Bitmap(Graphics.boxWidth,96));this._objectPreview.y=Graphics.boxHeight-96;this.addChild(this._objectPreview);this._objectPreviewPictures=spec().objectPreview.ids.map(function(id){var o=$arenaM03Objects.items.filter(function(v){return v.id===id;})[0];if(!o)throw Error('M03 preview: objeto desconhecido '+id);return {object:o,image:ImageManager.loadPicture(o.icon.picture)};});}
  }};
  var touch=Scene_Map.prototype.processMapTouch;Scene_Map.prototype.processMapTouch=function(){
   if(!here())return touch.apply(this,arguments);
@@ -138,6 +142,8 @@ var ArenaArchitectureLab;
   if(!this._architecturePointer)touch.apply(this,arguments);
  };
  var update=Scene_Map.prototype.update;Scene_Map.prototype.update=function(){update.apply(this,arguments);if(here()&&this._architectureBuilder){this._architectureBuilder.update();
+  if(this._objectPreview){var a=spec().objectPreview.area,visible=$gamePlayer.x>=a[0]&&$gamePlayer.x<a[2]&&$gamePlayer.y>=a[1]&&$gamePlayer.y<a[3]&&!$gameMessage.isBusy();this._objectPreview.visible=visible;
+   if(visible&&!this._objectPreviewPainted&&this._objectPreviewPictures.every(function(p){return p.image.isReady();})){var bitmap=this._objectPreview.bitmap,cols=this._objectPreviewPictures.length,width=bitmap.width/cols;bitmap.fillAll('rgba(12,16,20,.94)');bitmap.fontSize=16;bitmap.textColor='#ead8b3';this._objectPreviewPictures.forEach(function(p,i){var r=p.object.icon.rect,x=i*width;bitmap.blt(p.image,r[0],r[1],r[2],r[3],x+8,16,64,64);p.object.label.forEach(function(line,j){bitmap.drawText(line,x+80,8+j*24,width-88,24);});bitmap.fontSize=14;bitmap.drawText('Inspeção · sem coleta',x+80,60,width-88,22);bitmap.fontSize=16;});this._objectPreviewPainted=true;}}
   if(this._architectureTarget){if(Input.dir4||Input.isTriggered('menu')||TouchInput.isCancelled())this._architectureTarget=null;
    else{var t=this._architectureTarget;if($gamePlayer.x===t.point[0]&&$gamePlayer.y===t.point[1]&&!$gamePlayer.isMoving()&&$gamePlayer.canMove()&&!$gameMap.isEventRunning()){this._architectureTarget=null;$gameTemp.clearDestination();$gameMap.event(t.eventId).start();}}
   }

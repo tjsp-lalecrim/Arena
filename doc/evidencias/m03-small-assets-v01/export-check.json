@@ -1,0 +1,63 @@
+{
+  "exportStable": true,
+  "keyCopiedExactly": true,
+  "priorM02QuestSheetUnchanged": true,
+  "guildDChangedOnlyWindowRect": [
+    288,
+    0,
+    384,
+    96
+  ],
+  "thelenAndGuildCUnchanged": true,
+  "candleOpaqueBounds": [
+    [
+      13,
+      16,
+      35,
+      45
+    ],
+    [
+      14,
+      15,
+      35,
+      45
+    ],
+    [
+      13,
+      15,
+      35,
+      45
+    ]
+  ],
+  "fragmentCoreBounds": [
+    [
+      18,
+      20,
+      30,
+      41
+    ],
+    [
+      18,
+      20,
+      30,
+      41
+    ],
+    [
+      18,
+      20,
+      30,
+      41
+    ]
+  ],
+  "distinctCandleFrames": 3,
+  "distinctFragmentFrames": 3,
+  "hashes": {
+    "img/characters/!$Arena_Guild_Candle_V01.png": "21ffb1fee7f4796aa1ffb4585aad68a8df74743dd967994c7bc92fa8115f4e42",
+    "img/pictures/Arena_Guild_Window_MU2_V01.png": "cf421c5583cdee0ddaf4e79de50019524bebaf5d3ff080f8ccf90b975ba56a89",
+    "img/characters/!$Arena_M03_QuestObjects_V01.png": "8aba99dc36946e3f606cff4fd184a97000cd04fb38309a554b561d109c8f524a",
+    "img/pictures/Arena_M03_QuestIcons_V01.png": "28c114e8834d6f0370d3cdcdf7b1bc520f2768c06f2c34d2f25ef39e357b5f65",
+    "img/characters/!$Arena_QuestObjects_V01.png": "74c17732e209523c11eb11b916c9e4381aa445dac1a014210a2b87a7be2dcf0e",
+    "data/ArenaM03Objects.json": "86bc5f27fe813d363e01c7e7ad1a8002ddc14b2d87e33e316d04ab3179ff101c",
+    "doc/arte/m03-small-assets-v01/exports.json": "28f72abd8fe9fba4c0eb37764a78a7b1a76cb9aed0b6f5c48506e2c1997793d1"
+  }
+}
