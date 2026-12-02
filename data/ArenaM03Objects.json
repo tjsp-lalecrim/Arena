@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "candle": {
+    "character": "!$Arena_Guild_Candle_V01",
+    "direction": 2,
+    "frames": 3,
+    "collision": "one event base tile; flame/transparent canvas do not enlarge it"
+  },
+  "window": {
+    "picture": "Arena_Guild_Window_MU2_V01",
+    "guildDRect": [
+      288,
+      0,
+      96,
+      96
+    ],
+    "keepAspect": true
+  },
+  "items": [
+    {
+      "id": "mq03.tablet",
+      "name": "Tabuleta da Fortress of Ice",
+      "label": [
+        "Tabuleta",
+        "Fortress of Ice"
+      ],
+      "source": {
+        "mif": "42110737.MIF",
+        "level": 2,
+        "INF": "FORTI2.INF",
+        "original": [
+          43,
+          3
+        ],
+        "view": [
+          52,
+          3
+        ],
+        "raw": "0x8065",
+        "flat": 101,
+        "resource": "TABLET.IMG",
+        "ITEM": 13
+      },
+      "reuse": false,
+      "character": "!$Arena_M03_QuestObjects_V01",
+      "direction": 2,
+      "animated": false,
+      "mapId": 22,
+      "icon": {
+        "picture": "Arena_M03_QuestIcons_V01",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ]
+      },
+      "description": "Inspeção visual. Coleta, inventário de campanha e efeitos de MQ03 ainda não implementados."
+    },
+    {
+      "id": "mq03.key.mogrus",
+      "name": "Chave de Diamante (Mogrus)",
+      "label": [
+        "Chave de Diamante",
+        "Mogrus"
+      ],
+      "source": {
+        "mif": "41418704.MIF",
+        "level": 2,
+        "INF": "LABRNTH2.INF",
+        "original": [
+          10,
+          12
+        ],
+        "view": [
+          89,
+          12
+        ],
+        "raw": "0x8005",
+        "flat": 5,
+        "resource": "KEY.IMG",
+        "ITEM": 1
+      },
+      "reuse": true,
+      "character": "!$Arena_M03_QuestObjects_V01",
+      "direction": 4,
+      "animated": false,
+      "mapId": 23,
+      "icon": {
+        "picture": "Arena_M03_QuestIcons_V01",
+        "rect": [
+          64,
+          0,
+          64,
+          64
+        ]
+      },
+      "description": "Inspeção visual. Coleta, inventário de campanha e efeitos de MQ03 ainda não implementados."
+    },
+    {
+      "id": "mq03.key.kanen",
+      "name": "Chave de Safira (Kanen)",
+      "label": [
+        "Chave de Safira",
+        "Kanen"
+      ],
+      "source": {
+        "mif": "41418704.MIF",
+        "level": 2,
+        "INF": "LABRNTH2.INF",
+        "original": [
+          84,
+          92
+        ],
+        "view": [
+          15,
+          92
+        ],
+        "raw": "0x8005",
+        "flat": 5,
+        "resource": "KEY.IMG",
+        "ITEM": 1
+      },
+      "reuse": true,
+      "character": "!$Arena_M03_QuestObjects_V01",
+      "direction": 6,
+      "animated": false,
+      "mapId": 23,
+      "icon": {
+        "picture": "Arena_M03_QuestIcons_V01",
+        "rect": [
+          128,
+          0,
+          64,
+          64
+        ]
+      },
+      "description": "Inspeção visual. Coleta, inventário de campanha e efeitos de MQ03 ainda não implementados."
+    },
+    {
+      "id": "mq03.staff.fragment02",
+      "name": "Segundo fragmento do Cajado do Caos",
+      "label": [
+        "Segundo fragmento",
+        "Cajado do Caos"
+      ],
+      "source": {
+        "mif": "41418704.MIF",
+        "level": 1,
+        "INF": "LABRNTH1.INF",
+        "original": [
+          50,
+          9
+        ],
+        "view": [
+          49,
+          9
+        ],
+        "raw": "0x802f",
+        "flat": 47,
+        "resource": "CHAOS2.DFA",
+        "ITEM": 13
+      },
+      "reuse": false,
+      "character": "!$Arena_M03_QuestObjects_V01",
+      "direction": 8,
+      "animated": true,
+      "mapId": 23,
+      "icon": {
+        "picture": "Arena_M03_QuestIcons_V01",
+        "rect": [
+          192,
+          0,
+          64,
+          64
+        ]
+      },
+      "description": "Inspeção visual. Coleta, inventário de campanha e efeitos de MQ03 ainda não implementados."
+    }
+  ]
+}

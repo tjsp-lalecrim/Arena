@@ -137,6 +137,16 @@
         48,
         96
       ]
+    },
+    "windowMU2": {
+      "rect": [
+        288,
+        0,
+        96,
+        96
+      ],
+      "source": "img/pictures/Arena_Guild_Window_MU2_V01.png",
+      "keepAspect": true
     }
   },
   "tileSize": 48,
@@ -163,7 +173,7 @@
         768,
         768
       ],
-      "sha256": "f5813880cc7f5454f7e54909b9d42054b8ab1a8d63ea485e14f58944ba78a213"
+      "sha256": "70bf08d20f1b7e16e951292a17c277d41adf8cb3104528186fc7ca3c80d02416"
     },
     {
       "path": "img/faces/Arena_Thelen_V01.png",
