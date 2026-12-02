@@ -1,0 +1,9 @@
+{
+  "checks": 5,
+  "baselines": [
+    "bea7576",
+    "73e5973",
+    "16c0f45"
+  ],
+  "scope": "Only exact M03 preview tail/point removed for comparison; original map geometry/events/metadata still match. Historical point counts now use generated descriptors; previous gameplay evidence reused."
+}
