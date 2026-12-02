@@ -1,0 +1,11 @@
+// Detached existing boards only: no claim these are quest-source rooms.
+const fs=require('fs'),path=require('path'),R=path.resolve(__dirname,'..'),read=f=>JSON.parse(fs.readFileSync(path.join(R,f),'utf8')),write=(f,v)=>fs.writeFileSync(path.join(R,f),JSON.stringify(v)+'\n');
+module.exports=function(){const c=read('data/ArenaM03Objects.json');if(c.version!==1||c.items.length!==4)throw Error('M03 objects: invalid descriptor set');
+ for(const[mapId,ids,positions,area,point]of [[22,['mq03.tablet'],[[36,25]],[33,22,60,30],[36,27]],[23,['mq03.key.mogrus','mq03.key.kanen','mq03.staff.fragment02'],[[13,40],[20,40],[27,40]],[8,38,34,45],[20,42]]]){
+  const f='data/Map'+String(mapId).padStart(3,'0')+'.json',m=read(f),base=m.events[1].pages[0];while(m.events.at(-1)?.note==='M03ObjectPreview')m.events.pop();if(m.events.some(e=>e?.note==='M03ObjectPreview'))throw Error('M03 preview events must remain a stable tail');
+  ids.forEach((id,i)=>{const obj=c.items.find(v=>v.id===id);if(!obj||obj.mapId!==mapId)throw Error('M03 object/map binding invalid: '+id);const eventId=m.events.length,p=JSON.parse(JSON.stringify(base));Object.assign(p,{priorityType:1,trigger:0,through:false,directionFix:true,stepAnime:obj.animated,walkAnime:false,moveType:0,image:{characterName:obj.character,characterIndex:0,direction:obj.direction,pattern:1,tileId:0},list:[{code:355,indent:0,parameters:['ArenaArchitectureLab.inspectObject(this,'+JSON.stringify(id)+');']},{code:0,indent:0,parameters:[]}]});m.events.push({id:eventId,name:'Inspeção · '+obj.name,note:'M03ObjectPreview',x:positions[i][0],y:positions[i][1],pages:[p]});});
+  m.arenaArchitecture.inspectionPoints=m.arenaArchitecture.inspectionPoints.filter(p=>!p.name.startsWith('Objetos MQ03'));
+  m.arenaArchitecture.inspectionPoints.push({name:'Objetos MQ03 · cenário e ícones, sem coleta',mapId,x:point[0],y:point[1],direction:8});m.arenaArchitecture.objectPreview={ids,area,positions,source:'Detached material board, NOT original quest coordinates; source locations in ArenaM03Objects.json.'};write(f,m);
+ }
+ console.log('MQ03 visual objects appended to existing Fortress/Labyrinthian boards, no items/effects.');};
+if(require.main===module)module.exports();

@@ -30,6 +30,7 @@ for name,rect,source in [('table',[0,192,96,96],[96,0,192,96]),('counter',[96,19
  q=oldprops.crop(source)
  if name=='counter':q=ImageOps.contain(q.crop(q.getchannel('A').point(lambda a:255 if a>12 else 0).getbbox()),(rect[2],rect[3]),Image.Resampling.LANCZOS)
  d.alpha_composite(q,(rect[0]+(rect[2]-q.width)//2,rect[1]+rect[3]-q.height));objects[name]={'rect':rect,'reuse':source}
+mu2=Image.open(R/'img/pictures/Arena_Guild_Window_MU2_V01.png').convert('RGBA');assert mu2.size==(96,96);d.alpha_composite(mu2,(288,0));objects['windowMU2']={'rect':[288,0,96,96],'source':'img/pictures/Arena_Guild_Window_MU2_V01.png','keepAspect':True}
 atlas.save(R/'img/tilesets/Arena_Winterhold_Guild_V01_C.png');d.save(R/'img/tilesets/Arena_Winterhold_Guild_V01_D.png')
 identity=Image.open(M/'thelen.png').convert('RGBA');assert identity.getextrema()[3][0]==0
 face=identity.crop((0,0,identity.width//2,identity.height));face=face.crop(face.getchannel('A').point(lambda a:255 if a>12 else 0).getbbox());face.thumbnail((140,140),Image.Resampling.LANCZOS);f=Image.new('RGBA',(144,144));f.alpha_composite(face,((144-face.width)//2,144-face.height));f.save(R/'img/faces/Arena_Thelen_V01.png')

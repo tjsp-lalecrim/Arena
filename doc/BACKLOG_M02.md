@@ -10,7 +10,7 @@
 
 ## Referências vigentes
 
-Preparação paralela M03: materiais básicos de [Fortress of Ice](FORTRESS_CENARIO_M03.md), [Labyrinthian](LABYRINTHIAN_CENARIO_M03.md), [exterior de Winterhold](WINTERHOLD_EXTERIOR_M03.md) e [Mages Guild/Thelen Kaarn](WINTERHOLD_GUILD_M03.md) disponíveis no hub RAM, sem ativar MQ03 ou ampliar a cobertura da campanha. Guilda MAGE5 confirmada e ligada à entrada técnica; C/D próprios, estantes/objetos e sprite imóvel/retrato.4velas/variantes secundárias, serviços/quest, população e cobertura urbana integral pendentes. Avaliação visual adiada junto aos sete conjuntos de criaturas. Exceções de paredes estreitas continuam localizadas, sem alargamento geral da planta. Nenhuma pendência de fechamento do M02 foi removida por esta preparação.
+Preparação paralela M03: materiais básicos de [Fortress of Ice](FORTRESS_CENARIO_M03.md), [Labyrinthian](LABYRINTHIAN_CENARIO_M03.md), [exterior de Winterhold](WINTERHOLD_EXTERIOR_M03.md) e [Mages Guild/Thelen Kaarn](WINTERHOLD_GUILD_M03.md) disponíveis no hub RAM, sem ativar MQ03 ou ampliar a cobertura da campanha. Guilda MAGE5 confirmada e ligada à entrada técnica; C/D próprios, estantes/objetos e sprite imóvel/retrato.[Complemento CANDLE/MU#2 e4objetos de missão](OBJETOS_MISSAO_M03.md) pronto nas amostras, sem coleta/itens/quest. Detalhes secundários/nicho isolado, serviços/quest, população e cobertura urbana integral pendentes. Avaliação visual adiada junto aos sete conjuntos de criaturas. Exceções de paredes estreitas continuam localizadas, sem alargamento geral da planta. Nenhuma pendência de fechamento do M02 foi removida por esta preparação.
 
 | Referência | Estado conferido |
 | --- | --- |

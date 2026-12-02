@@ -1,6 +1,6 @@
 const fs=require('fs'),path=require('path'),cp=require('child_process'),assert=require('assert/strict'),{chromium}=require('playwright');
 const R=path.resolve(__dirname,'..'),O=path.join(R,'doc/evidencias/winterhold-guild-v01'),BASE='16c0f45',read=f=>JSON.parse(fs.readFileSync(path.join(R,f),'utf8')),old=f=>JSON.parse(cp.execFileSync('git',['show',BASE+':'+f],{cwd:R,maxBuffer:40e6}));
-for(let i=1;i<=23;i++){const f='data/Map'+String(i).padStart(3,'0')+'.json';if(fs.existsSync(path.join(R,f)))assert.deepEqual(read(f),old(f),f);}
+for(let i=1;i<=23;i++){const f='data/Map'+String(i).padStart(3,'0')+'.json';if(fs.existsSync(path.join(R,f)))require('./assert-map-with-m03-preview.cjs')(read(f),old(f),f);}
 for(const n of ['ArenaCampaign','ArenaQuests','ArenaRihad','ArenaCourt','Items','Enemies','Troops','ArenaBattle','ArenaLoot'])assert.deepEqual(read('data/'+n+'.json'),old('data/'+n+'.json'),n);
 assert.deepEqual(read('data/Tilesets.json').slice(0,17),old('data/Tilesets.json'));assert.deepEqual(read('data/MapInfos.json').slice(0,25),old('data/MapInfos.json'));
 const a=read('data/Map024.json'),b=old('data/Map024.json');assert.deepEqual(a.data,b.data);assert.deepEqual(a.arenaArchitectureEntries,b.arenaArchitectureEntries);assert.deepEqual(a.events.filter(e=>e&&!e.name.startsWith('Mages Guild /')),b.events.filter(e=>e&&!e.name.startsWith('Mages Guild /')));

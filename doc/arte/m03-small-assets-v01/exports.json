@@ -1,0 +1,302 @@
+{
+  "tileSize": 48,
+  "iconCell": 64,
+  "candleRects": [
+    [
+      100,
+      210,
+      420,
+      525
+    ],
+    [
+      625,
+      210,
+      960,
+      525
+    ],
+    [
+      1155,
+      210,
+      1490,
+      525
+    ]
+  ],
+  "candleAnchors": [
+    [
+      266.5,
+      500
+    ],
+    [
+      799.5,
+      500
+    ],
+    [
+      1329.5,
+      500
+    ]
+  ],
+  "fragmentRects": [
+    [
+      600,
+      100,
+      860,
+      525
+    ],
+    [
+      1100,
+      100,
+      1385,
+      525
+    ],
+    [
+      1640,
+      100,
+      1900,
+      525
+    ]
+  ],
+  "fragmentAnchors": [
+    [
+      720,
+      446
+    ],
+    [
+      1237,
+      446
+    ],
+    [
+      1768,
+      446
+    ]
+  ],
+  "scale": "Common candle body base and fragment core anchors; only flame contours vary. Native3pattern ping-pong adapts original4/5frames.",
+  "keyReuse": "Both key rows copied pixel-for-pixel from M02 gold key, direction4(row index1)/pattern1. Two distinct logical IDs/names, no invented gemstone graphics.",
+  "items": [
+    {
+      "id": "mq03.tablet",
+      "name": "Tabuleta da Fortress of Ice",
+      "label": [
+        "Tabuleta",
+        "Fortress of Ice"
+      ],
+      "source": {
+        "mif": "42110737.MIF",
+        "level": 2,
+        "INF": "FORTI2.INF",
+        "original": [
+          43,
+          3
+        ],
+        "view": [
+          52,
+          3
+        ],
+        "raw": "0x8065",
+        "flat": 101,
+        "resource": "TABLET.IMG",
+        "ITEM": 13
+      },
+      "reuse": false,
+      "character": "!$Arena_M03_QuestObjects_V01",
+      "direction": 2,
+      "animated": false,
+      "mapId": 22,
+      "icon": {
+        "picture": "Arena_M03_QuestIcons_V01",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ]
+      },
+      "description": "Inspeção visual. Coleta, inventário de campanha e efeitos de MQ03 ainda não implementados."
+    },
+    {
+      "id": "mq03.key.mogrus",
+      "name": "Chave de Diamante (Mogrus)",
+      "label": [
+        "Chave de Diamante",
+        "Mogrus"
+      ],
+      "source": {
+        "mif": "41418704.MIF",
+        "level": 2,
+        "INF": "LABRNTH2.INF",
+        "original": [
+          10,
+          12
+        ],
+        "view": [
+          89,
+          12
+        ],
+        "raw": "0x8005",
+        "flat": 5,
+        "resource": "KEY.IMG",
+        "ITEM": 1
+      },
+      "reuse": true,
+      "character": "!$Arena_M03_QuestObjects_V01",
+      "direction": 4,
+      "animated": false,
+      "mapId": 23,
+      "icon": {
+        "picture": "Arena_M03_QuestIcons_V01",
+        "rect": [
+          64,
+          0,
+          64,
+          64
+        ]
+      },
+      "description": "Inspeção visual. Coleta, inventário de campanha e efeitos de MQ03 ainda não implementados."
+    },
+    {
+      "id": "mq03.key.kanen",
+      "name": "Chave de Safira (Kanen)",
+      "label": [
+        "Chave de Safira",
+        "Kanen"
+      ],
+      "source": {
+        "mif": "41418704.MIF",
+        "level": 2,
+        "INF": "LABRNTH2.INF",
+        "original": [
+          84,
+          92
+        ],
+        "view": [
+          15,
+          92
+        ],
+        "raw": "0x8005",
+        "flat": 5,
+        "resource": "KEY.IMG",
+        "ITEM": 1
+      },
+      "reuse": true,
+      "character": "!$Arena_M03_QuestObjects_V01",
+      "direction": 6,
+      "animated": false,
+      "mapId": 23,
+      "icon": {
+        "picture": "Arena_M03_QuestIcons_V01",
+        "rect": [
+          128,
+          0,
+          64,
+          64
+        ]
+      },
+      "description": "Inspeção visual. Coleta, inventário de campanha e efeitos de MQ03 ainda não implementados."
+    },
+    {
+      "id": "mq03.staff.fragment02",
+      "name": "Segundo fragmento do Cajado do Caos",
+      "label": [
+        "Segundo fragmento",
+        "Cajado do Caos"
+      ],
+      "source": {
+        "mif": "41418704.MIF",
+        "level": 1,
+        "INF": "LABRNTH1.INF",
+        "original": [
+          50,
+          9
+        ],
+        "view": [
+          49,
+          9
+        ],
+        "raw": "0x802f",
+        "flat": 47,
+        "resource": "CHAOS2.DFA",
+        "ITEM": 13
+      },
+      "reuse": false,
+      "character": "!$Arena_M03_QuestObjects_V01",
+      "direction": 8,
+      "animated": true,
+      "mapId": 23,
+      "icon": {
+        "picture": "Arena_M03_QuestIcons_V01",
+        "rect": [
+          192,
+          0,
+          64,
+          64
+        ]
+      },
+      "description": "Inspeção visual. Coleta, inventário de campanha e efeitos de MQ03 ainda não implementados."
+    }
+  ],
+  "files": [
+    {
+      "path": "img/characters/!$Arena_Guild_Candle_V01.png",
+      "size": [
+        144,
+        192
+      ],
+      "sha256": "21ffb1fee7f4796aa1ffb4585aad68a8df74743dd967994c7bc92fa8115f4e42"
+    },
+    {
+      "path": "img/pictures/Arena_Guild_Window_MU2_V01.png",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "cf421c5583cdee0ddaf4e79de50019524bebaf5d3ff080f8ccf90b975ba56a89"
+    },
+    {
+      "path": "img/characters/!$Arena_M03_QuestObjects_V01.png",
+      "size": [
+        144,
+        192
+      ],
+      "sha256": "8aba99dc36946e3f606cff4fd184a97000cd04fb38309a554b561d109c8f524a"
+    },
+    {
+      "path": "img/pictures/Arena_M03_QuestIcons_V01.png",
+      "size": [
+        256,
+        64
+      ],
+      "sha256": "28c114e8834d6f0370d3cdcdf7b1bc520f2768c06f2c34d2f25ef39e357b5f65"
+    },
+    {
+      "path": "img/characters/!$Arena_QuestObjects_V01.png",
+      "size": [
+        144,
+        192
+      ],
+      "sha256": "74c17732e209523c11eb11b916c9e4381aa445dac1a014210a2b87a7be2dcf0e"
+    },
+    {
+      "path": "art/masters/m03-small-assets-v01/guild-rejected-haze.png",
+      "size": [
+        2170,
+        725
+      ],
+      "sha256": "3fef9690ddd65ebcfea17dd1ba16ae492957258b71cad8e3b2aab75c4a345e11"
+    },
+    {
+      "path": "art/masters/m03-small-assets-v01/guild.png",
+      "size": [
+        2169,
+        725
+      ],
+      "sha256": "4738b5b578cf98ec5b9db38758c694a8e002b879551637efac803c7a24e13216"
+    },
+    {
+      "path": "art/masters/m03-small-assets-v01/quest.png",
+      "size": [
+        2172,
+        724
+      ],
+      "sha256": "1a8e0481577e341dcbc839fe8879547802d13cfcb9ee334cfdb9f871752c5504"
+    }
+  ]
+}
