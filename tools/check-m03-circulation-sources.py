@@ -1,5 +1,6 @@
 """Bounded, read-only surface/anchor evidence. Original pixels stay ignored."""
 from pathlib import Path
+from collections import Counter
 import json,os,hashlib
 from PIL import Image,ImageDraw
 R=Path(__file__).resolve().parents[1];os.chdir(R)
@@ -13,7 +14,7 @@ for mif,source in [('42110737.MIF','fortress-ice-v01'),('41418704.MIF','labyrint
  for n,l in enumerate(levels,1):
   if source=='fortress-ice-v01':reg=prior['registry']
   else:reg=prior['levels'][n-1]['registry']
-  entries=[]
+  entries=[];detailCounts=Counter()
   for i,v in enumerate(l['MAP1']):
    if 0<v<32768 and v>>8==(v&255):
     res=reg[(v&255)-1]['resource']
@@ -28,9 +29,12 @@ for mif,source in [('42110737.MIF','fortress-ice-v01'),('41418704.MIF','labyrint
   for i,v in enumerate(l['FLOR']):
    f=v>>8;res=reg[f] if f<12 else {'resource':{12:'IPIT.IMG' if w==96 else 'DNG2PIT.IMG',13:'IWATER.IMG' if w==96 else 'DNG2WATR.IMG',14:'DNG2LAVA.IMG'}[f],'frame':0}
    if res['resource']=='FLOORB.SET'and res['frame']==1 or res['resource']=='RFLOORD.SET'and res['frame']in(1,2):
-    q=l['MAP1'][i];entries.append({'kind':'floor-detail','original':[i%w,i//w],'view':[w-1-i%w,i//w],**res,'rawFloor':hex(v),'map1':hex(q),'clearCell':q==0 or q>>12==8})
-  reports.append({'mif':mif,'level':n,'INF':l['INFO'],'size':[w,h],'entries':entries})
-names=['ISD.IMG','ISU.IMG','STRDWN2.IMG','STRUP2.IMG','IPIT.IMG','DNG2PIT.IMG','FLOORB.SET','RFLOORD.SET']
+    detailCounts[res['resource']+'#'+str(res['frame'])]+=1
+    chosen=(source=='labyrinthian-v01' and ((n==1 and (i%w,i//w)in[(45,3),(53,3)])or(n==2 and (i%w,i//w)in[(27,5),(28,7),(27,8),(29,8)])))
+    if chosen:
+     q=l['MAP1'][i];entries.append({'kind':'floor-detail','original':[i%w,i//w],'view':[w-1-i%w,i//w],**res,'rawFloor':hex(v),'map1':hex(q),'clearCell':q==0 or q>>12==8})
+  reports.append({'mif':mif,'level':n,'INF':l['INFO'],'size':[w,h],'floorDetailCountsIncludingUnderVolumes':dict(detailCounts),'entries':entries})
+names=['42110737.MIF','FORTI1.INF','FORTI2.INF','41418704.MIF','LABRNTH1.INF','LABRNTH2.INF','ISD.IMG','ISU.IMG','STRDWN2.IMG','STRUP2.IMG','IPIT.IMG','DNG2PIT.IMG','FLOORB.SET','RFLOORD.SET']
 _,_,lab=ns['mif']('41418704.MIF');l=lab[1];x,y=16,3;assert l['MAP1'][y*100+x]==0 and l['FLOR'][y*100+x]>>8==12
 pit={'mif':'41418704.MIF','level':2,'original':[x,y],'view':[99-x,y],'floor':'DNG2PIT.IMG','neighbourhood':[{'original':[xx,yy],'map1':hex(l['MAP1'][yy*100+xx]),'floorIndex':l['FLOR'][yy*100+xx]>>8}for yy in range(y-1,y+2)for xx in range(x-1,x+2)],'limit':'Single-cell material detail, not full source pit silhouette or access proof.'}
 proof={'coordinates':'zero-based MIF; viewX=width-1-MIFX; Y unchanged. Approaches from clear MAP1/dry FLOR only, not gameplay proof.','method':'Existing MIF/INF readers, installed bytes and previously decoded images. No new DOS observation; no whole-map access claim.','levels':reports,'pitSample':pit,'files':[{'name':name,'bytes':len(read(name)),'sha256':hashlib.sha256(read(name)).hexdigest()}for name in names]}
