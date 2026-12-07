@@ -1,5 +1,5 @@
 /*:
- * @plugindesc v0.7.0 Arquitetura RAM, circulação e objetos de inspeção M03.
+ * @plugindesc v0.8.0 Arquitetura RAM, ferragens e materiais M03.
  * @author Codex
  * @help Após DebugHub/Continuation. Somente Map019/020/022/023/024/025 com sessão RAM ativa.
  * Texturas existentes em planos geométricos; nenhuma pintura/asset de Zelda.
@@ -53,9 +53,9 @@ var ArenaArchitectureLab;
  function Builder(tilemap){this.map=$dataMap;this.floor=new Layer(0.5);this.wall=new Layer(1);this.beam=new Layer(4);this.roofs=[];this.key=null;
   tilemap.addChild(this.floor);tilemap.addChild(this.wall);tilemap.addChild(this.beam);var self=this;
   spec().buildings.forEach(function(b){var roof=new Layer(4);roof._building=b;self.roofs.push(roof);tilemap.addChild(roof);});
-  var m=materials();this.atlas=ImageManager.loadTileset(m.wallAtlas);this.door=ImageManager.loadCharacter(m.door);this.urban=ImageManager.loadTileset(m.urbanAtlas);this.circulation=spec().circulation?ImageManager.loadPicture(spec().circulation.picture):null;
+  var m=materials();this.atlas=ImageManager.loadTileset(m.wallAtlas);this.door=ImageManager.loadCharacter(m.door);this.urban=ImageManager.loadTileset(m.urbanAtlas);this.circulation=spec().circulation?ImageManager.loadPicture(spec().circulation.picture):null;this.leaves={};spec().doors.forEach(function(d){if(d.leaf)self.leaves[d.leaf]=ImageManager.loadCharacter(d.leaf);});this.fittings=spec().fittings?ImageManager.loadPicture(spec().fittings.picture):null;
  }
- Builder.prototype.update=function(){var key=JSON.stringify(state())+'|'+!!$gameTemp._arenaArchitectureSurfaceColors;if(this.key!==key&&this.atlas.isReady()&&this.door.isReady()&&this.urban.isReady()&&(!this.circulation||this.circulation.isReady())){this.paint();this.key=key;}
+ Builder.prototype.update=function(){var key=JSON.stringify(state())+'|'+!!$gameTemp._arenaArchitectureSurfaceColors,self=this;if(this.key!==key&&this.atlas.isReady()&&this.door.isReady()&&this.urban.isReady()&&(!this.circulation||this.circulation.isReady())&&(!this.fittings||this.fittings.isReady())&&Object.keys(this.leaves).every(function(k){return self.leaves[k].isReady();})){this.paint();this.key=key;}
   this.roofs.forEach(function(s){var r=s._building.rect,inside=$gamePlayer.x>=r[0]&&$gamePlayer.x<r[2]&&$gamePlayer.y>=r[1]&&$gamePlayer.y<r[3];s.alpha=inside?0.16:1;});
  };
  Builder.prototype.destroy=function(){[this.floor,this.wall,this.beam].concat(this.roofs).forEach(function(s){dispose(s.bitmap);});};
@@ -90,21 +90,28 @@ var ArenaArchitectureLab;
   this.portalModels.forEach(function(model){var d=spec().doors.filter(function(d){return d.id===model.id;})[0];field(floor._context,threshold,d.floorRect);
    if(colors){var r=model.channel,mid=model.axis==='x'?(r[0]+r[2])/2:(r[1]+r[3])/2;floor.fillRect(model.axis==='x'?mid-24:r[0],model.axis==='x'?r[1]:mid-24,model.axis==='x'?48:r[2]-r[0],model.axis==='x'?r[3]-r[1]:48,'#99a66b');}
    // Internal wall faces explain thickness OUTSIDE the horizontal clear width.
-   model.reveals.forEach(function(r){if(colors)wall.fillRect(r[0],r[1],r[2]-r[0],r[3]-r[1],'#397c9d');else field(wall._context,texture,r.map(function(v){return v/48;}));});
+   var revealTexture=surfaces[d.segments[0].surface].texture;
+   model.reveals.forEach(function(r){if(colors)wall.fillRect(r[0],r[1],r[2]-r[0],r[3]-r[1],'#397c9d');else field(wall._context,revealTexture,r.map(function(v){return v/48;}));});
   });
-  frames.forEach(function(f){var d=f.door,seg=f.segment,q=f.q,w=f.width,hole=f.hole,frame=new Bitmap(w,96),texture=surfaces[seg.surface].texture;
-    if(!state()[d.id]&&!seg.frameOnly){frame.fillRect(8,0,hole,96,'#171615');if(d.width===1)frame.blt(self.urban,384,0,48,96,8,0);else frame.blt(self.door,0,48,144,96,8,0);}
+  frames.forEach(function(f){var d=f.door,seg=f.segment,q=f.q,w=f.width,hole=f.hole,frame=new Bitmap(w,96),texture=surfaces[seg.surface].texture,leaf=d.leaf?self.leaves[d.leaf]:self.door;
+    if(!state()[d.id]&&!seg.frameOnly){if(!d.transparent)frame.fillRect(8,0,hole,96,'#171615');if(d.width===1)frame.blt(self.urban,384,0,48,96,8,0);else frame.blt(leaf,0,48,144,96,8,0);}
     if(colors&&!state()[d.id]&&!seg.frameOnly)frame.fillRect(8,0,hole,96,'#c97163');
     // Jambs and folded leaf keep fixed anchors. The sill belongs to the floor,
     // so it is NEVER blitted onto this vertical face or mirrored at the center.
     frame.blt(texture,0,0,8,96,0,0);frame.blt(texture,40,0,8,96,w-8,0);
     if(colors){frame.fillRect(0,0,8,96,'#bd985e');frame.fillRect(w-8,0,8,96,'#bd985e');}
-    if(state()[d.id]&&!seg.frameOnly){frame.blt(self.door,0,48,8,96,2,0,5,86);}
+    if(state()[d.id]&&!seg.frameOnly){frame.blt(leaf,0,48,8,96,2,0,5,86);}
     warp(wall._context,frame,q);
     // One overhead lintel for one leaf; the reverse shared-wall face is only a
     // reveal/frame. It must not add a second crossbar masquerading as a step.
     var beam=new Bitmap(w,10);if(!seg.frameOnly){beam.blt(texture,0,0,48,10,0,0,w,10);if(colors)beam.fillAll('#78619b');warp(beams._context,beam,sub(q,0,1,0,10/96));}
     dispose(frame);dispose(beam);
+  });
+  // Independent source-bound ornament swatches. Footprint is authored in the
+  // specimen mask, never inferred from image alpha or made into a quest event.
+  if(spec().fittings)spec().fittings.panels.forEach(function(p){var s=p.atlasRect,x=p.rect[0]*48,y=p.rect[1]*48;
+   // One cap row above two face rows; not a picture pasted onto walkable floor.
+   tile(beams,self.atlas,p.cap,p.rect[0]*48,y-48);tile(beams,self.atlas,p.cap,p.rect[0]*48+48,y-48);wall.blt(self.fittings,s[0],s[1],s[2],s[3],x,y,96,96);wall.fillRect(x,y+94,96,2,'rgba(7,12,18,.55)');
   });
   // Optional urban boundary consumer; continuous2row faces remain wholly in
   // existing solids. Miter only at corners, not at every texture repetition.
@@ -184,7 +191,7 @@ var ArenaArchitectureLab;
   w.setHandler('point',function(){act(function(){return ArenaArchitectureLab.point(w.currentExt());});});w.setHandler('store',function(){act(ArenaArchitectureLab.store);});w.setHandler('load',function(){if(!ArenaArchitectureLab.load())w.activate();});w.setHandler('leave',ArenaArchitectureLab.leave);w.setHandler('cancel',function(){neutral();SceneManager.pop();});this.addWindow(w);this._commands=w;
  };
  ArenaDebugHub.register({symbol:'arenaArchitectureLab',name:'Rihad · arquitetura 4 direções (RAM)',category:'campaign',description:'Paredes e portas na mesma projeção; exterior e cópia das duas fachadas laterais. Esc: pontos e RAM. Não altera a campanha.',saving:'Somente RAM · slots pessoais bloqueados'},ArenaArchitectureLab.start);
- ArenaDebugHub.register({symbol:'arenaFortressMaterials',name:'M03 · Fortress of Ice · materiais (RAM)',category:'campaign',description:'Aposento/corredor do N1 e detalhe do poço seco do N2. Esc: pontos, RAM e título. Sem campanha MQ03 ou novos combates.',saving:'Somente RAM · slots pessoais bloqueados'},ArenaArchitectureLab.startFortress);
+ ArenaDebugHub.register({symbol:'arenaFortressMaterials',name:'M03 · Fortress of Ice · materiais (RAM)',category:'campaign',description:'Pisos, escadas, portas/grade e22painéis conferidos. Esc: pontos, RAM e título. MQ03 inativa.',saving:'Somente RAM · slots pessoais bloqueados'},ArenaArchitectureLab.startFortress);
  ArenaDebugHub.register({symbol:'arenaLabyrinthianMaterials',name:'M03 · Labyrinthian · materiais (RAM)',category:'campaign',description:'Recortes do N2 com entrada frontal/lateral e materiais básicos dos dois níveis. Esc: pontos e RAM; sem ativar MQ03.',saving:'Somente RAM · slots pessoais bloqueados'},ArenaArchitectureLab.startLabyrinthian);
  ArenaDebugHub.register({symbol:'arenaWinterholdExterior',name:'M03 · Winterhold · exterior (RAM)',category:'campaign',description:'Quarteirão original e interior MAGE5 pela entrada da Guilda; Thelen com retrato. Esc: pontos e RAM. MQ03 inativa.',saving:'Somente RAM · slots pessoais bloqueados'},ArenaArchitectureLab.startWinterhold);
 })();

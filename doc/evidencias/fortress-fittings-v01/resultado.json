@@ -1,0 +1,121 @@
+{
+  "baseline": "7adf217",
+  "browser": "158.0.8127.108",
+  "doors": [
+    {
+      "resource": "IDOOR1.IMG",
+      "source": [
+        28,
+        35
+      ],
+      "level": 1,
+      "LOCK": [],
+      "axis": "x"
+    },
+    {
+      "resource": "IDOOR1.IMG",
+      "source": [
+        14,
+        59
+      ],
+      "level": 1,
+      "LOCK": [],
+      "axis": "y"
+    },
+    {
+      "resource": "IDOOR2.IMG",
+      "source": [
+        59,
+        18
+      ],
+      "level": 1,
+      "LOCK": [],
+      "axis": "x"
+    },
+    {
+      "resource": "IDOOR3.IMG",
+      "source": [
+        57,
+        23
+      ],
+      "level": 1,
+      "LOCK": [],
+      "axis": "x"
+    },
+    {
+      "resource": "IDOOR3.IMG",
+      "source": [
+        50,
+        26
+      ],
+      "level": 1,
+      "LOCK": [],
+      "axis": "y"
+    },
+    {
+      "resource": "IDOOR4.IMG",
+      "source": [
+        44,
+        4
+      ],
+      "level": 2,
+      "LOCK": [
+        [
+          44,
+          4,
+          255
+        ]
+      ],
+      "axis": "y"
+    },
+    {
+      "resource": "IDOOR6.IMG",
+      "source": [
+        21,
+        8
+      ],
+      "level": 1,
+      "LOCK": [],
+      "axis": "x"
+    },
+    {
+      "resource": "IDOOR6.IMG",
+      "source": [
+        15,
+        16
+      ],
+      "level": 1,
+      "LOCK": [],
+      "axis": "y"
+    },
+    {
+      "resource": "MCELL.IMG",
+      "source": [
+        12,
+        10
+      ],
+      "level": 2,
+      "LOCK": [
+        [
+          12,
+          10,
+          3
+        ]
+      ],
+      "axis": "x"
+    }
+  ],
+  "panels": 22,
+  "checks": [
+    "Installed sources:42door records,22effective ornament variants; LOCK preserved as source data, not invented condition.",
+    "Five new leaf exports; IDOOR5/MCELL/old atlas exact reused bytes.",
+    "Old maps/cells/events/doors/quest/items/loot preserved; new specimen only after row68.",
+    "Seven generator entry points deterministic, no duplicated events or points.",
+    "Actual hub, nine orientation specimens closed/open, both valid sides, keyboard/click, crossing/return and no closing over actor. Jamb/pivot geometry exact in both states.",
+    "All22panels shown in6inspection positions; bases solid, surrounding circulation free.",
+    "RAM restores independent door states/position; no quest/resource effects; normal save slots blocked; isolated localStorage untouched."
+  ],
+  "errors": [],
+  "missing": [],
+  "limits": "Visual review deferred. RAM conditions intentionally unlocked; original LOCK255/3 and secret ICEM behavior remain MQ03 functional work. No campaign activation or Pages."
+}
