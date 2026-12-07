@@ -1,0 +1,40 @@
+{
+  "alpha": {
+    "pit": {
+      "transparent": 0,
+      "opaque": 9216,
+      "size": [
+        96,
+        96
+      ]
+    },
+    "bones": {
+      "transparent": 7890,
+      "opaque": 158,
+      "size": [
+        96,
+        96
+      ]
+    },
+    "stain": {
+      "transparent": 7112,
+      "opaque": 199,
+      "size": [
+        96,
+        96
+      ]
+    },
+    "grate": {
+      "transparent": 6472,
+      "opaque": 152,
+      "size": [
+        96,
+        96
+      ]
+    }
+  },
+  "pitPeriodicBorders": "exact RGBA equality on opposite borders",
+  "deterministicExport": true,
+  "runtimeSHA256": "e253fa5a6c1840fee55229f0313c0d932838fe75b064d9279edb260080fd6a7f",
+  "captures": "Six real816x624 game canvases, no resizing of captures; visual review deferred."
+}

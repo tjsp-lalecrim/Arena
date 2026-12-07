@@ -1,0 +1,15 @@
+{
+  "tool": "builtin image_gen",
+  "references": [
+    "tmp/m03-circulation/original-reference.png"
+  ],
+  "prompts": {
+    "pit": "Use case: stylized-concept. Asset type: seamless videogame material swatch for an orthogonal 48px dungeon tile atlas. Create ONE square full-bleed seamless texture, no border, no labels, no perspective. Reference image: original DNG2PIT in the supplied contact sheet bottom of middle row: dark blue-charcoal regular rectangular small brick courses, subtle warm brown speckles, near-black joints, recognizable masonry not irregular cave rock. Reimagine at high detail in approved dark fantasy restrained painting, consistent with Arena Labyrinthian brown-gray stone surfaces. Uniform overhead diffuse illumination, no directional gradient, no bottom black fade (depth will be applied by renderer), no large hero cracks/objects, no vignette. Course scale: about six horizontal courses and four bricks across square, offsets half a brick. Perfect periodic edge continuity; no walls/floor context or 3D scene. This is ONLY a newly painted reusable material, not the original game pixel texture.",
+    "overlays": "Use case: stylized-concept. Asset type: transparent sprite source sheet for 48px orthogonal dungeon floor overlays. Exactly THREE separate objects in three equal horizontal columns, all entirely inside their own column with generous transparent margin: left a sparse irregular scattering of about eight small ivory-gray aged broken long bones, no whole skeleton, no skull, no invented creature anatomy, as in original FLOORB.SET#1. Middle an irregular FLAT dark crimson red stain, small connected splashes with a few droplets, original RFLOORD.SET#1; no object, no body, no glow. Right a square inset iron floor grille with teal-black rim and heavily rusted reddish brown narrow vertical bars, dark gaps, original RFLOORD.SET#2. Directly overhead orthographic view; absolutely no isometric view, horizon, or foreshortening. Preserve original details in supplied reference contact bottom row; adapt at higher resolution in restrained dark fantasy consistent with brown slab Labyrinthian atlas, no extra gore/story. No floors, background stones, walls, labels, shadows outside objects, lettering or checkerboard. Real transparent alpha including around bones and stain. Each object equal maximum bounding size, no cutoffs. Intended to overlay existing floor without carrying a square floor patch."
+  },
+  "adaptations": [
+    "High-detail new painted materials; no original pixels shipped.",
+    "Stain does not establish a narrative event/species; bones are flat floor-detail, no corpse event.",
+    "Native code geometry reuses existing dungeon materials for stairs/arches; no first-person texture projected onto the traversable floor."
+  ]
+}

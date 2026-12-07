@@ -1,0 +1,26 @@
+{
+  "cases": [
+    {
+      "rev": "bea7576",
+      "id": 22
+    },
+    {
+      "rev": "73e5973",
+      "id": 22
+    },
+    {
+      "rev": "73e5973",
+      "id": 23
+    },
+    {
+      "rev": "16c0f45",
+      "id": 22
+    },
+    {
+      "rev": "16c0f45",
+      "id": 23
+    }
+  ],
+  "baseline81e4017": "exact after validated circulation-only append strip",
+  "fullOldGameplaySuitesRerun": false
+}

@@ -1,5 +1,5 @@
 /*:
- * @plugindesc v0.6.0 Arquitetura RAM, materiais e objetos de inspeção M03.
+ * @plugindesc v0.7.0 Arquitetura RAM, circulação e objetos de inspeção M03.
  * @author Codex
  * @help Após DebugHub/Continuation. Somente Map019/020/022/023/024/025 com sessão RAM ativa.
  * Texturas existentes em planos geométricos; nenhuma pintura/asset de Zelda.
@@ -53,9 +53,9 @@ var ArenaArchitectureLab;
  function Builder(tilemap){this.map=$dataMap;this.floor=new Layer(0.5);this.wall=new Layer(1);this.beam=new Layer(4);this.roofs=[];this.key=null;
   tilemap.addChild(this.floor);tilemap.addChild(this.wall);tilemap.addChild(this.beam);var self=this;
   spec().buildings.forEach(function(b){var roof=new Layer(4);roof._building=b;self.roofs.push(roof);tilemap.addChild(roof);});
-  var m=materials();this.atlas=ImageManager.loadTileset(m.wallAtlas);this.door=ImageManager.loadCharacter(m.door);this.urban=ImageManager.loadTileset(m.urbanAtlas);
+  var m=materials();this.atlas=ImageManager.loadTileset(m.wallAtlas);this.door=ImageManager.loadCharacter(m.door);this.urban=ImageManager.loadTileset(m.urbanAtlas);this.circulation=spec().circulation?ImageManager.loadPicture(spec().circulation.picture):null;
  }
- Builder.prototype.update=function(){var key=JSON.stringify(state())+'|'+!!$gameTemp._arenaArchitectureSurfaceColors;if(this.key!==key&&this.atlas.isReady()&&this.door.isReady()&&this.urban.isReady()){this.paint();this.key=key;}
+ Builder.prototype.update=function(){var key=JSON.stringify(state())+'|'+!!$gameTemp._arenaArchitectureSurfaceColors;if(this.key!==key&&this.atlas.isReady()&&this.door.isReady()&&this.urban.isReady()&&(!this.circulation||this.circulation.isReady())){this.paint();this.key=key;}
   this.roofs.forEach(function(s){var r=s._building.rect,inside=$gamePlayer.x>=r[0]&&$gamePlayer.x<r[2]&&$gamePlayer.y>=r[1]&&$gamePlayer.y<r[3];s.alpha=inside?0.16:1;});
  };
  Builder.prototype.destroy=function(){[this.floor,this.wall,this.beam].concat(this.roofs).forEach(function(s){dispose(s.bitmap);});};
@@ -116,9 +116,34 @@ var ArenaArchitectureLab;
   });
   // Dry-pit detail only: inset rock faces remain INSIDE its blocked footprint.
   // This is not a fall, jump, swimming or Passwall implementation.
-  (spec().pits||[]).forEach(function(p){var r=p.rect.map(function(v){return v*48;}),a=12,cut=new Bitmap(48,48);tile(cut,self.atlas,m.pit,0,0);floor.fillRect(r[0],r[1],r[2]-r[0],r[3]-r[1],'#121820');
-   var quads=[[[r[0],r[1]],[r[2],r[1]],[r[2]-a,r[1]+a],[r[0]+a,r[1]+a]],[[r[2],r[1]],[r[2],r[3]],[r[2]-a,r[3]-a],[r[2]-a,r[1]+a]],[[r[2],r[3]],[r[0],r[3]],[r[0]+a,r[3]-a],[r[2]-a,r[3]-a]],[[r[0],r[3]],[r[0],r[1]],[r[0]+a,r[1]+a],[r[0]+a,r[3]-a]]];quads.forEach(function(q){warp(floor._context,cut,q);});dispose(cut);
+  (spec().pits||[]).concat(spec().circulation?spec().circulation.pits:[]).forEach(function(p){var r=p.rect.map(function(v){return v*48;}),a=18,cut=new Bitmap(48,48);if(p.module==='lab'){var src=spec().circulation.rects.pit;cut.blt(self.circulation,src[0],src[1],src[2],src[3],0,0,48,48);}else tile(cut,self.atlas,m.pit,0,0);floor.fillRect(r[0],r[1],r[2]-r[0],r[3]-r[1],'#121820');
+   // Four inset faces meet at shared diagonal corners inside the collider.
+   var quads=[[[r[0],r[1]],[r[2],r[1]],[r[2]-a,r[1]+a],[r[0]+a,r[1]+a]],[[r[2],r[1]],[r[2],r[3]],[r[2]-a,r[3]-a],[r[2]-a,r[1]+a]],[[r[2],r[3]],[r[0],r[3]],[r[0]+a,r[3]-a],[r[2]-a,r[3]-a]],[[r[0],r[3]],[r[0],r[1]],[r[0]+a,r[1]+a],[r[0]+a,r[3]-a]]];quads.forEach(function(q){warp(floor._context,cut,q);});
+   // Thin floor-coloured lip, not a new traversable tile or an inward ramp.
+   var c=floor._context;c.save();c.strokeStyle='rgba(190,186,161,.45)';c.lineWidth=2;c.strokeRect(r[0]+1,r[1]+1,r[2]-r[0]-2,r[3]-r[1]-2);c.restore();dispose(cut);
   });
+  if(spec().circulation){var modules=spec().circulation;
+   modules.overlays.forEach(function(o){var s=modules.rects[o.kind],r=o.rect;floor.blt(self.circulation,s[0],s[1],s[2],s[3],r[0]*48+12,r[1]*48+12,(r[2]-r[0])*48-24,(r[3]-r[1])*48-24);});
+   modules.stairs.forEach(function(s){
+    // Native orthogonal construction: all tread UVs retain the same scale.
+    // No first-person photograph, taper, funnel or floor-to-wall projection.
+    var panel=new Bitmap(240,240),side=new Bitmap(48,96),c=panel._context;
+    for(var yy=0;yy<5;yy++)for(var xx=0;xx<5;xx++){
+     var tx=s.entry===8?4-xx:xx,ty=s.entry===8?4-yy:yy,id=s.floor[((s.rect[0]+tx)&1)+((s.rect[1]+ty)&1)*2],i=id%256;
+     // Counter-rotate material sampling: only step geometry changes direction,
+     // while the floor's world-space joints keep their phase at the landing.
+     if(s.entry===8){c.save();c.translate(xx*48+48,yy*48+48);c.rotate(Math.PI);c.drawImage(self.atlas._canvas,i%8*48,Math.floor(i/8)*48,48,48,0,0,48,48);c.restore();}else tile(panel,self.atlas,id,xx*48,yy*48);
+    }
+    tile(side,self.atlas,s.wall.upper,0,0);tile(side,self.atlas,s.wall.lower,0,48);
+    for(var j=0;j<5;j++){panel.blt(side,0,j%2*48,48,48,0,j*48);panel.blt(side,0,j%2*48,48,48,192,j*48);}
+    // Six treads within the3tile depth. The near landing remains horizontal.
+    for(var k=0;k<6;k++){var sy=48+k*24,shade=s.kind==='down'?(6-k)*.085:k*.055;c.fillStyle='rgba(5,9,15,'+shade+')';c.fillRect(48,sy,144,24);c.fillStyle='rgba(9,12,17,.65)';c.fillRect(48,sy,144,3);c.fillStyle='rgba(211,211,197,.25)';c.fillRect(48,sy+3,144,1);}
+    // End plane and arch are solid; their silhouette never covers the landing.
+    c.save();c.beginPath();c.rect(48,0,144,48);c.clip();for(var bx=48;bx<192;bx+=48)panel.blt(side,0,0,48,48,bx,0);c.restore();
+    if(s.arched){c.fillStyle='#11151a';c.beginPath();c.moveTo(64,48);c.lineTo(64,33);c.quadraticCurveTo(120,-9,176,33);c.lineTo(176,48);c.closePath();c.fill();c.strokeStyle='rgba(191,182,160,.45)';c.lineWidth=3;c.stroke();}
+    var target=floor._context;target.save();target.translate(s.rect[0]*48,s.rect[1]*48);if(s.entry===8){target.translate(240,240);target.rotate(Math.PI);}target.drawImage(panel._canvas,0,0);target.restore();dispose(panel);dispose(side);
+   });
+  }
   [floor,wall,beams].concat(this.roofs.map(function(s){return s.bitmap;})).forEach(function(b){b._setDirty();});localTextures.forEach(dispose);dispose(texture);dispose(cap);dispose(threshold);
  };
  var loaded=Scene_Map.prototype.onMapLoaded;Scene_Map.prototype.onMapLoaded=function(){loaded.apply(this,arguments);sync();};

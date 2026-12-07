@@ -7,5 +7,5 @@ module.exports=function(){const c=read('data/ArenaM03Objects.json');if(c.version
   m.arenaArchitecture.inspectionPoints=m.arenaArchitecture.inspectionPoints.filter(p=>!p.name.startsWith('Objetos MQ03'));
   m.arenaArchitecture.inspectionPoints.push({name:'Objetos MQ03 · cenário e ícones, sem coleta',mapId,x:point[0],y:point[1],direction:8});m.arenaArchitecture.objectPreview={ids,area,positions,source:'Detached material board, NOT original quest coordinates; source locations in ArenaM03Objects.json.'};write(f,m);
  }
- console.log('MQ03 visual objects appended to existing Fortress/Labyrinthian boards, no items/effects.');};
+ console.log('MQ03 visual objects appended to existing Fortress/Labyrinthian boards, no items/effects.');require('./build-m03-circulation.cjs')();};
 if(require.main===module)module.exports();

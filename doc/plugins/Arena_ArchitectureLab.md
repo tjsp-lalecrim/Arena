@@ -89,6 +89,12 @@ Reproduzir a regressão com `node tools/check-architecture-aperture.cjs` e `node
 
 **Registro histórico V03:** as evidências foram produzidas antes do feedback. A solução85a9d80 foi posteriormente aceita provisoriamente com ressalvas, conforme estado acima. Repetir pelo mesmo hub/pontos N/S/E/W; abrir, parar no centro, atravessar e voltar. A aprovação anterior da perspectiva continua separada. Na entrega V03 a campanha e suas380entradas não foram ampliadas; a colisão da fonte continua sem confirmação específica.
 
+## Módulos de circulação M03 — v0.7.0
+
+`Map022/023.arenaArchitecture.circulation` registra `stairs`, `overlays`, `pits`, atlas picture/rect e fontes. `tools/build-m03-circulation.cjs` é chamado pelo gerador de objetos no fim da cadeia: extensão apenas das pranchas RAM, sem alterar células/eventos antigos. Seis caminhos idempotentes verificados. [Fortress](../FORTRESS_CENARIO_M03.md#complemento-de-circulação--07122026) · [Labyrinthian](../LABYRINTHIAN_CENARIO_M03.md#complemento-de-circulação-e-piso--07122026).
+
+Degraus são planos geométricos nativos com materiais existentes: seis patamares dentro de3tiles de profundidade; extensão5×5 com apoios/término sólidos, aproximação norte/sul. A inversão roda a geometria e **contrarroda a amostragem do material**, conservando as juntas no espaço mundial. Arco/remate não altera o plano do piso. Término sem transferência explicitamente técnico. Poços usam quatro faces internas com cantos compartilhados, inteiramente dentro da máscara bloqueada; borda visual não abre circulação. Ossos/mancha/grelha são overlays de piso sem collider extra. Não é implementação de queda, salto, níveis, risco ou quest. PNGs da campanha e motor preservados; avaliação visual adiada.
+
 ## Impacto e aplicação gradual
 
 - **Campanha intacta:** Map001–018, eventos, destinos, quests, recibos, assets, motor e namespace preservados. A integração posterior leva componentes e laboratório à main; o pacote de jogador mantém debug desabilitado, conforme configuração existente. Loader/registro acrescentados; controles/renderização só em Map019/020 com laboratório ativo.

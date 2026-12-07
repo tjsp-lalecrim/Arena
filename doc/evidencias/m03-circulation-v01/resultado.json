@@ -1,0 +1,85 @@
+{
+  "baseline": "81e4017",
+  "browser": "158.0.8127.108",
+  "results": [
+    {
+      "mapId": 22,
+      "stairs": [
+        {
+          "resource": "ISD.IMG",
+          "level": 1,
+          "original": [
+            7,
+            24
+          ],
+          "entry": 8
+        },
+        {
+          "resource": "ISU.IMG",
+          "level": 2,
+          "original": [
+            7,
+            24
+          ],
+          "entry": 8
+        },
+        {
+          "resource": "ISU.IMG",
+          "level": 1,
+          "original": [
+            3,
+            1
+          ],
+          "entry": 2
+        }
+      ],
+      "overlays": 0,
+      "pits": 1
+    },
+    {
+      "mapId": 23,
+      "stairs": [
+        {
+          "resource": "STRDWN2.IMG",
+          "level": 1,
+          "original": [
+            41,
+            40
+          ],
+          "entry": 2
+        },
+        {
+          "resource": "STRUP2.IMG",
+          "level": 2,
+          "original": [
+            41,
+            40
+          ],
+          "entry": 2
+        },
+        {
+          "resource": "STRUP2.IMG",
+          "level": 1,
+          "original": [
+            50,
+            51
+          ],
+          "entry": 8
+        }
+      ],
+      "overlays": 6,
+      "pits": 1
+    }
+  ],
+  "checks": [
+    "Original source hashes and stair approaches confirmed; source MIF coords separate from demonstration boards.",
+    "Old map cells/layers, events, doors, objects exactly preserved; campaign/Items/quests/loot unchanged.",
+    "Six rebuild entry points deterministic; no duplicate points or new title/hub command.",
+    "Actual hub,3staircontexts per map: enter, center, blocked end, side collision and return by keyboard.",
+    "Floor overlays passable,4pit borders blocked; source-grounded bones in existing room.",
+    "RAM restores position/resources/state; normal save blocked; isolated localStorage untouched."
+  ],
+  "errors": [],
+  "missing": [],
+  "limits": "Only technical modules, no falls/level-transfer/quest or campaign expansion. Visual review deferred; M02 open."
+}
