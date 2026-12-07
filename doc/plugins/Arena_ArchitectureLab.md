@@ -95,6 +95,12 @@ Reproduzir a regressão com `node tools/check-architecture-aperture.cjs` e `node
 
 Degraus são planos geométricos nativos com materiais existentes: seis patamares dentro de3tiles de profundidade; extensão5×5 com apoios/término sólidos, aproximação norte/sul. A inversão roda a geometria e **contrarroda a amostragem do material**, conservando as juntas no espaço mundial. Arco/remate não altera o plano do piso. Término sem transferência explicitamente técnico. Poços usam quatro faces internas com cantos compartilhados, inteiramente dentro da máscara bloqueada; borda visual não abre circulação. Ossos/mancha/grelha são overlays de piso sem collider extra. Não é implementação de queda, salto, níveis, risco ou quest. PNGs da campanha e motor preservados; avaliação visual adiada.
 
+## Portas/painéis Fortress — v0.8.0
+
+`door.leaf` seleciona uma folha registrada no próprio mapa, com o formato144×144/recorte0,48,144,96; ausente conserva o arquivo anterior. `door.transparent` deixa os vazios da grade sem preenchimento preto, mantendo a mesma física fechada. Carregamento de todas as imagens termina antes da pintura. Estado/pivô/batente e geometria de abertura continuam no componente existente; revelos usam a textura da superfície local.
+
+`Map022.arenaArchitecture.fittings`: nove exemplos de orientação para seis recursos novos/reutilizados,22painéis com `atlasRect/rect/cap/source`, IDs de eventos e limite explícito de inspeção. Uma capa acima de duas linhas de face; massa/circulação no gerador, não derivadas do alfa. `tools/build-fortress-fittings.cjs` acrescenta apenas a área RAM abaixo deY68; `fortress-fittings-map.cjs` valida e remove somente esse complemento antes da reconstrução. Sete caminhos idempotentes; sem nova entrada no título, nova mecânica ou alteração da campanha. [Fontes, LOCK, posições e exportação](../FORTRESS_CENARIO_M03.md#portas-e-painéis-confirmados--07122026). Condições originais não são simuladas nas portas de inspeção.
+
 ## Impacto e aplicação gradual
 
 - **Campanha intacta:** Map001–018, eventos, destinos, quests, recibos, assets, motor e namespace preservados. A integração posterior leva componentes e laboratório à main; o pacote de jogador mantém debug desabilitado, conforme configuração existente. Loader/registro acrescentados; controles/renderização só em Map019/020 com laboratório ativo.

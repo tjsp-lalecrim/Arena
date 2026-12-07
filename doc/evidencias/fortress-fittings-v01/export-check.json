@@ -1,0 +1,63 @@
+{
+  "leaves": {
+    "IDOOR1.IMG": {
+      "size": [
+        144,
+        144
+      ],
+      "closedTransparentPixels": 0,
+      "reuse": null
+    },
+    "IDOOR2.IMG": {
+      "size": [
+        144,
+        144
+      ],
+      "closedTransparentPixels": 0,
+      "reuse": null
+    },
+    "IDOOR3.IMG": {
+      "size": [
+        144,
+        144
+      ],
+      "closedTransparentPixels": 0,
+      "reuse": null
+    },
+    "IDOOR4.IMG": {
+      "size": [
+        144,
+        144
+      ],
+      "closedTransparentPixels": 0,
+      "reuse": null
+    },
+    "IDOOR6.IMG": {
+      "size": [
+        144,
+        144
+      ],
+      "closedTransparentPixels": 0,
+      "reuse": null
+    },
+    "IDOOR5.IMG": {
+      "size": [
+        144,
+        144
+      ],
+      "closedTransparentPixels": 0,
+      "reuse": "Existing azure leaf byte-identical"
+    },
+    "MCELL.IMG": {
+      "size": [
+        432,
+        576
+      ],
+      "closedTransparentPixels": 3761,
+      "reuse": "Existing generated MCELL swing grille, closed rect0,48,144,96; original MCELL == SCELL"
+    }
+  },
+  "sourceBoundPanels": 22,
+  "exportDeterministic": true,
+  "captures": "Six real816x624 canvases, no rescaling, no art approval presumed."
+}

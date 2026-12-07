@@ -1,0 +1,508 @@
+{
+  "tileSize": 48,
+  "picture": "Arena_Fortress_Panels_V01",
+  "panels": [
+    {
+      "resource": "ICEB.SET",
+      "frame": 0,
+      "rect": [
+        0,
+        0,
+        96,
+        96
+      ],
+      "sourceCrop": [
+        2,
+        2,
+        239,
+        269
+      ]
+    },
+    {
+      "resource": "ICEB.SET",
+      "frame": 1,
+      "rect": [
+        96,
+        0,
+        96,
+        96
+      ],
+      "sourceCrop": [
+        243,
+        2,
+        481,
+        269
+      ]
+    },
+    {
+      "resource": "ICEC.SET",
+      "frame": 0,
+      "rect": [
+        192,
+        0,
+        96,
+        96
+      ],
+      "sourceCrop": [
+        484,
+        2,
+        722,
+        269
+      ]
+    },
+    {
+      "resource": "ICEC.SET",
+      "frame": 1,
+      "rect": [
+        288,
+        0,
+        96,
+        96
+      ],
+      "sourceCrop": [
+        726,
+        2,
+        963,
+        269
+      ]
+    },
+    {
+      "resource": "ICEC.SET",
+      "frame": 2,
+      "rect": [
+        0,
+        96,
+        96,
+        96
+      ],
+      "sourceCrop": [
+        2,
+        274,
+        239,
+        541
+      ]
+    },
+    {
+      "resource": "ICED.SET",
+      "frame": 0,
+      "rect": [
+        96,
+        96,
+        96,
+        96
+      ],
+      "sourceCrop": [
+        243,
+        274,
+        481,
+        541
+      ]
+    },
+    {
+      "resource": "ICED.SET",
+      "frame": 1,
+      "rect": [
+        192,
+        96,
+        96,
+        96
+      ],
+      "sourceCrop": [
+        484,
+        274,
+        722,
+        541
+      ]
+    },
+    {
+      "resource": "ICED.SET",
+      "frame": 2,
+      "rect": [
+        288,
+        96,
+        96,
+        96
+      ],
+      "sourceCrop": [
+        726,
+        274,
+        963,
+        541
+      ]
+    },
+    {
+      "resource": "ICEE.SET",
+      "frame": 0,
+      "rect": [
+        0,
+        192,
+        96,
+        96
+      ],
+      "sourceCrop": [
+        2,
+        546,
+        239,
+        813
+      ]
+    },
+    {
+      "resource": "ICEE.SET",
+      "frame": 1,
+      "rect": [
+        96,
+        192,
+        96,
+        96
+      ],
+      "sourceCrop": [
+        243,
+        546,
+        481,
+        813
+      ]
+    },
+    {
+      "resource": "ICEE.SET",
+      "frame": 2,
+      "rect": [
+        192,
+        192,
+        96,
+        96
+      ],
+      "sourceCrop": [
+        484,
+        546,
+        722,
+        813
+      ]
+    },
+    {
+      "resource": "ICEF.SET",
+      "frame": 0,
+      "rect": [
+        288,
+        192,
+        96,
+        96
+      ],
+      "sourceCrop": [
+        726,
+        546,
+        963,
+        813
+      ]
+    },
+    {
+      "resource": "ICEF.SET",
+      "frame": 1,
+      "rect": [
+        0,
+        288,
+        96,
+        96
+      ],
+      "sourceCrop": [
+        2,
+        817,
+        239,
+        1084
+      ]
+    },
+    {
+      "resource": "ICEF.SET",
+      "frame": 2,
+      "rect": [
+        96,
+        288,
+        96,
+        96
+      ],
+      "sourceCrop": [
+        243,
+        817,
+        481,
+        1084
+      ]
+    },
+    {
+      "resource": "ICEG.SET",
+      "frame": 0,
+      "rect": [
+        192,
+        288,
+        96,
+        96
+      ],
+      "sourceCrop": [
+        484,
+        817,
+        722,
+        1084
+      ]
+    },
+    {
+      "resource": "ICEG.SET",
+      "frame": 1,
+      "rect": [
+        288,
+        288,
+        96,
+        96
+      ],
+      "sourceCrop": [
+        726,
+        817,
+        963,
+        1084
+      ]
+    },
+    {
+      "resource": "ICEG.SET",
+      "frame": 2,
+      "rect": [
+        0,
+        384,
+        96,
+        96
+      ],
+      "sourceCrop": [
+        2,
+        1089,
+        239,
+        1356
+      ]
+    },
+    {
+      "resource": "ICEH.SET",
+      "frame": 0,
+      "rect": [
+        96,
+        384,
+        96,
+        96
+      ],
+      "sourceCrop": [
+        243,
+        1089,
+        481,
+        1356
+      ]
+    },
+    {
+      "resource": "ICEJ.SET",
+      "frame": 0,
+      "rect": [
+        192,
+        384,
+        96,
+        96
+      ],
+      "sourceCrop": [
+        484,
+        1089,
+        722,
+        1356
+      ]
+    },
+    {
+      "resource": "ICEJ.SET",
+      "frame": 1,
+      "rect": [
+        288,
+        384,
+        96,
+        96
+      ],
+      "sourceCrop": [
+        726,
+        1089,
+        963,
+        1356
+      ]
+    },
+    {
+      "resource": "ICEJ.SET",
+      "frame": 2,
+      "rect": [
+        0,
+        480,
+        96,
+        96
+      ],
+      "sourceCrop": [
+        2,
+        1361,
+        239,
+        1628
+      ]
+    },
+    {
+      "resource": "ICEK.SET",
+      "frame": 0,
+      "rect": [
+        96,
+        480,
+        96,
+        96
+      ],
+      "sourceCrop": [
+        243,
+        1361,
+        481,
+        1628
+      ]
+    }
+  ],
+  "leaves": {
+    "IDOOR1.IMG": {
+      "file": "!$Arena_Fortress_IDOOR1_V01",
+      "transparent": false,
+      "crop": [
+        2,
+        2,
+        510,
+        510
+      ],
+      "sampling": "uniform144 square, center144x96; IDOOR6 perimeter strips relocated without stretching latch"
+    },
+    "IDOOR2.IMG": {
+      "file": "!$Arena_Fortress_IDOOR2_V01",
+      "transparent": false,
+      "crop": [
+        514,
+        2,
+        1022,
+        510
+      ],
+      "sampling": "uniform144 square, center144x96; IDOOR6 perimeter strips relocated without stretching latch"
+    },
+    "IDOOR3.IMG": {
+      "file": "!$Arena_Fortress_IDOOR3_V01",
+      "transparent": false,
+      "crop": [
+        1026,
+        2,
+        1534,
+        510
+      ],
+      "sampling": "uniform144 square, center144x96; IDOOR6 perimeter strips relocated without stretching latch"
+    },
+    "IDOOR4.IMG": {
+      "file": "!$Arena_Fortress_IDOOR4_V01",
+      "transparent": false,
+      "crop": [
+        2,
+        514,
+        510,
+        1022
+      ],
+      "sampling": "uniform144 square, center144x96; IDOOR6 perimeter strips relocated without stretching latch"
+    },
+    "IDOOR6.IMG": {
+      "file": "!$Arena_Fortress_IDOOR6_V01",
+      "transparent": false,
+      "crop": [
+        514,
+        514,
+        1022,
+        1022
+      ],
+      "sampling": "uniform144 square, center144x96; IDOOR6 perimeter strips relocated without stretching latch"
+    },
+    "IDOOR5.IMG": {
+      "file": "!$Arena_Fortress_Door_V01",
+      "transparent": false,
+      "reuse": "Existing azure leaf byte-identical"
+    },
+    "MCELL.IMG": {
+      "file": "!$Arena_Mine_Grate_V01",
+      "transparent": true,
+      "reuse": "Existing generated MCELL swing grille, closed rect0,48,144,96; original MCELL == SCELL"
+    }
+  },
+  "sampling": "22 source cells, four columns/six rows, uniform contain96x96 with transparent side margins; no deliberate dot embellishments. Two unused cells transparent. No original pixels shipped.",
+  "files": [
+    {
+      "path": "art/masters/fortress-fittings-v01/doors.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "07b7b91a32e636dc173d5c06d8c336679103c004291bede0a1f89e75c74604a8"
+    },
+    {
+      "path": "art/masters/fortress-fittings-v01/panels.png",
+      "size": [
+        965,
+        1630
+      ],
+      "sha256": "3cb6a24554bdd97e9aedadeac69eb96ef1fdbd6375beb068a931332dc746f012"
+    },
+    {
+      "path": "img/pictures/Arena_Fortress_Panels_V01.png",
+      "size": [
+        384,
+        576
+      ],
+      "sha256": "c8b3263e81a6e2c5c343b125422638bada89c38eb23bf1508933947aa18778d1"
+    },
+    {
+      "path": "img/characters/!$Arena_Fortress_IDOOR1_V01.png",
+      "size": [
+        144,
+        144
+      ],
+      "sha256": "69422f16e041bce55cda7e0a2df56790d3bda66e7a1dce6eadff3908c25cf655"
+    },
+    {
+      "path": "img/characters/!$Arena_Fortress_IDOOR2_V01.png",
+      "size": [
+        144,
+        144
+      ],
+      "sha256": "37844eb14c0d4a75b6013effc027f2cfe30fa265bfc8cd5581454deee5f79415"
+    },
+    {
+      "path": "img/characters/!$Arena_Fortress_IDOOR3_V01.png",
+      "size": [
+        144,
+        144
+      ],
+      "sha256": "dd23268f10d1a084009390e8f28aeb9ad9b4feac40e5008ef7fd3226ad983dd6"
+    },
+    {
+      "path": "img/characters/!$Arena_Fortress_IDOOR4_V01.png",
+      "size": [
+        144,
+        144
+      ],
+      "sha256": "32f6516dcac3309b6e5adaa49d3e0a5f81cd669476275029d54453c5b91715c6"
+    },
+    {
+      "path": "img/characters/!$Arena_Fortress_IDOOR6_V01.png",
+      "size": [
+        144,
+        144
+      ],
+      "sha256": "055c3800a46a980dc24beda15a720e9d83965247bd190824da4121713ad5c516"
+    },
+    {
+      "path": "img/characters/!$Arena_Fortress_Door_V01.png",
+      "size": [
+        144,
+        144
+      ],
+      "sha256": "cbc47cc2b2ac32c1174784f3b7858e19cb2b798ad053b5de628f970f24c0b5f5"
+    },
+    {
+      "path": "img/characters/!$Arena_Mine_Grate_V01.png",
+      "size": [
+        432,
+        576
+      ],
+      "sha256": "343b34ffa3e33c530b68bb733284db0d10f733b8debb18f34d5482ff2fd7aa52"
+    }
+  ]
+}

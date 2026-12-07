@@ -4,7 +4,7 @@ const read=f=>JSON.parse(fs.readFileSync(path.join(R,f),'utf8'));
 module.exports=function(){
  const sources=read('doc/arte/m03-circulation-v01/sources.json'),assets=read('doc/arte/m03-circulation-v01/exports.json');
  for(const mapId of [22,23]){
-  const file='data/Map0'+mapId+'.json',m=read(file),oldHeight=mapId===22?44:50,newHeight=oldHeight+24,w=m.width,n=w*oldHeight,N=w*newHeight;
+  const file='data/Map0'+mapId+'.json',m=require('./fortress-fittings-map.cjs')(read(file)),oldHeight=mapId===22?44:50,newHeight=oldHeight+24,w=m.width,n=w*oldHeight,N=w*newHeight;
   if(m.height!==oldHeight&&m.height!==newHeight)throw Error('M03 circulation: unexpected specimen dimensions');
   const old=m.data,oldN=w*m.height;m.height=newHeight;m.data=Array(N*6).fill(0);
   for(let z=0;z<6;z++)for(let i=0;i<n;i++)m.data[z*N+i]=old[z*oldN+i];
@@ -41,6 +41,6 @@ module.exports=function(){
   a.circulation={version:1,picture:assets.picture,rects:assets.rects,stairs,overlays,pits,source:'Source-bound surfaces and stair approaches; detached boards are NOT full source rooms or new connections. No transfers, falling, jump, risk or MQ03 effects.'};
   fs.writeFileSync(path.join(R,file),JSON.stringify(m)+'\n');
  }
- console.log('M03 source-bound circulation/floor modules: only Map022/023 RAM; campaign untouched.');
+ console.log('M03 source-bound circulation/floor modules: only Map022/023 RAM; campaign untouched.');require('./build-fortress-fittings.cjs')();
 };
 if(require.main===module)module.exports();
