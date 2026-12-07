@@ -18,7 +18,7 @@ Wiki local: `Arena_Fortress of Ice - UESP Wiki - The Unofficial Elder Scrolls Pa
 | ICEB–H/J/K | Variantes regulares e/ou lados/capas de volumes elevados confirmados; detalhamento em sources.json | Coloridos, painéis, símbolos e acabamentos específicos **não produzidos** nesta amostra básica |
 | ICEL | Apenas declaração no conjunto; nenhum uso regular/elevado observado | Sem geração ou ocorrência presumida |
 | IDOOR1–6 / MCELL | Portas:40 no N1,2 no N2; texturas e posições enumeradas, sem inferir condições por aparência | Uma folha azul IDOOR5 para a porta N1 MIF(59,3). Moldura/revelos/estado aberto reutilizam o componente existente. Outras folhas e grade aguardam reuso/conferência localizada na implementação |
-| ISD / ISU | Texturas de descida/subida nas células MAP1; âncoras em sources.json | Contratos e escadas existentes podem servir provisoriamente; módulo próprio e transferências MQ03 não implementados |
+| ISD / ISU | Texturas de descida/subida nas células MAP1; âncoras em sources.json | Módulos ortogonais ISD/ISU preparados no complemento07/12; transferências/colocação MQ03 pendentes |
 | IPIT / IWATER | FLOR12:150/130; FLOR13:144/47, incluindo sob volumes | Corte de poço e borda de gelo demonstrados. Água/animação existente reutilizável tecnicamente, sem gerar outra superfície ou presumir regras de travessia |
 
 Contagens de FLOR incluem células sob volumes: não equivalem a área visível, acessibilidade ou cobertura de campanha. Treze das14famílias ICE têm referências efetivas regulares/elevadas; isso não autoriza produzir todos os ornamentos. “Neve/geada/gelo” é contexto confirmado pela wiki; a composição do revestimento verde, dos símbolos e da folha azul não foi atribuída como material ou significado canônico.
@@ -49,8 +49,26 @@ N2: detalhe separado do corredor **viewX82–88/Y34**, poço **MIF(10,34)→view
 
 Comparação local original→atlas: `tmp/fortress-materials/comparacao-original-atlas.png`; mantém extrações fora do Git/pacote. Piso/cobertura/parede são reconhecíveis na escala48px; o Lobo da Neve tem contraste menor sobre gelo claro que o Golem, registrado para avaliação visual no contexto, **sem alterar criaturas ou pisos por suposição de aprovação**. As verificações técnicas não aprovam o conjunto visual nem a navegação de uma Fortress completa.
 
+## Complemento de circulação — 07/12/2026
+
+Base `81e4017`, feature `feature/m03-circulacao-pisos`. **Avaliação visual adiada; MQ03 inativa.** Pisos e faces ICEI existentes recompõem degraus, apoios e remate reto de ISD/ISU, sem regenerar mestres anteriores. A Fortress conserva a abertura reta, distinta do arco de ruína STR de Labyrinthian.
+
+| Origem base0 | Aproximação / piso confirmado | Retângulo semiaberto Map022 / entrada |
+| --- | --- | --- |
+| N1 ISD MIF(7,24), view(88,24) | (7,23), norte / FLOORA1 | `[6,54,11,59)` / norte |
+| N2 ISU MIF(7,24), view(88,24) | (7,23), norte / FLOORC1 | `[14,54,19,59)` / norte |
+| N1 ISU MIF(3,1), view(92,1) | (3,2), sul / FLOORD1 | `[22,54,27,59)` / sul |
+
+Três contextos de **dois módulos**, num mostruário separado, sem inventar conexão entre salas. Cada peça ocupa5×5tiles: passagem3, apoios sólidos1de cada lado e término fechado. Seis degraus condensam a leitura ortogonal; não são contagem canônica. O piso mantém escala/fase mundial inclusive na inversão norte/sul; somente a geometria muda de rumo. O atlas de primeira pessoa não é projetado no chão. Não há transferências entre níveis ou nova regra de queda/salto.
+
+O poço existente N2 MIF(10,34), Map022 `[45,10,48,13)`, mantém IPIT e a máscara: quatro faces/cantos dentro da área bloqueada e lábio fino no piso. Map022 cresce64×44→64×68 somente para a prancha; células, eventos e portas anteriores preservados. [Fontes/hashes/aproximações](arte/m03-circulation-v01/sources.json), [prompts/reuso](arte/m03-circulation-v01/generation.json), [exportação](arte/m03-circulation-v01/exports.json), [capturas1:1](arte/m03-circulation-v01/capturas-integradas.png). Consulta estática; **sem observação nova no DOS** ou prova de acesso da dungeon inteira.
+
+Mesmo hub → **Esc → Circulação · escadas / três contextos originais**. Entre pelo lado aberto e retorne; o término fechado é limite desta inspeção. O ponto anterior **N2 · borda do poço seco** mostra margens/cantos. Guardar/Carregar teste só usa RAM. Receita: `python tools/export-m03-circulation.py` → `node tools/build-fortress-ice-sample.cjs`; geradores pai também recompõem o complemento.
+
+`node tools/test-m03-circulation.cjs`: Chrome158 isolado, hub real, seis contextos nas duas dungeons, entrada/centro/retorno, laterais/términos sólidos, quatro margens dos poços, estado RAM e seis reconstruções estáveis. [Resultado](evidencias/m03-circulation-v01/resultado.json). Provas anteriores de portas/combate reutilizadas; sem campanha completa repetida ou aprovação manual presumida. Novos módulos somam-se à fila de prévia abaixo; Pages não foi atualizado.
+
 ## Lacunas e próxima prévia
 
-Faltam os painéis/ornamentos e variantes específicas B–H/J/K onde necessários, folhas IDOOR restantes e adaptação de MCELL/ISD/ISU, demais objetos da fortaleza, uso setorial de água/plataformas e mapa completo com regras/quest. Conferir reuso localizado antes de nova produção; não gerar ICEL/FLOORB só por constarem do INF. [Tabuleta e objetos de missão](OBJETOS_MISSAO_M03.md) têm sprites/ícones preparados em prancha RAM, sem coleta ou posição funcional. Winterhold/Mages Guild têm suas amostras próprias; [materiais básicos de Labyrinthian](LABYRINTHIAN_CENARIO_M03.md) foram preparados depois desta amostra. A cadeia de reconstrução Fortress agora também recompõe esse novo laboratório separado, preservando Map022. Criaturas: nenhuma família ausente nos registros inventariados; configuração e distribuição MQ03 ainda pendentes.
+Faltam os painéis/ornamentos e variantes específicas B–H/J/K onde necessários, folhas IDOOR restantes e colocação/adaptação de MCELL; ISD/ISU têm agora os módulos acima, com transferências/colocação funcional pendentes; demais objetos da fortaleza, uso setorial de água/plataformas e mapa completo com regras/quest. Conferir reuso localizado antes de nova produção; não gerar ICEL/FLOORB só por constarem do INF. [Tabuleta e objetos de missão](OBJETOS_MISSAO_M03.md) têm sprites/ícones preparados em prancha RAM, sem coleta ou posição funcional. Winterhold/Mages Guild têm suas amostras próprias; [materiais básicos de Labyrinthian](LABYRINTHIAN_CENARIO_M03.md) foram preparados depois desta amostra. A cadeia de reconstrução Fortress agora também recompõe esse novo laboratório separado, preservando Map022. Criaturas: nenhuma família ausente nos registros inventariados; configuração e distribuição MQ03 ainda pendentes.
 
 Aguardam prévia agrupada: objetos de Fang Lair50733da; Lobo da Neve33024af; Golem de Gelo2b67f74; Warrior972d463; Wraitha4fdb26; Zumbica19a31; Trollc038b60; Golem de Ferroa324144; este cenário básico da Fortress. **Avaliações visuais adiadas; última fonte Pages registrada7798d590, sem nova publicação, tag ou release nesta entrega.** M02 permanece aberto, incluindo os15acessos de Stonekeep, auditoria geométrica restante de Fang Lair, teste da ilha, fonte de Rihad e M02-BAL.

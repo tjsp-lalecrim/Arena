@@ -1,0 +1,77 @@
+{
+  "picture": "Arena_M03_Circulation_V01",
+  "tileSize": 48,
+  "rects": {
+    "pit": [
+      0,
+      0,
+      96,
+      96
+    ],
+    "bones": [
+      96,
+      0,
+      96,
+      96
+    ],
+    "stain": [
+      192,
+      0,
+      96,
+      96
+    ],
+    "grate": [
+      288,
+      0,
+      96,
+      96
+    ]
+  },
+  "alphaCrops": {
+    "bones": [
+      39,
+      21,
+      724,
+      674
+    ],
+    "stain": [
+      725,
+      19,
+      1448,
+      724
+    ],
+    "grate": [
+      1448,
+      0,
+      2171,
+      708
+    ]
+  },
+  "sampling": "Pit96x96 periodic (2x2 tiles); three independent RGBA overlays fitted uniformly to90px inside96px. Stairs/arches reuse existing floor/wall pixels in native geometry, no new material master.",
+  "files": [
+    {
+      "path": "art/masters/m03-circulation-v01/pit.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "615894d5a1e4c82bb24a558dc40e7076d29037fec456009e0b5dc8019ef7181e"
+    },
+    {
+      "path": "art/masters/m03-circulation-v01/overlays.png",
+      "size": [
+        2172,
+        724
+      ],
+      "sha256": "03d4bacd2597a0f39eaf38835fc75079ae020d401d9bc21ab3624d61eaf3f55c"
+    },
+    {
+      "path": "img/pictures/Arena_M03_Circulation_V01.png",
+      "size": [
+        384,
+        192
+      ],
+      "sha256": "e253fa5a6c1840fee55229f0313c0d932838fe75b064d9279edb260080fd6a7f"
+    }
+  ]
+}

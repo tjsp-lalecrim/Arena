@@ -1,0 +1,549 @@
+{
+  "coordinates": "zero-based MIF; viewX=width-1-MIFX; Y unchanged. Approaches from clear MAP1/dry FLOR only, not gameplay proof.",
+  "method": "Existing MIF/INF readers, installed bytes and previously decoded images. No new DOS observation; no whole-map access claim.",
+  "levels": [
+    {
+      "mif": "42110737.MIF",
+      "level": 1,
+      "INF": "FORTI1.INF",
+      "size": [
+        96,
+        80
+      ],
+      "floorDetailCountsIncludingUnderVolumes": {},
+      "entries": [
+        {
+          "kind": "stairs",
+          "original": [
+            3,
+            1
+          ],
+          "view": [
+            92,
+            1
+          ],
+          "resource": "ISU.IMG",
+          "raw": "0xe0e",
+          "approaches": [
+            {
+              "original": [
+                3,
+                2
+              ],
+              "view": [
+                92,
+                2
+              ],
+              "floor": {
+                "resource": "FLOORD1.IMG",
+                "frame": 0
+              }
+            }
+          ]
+        },
+        {
+          "kind": "stairs",
+          "original": [
+            7,
+            24
+          ],
+          "view": [
+            88,
+            24
+          ],
+          "resource": "ISD.IMG",
+          "raw": "0xd0d",
+          "approaches": [
+            {
+              "original": [
+                7,
+                23
+              ],
+              "view": [
+                88,
+                23
+              ],
+              "floor": {
+                "resource": "FLOORA1.IMG",
+                "frame": 0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mif": "42110737.MIF",
+      "level": 2,
+      "INF": "FORTI2.INF",
+      "size": [
+        96,
+        80
+      ],
+      "floorDetailCountsIncludingUnderVolumes": {},
+      "entries": [
+        {
+          "kind": "stairs",
+          "original": [
+            7,
+            24
+          ],
+          "view": [
+            88,
+            24
+          ],
+          "resource": "ISU.IMG",
+          "raw": "0xe0e",
+          "approaches": [
+            {
+              "original": [
+                7,
+                23
+              ],
+              "view": [
+                88,
+                23
+              ],
+              "floor": {
+                "resource": "FLOORC1.IMG",
+                "frame": 0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mif": "41418704.MIF",
+      "level": 1,
+      "INF": "LABRNTH1.INF",
+      "size": [
+        100,
+        100
+      ],
+      "floorDetailCountsIncludingUnderVolumes": {
+        "FLOORB.SET#1": 1260,
+        "RFLOORD.SET#1": 36,
+        "RFLOORD.SET#2": 18
+      },
+      "entries": [
+        {
+          "kind": "stairs",
+          "original": [
+            41,
+            40
+          ],
+          "view": [
+            58,
+            40
+          ],
+          "resource": "STRDWN2.IMG",
+          "raw": "0x1c1c",
+          "approaches": [
+            {
+              "original": [
+                41,
+                41
+              ],
+              "view": [
+                58,
+                41
+              ],
+              "floor": {
+                "resource": "FLOORB.SET",
+                "frame": 0
+              }
+            }
+          ]
+        },
+        {
+          "kind": "stairs",
+          "original": [
+            59,
+            40
+          ],
+          "view": [
+            40,
+            40
+          ],
+          "resource": "STRDWN2.IMG",
+          "raw": "0x1c1c",
+          "approaches": [
+            {
+              "original": [
+                59,
+                41
+              ],
+              "view": [
+                40,
+                41
+              ],
+              "floor": {
+                "resource": "RFLOORD.SET",
+                "frame": 1
+              }
+            }
+          ]
+        },
+        {
+          "kind": "stairs",
+          "original": [
+            50,
+            51
+          ],
+          "view": [
+            49,
+            51
+          ],
+          "resource": "STRUP2.IMG",
+          "raw": "0x1d1d",
+          "approaches": [
+            {
+              "original": [
+                50,
+                50
+              ],
+              "view": [
+                49,
+                50
+              ],
+              "floor": {
+                "resource": "RFLOORD.SET",
+                "frame": 0
+              }
+            }
+          ]
+        },
+        {
+          "kind": "floor-detail",
+          "original": [
+            45,
+            3
+          ],
+          "view": [
+            54,
+            3
+          ],
+          "resource": "RFLOORD.SET",
+          "frame": 1,
+          "rawFloor": "0x700",
+          "map1": "0x0",
+          "clearCell": true
+        },
+        {
+          "kind": "floor-detail",
+          "original": [
+            53,
+            3
+          ],
+          "view": [
+            46,
+            3
+          ],
+          "resource": "RFLOORD.SET",
+          "frame": 2,
+          "rawFloor": "0x800",
+          "map1": "0x0",
+          "clearCell": true
+        }
+      ]
+    },
+    {
+      "mif": "41418704.MIF",
+      "level": 2,
+      "INF": "LABRNTH2.INF",
+      "size": [
+        100,
+        100
+      ],
+      "floorDetailCountsIncludingUnderVolumes": {
+        "FLOORB.SET#1": 1198,
+        "RFLOORD.SET#2": 1
+      },
+      "entries": [
+        {
+          "kind": "stairs",
+          "original": [
+            41,
+            40
+          ],
+          "view": [
+            58,
+            40
+          ],
+          "resource": "STRUP2.IMG",
+          "raw": "0x1d1d",
+          "approaches": [
+            {
+              "original": [
+                41,
+                41
+              ],
+              "view": [
+                58,
+                41
+              ],
+              "floor": {
+                "resource": "FLOORB.SET",
+                "frame": 0
+              }
+            }
+          ]
+        },
+        {
+          "kind": "stairs",
+          "original": [
+            59,
+            40
+          ],
+          "view": [
+            40,
+            40
+          ],
+          "resource": "STRUP2.IMG",
+          "raw": "0x1d1d",
+          "approaches": [
+            {
+              "original": [
+                59,
+                41
+              ],
+              "view": [
+                40,
+                41
+              ],
+              "floor": {
+                "resource": "FLOORB.SET",
+                "frame": 0
+              }
+            }
+          ]
+        },
+        {
+          "kind": "floor-detail",
+          "original": [
+            27,
+            5
+          ],
+          "view": [
+            72,
+            5
+          ],
+          "resource": "FLOORB.SET",
+          "frame": 1,
+          "rawFloor": "0x700",
+          "map1": "0x8001",
+          "clearCell": true
+        },
+        {
+          "kind": "floor-detail",
+          "original": [
+            28,
+            7
+          ],
+          "view": [
+            71,
+            7
+          ],
+          "resource": "FLOORB.SET",
+          "frame": 1,
+          "rawFloor": "0x700",
+          "map1": "0x800a",
+          "clearCell": true
+        },
+        {
+          "kind": "floor-detail",
+          "original": [
+            27,
+            8
+          ],
+          "view": [
+            72,
+            8
+          ],
+          "resource": "FLOORB.SET",
+          "frame": 1,
+          "rawFloor": "0x700",
+          "map1": "0x0",
+          "clearCell": true
+        },
+        {
+          "kind": "floor-detail",
+          "original": [
+            29,
+            8
+          ],
+          "view": [
+            70,
+            8
+          ],
+          "resource": "FLOORB.SET",
+          "frame": 1,
+          "rawFloor": "0x700",
+          "map1": "0x0",
+          "clearCell": true
+        }
+      ]
+    }
+  ],
+  "pitSample": {
+    "mif": "41418704.MIF",
+    "level": 2,
+    "original": [
+      16,
+      3
+    ],
+    "view": [
+      83,
+      3
+    ],
+    "floor": "DNG2PIT.IMG",
+    "neighbourhood": [
+      {
+        "original": [
+          15,
+          2
+        ],
+        "map1": "0x3131",
+        "floorIndex": 6
+      },
+      {
+        "original": [
+          16,
+          2
+        ],
+        "map1": "0x3131",
+        "floorIndex": 6
+      },
+      {
+        "original": [
+          17,
+          2
+        ],
+        "map1": "0x3131",
+        "floorIndex": 6
+      },
+      {
+        "original": [
+          15,
+          3
+        ],
+        "map1": "0x3232",
+        "floorIndex": 12
+      },
+      {
+        "original": [
+          16,
+          3
+        ],
+        "map1": "0x0",
+        "floorIndex": 12
+      },
+      {
+        "original": [
+          17,
+          3
+        ],
+        "map1": "0x0",
+        "floorIndex": 6
+      },
+      {
+        "original": [
+          15,
+          4
+        ],
+        "map1": "0x3131",
+        "floorIndex": 7
+      },
+      {
+        "original": [
+          16,
+          4
+        ],
+        "map1": "0x0",
+        "floorIndex": 6
+      },
+      {
+        "original": [
+          17,
+          4
+        ],
+        "map1": "0x3131",
+        "floorIndex": 6
+      }
+    ],
+    "limit": "Single-cell material detail, not full source pit silhouette or access proof."
+  },
+  "files": [
+    {
+      "name": "42110737.MIF",
+      "bytes": 7038,
+      "sha256": "4e2e4cba4be225de57ef02fa7a76929c1e7d210b3cdd508feb28d92542786a7c"
+    },
+    {
+      "name": "FORTI1.INF",
+      "bytes": 3116,
+      "sha256": "edc52895f398a49fde703804b206eb8ee3daee070089886e558a997577383d42"
+    },
+    {
+      "name": "FORTI2.INF",
+      "bytes": 3629,
+      "sha256": "deef0200a592ddca30c6777db76e8100e0935faf35d05dbde6270c824e79c053"
+    },
+    {
+      "name": "41418704.MIF",
+      "bytes": 11821,
+      "sha256": "e9e56471ab423a2cc35e5475ea761524ae0c480b491b9fdb34a3d29002071cc3"
+    },
+    {
+      "name": "LABRNTH1.INF",
+      "bytes": 4401,
+      "sha256": "5a97e0a76f0ee265071018a90b70ed54e9ca7175b927fb692085b81fc3253a44"
+    },
+    {
+      "name": "LABRNTH2.INF",
+      "bytes": 3631,
+      "sha256": "026e26dd1a2c4e76ee59410ec5141dc146d01c40d01595453747944420a82cec"
+    },
+    {
+      "name": "ISD.IMG",
+      "bytes": 4096,
+      "sha256": "f02d228fc8a6caedf7f845f3be58d06bfaf351e6dcc74b220966e27de7587136"
+    },
+    {
+      "name": "ISU.IMG",
+      "bytes": 4096,
+      "sha256": "b7aa82e8a14ea10ad8ed1a594959bc712482a751f0c6e730e3709f57be05dd7f"
+    },
+    {
+      "name": "STRDWN2.IMG",
+      "bytes": 4096,
+      "sha256": "e30a17ff843ca4c3bef5e0f86296608ab9cc7d53d10181a1fa7b2804fcbeb33a"
+    },
+    {
+      "name": "STRUP2.IMG",
+      "bytes": 4096,
+      "sha256": "7f39f06502612b28a9288ce26ebc82094f836d190f4b2e228108916dcaa0a5dd"
+    },
+    {
+      "name": "IPIT.IMG",
+      "bytes": 4096,
+      "sha256": "df28645af1c43c951bc63537a805071c72a5d2aaaddf4093de32ba2059712326"
+    },
+    {
+      "name": "DNG2PIT.IMG",
+      "bytes": 4096,
+      "sha256": "d15907dca721472cf43826592136454acf3301bbafa80ca74e3dec5f0b28c72a"
+    },
+    {
+      "name": "FLOORB.SET",
+      "bytes": 8192,
+      "sha256": "3851fe2fcd21d934c17b0201b85cfb3fd85ab69dd325906cc42b0cc3b3c837df"
+    },
+    {
+      "name": "RFLOORD.SET",
+      "bytes": 12288,
+      "sha256": "b22d7ad2f98b1c3295f94e9c65654afb757bc18c50d27eb2ebb934c099dbac1d"
+    }
+  ]
+}
