@@ -1,5 +1,19 @@
 # M01-15 — encontros na dungeon
 
+## Estado vigente — perseguição no Novo Jogo (08/12/2026)
+
+Os **67 encontros móveis (37 ratos/30 goblins)** do Map008 usam `Arena_Encounters` com perseguição v0.3: espécies1/2 habilitadas em `ArenaPursuit.json`, Manhattan≤5 para detectar com linha de visão, manutenção entre6–9 e desistência≥10. Patrulha/retorno respeitam a área natal de raio3 e as regiões existentes; durante a perseguição pode haver deslocamento além desse raio, sem atravessar paredes, água proibida ou portas fechadas. Porta da cela, chave e Shift Gate mantêm seus próprios eventos/condições. [Configuração e contrato](plugins/Arena_Encounters.md#v03--perseguição-configurável-08122026).
+
+**Diagnóstico do relato:** a main2167cb4 já contém a integração de c13ff2d. Abertura real por Novo Jogo carregou o perfil `imperial-dungeons`, com perseguição habilitada, e o rato205 entrou em `chase` ao se aproximar. Não foi reproduzida ausência geral do comportamento; a causa da sessão relatada não foi estabelecida e não é atribuída ao cache. A cobertura anterior só exercitava os Arredores e portas em posições controladas. Esta rodada acrescenta a regressão da campanha normal e corrige a descrição histórica sem perseguição que ainda aparecia neste registro. Não houve necessidade demonstrada de trocar IA, posições, velocidades ou balanceamento.
+
+**Roteiro sem laboratório/save preparado:** escolher Novo Jogo, criar o personagem, concluir a introdução/Ria, recolher a chave ao norte e abrir a cela. Sair para **oeste pelo corredor largo abaixo do canal de água**. No salão que se abre para o sul, junto às plataformas de pedra alinhadas do lado direito/leste, aproximar-se da plataforma superior: o rato `imperial.enemy.37`, evento205, nasce em MV(103,79), do lado oeste dela. A aproximação pelo corredor MV(103,74–76) permite vê-lo a até5tiles, dependendo da patrulha. [Captura na escala real](evidencias/imperial-pursuit-campaign-v01/primeiro-rato.png).
+
+Para observar a retirada, atraí-lo para o corredor ao norte do salão e depois seguir para leste. **Correr com Shift por padrão** permite aumentar a distância: perseguição tem velocidade MV4, igual à caminhada; a corrida nativa é mais rápida. Entre6–9tiles ele continua seguindo; ao alcançar10, caminha de volta à área natal. O retorno não depende de manter o inimigo na tela. Paredes/curvas impedem uma detecção nova, mas perder a linha de visão não cancela por si só uma perseguição já iniciada. Voltar ao salão, combater o rato, guardar/carregar e conferir que não reaparece nem concede outra recompensa. A configuração de Corrida Sempre pode inverter a função de Shift, conforme o MV.
+
+`tools/test-imperial-pursuit-campaign.cjs` inicia pela UI de Novo Jogo em perfil Chrome isolado: não chama laboratório, importa partida ou reposiciona jogador/inimigo na primeira perseguição. Caminhada/atração em velocidade normal, retirada por teclas nativas Shift+Direita, primeiro combate com HP/atributos/recursos originais, Save19/F5/Continuar/Load19 pelas janelas existentes. A continuação até o Shift Gate reutiliza passos/colisões nativos em velocidade6 e inimigos HP1/recuperação de HP-Vigor somente na automação posterior, com EXP e callbacks normais; **não é validação de balanceamento/progressão de todas as builds**. [Resultado](evidencias/imperial-pursuit-campaign-v01/resultado.json). Reconstrução `build-encounters.cjs` conserva os dados, IDs e vínculos de perseguição; regras permanecem no JSON compartilhado, sem ajustes locais no mapa.
+
+Avaliação do responsável desta rota continua pendente. As seções M01-15 abaixo preservam o histórico de 2026; a descrição antiga sem perseguição não é a configuração atual. M02 permanece aberto e a release segue seu fechamento.
+
 Base: develop `f1f2957` (M01-14 fechado após confirmação manual de autoria no MV1.6.1). Feature `feature/m01-encontros`, sem renumeração. Nova evidência do responsável está em `evidencias/m01-14/edicao-editor/confirmacao-responsavel.json`: abrir Map008, edição reversível, salvar/reabrir e executar Explorar Dungeon. Sem hash próprio informado; versão disponível3bcdf81. Não atribuir esse relato aos plugins/eventos novos desta feature.
 
 ## Implementação e fontes
@@ -10,7 +24,7 @@ Consultas efetivas: `doc/wiki/Arena_Imperial Dungeons (quest) - UESP Wiki - The 
 
 As67 posições/tipos vêm da interpretação já documentada dos flats `rat.dfa`/`goblin.dfa` do MIF; **não são observação de67 spawns pelo executável DOS**. Referências técnicas e hashes da pesquisa anterior permanecem em `evidencias/m01-14/fontes-e-topologia.json`. Esta rodada não mediu movimento, taxa de spawn ou dificuldade no DOS.
 
-Adaptação configurável: patrulha local determinística, sem perseguição, até3tiles Manhattan da origem, uma tentativa a cada90 atualizações ativas, velocidade MV3. Somente regiões3(plataforma),4(piso),5(vão); sem água. Se a primeira direção falha, tenta as demais; se todas falham, espera. Distância/tempo/velocidade e densidade inicial são provisórios para avaliação integrada. A colisão nativa verifica os dois lados do tile, eventos, portas e jogador; não se ativa through.
+Adaptação histórica M01-15 (estado vigente acima): patrulha local determinística, sem perseguição, até3tiles Manhattan da origem, uma tentativa a cada90 atualizações ativas, velocidade MV3. Somente regiões3(plataforma),4(piso),5(vão); sem água. Se a primeira direção falha, tenta as demais; se todas falham, espera. Distância/tempo/velocidade e densidade inicial são provisórios para avaliação integrada. A colisão nativa verifica os dois lados do tile, eventos, portas e jogador; não se ativa through.
 
 ## Apresentação e interação
 
