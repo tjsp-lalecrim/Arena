@@ -1,6 +1,6 @@
 // Exact public package + clean Chrome boot. Never opens a personal profile.
 const fs=require('fs'),crypto=require('crypto'),assert=require('assert/strict'),{chromium}=require('playwright');
-const[source,expected,run,infra]=process.argv.slice(2),url='https://tjsp-lalecrim.github.io/Arena/',out='doc/evidencias/perseguicao-pages-v01',hash=b=>crypto.createHash('sha256').update(b).digest('hex');
+const[source,expected,run,infra]=process.argv.slice(2),url='https://tjsp-lalecrim.github.io/Arena/',out=process.env.ARENA_EVIDENCE_DIR||'doc/evidencias/perseguicao-pages-v01',hash=b=>crypto.createHash('sha256').update(b).digest('hex');
 assert.match(source,/^[a-f0-9]{40}$/);assert.match(expected,/^[a-f0-9]{64}$/);
 (async()=>{fs.mkdirSync(out,{recursive:true});const b=await chromium.launch({channel:'chrome',headless:true});try{
 const ctx=await b.newContext({viewport:{width:1100,height:850}}),p=await ctx.newPage(),errors=[],retries=[];

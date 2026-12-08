@@ -36,6 +36,8 @@ Abrangência: Imperial Dungeons, Arredores de Rihad, Stonekeep integral e os doi
 
 Roteiro integrado: na campanha, sair de Rihad para os Arredores; aproximar-se de um rato até5tiles sem obstáculo, afastar-se mantendo6–9tiles e depois≥10, observar o retorno caminhando. Repetir junto ao volume sólido central. Vencer um encontro, salvar/carregar e conferir que ele continua derrotado. Prosseguir por Stonekeep/Fang Lair conforme os saves disponíveis; portas fechadas não dão visão através delas e os guardiões das ilhas mantêm seus limites. Não requer repetir a avaliação de combate/artes já disponível.
 
+**Entrada pelo Novo Jogo também conferida:** os67encontros do Map008 já usam o perfil acima. [Roteiro da cela ao primeiro rato e ao Shift Gate](../ENCONTROS_M01_15.md#estado-vigente--perseguição-no-novo-jogo-08122026), com corrida nativa Shift para aumentar a distância, combate/Save/Load da própria partida. `tools/test-imperial-pursuit-campaign.cjs` cobre a lacuna anterior de entrada normal; não existe chave técnica adicional para habilitar a IA na campanha. Os registros antigos de M01 sem perseguição são históricos. Ausência relatada não foi reproduzida na revisão2167cb4; não atribuir causa à sessão do responsável sem evidência.
+
 
 ## R02 vigente — v0.2
 
