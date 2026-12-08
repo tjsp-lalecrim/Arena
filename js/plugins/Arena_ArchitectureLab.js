@@ -1,5 +1,5 @@
 /*:
- * @plugindesc v0.8.0 Arquitetura RAM, ferragens e materiais M03.
+ * @plugindesc v0.9.0 Arquitetura RAM, moradores e materiais M03.
  * @author Codex
  * @help Após DebugHub/Continuation. Somente Map019/020/022/023/024/025 com sessão RAM ativa.
  * Texturas existentes em planos geométricos; nenhuma pintura/asset de Zelda.
@@ -32,6 +32,7 @@ var ArenaArchitectureLab;
   guildEnter:function(){if(!here()||$gameMap.mapId()!==24)return false;var p=$arenaArchitectureLab.guild.entry;neutral();$gamePlayer.reserveTransfer(p.mapId,p.x,p.y,p.direction,0);return true;},
   guildExit:function(){if(!here()||$gameMap.mapId()!==25)return false;var p=$arenaArchitectureLab.guild.exterior;neutral();$gamePlayer.reserveTransfer(p.mapId,p.x,p.y,p.direction,0);return true;},
   guildTalk:function(i){if(!here()||$gameMap.mapId()!==25)return false;return ArenaCourt.show(i,$arenaArchitectureLab.guild.blocks.map(function(b){return b.text;}),{name:$arenaArchitectureLab.guild.portrait,index:0});},
+  npcTalk:function(i,id){if(!here()||$gameMap.mapId()!==24||$gameMessage.isBusy()||!(i instanceof Game_Interpreter)||i._mapId!==24)return false;var n=(spec().npcPreview?spec().npcPreview.actors:[]).filter(function(n){return n.id===id&&n.eventId===i.eventId();})[0],e=n&&$gameMap.event(n.eventId);if(!e||e._erased||$gameMap.distance(e.x,e.y,$gamePlayer.x,$gamePlayer.y)>1)return false;return ArenaCourt.show(i,n.blocks.map(function(b){return b.text;}),{name:n.face,index:0});},
   inspectObject:function(i,id){if(!here())return false;var o=$arenaM03Objects.items.filter(function(o){return o.id===id&&o.mapId===$gameMap.mapId();})[0];if(!o)return false;return ArenaCourt.show(i,[o.name+'. '+o.description]);},
   toggle:function(id){if(!here())return false;var d=spec().doors.filter(function(d){return d.id===id;})[0];if(!d)return false;
    var r=d.rect;if(state()[id]&&$gamePlayer.x>=r[0]&&$gamePlayer.x<r[2]&&$gamePlayer.y>=r[1]&&$gamePlayer.y<r[3]){SoundManager.playBuzzer();return false;}

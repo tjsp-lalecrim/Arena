@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-08",
+  "method": "Existing read-only BSA/CFA readers, PAL.COL, three angles/three authored source frames for each family; local Races/People PDFs. No new DOS gameplay observation.",
+  "references": [
+    {
+      "resource": "GUARD01.CFA",
+      "size": [
+        64,
+        121
+      ],
+      "frames": 12,
+      "consultedFrames": [
+        0,
+        1,
+        2
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "sha256": "4233f60df34be46cad4f5bb5d242cb844bf3a23d2e1b7c23d0659ba32a8a26b6"
+    },
+    {
+      "resource": "GUARD03.CFA",
+      "size": [
+        106,
+        111
+      ],
+      "frames": 12,
+      "consultedFrames": [
+        0,
+        1,
+        2
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "sha256": "6b273db8587f1a72a6d6bd2e8a0991e1f593b89469b6076de8a21452fc079cbd"
+    },
+    {
+      "resource": "GUARD05.CFA",
+      "size": [
+        45,
+        114
+      ],
+      "frames": 12,
+      "consultedFrames": [
+        0,
+        1,
+        2
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "sha256": "1c707e86f22a6c23c33725cef0788bca235d1ceea27fafff0f669e27b11e4039"
+    },
+    {
+      "resource": "MLGEN01W.CFA",
+      "size": [
+        52,
+        99
+      ],
+      "frames": 9,
+      "consultedFrames": [
+        0,
+        1,
+        2
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "sha256": "8829aa00aaed00dcc39aa9fc4ab64c417b5113dfb404cfb02d0f3cd3993d2eeb"
+    },
+    {
+      "resource": "MLGEN03W.CFA",
+      "size": [
+        65,
+        98
+      ],
+      "frames": 6,
+      "consultedFrames": [
+        0,
+        1,
+        2
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "sha256": "f72c2c32785b4edcb1191e1f84ec785d2d2f0eb31328f14a6d61ee62609aa066"
+    },
+    {
+      "resource": "MLGEN05W.CFA",
+      "size": [
+        40,
+        100
+      ],
+      "frames": 6,
+      "consultedFrames": [
+        0,
+        1,
+        2
+      ],
+      "offset": [
+        141,
+        49
+      ],
+      "sha256": "a8b9e5600ee873983740dda42e3e1bae2c27b9f096bc6696dd09908a4777142c"
+    },
+    {
+      "resource": "FMGENW01.CFA",
+      "size": [
+        58,
+        98
+      ],
+      "frames": 9,
+      "consultedFrames": [
+        0,
+        1,
+        2
+      ],
+      "offset": [
+        131,
+        50
+      ],
+      "sha256": "f372e37ea28fcd3f9bf61c592c8192c7b1eebc17d33d563713b02971b7d0a7b8"
+    },
+    {
+      "resource": "FMGENW03.CFA",
+      "size": [
+        74,
+        101
+      ],
+      "frames": 6,
+      "consultedFrames": [
+        0,
+        1,
+        2
+      ],
+      "offset": [
+        114,
+        50
+      ],
+      "sha256": "e3a8fc736071c8e2eff285399db1fb1afe53c4eb417974420675182ea408846e"
+    },
+    {
+      "resource": "FMGENW05.CFA",
+      "size": [
+        47,
+        109
+      ],
+      "frames": 6,
+      "consultedFrames": [
+        0,
+        1,
+        2
+      ],
+      "offset": [
+        135,
+        50
+      ],
+      "sha256": "f8d933c902fe30ebb63d5adda1fc8313d3f1475e9a443d6cc9bd005888634b13"
+    }
+  ],
+  "city": "CITYDATA.65 Skyrim/province2,Winterhold ID66; MCN/MCS source reconstruction documented in WINTERHOLD_EXTERIOR_M03.md.",
+  "limits": [
+    "Generic original citizens/guard, not named Winterhold NPCs or fixed source map placements.",
+    "W is a resource variant label; naming alone is not used to prove exclusive race/city or weather assignment. Visible clothing informs the adaptation.",
+    "Nord regional inspiration follows RacesPDF Skyrim/Nord association; not a claim every resident is Nord. Personal ages,faces,occupations,colors and new patrol routes are project interpretations.",
+    "No Skyrim ruined-city, specific hold livery, horned helmet, racial statistics or combat abilities imported."
+  ],
+  "wiki": [
+    {
+      "file": "doc/wiki/Arena_Races - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf",
+      "page": 1
+    },
+    {
+      "file": "doc/wiki/Arena_Races - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf",
+      "page": 2
+    },
+    {
+      "file": "doc/wiki/Arena_Races - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf",
+      "page": 8
+    },
+    {
+      "file": "doc/wiki/Arena_People - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf",
+      "page": 1
+    }
+  ]
+}

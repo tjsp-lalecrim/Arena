@@ -1,0 +1,1061 @@
+{
+  "version": 1,
+  "actors": [
+    {
+      "key": "guard",
+      "character": "$Arena_Winterhold_Guard_V01",
+      "face": "Arena_Winterhold_Guard_V01",
+      "cell": [
+        48,
+        64
+      ],
+      "footAnchor": 62,
+      "uniformScale": 0.2222222222222222,
+      "portraitSourceRect": [
+        4,
+        137,
+        547,
+        879
+      ],
+      "moving": true,
+      "animation": "12 authored articulated poses; no mirroring or static translation. Three MV patterns per direction.",
+      "matte": "Connected cutouts use alpha>16 to remove near-transparent generation haze; surviving alpha preserved.",
+      "cells": [
+        {
+          "direction": 2,
+          "pattern": 0,
+          "sourceRect": [
+            626,
+            8,
+            747,
+            240
+          ],
+          "size": [
+            27,
+            52
+          ],
+          "xy": [
+            10,
+            10
+          ]
+        },
+        {
+          "direction": 2,
+          "pattern": 1,
+          "sourceRect": [
+            959,
+            8,
+            1071,
+            224
+          ],
+          "size": [
+            25,
+            48
+          ],
+          "xy": [
+            59,
+            14
+          ]
+        },
+        {
+          "direction": 2,
+          "pattern": 2,
+          "sourceRect": [
+            1287,
+            8,
+            1406,
+            240
+          ],
+          "size": [
+            26,
+            52
+          ],
+          "xy": [
+            107,
+            10
+          ]
+        },
+        {
+          "direction": 4,
+          "pattern": 0,
+          "sourceRect": [
+            612,
+            256,
+            765,
+            477
+          ],
+          "size": [
+            34,
+            49
+          ],
+          "xy": [
+            7,
+            77
+          ]
+        },
+        {
+          "direction": 4,
+          "pattern": 1,
+          "sourceRect": [
+            971,
+            257,
+            1069,
+            479
+          ],
+          "size": [
+            22,
+            49
+          ],
+          "xy": [
+            61,
+            77
+          ]
+        },
+        {
+          "direction": 4,
+          "pattern": 2,
+          "sourceRect": [
+            1256,
+            256,
+            1410,
+            478
+          ],
+          "size": [
+            34,
+            49
+          ],
+          "xy": [
+            103,
+            77
+          ]
+        },
+        {
+          "direction": 6,
+          "pattern": 0,
+          "sourceRect": [
+            608,
+            496,
+            759,
+            722
+          ],
+          "size": [
+            34,
+            50
+          ],
+          "xy": [
+            7,
+            140
+          ]
+        },
+        {
+          "direction": 6,
+          "pattern": 1,
+          "sourceRect": [
+            963,
+            497,
+            1055,
+            723
+          ],
+          "size": [
+            20,
+            50
+          ],
+          "xy": [
+            62,
+            140
+          ]
+        },
+        {
+          "direction": 6,
+          "pattern": 2,
+          "sourceRect": [
+            1269,
+            496,
+            1422,
+            730
+          ],
+          "size": [
+            34,
+            52
+          ],
+          "xy": [
+            103,
+            138
+          ]
+        },
+        {
+          "direction": 8,
+          "pattern": 0,
+          "sourceRect": [
+            619,
+            747,
+            745,
+            998
+          ],
+          "size": [
+            28,
+            56
+          ],
+          "xy": [
+            10,
+            198
+          ]
+        },
+        {
+          "direction": 8,
+          "pattern": 1,
+          "sourceRect": [
+            952,
+            747,
+            1072,
+            986
+          ],
+          "size": [
+            27,
+            53
+          ],
+          "xy": [
+            58,
+            201
+          ]
+        },
+        {
+          "direction": 8,
+          "pattern": 2,
+          "sourceRect": [
+            1282,
+            747,
+            1411,
+            999
+          ],
+          "size": [
+            29,
+            56
+          ],
+          "xy": [
+            105,
+            198
+          ]
+        }
+      ],
+      "opaqueBounds": [
+        [
+          10,
+          10,
+          37,
+          62
+        ],
+        [
+          11,
+          14,
+          36,
+          62
+        ],
+        [
+          11,
+          10,
+          37,
+          62
+        ],
+        [
+          7,
+          13,
+          41,
+          62
+        ],
+        [
+          13,
+          13,
+          35,
+          62
+        ],
+        [
+          7,
+          13,
+          41,
+          62
+        ],
+        [
+          7,
+          12,
+          41,
+          62
+        ],
+        [
+          14,
+          12,
+          34,
+          62
+        ],
+        [
+          7,
+          10,
+          41,
+          62
+        ],
+        [
+          10,
+          6,
+          38,
+          62
+        ],
+        [
+          10,
+          9,
+          37,
+          62
+        ],
+        [
+          9,
+          6,
+          38,
+          62
+        ]
+      ],
+      "frameHashes": [
+        "12261f54b6a32b84801d0083b51f0aa9f41396e8e6199063c9b96e563a9f4255",
+        "34d24b7f782add24be8b697d7ef2cf67847a332324bff1353503e6a00dd1257f",
+        "9b0e9ab293711a1345d418c065b0b536c0654ea5b55787b09adb8efd8ee342c4",
+        "7d80abfe5eecd012034cd9b653f7656f0ca08d75596dff6cb35ced0528543da7",
+        "7e5b2c7859b163d8e6ccfa10f2682c7027a7ed4257189cf14ede5f112ba4a294",
+        "ec2160115b2536e5502045f634cd66dd08adf63e2dbe1d8fa6de355d4f66300f",
+        "989b72c920314012cce3d9d8861480f65aa620301f462b2395b12da67aa2e240",
+        "ff8c45defa7a95173779c7fbe2170b95047fd13ac704c130a7b7521a3e59d67c",
+        "94d55c75d2fbeb9c37ec68084157b535a13384e92915f771fe42ff6bfa6a4590",
+        "d4e0afd8df49fc684b5b1ead496d9c8d986deb7c62240ec848cf8b645e767969",
+        "39ca949a7841bc84289b595359836658dd86db4af284e1e81b58f61d169d6ca8",
+        "d158a8d60ff8ba60426720fc6c6f382b9d07854bcb3af6278fa9a8ff89d35ef5"
+      ],
+      "files": [
+        {
+          "path": "art/masters/winterhold-npcs-v01/guard.png",
+          "size": [
+            1536,
+            1024
+          ],
+          "sha256": "3d674b4fe55f0d20891c11529fdc59ed8e2de35ea557a9d56b42526a7a2f044d"
+        },
+        {
+          "path": "img/characters/$Arena_Winterhold_Guard_V01.png",
+          "size": [
+            144,
+            256
+          ],
+          "sha256": "419d2b98b290c6e53cfaeca7d60fcfa9f5e0277058961c25346c4289cf1fc2e0"
+        },
+        {
+          "path": "img/faces/Arena_Winterhold_Guard_V01.png",
+          "size": [
+            144,
+            144
+          ],
+          "sha256": "6178222694e78c62e1b19e979b7e52562bdc2890a8d77fc00f7d1b996d34e431"
+        }
+      ]
+    },
+    {
+      "key": "resident",
+      "character": "$Arena_Winterhold_Resident_V01",
+      "face": "Arena_Winterhold_Resident_V01",
+      "cell": [
+        48,
+        64
+      ],
+      "footAnchor": 62,
+      "uniformScale": 0.24669603524229075,
+      "portraitSourceRect": [
+        29,
+        128,
+        594,
+        820
+      ],
+      "moving": true,
+      "animation": "12 authored articulated poses; no mirroring or static translation. Three MV patterns per direction.",
+      "matte": "Connected cutouts use alpha>16 to remove near-transparent generation haze; surviving alpha preserved.",
+      "cells": [
+        {
+          "direction": 2,
+          "pattern": 0,
+          "sourceRect": [
+            716,
+            0,
+            824,
+            227
+          ],
+          "size": [
+            27,
+            56
+          ],
+          "xy": [
+            10,
+            6
+          ]
+        },
+        {
+          "direction": 2,
+          "pattern": 1,
+          "sourceRect": [
+            1097,
+            1,
+            1208,
+            217
+          ],
+          "size": [
+            27,
+            53
+          ],
+          "xy": [
+            58,
+            9
+          ]
+        },
+        {
+          "direction": 2,
+          "pattern": 2,
+          "sourceRect": [
+            1489,
+            0,
+            1602,
+            226
+          ],
+          "size": [
+            28,
+            56
+          ],
+          "xy": [
+            106,
+            6
+          ]
+        },
+        {
+          "direction": 4,
+          "pattern": 0,
+          "sourceRect": [
+            705,
+            225,
+            829,
+            433
+          ],
+          "size": [
+            31,
+            51
+          ],
+          "xy": [
+            8,
+            75
+          ]
+        },
+        {
+          "direction": 4,
+          "pattern": 1,
+          "sourceRect": [
+            1114,
+            227,
+            1189,
+            434
+          ],
+          "size": [
+            19,
+            51
+          ],
+          "xy": [
+            62,
+            75
+          ]
+        },
+        {
+          "direction": 4,
+          "pattern": 2,
+          "sourceRect": [
+            1477,
+            226,
+            1611,
+            434
+          ],
+          "size": [
+            33,
+            51
+          ],
+          "xy": [
+            103,
+            75
+          ]
+        },
+        {
+          "direction": 6,
+          "pattern": 0,
+          "sourceRect": [
+            707,
+            445,
+            842,
+            653
+          ],
+          "size": [
+            33,
+            51
+          ],
+          "xy": [
+            7,
+            139
+          ]
+        },
+        {
+          "direction": 6,
+          "pattern": 1,
+          "sourceRect": [
+            1117,
+            444,
+            1187,
+            654
+          ],
+          "size": [
+            17,
+            52
+          ],
+          "xy": [
+            63,
+            138
+          ]
+        },
+        {
+          "direction": 6,
+          "pattern": 2,
+          "sourceRect": [
+            1462,
+            443,
+            1607,
+            654
+          ],
+          "size": [
+            36,
+            52
+          ],
+          "xy": [
+            102,
+            138
+          ]
+        },
+        {
+          "direction": 8,
+          "pattern": 0,
+          "sourceRect": [
+            719,
+            661,
+            827,
+            884
+          ],
+          "size": [
+            27,
+            55
+          ],
+          "xy": [
+            10,
+            199
+          ]
+        },
+        {
+          "direction": 8,
+          "pattern": 1,
+          "sourceRect": [
+            1099,
+            660,
+            1207,
+            879
+          ],
+          "size": [
+            27,
+            54
+          ],
+          "xy": [
+            58,
+            200
+          ]
+        },
+        {
+          "direction": 8,
+          "pattern": 2,
+          "sourceRect": [
+            1476,
+            660,
+            1589,
+            883
+          ],
+          "size": [
+            28,
+            55
+          ],
+          "xy": [
+            106,
+            199
+          ]
+        }
+      ],
+      "opaqueBounds": [
+        [
+          10,
+          6,
+          37,
+          62
+        ],
+        [
+          10,
+          9,
+          37,
+          62
+        ],
+        [
+          10,
+          6,
+          38,
+          62
+        ],
+        [
+          8,
+          11,
+          39,
+          62
+        ],
+        [
+          14,
+          11,
+          33,
+          62
+        ],
+        [
+          7,
+          11,
+          40,
+          62
+        ],
+        [
+          7,
+          11,
+          40,
+          62
+        ],
+        [
+          15,
+          10,
+          32,
+          62
+        ],
+        [
+          6,
+          10,
+          42,
+          62
+        ],
+        [
+          10,
+          7,
+          37,
+          62
+        ],
+        [
+          10,
+          8,
+          37,
+          62
+        ],
+        [
+          10,
+          7,
+          38,
+          62
+        ]
+      ],
+      "frameHashes": [
+        "88aee309666d9c92dc73e25b17996569538d7cfa0252ea46a0559426dd7bfab4",
+        "78b798f74fce094637def78ae413c9d8f313e071e96a869609c77fea61de3f3e",
+        "8ca380575024300b81939c59a302d028595a8739ecf03783844b9230c18dcebe",
+        "17ae88248368a2655850ed04f08f57790d37423f9ef0dd1893961572c8878dd6",
+        "ca4fb59eb986f68a67b08517d70f2adf3a82b5921801ee25daa57df4b6ef897e",
+        "af0f8a3e55aa131e38d8bcb69bbe87162e9d839f11ed34e09bb063ab58491f3c",
+        "a2fe825fef688f776c5b6b4eb8804e2d63d7dd26e801951285930b812087e0c4",
+        "0925b1921d95cb160fdff04436e25a4819e1b637ca17b4c9ed43d0b2007f18ae",
+        "69ad68f8d7ba778ab7002a63df1e4e21d4466bf874c75e66705d67757412bef5",
+        "1e6bfa507ff778c09478a1151945458f6295c0f658fb017988ff7b49c21d4b70",
+        "ca0a55a3044f600cb013dcc029a20d9ca737b23f9fe7d90c6c7f0000335f5cc0",
+        "93cc0ca96864a02751c874c4335a2a94852172d51d12638d0d451b1c6694321f"
+      ],
+      "files": [
+        {
+          "path": "art/masters/winterhold-npcs-v01/resident.png",
+          "size": [
+            1774,
+            887
+          ],
+          "sha256": "5f179b2022024314cb5660200a82611ed1d0b26e97d0c08ec9483cfeef121666"
+        },
+        {
+          "path": "img/characters/$Arena_Winterhold_Resident_V01.png",
+          "size": [
+            144,
+            256
+          ],
+          "sha256": "def587d79035304e2ba891dde8ef58c0287d39fc8ff4d19a443b503eea67053b"
+        },
+        {
+          "path": "img/faces/Arena_Winterhold_Resident_V01.png",
+          "size": [
+            144,
+            144
+          ],
+          "sha256": "2c33a21e28d4f25ce97880f175bc4ac5c71f8765648603ab4859642b7a6a0701"
+        }
+      ]
+    },
+    {
+      "key": "woman",
+      "character": "$Arena_Winterhold_Woman_V01",
+      "face": "Arena_Winterhold_Woman_V01",
+      "cell": [
+        48,
+        64
+      ],
+      "footAnchor": 62,
+      "uniformScale": 0.25225225225225223,
+      "portraitSourceRect": [
+        18,
+        118,
+        600,
+        814
+      ],
+      "moving": true,
+      "animation": "12 authored articulated poses; no mirroring or static translation. Three MV patterns per direction.",
+      "matte": "Connected cutouts use alpha>16 to remove near-transparent generation haze; surviving alpha preserved.",
+      "cells": [
+        {
+          "direction": 2,
+          "pattern": 0,
+          "sourceRect": [
+            725,
+            4,
+            846,
+            224
+          ],
+          "size": [
+            31,
+            55
+          ],
+          "xy": [
+            8,
+            7
+          ]
+        },
+        {
+          "direction": 2,
+          "pattern": 1,
+          "sourceRect": [
+            1125,
+            3,
+            1233,
+            209
+          ],
+          "size": [
+            27,
+            52
+          ],
+          "xy": [
+            58,
+            10
+          ]
+        },
+        {
+          "direction": 2,
+          "pattern": 2,
+          "sourceRect": [
+            1504,
+            3,
+            1616,
+            224
+          ],
+          "size": [
+            28,
+            56
+          ],
+          "xy": [
+            106,
+            6
+          ]
+        },
+        {
+          "direction": 4,
+          "pattern": 0,
+          "sourceRect": [
+            730,
+            229,
+            868,
+            433
+          ],
+          "size": [
+            35,
+            51
+          ],
+          "xy": [
+            6,
+            75
+          ]
+        },
+        {
+          "direction": 4,
+          "pattern": 1,
+          "sourceRect": [
+            1135,
+            229,
+            1234,
+            433
+          ],
+          "size": [
+            25,
+            51
+          ],
+          "xy": [
+            59,
+            75
+          ]
+        },
+        {
+          "direction": 4,
+          "pattern": 2,
+          "sourceRect": [
+            1498,
+            229,
+            1639,
+            433
+          ],
+          "size": [
+            36,
+            51
+          ],
+          "xy": [
+            102,
+            75
+          ]
+        },
+        {
+          "direction": 6,
+          "pattern": 0,
+          "sourceRect": [
+            719,
+            444,
+            864,
+            655
+          ],
+          "size": [
+            37,
+            53
+          ],
+          "xy": [
+            5,
+            137
+          ]
+        },
+        {
+          "direction": 6,
+          "pattern": 1,
+          "sourceRect": [
+            1125,
+            444,
+            1212,
+            654
+          ],
+          "size": [
+            22,
+            53
+          ],
+          "xy": [
+            61,
+            137
+          ]
+        },
+        {
+          "direction": 6,
+          "pattern": 2,
+          "sourceRect": [
+            1478,
+            444,
+            1621,
+            652
+          ],
+          "size": [
+            36,
+            52
+          ],
+          "xy": [
+            102,
+            138
+          ]
+        },
+        {
+          "direction": 8,
+          "pattern": 0,
+          "sourceRect": [
+            741,
+            661,
+            850,
+            883
+          ],
+          "size": [
+            27,
+            56
+          ],
+          "xy": [
+            10,
+            198
+          ]
+        },
+        {
+          "direction": 8,
+          "pattern": 1,
+          "sourceRect": [
+            1127,
+            660,
+            1233,
+            875
+          ],
+          "size": [
+            27,
+            54
+          ],
+          "xy": [
+            58,
+            200
+          ]
+        },
+        {
+          "direction": 8,
+          "pattern": 2,
+          "sourceRect": [
+            1503,
+            661,
+            1618,
+            881
+          ],
+          "size": [
+            29,
+            55
+          ],
+          "xy": [
+            105,
+            199
+          ]
+        }
+      ],
+      "opaqueBounds": [
+        [
+          8,
+          7,
+          39,
+          62
+        ],
+        [
+          10,
+          10,
+          37,
+          62
+        ],
+        [
+          10,
+          6,
+          38,
+          62
+        ],
+        [
+          6,
+          11,
+          41,
+          62
+        ],
+        [
+          11,
+          11,
+          36,
+          62
+        ],
+        [
+          6,
+          11,
+          42,
+          62
+        ],
+        [
+          5,
+          9,
+          42,
+          62
+        ],
+        [
+          13,
+          9,
+          35,
+          62
+        ],
+        [
+          6,
+          10,
+          42,
+          62
+        ],
+        [
+          10,
+          6,
+          37,
+          62
+        ],
+        [
+          10,
+          8,
+          37,
+          62
+        ],
+        [
+          9,
+          7,
+          38,
+          62
+        ]
+      ],
+      "frameHashes": [
+        "9ef611e7d47a5dcfaba441e53a2dcfec69ff1cc4de769b35ecd9c5d9360998d7",
+        "e45b99f44009e95a0536d3a2f799c680bb7296d522f4865d2f324c926e103267",
+        "1373bde95cf0ba68eceb834e3feeb45a538bef9cd82b8c6badb36e4789d0661e",
+        "a8a2c554ff65205ff8463b483fe0343a2c1ab14a6bbae471046e0d4661174244",
+        "6798c44bb223a3eadda878ed7cde06e551fa1a882f4ad72fbfdba9fb381ccb7d",
+        "c58ec01b8bcaf130b589ceaedab6a55d7224b9032a02560ae5ca5c4907e98ac8",
+        "48f04db5b634e299047e602dc08c5807b557eebd3da4e8f2a05bfd1bd269f168",
+        "50a2f40d467d32046c1970f2d412414fb9bb26af73b2ae4a8291a553df2cfa63",
+        "4478dcd56bfae10a8aa87abb2e6aa60166803aa3842954f48c8ec43ba92f690b",
+        "ca07b9be1d9dd2b820eebea3c2bbac27e25919bdb7917888d68f5c4e2cf68043",
+        "f6f2cebe31d33b743f01c9bda1c98dc647d3c9f08475dfb58adda2cbc2bc135a",
+        "949e0db48e60775712f1a7d6b006f137dc82977a7c1e32f8cb87c31153cf77d3"
+      ],
+      "files": [
+        {
+          "path": "art/masters/winterhold-npcs-v01/woman.png",
+          "size": [
+            1774,
+            887
+          ],
+          "sha256": "b2be3ea0bc4cb504d3f5474d0dff46744ba21139c47a48c7611fcfd26123a7c4"
+        },
+        {
+          "path": "img/characters/$Arena_Winterhold_Woman_V01.png",
+          "size": [
+            144,
+            256
+          ],
+          "sha256": "c1e645282432ba5d4d3a396c11eb4b8c619faf6a4a7b79c6531f9cf8b3d1eb7b"
+        },
+        {
+          "path": "img/faces/Arena_Winterhold_Woman_V01.png",
+          "size": [
+            144,
+            144
+          ],
+          "sha256": "b44dd7d4b3166664e13de2f948b250b2c7e055aa89c27192e4a00fcf743fa2be"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "baseline": "3b89f5e",
+  "browser": "158.0.8127.108",
+  "routes": [
+    {
+      "id": "winterhold.npc.guard.v01",
+      "observed": {
+        "seen": {
+          "2": [
+            0,
+            1,
+            2
+          ],
+          "4": [
+            0,
+            1,
+            2
+          ],
+          "6": [
+            0,
+            1,
+            2
+          ],
+          "8": [
+            0,
+            1,
+            2
+          ]
+        },
+        "positions": [
+          "15,14",
+          "16,14",
+          "16,15",
+          "15,15",
+          "14,15",
+          "14,14"
+        ]
+      },
+      "message": {
+        "lines": [
+          "Bom dia. Estou de ronda por esta rua de",
+          "Winterhold."
+        ],
+        "fit": true,
+        "portrait": "Arena_Winterhold_Guard_V01"
+      }
+    },
+    {
+      "id": "winterhold.npc.resident.v01",
+      "observed": {
+        "seen": {
+          "2": [
+            0,
+            1,
+            2
+          ],
+          "4": [
+            0,
+            1,
+            2
+          ],
+          "6": [
+            0,
+            1,
+            2
+          ],
+          "8": [
+            0,
+            1,
+            2
+          ]
+        },
+        "positions": [
+          "15,28",
+          "16,28",
+          "16,29",
+          "15,29",
+          "14,29",
+          "14,28"
+        ]
+      },
+      "message": {
+        "lines": [
+          "Um bom capuz faz falta por aqui. O vento",
+          "não dá descanso."
+        ],
+        "fit": true,
+        "portrait": "Arena_Winterhold_Resident_V01"
+      }
+    },
+    {
+      "id": "winterhold.npc.woman.v01",
+      "observed": {
+        "seen": {
+          "2": [
+            0,
+            1,
+            2
+          ],
+          "4": [
+            0,
+            1,
+            2
+          ],
+          "6": [
+            0,
+            1,
+            2
+          ],
+          "8": [
+            0,
+            1,
+            2
+          ]
+        },
+        "positions": [
+          "14,21",
+          "15,21",
+          "15,22",
+          "14,22",
+          "13,22",
+          "13,21"
+        ]
+      },
+      "message": {
+        "lines": [
+          "Bom dia, viajante. Estou apenas dando uma",
+          "volta pelo quarteirão."
+        ],
+        "fit": true,
+        "portrait": "Arena_Winterhold_Woman_V01"
+      }
+    }
+  ],
+  "reservedPatrolCells": 18,
+  "oldReachableCells": 1755,
+  "conservativeReachableCells": 1737,
+  "checks": [
+    "Original CFA guard/citizen references+localNord context; all three identities documented as interpretations.",
+    "Only NPC event appendix and3inspectionpoints added; old geometry/events/Guild handler/maps and campaign/Items/quests/loot unchanged.",
+    "Allpatrolcells reserved simultaneously leave all other prior accessible floors and entrances reachable.",
+    "Nativepatrol: all4directions and3patterns per direction, inside bounded routes; solid bases from all4sides; reachable by nativeplayersteps.",
+    "Three portrait conversations use existing pagination, correct margins, no hidden markers or quest/resource changes; native click and cancel also checked in700x700 desktop viewport.",
+    "Guildenter/exit preserved; RAM restores eventpositions/routeindices; normalslots blocked; isolated localStorage untouched.",
+    "Six generator entrypoints stable."
+  ],
+  "errors": [],
+  "missing": [],
+  "limits": "Regional three-NPC RAM sample, no complete city/population/quest/services or MQ03 activation. Visual evaluation deferred; M02 remains open, no Pages."
+}
