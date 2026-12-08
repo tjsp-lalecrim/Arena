@@ -101,6 +101,12 @@ Degraus são planos geométricos nativos com materiais existentes: seis patamare
 
 `Map022.arenaArchitecture.fittings`: nove exemplos de orientação para seis recursos novos/reutilizados,22painéis com `atlasRect/rect/cap/source`, IDs de eventos e limite explícito de inspeção. Uma capa acima de duas linhas de face; massa/circulação no gerador, não derivadas do alfa. `tools/build-fortress-fittings.cjs` acrescenta apenas a área RAM abaixo deY68; `fortress-fittings-map.cjs` valida e remove somente esse complemento antes da reconstrução. Sete caminhos idempotentes; sem nova entrada no título, nova mecânica ou alteração da campanha. [Fontes, LOCK, posições e exportação](../FORTRESS_CENARIO_M03.md#portas-e-painéis-confirmados--07122026). Condições originais não são simuladas nas portas de inspeção.
 
+## Moradores de Winterhold — v0.9.0
+
+`Map024.arenaArchitecture.npcPreview` contém três atores com IDs estáveis, binding de evento, sprite/retrato, rotas e blocos PT-BR classificados A. Gerador `tools/winterhold-npcs.cjs`, dados `doc/mapas/WINTERHOLD_NPCS_M03.json`; três eventos no fim do mapa e três pontos Esc, sem mudar geometria ou eventos anteriores. `tools/assert-map-with-winterhold-npcs.cjs` admite somente esse apêndice nas comparações históricas.
+
+`ArenaArchitectureLab.npcTalk(interpreter,id)` valida laboratório ativo, Map024, evento e proximidade, e chama `ArenaCourt.show` com o retrato e os blocos existentes. Caminhada/collision/lock/unlock são de Game_Event: base1tile, caminho limitado, velocidade2/frequência5, pausa20quadros; preserva as três fases mesmo em deslocamentos de um tile. A interação trava a patrulha e o término nativo a retoma. Estados/índices de rota são serializados pelo checkpoint RAM existente. Sem novos tópicos, conhecimento, serviços, quest ou prêmio; [fontes, posições e evidências](../WINTERHOLD_EXTERIOR_M03.md#primeiro-trio-regional--08122026).
+
 ## Impacto e aplicação gradual
 
 - **Campanha intacta:** Map001–018, eventos, destinos, quests, recibos, assets, motor e namespace preservados. A integração posterior leva componentes e laboratório à main; o pacote de jogador mantém debug desabilitado, conforme configuração existente. Loader/registro acrescentados; controles/renderização só em Map019/020 com laboratório ativo.

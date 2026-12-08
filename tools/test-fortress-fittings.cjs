@@ -1,7 +1,7 @@
 // New asset consumers only, no campaign/creature replay.
 const fs=require('fs'),path=require('path'),cp=require('child_process'),assert=require('assert/strict'),{chromium}=require('playwright');const R=path.resolve(__dirname,'..'),O=path.join(R,'doc/evidencias/fortress-fittings-v01'),BASE='7adf217';fs.mkdirSync(O,{recursive:true});
 const read=f=>JSON.parse(fs.readFileSync(path.join(R,f),'utf8')),old=f=>JSON.parse(cp.execFileSync('git',['show',BASE+':'+f],{cwd:R,maxBuffer:50e6}));
-for(let i=1;i<=25;i++){const f='data/Map'+String(i).padStart(3,'0')+'.json';if(!fs.existsSync(path.join(R,f)))continue;const m=read(f);assert.deepEqual(i===22?require('./fortress-fittings-map.cjs')(m):m,old(f),f+' unchanged outside new specimen');}
+for(let i=1;i<=25;i++){const f='data/Map'+String(i).padStart(3,'0')+'.json';if(!fs.existsSync(path.join(R,f)))continue;const m=require('./assert-map-with-winterhold-npcs.cjs')(read(f));assert.deepEqual(i===22?require('./fortress-fittings-map.cjs')(m):m,old(f),f+' unchanged outside new specimen');}
 for(const n of ['ArenaArchitectureLab','ArenaM03Objects','Tilesets','MapInfos','Items','ArenaInventory','ArenaCampaign','ArenaQuests','ArenaLoot','ArenaBattle'])assert.deepEqual(read('data/'+n+'.json'),old('data/'+n+'.json'),n);
 for(const f of ['img/characters/!$Arena_Fortress_Door_V01.png','img/characters/!$Arena_Mine_Grate_V01.png','img/tilesets/Arena_Fortress_Ice_V01_C.png'])assert(fs.readFileSync(path.join(R,f)).equals(cp.execFileSync('git',['show',BASE+':'+f],{cwd:R,maxBuffer:50e6})),f+' exact reuse');
 const list=['Map022','Map023','Map024','Map025','ArenaArchitectureLab','Tilesets','MapInfos'],before=list.map(n=>read('data/'+n+'.json'));

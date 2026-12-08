@@ -1,0 +1,30 @@
+{
+  "cases": [
+    {
+      "rev": "b3ea524",
+      "mapId": 24,
+      "comparison": "exact after identified NPC appendix removed"
+    },
+    {
+      "rev": "81e4017",
+      "mapId": 24,
+      "comparison": "exact after identified NPC appendix removed"
+    },
+    {
+      "rev": "7adf217",
+      "mapId": 24,
+      "comparison": "exact after identified NPC appendix removed"
+    },
+    {
+      "rev": "3b89f5e",
+      "mapId": 24,
+      "comparison": "exact after identified NPC appendix removed"
+    },
+    {
+      "rev": "16c0f45",
+      "mapId": 24,
+      "comparison": "old Guild guard: geometry/entries/other events preserved"
+    }
+  ],
+  "oldGameplaySuitesRerun": false
+}

@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "mapId": 24,
+  "placement": "Project-authored demonstration positions on confirmed accessible streets; not fixed NPC placements in original MIF.",
+  "actors": [
+    {
+      "key": "guard",
+      "id": "winterhold.npc.guard.v01",
+      "name": "Guarda de Winterhold",
+      "position": [
+        14,
+        14
+      ],
+      "direction": 2,
+      "route": [
+        6,
+        6,
+        2,
+        4,
+        4,
+        8
+      ],
+      "inspection": [
+        14,
+        13,
+        2
+      ],
+      "identity": "Adulto35, pele clara avermelhada, cabelo/barba louro-escuros; elmo simples, cota azul-cinza, calça clara, botas castanhas, capa/escudo vermelhos; machado direito e escudo esquerdo.",
+      "blocks": [
+        {
+          "id": "M03.WINTERHOLD.GUARD.INTRO.01",
+          "order": 1,
+          "text": "Bom dia. Estou de ronda por esta rua de Winterhold.",
+          "classification": "A",
+          "source": "Apresentação criada para a amostra; papel e visual inspirados em GUARD01/03/05.CFA, não transcrição de um guarda identificado.",
+          "illustration": null
+        }
+      ]
+    },
+    {
+      "key": "resident",
+      "id": "winterhold.npc.resident.v01",
+      "name": "Morador de Winterhold",
+      "position": [
+        14,
+        28
+      ],
+      "direction": 4,
+      "route": [
+        6,
+        6,
+        2,
+        4,
+        4,
+        8
+      ],
+      "inspection": [
+        14,
+        27,
+        2
+      ],
+      "identity": "Homem58, rosto curtido e barba grisalha, capuz vermelho, mangas verdes, colete claro com guarnição de pelo, correias e calça azul-petróleo; sem arma.",
+      "blocks": [
+        {
+          "id": "M03.WINTERHOLD.RESIDENT.INTRO.01",
+          "order": 1,
+          "text": "Um bom capuz faz falta por aqui. O vento não dá descanso.",
+          "classification": "A",
+          "source": "Fala demonstrativa criada; vestuário baseado na família MLGENW. Não estabelece clima dinâmico, serviço ou história canônica.",
+          "illustration": null
+        }
+      ]
+    },
+    {
+      "key": "woman",
+      "id": "winterhold.npc.woman.v01",
+      "name": "Moradora de Winterhold",
+      "position": [
+        13,
+        21
+      ],
+      "direction": 6,
+      "route": [
+        6,
+        6,
+        2,
+        4,
+        4,
+        8
+      ],
+      "inspection": [
+        12,
+        21,
+        6
+      ],
+      "identity": "Mulher43, pele clara a média de tom quente, sardas e trança acobreada; vestido azul-marinho, manto/capuz cinza-azulado, cinto e botas; sem arma.",
+      "blocks": [
+        {
+          "id": "M03.WINTERHOLD.WOMAN.INTRO.01",
+          "order": 1,
+          "text": "Bom dia, viajante. Estou apenas dando uma volta pelo quarteirão.",
+          "classification": "A",
+          "source": "Apresentação criada para a amostra; roupa baseada na família FMGENW, sem novo serviço ou instrução de quest.",
+          "illustration": null
+        }
+      ]
+    }
+  ]
+}

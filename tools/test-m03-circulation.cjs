@@ -2,7 +2,7 @@
 const fs=require('fs'),path=require('path'),cp=require('child_process'),assert=require('assert/strict'),{chromium}=require('playwright');
 const R=path.resolve(__dirname,'..'),O=path.join(R,'doc/evidencias/m03-circulation-v01'),BASE='81e4017';fs.mkdirSync(O,{recursive:true});
 const read=f=>JSON.parse(fs.readFileSync(path.join(R,f),'utf8')),old=f=>JSON.parse(cp.execFileSync('git',['show',BASE+':'+f],{cwd:R,maxBuffer:50e6}));
-for(let id=1;id<=25;id++){if(id===22||id===23)continue;const f='data/Map'+String(id).padStart(3,'0')+'.json';if(fs.existsSync(path.join(R,f)))assert.deepEqual(read(f),old(f),f);}
+for(let id=1;id<=25;id++){if(id===22||id===23)continue;const f='data/Map'+String(id).padStart(3,'0')+'.json';if(fs.existsSync(path.join(R,f)))assert.deepEqual(require('./assert-map-with-winterhold-npcs.cjs')(read(f)),old(f),f);}
 for(const f of ['Tilesets','MapInfos','ArenaArchitectureLab','ArenaM03Objects','Items','ArenaInventory','ArenaCampaign','ArenaQuests','ArenaBattle','ArenaLoot'])assert.deepEqual(read('data/'+f+'.json'),old('data/'+f+'.json'),f);
 for(const id of [22,23]){const f='data/Map0'+id+'.json',m=require('./fortress-fittings-map.cjs')(read(f)),b=old(f),n=b.width*b.height,N=m.width*m.height;assert.equal(m.width,b.width);assert.deepEqual(m.events,b.events);assert.deepEqual(m.arenaArchitecture.doors,b.arenaArchitecture.doors);assert.deepEqual(m.arenaArchitecture.objectPreview,b.arenaArchitecture.objectPreview);for(let z=0;z<6;z++)assert.deepEqual(m.data.slice(z*N,z*N+n),b.data.slice(z*n,(z+1)*n),'old geometry exact layer'+z);assert.equal(m.arenaArchitecture.circulation.stairs.length,3);}
 const generated=['Map022','Map023','Map024','Map025','ArenaArchitectureLab','Tilesets','MapInfos'],before=generated.map(n=>read('data/'+n+'.json'));
