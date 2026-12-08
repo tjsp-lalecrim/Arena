@@ -1,0 +1,114 @@
+{
+  "mapId": 8,
+  "coordinateSystem": "MV tiles, not original MIF coordinates",
+  "start": [
+    12,
+    143
+  ],
+  "target": [
+    30,
+    112
+  ],
+  "steps": 65,
+  "runs": [
+    {
+      "direction": 6,
+      "tiles": 2
+    },
+    {
+      "direction": 8,
+      "tiles": 18
+    },
+    {
+      "direction": 6,
+      "tiles": 6
+    },
+    {
+      "direction": 8,
+      "tiles": 15
+    },
+    {
+      "direction": 6,
+      "tiles": 3
+    },
+    {
+      "direction": 8,
+      "tiles": 6
+    },
+    {
+      "direction": 6,
+      "tiles": 4
+    },
+    {
+      "direction": 2,
+      "tiles": 8
+    },
+    {
+      "direction": 6,
+      "tiles": 3
+    }
+  ],
+  "encounters": [
+    {
+      "id": "imperial.enemy.49",
+      "eventId": 217,
+      "enemyId": 2,
+      "troopId": 2,
+      "origin": [
+        31,
+        106
+      ],
+      "sourceFlat": "goblin.dfa",
+      "questSpecific": false,
+      "radius": 3,
+      "interval": 90,
+      "regions": [
+        3,
+        4,
+        5
+      ],
+      "scale": 1
+    },
+    {
+      "id": "imperial.enemy.53",
+      "eventId": 221,
+      "enemyId": 1,
+      "troopId": 1,
+      "origin": [
+        28,
+        115
+      ],
+      "sourceFlat": "rat.dfa",
+      "questSpecific": false,
+      "radius": 3,
+      "interval": 90,
+      "regions": [
+        3,
+        4,
+        5
+      ],
+      "scale": 1
+    },
+    {
+      "id": "imperial.enemy.54",
+      "eventId": 222,
+      "enemyId": 1,
+      "troopId": 1,
+      "origin": [
+        31,
+        115
+      ],
+      "sourceFlat": "rat.dfa",
+      "questSpecific": false,
+      "radius": 3,
+      "interval": 90,
+      "regions": [
+        3,
+        4,
+        5
+      ],
+      "scale": 1
+    }
+  ],
+  "scope": "Read-only native canPass graph in clean Chrome, ordinary live event bases; only ordinary door.10 opened in RAM to model its normal interaction, other doors retained. Reuses normal campaign evidence to Gate; does not claim a manual simultaneous contact."
+}

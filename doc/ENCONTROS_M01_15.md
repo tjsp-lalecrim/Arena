@@ -1,5 +1,13 @@
 # M01-15 — encontros na dungeon
 
+## Contatos agrupados na campanha —08/12/2026
+
+[v0.4](plugins/Arena_Encounters.md#contrato-vigente-v04--contatos-simultâneos-08122026): os mesmos67encontros podem formar batalha múltipla se efetuarem contato no mesmo ciclo/passo. Não recruta pelo raio de5tiles, move spawns ou exige derrotar todos. Nomes A/B e recibos por origem/geração distinguem exemplares. Detecção/perseguição/desistência foram confirmadas pelo responsável; agrupamento novo e seu balanceamento aguardam avaliação.
+
+**Local desde Novo Jogo:** depois da chave e da saída da cela, explorar a ala sudoeste antes de atravessar o Shift Gate. Pela ramificação norte, abrir a **porta comum voltada ao sul**, MV(19,118), sem nova chave. Passar pela plataforma de pedra à direita, MV(22,109), contornar para nordeste e entrar no corredor largo que termina ao sul. Um goblin está na aproximação, MV(31,106); dois ratos no fim, **MV(28,115)/(31,115)**, eventos221/222. [Local no jogo](evidencias/contatos-multiplos-v01/local-natural.png) · [acesso pelo grafo nativo, com somente essa porta comum aberta](evidencias/contatos-multiplos-v01/local-natural.json). Coordenadas são MV, não MIF; a captura posiciona o jogador apenas para mostrar o local e não altera encontros.
+
+Atrair ambos pelo corredor e permitir que alcancem o personagem no mesmo passo. Se um chegar antes, haverá batalha individual e o outro continua no mapa. Vencer, guardar/carregar e conferir que desaparecem somente os participantes, sem recompensa repetida. Não exige laboratório/save preparado. [Grupo misto](evidencias/contatos-multiplos-v01/tres-mistos.png), [regressão](evidencias/contatos-multiplos-v01/resultado.json), [Novo Jogo/Save/Load/Gate](evidencias/contatos-multiplos-v01/novo-jogo/resultado.json) e [perseguição/portas/civis](evidencias/contatos-multiplos-v01/perseguicao/resultado.json). As posições são controladas nos casos focais; o trecho final até o Gate tem automação/HP já documentados, sem avaliação de balanceamento.
+
 ## Estado vigente — perseguição no Novo Jogo (08/12/2026)
 
 Os **67 encontros móveis (37 ratos/30 goblins)** do Map008 usam `Arena_Encounters` com perseguição v0.3: espécies1/2 habilitadas em `ArenaPursuit.json`, Manhattan≤5 para detectar com linha de visão, manutenção entre6–9 e desistência≥10. Patrulha/retorno respeitam a área natal de raio3 e as regiões existentes; durante a perseguição pode haver deslocamento além desse raio, sem atravessar paredes, água proibida ou portas fechadas. Porta da cela, chave e Shift Gate mantêm seus próprios eventos/condições. [Configuração e contrato](plugins/Arena_Encounters.md#v03--perseguição-configurável-08122026).

@@ -1,4 +1,12 @@
-# Arena_Loot0.3.0 — fallback de tesouros
+# Arena_Loot0.4.0 — origens de encontros
+
+Contatos agrupados reutilizam `tableForEnemy`, `MVLootRules.roll`, entrega transacional e resumo existentes. Cada membro tem seu próprio sorteio, ainda que repita a espécie. O plano identifica `encounter/<areaId>/<id>/generation/<n>` e EXP nativa daquele membro. `arenaLoot.origins` guarda o recibo com batalha, origem, espécie, EXP, linhas recebidas e pendentes. `arenaLoot.receipts[battle/n]` continua sendo o resumo único da batalha; não foi substituído nem apagado. Nomes A/B pertencem à apresentação, IDs lógicos distinguem as origens.
+
+A mesma transação concede somente as origens ainda não liquidadas e soma somente sua EXP. Uma nova sequência de batalha não permite reapagar/recompensar a geração anterior. Uma geração nova autorizada pelo respawn tem outro recibo e pode conceder normalmente. `encounterReceipt(id,areaId,generation)` permite ao adaptador sincronizar derrotas a partir do recibo. Scripts/tropas diretas sem origem mantêm `enemy/index` e o recibo da batalha, inclusive retaliação de Tharn. Tesouros, itens importantes, reservas e chances não mudaram.
+
+Namespace/schema permanecem `arenaLoot` v1; o campo `origins:{}` é preenchido pelo normalizador existente nos saves antigos, conservando recibos/pendências/derrotas. Não há limpeza, novo namespace ou concessão no carregamento. [Contrato/foco v0.4](Arena_Encounters.md#contrato-vigente-v04--contatos-simultâneos-08122026), [regressão](../evidencias/contatos-multiplos-v01/resultado.json) e [11cenários legados](../evidencias/contatos-multiplos-v01/loot-legado/resultado.json). Sem revisão geral de loot ou aprovação de M02-BAL.
+
+# Arena_Loot0.3.0 — fallback de tesouros (histórico)
 
 Extensão focal M02: `tableForEnemy(enemy)` retorna por padrão a tabela existente do ID. `makeRewards` passa por esse seletor; a concessão/recibo/transação não mudou. Arena_Ghoul o estende somente para uma instância marcada da batalha RAM antiga, com tabela vazia explícita, enquanto a campanha usa suas recompensas próprias. Não trocar `$arenaLoot.enemies` temporariamente nem criar outro sorteador/concessor. Outros inimigos e saves mantêm o comportamento anterior. [Consumidor/evidências](Arena_Ghoul.md).
 
