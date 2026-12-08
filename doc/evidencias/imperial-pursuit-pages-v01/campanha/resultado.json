@@ -1,0 +1,1901 @@
+{
+  "url": "https://tjsp-lalecrim.github.io/Arena/",
+  "browser": "158.0.8127.108",
+  "initial": {
+    "story": {
+      "mode": "campaign",
+      "phase": "dungeon",
+      "section": 0,
+      "word": 0,
+      "history": []
+    },
+    "quest": {
+      "stage": 10,
+      "objectives": {},
+      "completed": false,
+      "receipts": {}
+    },
+    "coverage": {
+      "mobile": 67,
+      "enabled": 67
+    },
+    "options": {
+      "name": "Rato",
+      "enabled": true,
+      "detect": 5,
+      "abandon": 10,
+      "speed": 4,
+      "fixed": false
+    },
+    "speed": 4,
+    "exp": 0,
+    "nextLevel": 50
+  },
+  "retreat": [
+    {
+      "frame": 366,
+      "mode": "patrol",
+      "distance": 48,
+      "player": [
+        148,
+        82
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 367,
+      "mode": "patrol",
+      "distance": 47,
+      "player": [
+        147,
+        82
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 383,
+      "mode": "patrol",
+      "distance": 46,
+      "player": [
+        146,
+        82
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 399,
+      "mode": "patrol",
+      "distance": 45,
+      "player": [
+        145,
+        82
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 415,
+      "mode": "patrol",
+      "distance": 44,
+      "player": [
+        144,
+        82
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 431,
+      "mode": "patrol",
+      "distance": 43,
+      "player": [
+        143,
+        82
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 447,
+      "mode": "patrol",
+      "distance": 42,
+      "player": [
+        142,
+        82
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 463,
+      "mode": "patrol",
+      "distance": 41,
+      "player": [
+        142,
+        81
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 479,
+      "mode": "patrol",
+      "distance": 40,
+      "player": [
+        142,
+        80
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 495,
+      "mode": "patrol",
+      "distance": 39,
+      "player": [
+        142,
+        79
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 511,
+      "mode": "patrol",
+      "distance": 40,
+      "player": [
+        142,
+        78
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 527,
+      "mode": "patrol",
+      "distance": 41,
+      "player": [
+        142,
+        77
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 543,
+      "mode": "patrol",
+      "distance": 42,
+      "player": [
+        142,
+        76
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 559,
+      "mode": "patrol",
+      "distance": 43,
+      "player": [
+        142,
+        75
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 575,
+      "mode": "patrol",
+      "distance": 44,
+      "player": [
+        142,
+        74
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 591,
+      "mode": "patrol",
+      "distance": 45,
+      "player": [
+        142,
+        73
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 607,
+      "mode": "patrol",
+      "distance": 46,
+      "player": [
+        142,
+        72
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 623,
+      "mode": "patrol",
+      "distance": 47,
+      "player": [
+        142,
+        71
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 639,
+      "mode": "patrol",
+      "distance": 48,
+      "player": [
+        142,
+        70
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 655,
+      "mode": "patrol",
+      "distance": 49,
+      "player": [
+        142,
+        69
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 671,
+      "mode": "patrol",
+      "distance": 50,
+      "player": [
+        142,
+        68
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 687,
+      "mode": "patrol",
+      "distance": 51,
+      "player": [
+        142,
+        67
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 703,
+      "mode": "patrol",
+      "distance": 52,
+      "player": [
+        142,
+        66
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 719,
+      "mode": "patrol",
+      "distance": 53,
+      "player": [
+        142,
+        65
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 787,
+      "mode": "patrol",
+      "distance": 52,
+      "player": [
+        142,
+        66
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 803,
+      "mode": "patrol",
+      "distance": 51,
+      "player": [
+        142,
+        67
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 819,
+      "mode": "patrol",
+      "distance": 50,
+      "player": [
+        142,
+        68
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 835,
+      "mode": "patrol",
+      "distance": 49,
+      "player": [
+        142,
+        69
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 851,
+      "mode": "patrol",
+      "distance": 48,
+      "player": [
+        142,
+        70
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 867,
+      "mode": "patrol",
+      "distance": 47,
+      "player": [
+        142,
+        71
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 883,
+      "mode": "patrol",
+      "distance": 46,
+      "player": [
+        142,
+        72
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 899,
+      "mode": "patrol",
+      "distance": 45,
+      "player": [
+        142,
+        73
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 915,
+      "mode": "patrol",
+      "distance": 44,
+      "player": [
+        141,
+        73
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 983,
+      "mode": "patrol",
+      "distance": 43,
+      "player": [
+        140,
+        73
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 999,
+      "mode": "patrol",
+      "distance": 42,
+      "player": [
+        139,
+        73
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 1015,
+      "mode": "patrol",
+      "distance": 41,
+      "player": [
+        138,
+        73
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 1031,
+      "mode": "patrol",
+      "distance": 40,
+      "player": [
+        137,
+        73
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 1047,
+      "mode": "patrol",
+      "distance": 39,
+      "player": [
+        136,
+        73
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 1063,
+      "mode": "patrol",
+      "distance": 38,
+      "player": [
+        135,
+        73
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 1079,
+      "mode": "patrol",
+      "distance": 37,
+      "player": [
+        134,
+        73
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 1095,
+      "mode": "patrol",
+      "distance": 36,
+      "player": [
+        133,
+        73
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 1111,
+      "mode": "patrol",
+      "distance": 35,
+      "player": [
+        132,
+        73
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 1127,
+      "mode": "patrol",
+      "distance": 34,
+      "player": [
+        131,
+        73
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 1143,
+      "mode": "patrol",
+      "distance": 33,
+      "player": [
+        130,
+        73
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 1159,
+      "mode": "patrol",
+      "distance": 32,
+      "player": [
+        129,
+        73
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 1175,
+      "mode": "patrol",
+      "distance": 31,
+      "player": [
+        128,
+        73
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 1191,
+      "mode": "patrol",
+      "distance": 30,
+      "player": [
+        127,
+        73
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 1207,
+      "mode": "patrol",
+      "distance": 29,
+      "player": [
+        126,
+        73
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 1223,
+      "mode": "patrol",
+      "distance": 28,
+      "player": [
+        125,
+        73
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 1239,
+      "mode": "patrol",
+      "distance": 27,
+      "player": [
+        124,
+        73
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 1255,
+      "mode": "patrol",
+      "distance": 26,
+      "player": [
+        123,
+        73
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 1271,
+      "mode": "patrol",
+      "distance": 25,
+      "player": [
+        122,
+        73
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 1287,
+      "mode": "patrol",
+      "distance": 24,
+      "player": [
+        121,
+        73
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 1303,
+      "mode": "patrol",
+      "distance": 23,
+      "player": [
+        120,
+        73
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 1319,
+      "mode": "patrol",
+      "distance": 22,
+      "player": [
+        119,
+        73
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 1335,
+      "mode": "patrol",
+      "distance": 21,
+      "player": [
+        118,
+        73
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 1351,
+      "mode": "patrol",
+      "distance": 20,
+      "player": [
+        117,
+        73
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 1367,
+      "mode": "patrol",
+      "distance": 19,
+      "player": [
+        116,
+        73
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 1383,
+      "mode": "patrol",
+      "distance": 18,
+      "player": [
+        115,
+        73
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 1399,
+      "mode": "patrol",
+      "distance": 17,
+      "player": [
+        114,
+        73
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 1408,
+      "mode": "patrol",
+      "distance": 18,
+      "player": [
+        114,
+        73
+      ],
+      "enemy": [
+        103,
+        80
+      ]
+    },
+    {
+      "frame": 1415,
+      "mode": "patrol",
+      "distance": 17,
+      "player": [
+        113,
+        73
+      ],
+      "enemy": [
+        103,
+        80
+      ]
+    },
+    {
+      "frame": 1431,
+      "mode": "patrol",
+      "distance": 16,
+      "player": [
+        112,
+        73
+      ],
+      "enemy": [
+        103,
+        80
+      ]
+    },
+    {
+      "frame": 1447,
+      "mode": "patrol",
+      "distance": 15,
+      "player": [
+        111,
+        73
+      ],
+      "enemy": [
+        103,
+        80
+      ]
+    },
+    {
+      "frame": 1463,
+      "mode": "patrol",
+      "distance": 14,
+      "player": [
+        110,
+        73
+      ],
+      "enemy": [
+        103,
+        80
+      ]
+    },
+    {
+      "frame": 1479,
+      "mode": "patrol",
+      "distance": 13,
+      "player": [
+        109,
+        73
+      ],
+      "enemy": [
+        103,
+        80
+      ]
+    },
+    {
+      "frame": 1495,
+      "mode": "patrol",
+      "distance": 12,
+      "player": [
+        109,
+        74
+      ],
+      "enemy": [
+        103,
+        80
+      ]
+    },
+    {
+      "frame": 1511,
+      "mode": "patrol",
+      "distance": 11,
+      "player": [
+        109,
+        75
+      ],
+      "enemy": [
+        103,
+        80
+      ]
+    },
+    {
+      "frame": 1527,
+      "mode": "patrol",
+      "distance": 10,
+      "player": [
+        109,
+        76
+      ],
+      "enemy": [
+        103,
+        80
+      ]
+    },
+    {
+      "frame": 1529,
+      "mode": "patrol",
+      "distance": 11,
+      "player": [
+        109,
+        76
+      ],
+      "enemy": [
+        103,
+        81
+      ]
+    },
+    {
+      "frame": 1543,
+      "mode": "patrol",
+      "distance": 10,
+      "player": [
+        108,
+        76
+      ],
+      "enemy": [
+        103,
+        81
+      ]
+    },
+    {
+      "frame": 1559,
+      "mode": "patrol",
+      "distance": 9,
+      "player": [
+        107,
+        76
+      ],
+      "enemy": [
+        103,
+        81
+      ]
+    },
+    {
+      "frame": 1575,
+      "mode": "patrol",
+      "distance": 8,
+      "player": [
+        106,
+        76
+      ],
+      "enemy": [
+        103,
+        81
+      ]
+    },
+    {
+      "frame": 1591,
+      "mode": "patrol",
+      "distance": 7,
+      "player": [
+        105,
+        76
+      ],
+      "enemy": [
+        103,
+        81
+      ]
+    },
+    {
+      "frame": 1607,
+      "mode": "patrol",
+      "distance": 6,
+      "player": [
+        104,
+        76
+      ],
+      "enemy": [
+        103,
+        81
+      ]
+    },
+    {
+      "frame": 1623,
+      "mode": "patrol",
+      "distance": 5,
+      "player": [
+        103,
+        76
+      ],
+      "enemy": [
+        103,
+        81
+      ]
+    },
+    {
+      "frame": 1633,
+      "mode": "chase",
+      "distance": 4,
+      "player": [
+        103,
+        76
+      ],
+      "enemy": [
+        103,
+        80
+      ]
+    },
+    {
+      "frame": 1649,
+      "mode": "chase",
+      "distance": 3,
+      "player": [
+        103,
+        76
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 1657,
+      "mode": "chase",
+      "distance": 4,
+      "player": [
+        103,
+        75
+      ],
+      "enemy": [
+        103,
+        79
+      ]
+    },
+    {
+      "frame": 1665,
+      "mode": "chase",
+      "distance": 3,
+      "player": [
+        103,
+        75
+      ],
+      "enemy": [
+        103,
+        78
+      ]
+    },
+    {
+      "frame": 1673,
+      "mode": "chase",
+      "distance": 4,
+      "player": [
+        103,
+        74
+      ],
+      "enemy": [
+        103,
+        78
+      ]
+    },
+    {
+      "frame": 1681,
+      "mode": "chase",
+      "distance": 3,
+      "player": [
+        103,
+        74
+      ],
+      "enemy": [
+        103,
+        77
+      ]
+    },
+    {
+      "frame": 1689,
+      "mode": "chase",
+      "distance": 4,
+      "player": [
+        103,
+        73
+      ],
+      "enemy": [
+        103,
+        77
+      ]
+    },
+    {
+      "frame": 1697,
+      "mode": "chase",
+      "distance": 3,
+      "player": [
+        103,
+        73
+      ],
+      "enemy": [
+        103,
+        76
+      ]
+    },
+    {
+      "frame": 1705,
+      "mode": "chase",
+      "distance": 4,
+      "player": [
+        104,
+        73
+      ],
+      "enemy": [
+        103,
+        76
+      ]
+    },
+    {
+      "frame": 1713,
+      "mode": "chase",
+      "distance": 3,
+      "player": [
+        104,
+        73
+      ],
+      "enemy": [
+        104,
+        76
+      ]
+    },
+    {
+      "frame": 1721,
+      "mode": "chase",
+      "distance": 4,
+      "player": [
+        105,
+        73
+      ],
+      "enemy": [
+        104,
+        76
+      ]
+    },
+    {
+      "frame": 1729,
+      "mode": "chase",
+      "distance": 3,
+      "player": [
+        105,
+        73
+      ],
+      "enemy": [
+        105,
+        76
+      ]
+    },
+    {
+      "frame": 1737,
+      "mode": "chase",
+      "distance": 4,
+      "player": [
+        106,
+        73
+      ],
+      "enemy": [
+        105,
+        76
+      ]
+    },
+    {
+      "frame": 1745,
+      "mode": "chase",
+      "distance": 3,
+      "player": [
+        106,
+        73
+      ],
+      "enemy": [
+        106,
+        76
+      ]
+    },
+    {
+      "frame": 1753,
+      "mode": "chase",
+      "distance": 4,
+      "player": [
+        107,
+        73
+      ],
+      "enemy": [
+        106,
+        76
+      ]
+    },
+    {
+      "frame": 1761,
+      "mode": "chase",
+      "distance": 3,
+      "player": [
+        107,
+        73
+      ],
+      "enemy": [
+        107,
+        76
+      ]
+    },
+    {
+      "frame": 1769,
+      "mode": "chase",
+      "distance": 4,
+      "player": [
+        108,
+        73
+      ],
+      "enemy": [
+        107,
+        76
+      ]
+    },
+    {
+      "frame": 1777,
+      "mode": "chase",
+      "distance": 3,
+      "player": [
+        108,
+        73
+      ],
+      "enemy": [
+        108,
+        76
+      ]
+    },
+    {
+      "frame": 1785,
+      "mode": "chase",
+      "distance": 4,
+      "player": [
+        109,
+        73
+      ],
+      "enemy": [
+        108,
+        76
+      ]
+    },
+    {
+      "frame": 1793,
+      "mode": "chase",
+      "distance": 3,
+      "player": [
+        109,
+        73
+      ],
+      "enemy": [
+        109,
+        76
+      ]
+    },
+    {
+      "frame": 1801,
+      "mode": "chase",
+      "distance": 4,
+      "player": [
+        110,
+        73
+      ],
+      "enemy": [
+        109,
+        76
+      ]
+    },
+    {
+      "frame": 1809,
+      "mode": "chase",
+      "distance": 3,
+      "player": [
+        110,
+        73
+      ],
+      "enemy": [
+        110,
+        76
+      ]
+    },
+    {
+      "frame": 1817,
+      "mode": "chase",
+      "distance": 4,
+      "player": [
+        111,
+        73
+      ],
+      "enemy": [
+        110,
+        76
+      ]
+    },
+    {
+      "frame": 1825,
+      "mode": "chase",
+      "distance": 3,
+      "player": [
+        111,
+        73
+      ],
+      "enemy": [
+        111,
+        76
+      ]
+    },
+    {
+      "frame": 1833,
+      "mode": "chase",
+      "distance": 4,
+      "player": [
+        112,
+        73
+      ],
+      "enemy": [
+        111,
+        76
+      ]
+    },
+    {
+      "frame": 1841,
+      "mode": "chase",
+      "distance": 3,
+      "player": [
+        112,
+        73
+      ],
+      "enemy": [
+        112,
+        76
+      ]
+    },
+    {
+      "frame": 1849,
+      "mode": "chase",
+      "distance": 4,
+      "player": [
+        113,
+        73
+      ],
+      "enemy": [
+        112,
+        76
+      ]
+    },
+    {
+      "frame": 1857,
+      "mode": "chase",
+      "distance": 3,
+      "player": [
+        113,
+        73
+      ],
+      "enemy": [
+        113,
+        76
+      ]
+    },
+    {
+      "frame": 1866,
+      "mode": "chase",
+      "distance": 4,
+      "player": [
+        114,
+        73
+      ],
+      "enemy": [
+        113,
+        76
+      ]
+    },
+    {
+      "frame": 1873,
+      "mode": "chase",
+      "distance": 3,
+      "player": [
+        114,
+        73
+      ],
+      "enemy": [
+        114,
+        76
+      ]
+    },
+    {
+      "frame": 1874,
+      "mode": "chase",
+      "distance": 4,
+      "player": [
+        115,
+        73
+      ],
+      "enemy": [
+        114,
+        76
+      ]
+    },
+    {
+      "frame": 1882,
+      "mode": "chase",
+      "distance": 5,
+      "player": [
+        116,
+        73
+      ],
+      "enemy": [
+        114,
+        76
+      ]
+    },
+    {
+      "frame": 1889,
+      "mode": "chase",
+      "distance": 4,
+      "player": [
+        116,
+        73
+      ],
+      "enemy": [
+        115,
+        76
+      ]
+    },
+    {
+      "frame": 1890,
+      "mode": "chase",
+      "distance": 5,
+      "player": [
+        117,
+        73
+      ],
+      "enemy": [
+        115,
+        76
+      ]
+    },
+    {
+      "frame": 1898,
+      "mode": "chase",
+      "distance": 6,
+      "player": [
+        118,
+        73
+      ],
+      "enemy": [
+        115,
+        76
+      ]
+    },
+    {
+      "frame": 1905,
+      "mode": "chase",
+      "distance": 5,
+      "player": [
+        118,
+        73
+      ],
+      "enemy": [
+        116,
+        76
+      ]
+    },
+    {
+      "frame": 1906,
+      "mode": "chase",
+      "distance": 6,
+      "player": [
+        119,
+        73
+      ],
+      "enemy": [
+        116,
+        76
+      ]
+    },
+    {
+      "frame": 1914,
+      "mode": "chase",
+      "distance": 7,
+      "player": [
+        120,
+        73
+      ],
+      "enemy": [
+        116,
+        76
+      ]
+    },
+    {
+      "frame": 1921,
+      "mode": "chase",
+      "distance": 6,
+      "player": [
+        120,
+        73
+      ],
+      "enemy": [
+        117,
+        76
+      ]
+    },
+    {
+      "frame": 1922,
+      "mode": "chase",
+      "distance": 7,
+      "player": [
+        121,
+        73
+      ],
+      "enemy": [
+        117,
+        76
+      ]
+    },
+    {
+      "frame": 1930,
+      "mode": "chase",
+      "distance": 8,
+      "player": [
+        122,
+        73
+      ],
+      "enemy": [
+        117,
+        76
+      ]
+    },
+    {
+      "frame": 1937,
+      "mode": "chase",
+      "distance": 7,
+      "player": [
+        122,
+        73
+      ],
+      "enemy": [
+        118,
+        76
+      ]
+    },
+    {
+      "frame": 1938,
+      "mode": "chase",
+      "distance": 8,
+      "player": [
+        123,
+        73
+      ],
+      "enemy": [
+        118,
+        76
+      ]
+    },
+    {
+      "frame": 1946,
+      "mode": "chase",
+      "distance": 9,
+      "player": [
+        124,
+        73
+      ],
+      "enemy": [
+        118,
+        76
+      ]
+    },
+    {
+      "frame": 1953,
+      "mode": "chase",
+      "distance": 8,
+      "player": [
+        124,
+        73
+      ],
+      "enemy": [
+        119,
+        76
+      ]
+    },
+    {
+      "frame": 1954,
+      "mode": "chase",
+      "distance": 9,
+      "player": [
+        125,
+        73
+      ],
+      "enemy": [
+        119,
+        76
+      ]
+    },
+    {
+      "frame": 1962,
+      "mode": "chase",
+      "distance": 10,
+      "player": [
+        126,
+        73
+      ],
+      "enemy": [
+        119,
+        76
+      ]
+    },
+    {
+      "frame": 1969,
+      "mode": "return",
+      "distance": 11,
+      "player": [
+        126,
+        73
+      ],
+      "enemy": [
+        119,
+        77
+      ]
+    },
+    {
+      "frame": 1970,
+      "mode": "return",
+      "distance": 12,
+      "player": [
+        127,
+        73
+      ],
+      "enemy": [
+        119,
+        77
+      ]
+    },
+    {
+      "frame": 1978,
+      "mode": "return",
+      "distance": 13,
+      "player": [
+        128,
+        73
+      ],
+      "enemy": [
+        119,
+        77
+      ]
+    },
+    {
+      "frame": 1985,
+      "mode": "return",
+      "distance": 14,
+      "player": [
+        128,
+        73
+      ],
+      "enemy": [
+        118,
+        77
+      ]
+    },
+    {
+      "frame": 1986,
+      "mode": "return",
+      "distance": 15,
+      "player": [
+        129,
+        73
+      ],
+      "enemy": [
+        118,
+        77
+      ]
+    },
+    {
+      "frame": 2001,
+      "mode": "return",
+      "distance": 16,
+      "player": [
+        129,
+        73
+      ],
+      "enemy": [
+        117,
+        77
+      ]
+    },
+    {
+      "frame": 2017,
+      "mode": "return",
+      "distance": 17,
+      "player": [
+        129,
+        73
+      ],
+      "enemy": [
+        116,
+        77
+      ]
+    },
+    {
+      "frame": 2033,
+      "mode": "return",
+      "distance": 18,
+      "player": [
+        129,
+        73
+      ],
+      "enemy": [
+        115,
+        77
+      ]
+    },
+    {
+      "frame": 2049,
+      "mode": "return",
+      "distance": 19,
+      "player": [
+        129,
+        73
+      ],
+      "enemy": [
+        114,
+        77
+      ]
+    },
+    {
+      "frame": 2065,
+      "mode": "return",
+      "distance": 20,
+      "player": [
+        129,
+        73
+      ],
+      "enemy": [
+        113,
+        77
+      ]
+    },
+    {
+      "frame": 2081,
+      "mode": "return",
+      "distance": 21,
+      "player": [
+        129,
+        73
+      ],
+      "enemy": [
+        112,
+        77
+      ]
+    },
+    {
+      "frame": 2097,
+      "mode": "return",
+      "distance": 22,
+      "player": [
+        129,
+        73
+      ],
+      "enemy": [
+        111,
+        77
+      ]
+    },
+    {
+      "frame": 2113,
+      "mode": "return",
+      "distance": 23,
+      "player": [
+        129,
+        73
+      ],
+      "enemy": [
+        110,
+        77
+      ]
+    },
+    {
+      "frame": 2129,
+      "mode": "return",
+      "distance": 24,
+      "player": [
+        129,
+        73
+      ],
+      "enemy": [
+        109,
+        77
+      ]
+    },
+    {
+      "frame": 2145,
+      "mode": "return",
+      "distance": 25,
+      "player": [
+        129,
+        73
+      ],
+      "enemy": [
+        108,
+        77
+      ]
+    },
+    {
+      "frame": 2161,
+      "mode": "return",
+      "distance": 26,
+      "player": [
+        129,
+        73
+      ],
+      "enemy": [
+        107,
+        77
+      ]
+    },
+    {
+      "frame": 2177,
+      "mode": "return",
+      "distance": 27,
+      "player": [
+        129,
+        73
+      ],
+      "enemy": [
+        107,
+        78
+      ]
+    },
+    {
+      "frame": 2193,
+      "mode": "return",
+      "distance": 28,
+      "player": [
+        129,
+        73
+      ],
+      "enemy": [
+        107,
+        79
+      ]
+    },
+    {
+      "frame": 2209,
+      "mode": "return",
+      "distance": 29,
+      "player": [
+        129,
+        73
+      ],
+      "enemy": [
+        106,
+        79
+      ]
+    },
+    {
+      "frame": 2225,
+      "mode": "patrol",
+      "distance": 29,
+      "player": [
+        129,
+        73
+      ],
+      "enemy": [
+        106,
+        79
+      ]
+    }
+  ],
+  "errors": [],
+  "checks": [
+    "Clean public New Game/creation/intro/Ria/key/cell door",
+    "Native detection, chase6–9, run with Shift, abandonment10 and walking return"
+  ],
+  "limits": "Public normal-entry/pursuit verification; combat, UI save/load, Gate and reconstruction reuse the complete local test."
+}
