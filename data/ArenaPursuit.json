@@ -164,5 +164,9 @@
       "fixed": true,
       "reason": "Guardiões da ilha de lava: preservar circuito e não entrar na travessia protegida do jogador."
     }
+  },
+  "contactGrouping": {
+    "enabled": true,
+    "exclusiveIds": []
   }
 }

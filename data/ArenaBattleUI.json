@@ -170,5 +170,13 @@
       "fit": "cover",
       "y": 0
     }
+  },
+  "contactFormation": {
+    "columns": 2,
+    "leftRatio": 0.48,
+    "rightMargin": 12,
+    "topMargin": 8,
+    "bottomMargin": 8,
+    "panelGap": 8
   }
 }

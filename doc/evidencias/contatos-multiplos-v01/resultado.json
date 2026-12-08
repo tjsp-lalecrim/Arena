@@ -1,0 +1,1067 @@
+{
+  "browser": "158.0.8127.108",
+  "cases": [
+    {
+      "name": "two repeated species",
+      "pending": {
+        "ids": [
+          "imperial.enemy.01",
+          "imperial.enemy.02"
+        ],
+        "pending": 2,
+        "transitions": 0,
+        "rejected": false,
+        "stepMode": false
+      },
+      "info": {
+        "ids": [
+          "imperial.enemy.01",
+          "imperial.enemy.02"
+        ],
+        "enemyIds": [
+          1,
+          1
+        ],
+        "names": [
+          "Rato A",
+          "Rato B"
+        ],
+        "transitions": 1,
+        "frozen": true,
+        "positions": [
+          {
+            "x": 700.9200000000001,
+            "y": 410,
+            "scale": 1,
+            "layout": {
+              "x": 700.9200000000001,
+              "y": 404,
+              "scale": 1,
+              "panelX": 626.9200000000001,
+              "panelY": 96,
+              "panelWidth": 148
+            }
+          },
+          {
+            "x": 494.76,
+            "y": 410,
+            "scale": 1,
+            "layout": {
+              "x": 494.76,
+              "y": 404,
+              "scale": 1,
+              "panelX": 420.76,
+              "panelY": 96,
+              "panelWidth": 148
+            }
+          }
+        ],
+        "panels": [
+          {
+            "x": 626.9200000000001,
+            "y": 96,
+            "width": 148,
+            "height": 52
+          },
+          {
+            "x": 420.76,
+            "y": 96,
+            "width": 148,
+            "height": 52
+          }
+        ]
+      }
+    },
+    {
+      "name": "three mixed, UI single/AoE and native save",
+      "pending": {
+        "ids": [
+          "imperial.enemy.01",
+          "imperial.enemy.02",
+          "imperial.enemy.04"
+        ],
+        "pending": 3,
+        "transitions": 0,
+        "rejected": false,
+        "stepMode": false
+      },
+      "info": {
+        "ids": [
+          "imperial.enemy.01",
+          "imperial.enemy.02",
+          "imperial.enemy.04"
+        ],
+        "enemyIds": [
+          1,
+          1,
+          2
+        ],
+        "names": [
+          "Rato A",
+          "Rato B",
+          "Goblin"
+        ],
+        "transitions": 1,
+        "frozen": true,
+        "positions": [
+          {
+            "x": 700.9200000000001,
+            "y": 255.03571428571428,
+            "scale": 0.8392857142857143,
+            "layout": {
+              "x": 700.9200000000001,
+              "y": 250,
+              "scale": 0.8392857142857143,
+              "panelX": 626.9200000000001,
+              "panelY": 96,
+              "panelWidth": 148
+            }
+          },
+          {
+            "x": 494.76,
+            "y": 255.03571428571428,
+            "scale": 0.8392857142857143,
+            "layout": {
+              "x": 494.76,
+              "y": 250,
+              "scale": 0.8392857142857143,
+              "panelX": 420.76,
+              "panelY": 96,
+              "panelWidth": 148
+            }
+          },
+          {
+            "x": 494.76,
+            "y": 410.7142857142857,
+            "scale": 0.8392857142857143,
+            "layout": {
+              "x": 494.76,
+              "y": 404,
+              "scale": 0.8392857142857143,
+              "panelX": 420.76,
+              "panelY": 250,
+              "panelWidth": 148
+            }
+          }
+        ],
+        "panels": [
+          {
+            "x": 626.9200000000001,
+            "y": 96,
+            "width": 148,
+            "height": 52
+          },
+          {
+            "x": 420.76,
+            "y": 96,
+            "width": 148,
+            "height": 52
+          },
+          {
+            "x": 420.76,
+            "y": 250,
+            "width": 148,
+            "height": 52
+          }
+        ]
+      },
+      "receipt": {
+        "loot": {
+          "sequence": 1,
+          "receipts": {
+            "battle/1": {
+              "exp": 55,
+              "origins": [
+                {
+                  "origin": "encounter/imperial-dungeons/imperial.enemy.01/generation/0",
+                  "enemyId": 1,
+                  "rows": [],
+                  "candidates": 0,
+                  "questSources": [],
+                  "receiptKey": "encounter/imperial-dungeons/imperial.enemy.01/generation/0",
+                  "encounter": {
+                    "id": "imperial.enemy.01",
+                    "areaId": "imperial-dungeons",
+                    "generation": 0
+                  },
+                  "exp": 15
+                },
+                {
+                  "origin": "encounter/imperial-dungeons/imperial.enemy.02/generation/0",
+                  "enemyId": 1,
+                  "rows": [],
+                  "candidates": 0,
+                  "questSources": [],
+                  "receiptKey": "encounter/imperial-dungeons/imperial.enemy.02/generation/0",
+                  "encounter": {
+                    "id": "imperial.enemy.02",
+                    "areaId": "imperial-dungeons",
+                    "generation": 0
+                  },
+                  "exp": 15
+                },
+                {
+                  "origin": "encounter/imperial-dungeons/imperial.enemy.04/generation/0",
+                  "enemyId": 2,
+                  "rows": [],
+                  "candidates": 0,
+                  "questSources": [],
+                  "receiptKey": "encounter/imperial-dungeons/imperial.enemy.04/generation/0",
+                  "encounter": {
+                    "id": "imperial.enemy.04",
+                    "areaId": "imperial-dungeons",
+                    "generation": 0
+                  },
+                  "exp": 25
+                }
+              ],
+              "received": [],
+              "pending": [],
+              "sources": []
+            }
+          },
+          "pending": [],
+          "origins": {
+            "encounter/imperial-dungeons/imperial.enemy.01/generation/0": {
+              "battle": "battle/1",
+              "encounter": {
+                "id": "imperial.enemy.01",
+                "areaId": "imperial-dungeons",
+                "generation": 0
+              },
+              "enemyId": 1,
+              "exp": 15,
+              "rows": [],
+              "received": [],
+              "pending": []
+            },
+            "encounter/imperial-dungeons/imperial.enemy.02/generation/0": {
+              "battle": "battle/1",
+              "encounter": {
+                "id": "imperial.enemy.02",
+                "areaId": "imperial-dungeons",
+                "generation": 0
+              },
+              "enemyId": 1,
+              "exp": 15,
+              "rows": [],
+              "received": [],
+              "pending": []
+            },
+            "encounter/imperial-dungeons/imperial.enemy.04/generation/0": {
+              "battle": "battle/1",
+              "encounter": {
+                "id": "imperial.enemy.04",
+                "areaId": "imperial-dungeons",
+                "generation": 0
+              },
+              "enemyId": 2,
+              "exp": 25,
+              "rows": [],
+              "received": [],
+              "pending": []
+            }
+          }
+        },
+        "exp": 55,
+        "quest": {
+          "stage": 10,
+          "objectives": {},
+          "completed": false,
+          "receipts": {}
+        },
+        "enemies": {
+          "imperial.enemy.01": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": true,
+            "generation": 0
+          },
+          "imperial.enemy.02": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": true,
+            "generation": 0
+          },
+          "imperial.enemy.03": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.04": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": true,
+            "generation": 0
+          },
+          "imperial.enemy.05": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.06": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.07": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.08": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.09": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.10": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.11": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.12": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.13": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.14": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.15": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.16": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.17": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.18": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.19": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.20": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.21": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.22": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.23": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.24": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.25": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.26": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.27": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.28": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.29": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.30": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.31": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.32": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.33": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.34": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.35": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.36": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.37": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.38": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.39": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.40": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.41": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.42": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.43": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.44": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.45": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.46": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.47": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.48": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.49": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.50": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.51": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.52": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.53": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.54": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.55": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.56": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.57": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.58": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.59": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.60": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.61": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.62": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.63": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.64": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.65": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.66": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          },
+          "imperial.enemy.67": {
+            "areaId": "imperial-dungeons",
+            "questSpecific": false,
+            "defeated": false,
+            "generation": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "new battle sequence cannot repay an existing origin/generation"
+    },
+    {
+      "name": "generation-one respawn rewards independently"
+    },
+    {
+      "name": "wall within detection range not recruited",
+      "pending": {
+        "ids": [
+          "imperial.enemy.01",
+          "imperial.enemy.02"
+        ],
+        "pending": 2,
+        "transitions": 0,
+        "wall": {
+          "player": [
+            76,
+            21
+          ],
+          "enemy": [
+            81,
+            21
+          ],
+          "distance": 5
+        },
+        "rejected": true,
+        "stepMode": false
+      },
+      "info": {
+        "ids": [
+          "imperial.enemy.01",
+          "imperial.enemy.02"
+        ],
+        "enemyIds": [
+          1,
+          1
+        ],
+        "names": [
+          "Rato A",
+          "Rato B"
+        ],
+        "transitions": 1,
+        "frozen": true,
+        "positions": [
+          {
+            "x": 700.9200000000001,
+            "y": 410,
+            "scale": 1,
+            "layout": {
+              "x": 700.9200000000001,
+              "y": 404,
+              "scale": 1,
+              "panelX": 626.9200000000001,
+              "panelY": 96,
+              "panelWidth": 148
+            }
+          },
+          {
+            "x": 494.76,
+            "y": 410,
+            "scale": 1,
+            "layout": {
+              "x": 494.76,
+              "y": 404,
+              "scale": 1,
+              "panelX": 420.76,
+              "panelY": 96,
+              "panelWidth": 148
+            }
+          }
+        ],
+        "panels": [
+          {
+            "x": 626.9200000000001,
+            "y": 96,
+            "width": 148,
+            "height": 52
+          },
+          {
+            "x": 420.76,
+            "y": 96,
+            "width": 148,
+            "height": 52
+          }
+        ]
+      }
+    },
+    {
+      "name": "enemy cannot enter water; native player shore contact remains valid",
+      "surface": {
+        "water": [
+          42,
+          12
+        ],
+        "land": [
+          41,
+          12
+        ],
+        "direction": 4,
+        "enemyRejected": true,
+        "pending": 1
+      },
+      "info": {
+        "ids": [
+          "imperial.enemy.01"
+        ],
+        "enemyIds": [
+          1
+        ],
+        "names": [
+          "Rato"
+        ],
+        "transitions": 1,
+        "frozen": true,
+        "positions": [
+          {
+            "x": 650,
+            "y": 386,
+            "scale": 1,
+            "layout": null
+          }
+        ],
+        "panels": [
+          {
+            "x": 576,
+            "y": 226,
+            "width": 148,
+            "height": 52
+          }
+        ]
+      }
+    },
+    {
+      "name": "exclusive contract preserves other encounter"
+    },
+    {
+      "name": "legacy scripted/direct troop unaffected"
+    },
+    {
+      "name": "scripted interaction/quest takes priority",
+      "questPriority": {
+        "result": false,
+        "pending": null,
+        "starting": true,
+        "transitions": 0
+      }
+    },
+    {
+      "name": "contacts during same ongoing player step",
+      "pending": {
+        "ids": [
+          "imperial.enemy.01",
+          "imperial.enemy.02"
+        ],
+        "pending": 1,
+        "transitions": 0,
+        "rejected": false,
+        "stepMode": true
+      },
+      "info": {
+        "ids": [
+          "imperial.enemy.01",
+          "imperial.enemy.02"
+        ],
+        "enemyIds": [
+          1,
+          1
+        ],
+        "names": [
+          "Rato A",
+          "Rato B"
+        ],
+        "transitions": 1,
+        "frozen": true,
+        "positions": [
+          {
+            "x": 700.9200000000001,
+            "y": 410,
+            "scale": 1,
+            "layout": {
+              "x": 700.9200000000001,
+              "y": 404,
+              "scale": 1,
+              "panelX": 626.9200000000001,
+              "panelY": 96,
+              "panelWidth": 148
+            }
+          },
+          {
+            "x": 494.76,
+            "y": 410,
+            "scale": 1,
+            "layout": {
+              "x": 494.76,
+              "y": 404,
+              "scale": 1,
+              "panelX": 420.76,
+              "panelY": 96,
+              "panelWidth": 148
+            }
+          }
+        ],
+        "panels": [
+          {
+            "x": 626.9200000000001,
+            "y": 96,
+            "width": 148,
+            "height": 52
+          },
+          {
+            "x": 420.76,
+            "y": 96,
+            "width": 148,
+            "height": 52
+          }
+        ]
+      }
+    },
+    {
+      "name": "single same pipeline",
+      "pending": {
+        "ids": [
+          "imperial.enemy.01"
+        ],
+        "pending": 1,
+        "transitions": 0,
+        "rejected": false,
+        "stepMode": false
+      },
+      "info": {
+        "ids": [
+          "imperial.enemy.01"
+        ],
+        "enemyIds": [
+          1
+        ],
+        "names": [
+          "Rato"
+        ],
+        "transitions": 1,
+        "frozen": true,
+        "positions": [
+          {
+            "x": 650,
+            "y": 386,
+            "scale": 1,
+            "layout": null
+          }
+        ],
+        "panels": [
+          {
+            "x": 576,
+            "y": 226,
+            "width": 148,
+            "height": 52
+          }
+        ]
+      }
+    },
+    {
+      "name": "four directions/layout and native Game Over",
+      "pending": {
+        "ids": [
+          "imperial.enemy.01",
+          "imperial.enemy.02",
+          "imperial.enemy.04",
+          "imperial.enemy.05"
+        ],
+        "pending": 4,
+        "transitions": 0,
+        "rejected": false,
+        "stepMode": false
+      },
+      "info": {
+        "ids": [
+          "imperial.enemy.01",
+          "imperial.enemy.02",
+          "imperial.enemy.04",
+          "imperial.enemy.05"
+        ],
+        "enemyIds": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "names": [
+          "Rato A",
+          "Rato B",
+          "Goblin A",
+          "Goblin B"
+        ],
+        "transitions": 1,
+        "frozen": true,
+        "positions": [
+          {
+            "x": 700.9200000000001,
+            "y": 255.03571428571428,
+            "scale": 0.8392857142857143,
+            "layout": {
+              "x": 700.9200000000001,
+              "y": 250,
+              "scale": 0.8392857142857143,
+              "panelX": 626.9200000000001,
+              "panelY": 96,
+              "panelWidth": 148
+            }
+          },
+          {
+            "x": 494.76,
+            "y": 255.03571428571428,
+            "scale": 0.8392857142857143,
+            "layout": {
+              "x": 494.76,
+              "y": 250,
+              "scale": 0.8392857142857143,
+              "panelX": 420.76,
+              "panelY": 96,
+              "panelWidth": 148
+            }
+          },
+          {
+            "x": 700.9200000000001,
+            "y": 410.7142857142857,
+            "scale": 0.8392857142857143,
+            "layout": {
+              "x": 700.9200000000001,
+              "y": 404,
+              "scale": 0.8392857142857143,
+              "panelX": 626.9200000000001,
+              "panelY": 250,
+              "panelWidth": 148
+            }
+          },
+          {
+            "x": 494.76,
+            "y": 410.7142857142857,
+            "scale": 0.8392857142857143,
+            "layout": {
+              "x": 494.76,
+              "y": 404,
+              "scale": 0.8392857142857143,
+              "panelX": 420.76,
+              "panelY": 250,
+              "panelWidth": 148
+            }
+          }
+        ],
+        "panels": [
+          {
+            "x": 626.9200000000001,
+            "y": 96,
+            "width": 148,
+            "height": 52
+          },
+          {
+            "x": 420.76,
+            "y": 96,
+            "width": 148,
+            "height": 52
+          },
+          {
+            "x": 626.9200000000001,
+            "y": 250,
+            "width": 148,
+            "height": 52
+          },
+          {
+            "x": 420.76,
+            "y": 250,
+            "width": 148,
+            "height": 52
+          }
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "checks": [
+    "Submitted physical contacts only; 2/3/4 and single; mixed/repeated species; frozen IDs and one transition",
+    "Native target selector distinguishes repeats and excludes dead; scope2 fixture hits living targets only and charges MP once",
+    "Native victory: EXP55, independent origin receipts, only participant events erased; duplicate native reward calls inert",
+    "Normal isolated Save19/F5/Load and missing defeat repair; respawn generation1 rewards again",
+    "Wall does not recruit, ongoing player step collects contacts, native defeat remains Game Over",
+    "Map/bank/quests/formulas/distribution unchanged; generator stable"
+  ],
+  "limits": "Controlled isolated positions; scope2 temporarily on existing spell10 only because current catalogue has no AoE skill. No new campaign skill, balance approval or personal save access."
+}
