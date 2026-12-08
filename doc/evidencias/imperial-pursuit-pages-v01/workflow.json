@@ -1,0 +1,100 @@
+{
+  "conclusion": "success",
+  "status": "completed",
+  "infraCommit": "df8441f1e052c318f6cc1bd1e8e82f0c8998a303",
+  "workflow": "https://github.com/tjsp-lalecrim/Arena/actions/runs/48066401311",
+  "id": 48066401311,
+  "jobs": [
+    {
+      "id": 147477456579,
+      "name": "build",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Exigir SHA imutavel",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Infraestrutura da versao deste workflow",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Codigo exato selecionado",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Node",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Conferir checkout, empacotar duas vezes e validar no Linux",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Enviar somente a raiz do pacote de execucao",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Node",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Codigo exato selecionado",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Infraestrutura da versao deste workflow",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "id": 147478379457,
+      "name": "deploy",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Ler configuracao Pages previamente habilitada pelo responsavel",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Publicar o artefato validado nesta execucao",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ]
+}
