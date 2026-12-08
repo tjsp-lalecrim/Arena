@@ -1,0 +1,244 @@
+{
+  "browser": "158.0.8127.108",
+  "metric": "manhattan",
+  "checks": {
+    "busy": {
+      "lock": null,
+      "fence": null,
+      "running": false,
+      "scene": true,
+      "changing": false,
+      "locked": false,
+      "route": false
+    },
+    "outside": "patrol",
+    "detect": "chase",
+    "detectStep": [
+      11,
+      5
+    ],
+    "hysteresis": "chase",
+    "abandon": "return",
+    "corner": "patrol",
+    "returnPath": [
+      [
+        15,
+        5,
+        "return"
+      ],
+      [
+        14,
+        5,
+        "return"
+      ],
+      [
+        13,
+        5,
+        "return"
+      ],
+      [
+        12,
+        5,
+        "return"
+      ],
+      [
+        12,
+        5,
+        "patrol"
+      ]
+    ],
+    "detour": [
+      [
+        12,
+        6,
+        4
+      ],
+      [
+        12,
+        7,
+        4
+      ],
+      [
+        12,
+        8,
+        4
+      ]
+    ],
+    "pause": "patrol",
+    "disabled": "patrol",
+    "fence": "chase",
+    "transfer": "patrol",
+    "resumeHysteresis": "chase",
+    "options": {
+      "name": "Rato",
+      "enabled": true,
+      "detect": 5,
+      "abandon": 10,
+      "speed": 4,
+      "fixed": false
+    }
+  },
+  "doors": {
+    "door": "door.01",
+    "a": [
+      133,
+      17
+    ],
+    "b": [
+      133,
+      21
+    ],
+    "checks": [
+      {
+        "open": false,
+        "mode": "patrol"
+      },
+      {
+        "open": true,
+        "mode": "chase"
+      }
+    ]
+  },
+  "civilians": [
+    {
+      "id": "winterhold.npc.guard.v01",
+      "positions": [
+        "14,14",
+        "15,14",
+        "16,14",
+        "16,15",
+        "15,15",
+        "14,15"
+      ],
+      "expected": [
+        [
+          14,
+          14
+        ],
+        [
+          15,
+          14
+        ],
+        [
+          16,
+          14
+        ],
+        [
+          16,
+          15
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          14,
+          14
+        ]
+      ]
+    },
+    {
+      "id": "winterhold.npc.resident.v01",
+      "positions": [
+        "14,28",
+        "15,28",
+        "16,28",
+        "16,29",
+        "15,29",
+        "14,29"
+      ],
+      "expected": [
+        [
+          14,
+          28
+        ],
+        [
+          15,
+          28
+        ],
+        [
+          16,
+          28
+        ],
+        [
+          16,
+          29
+        ],
+        [
+          15,
+          29
+        ],
+        [
+          14,
+          29
+        ],
+        [
+          14,
+          28
+        ]
+      ]
+    },
+    {
+      "id": "winterhold.npc.woman.v01",
+      "positions": [
+        "13,21",
+        "14,21",
+        "15,21",
+        "15,22",
+        "14,22",
+        "13,22"
+      ],
+      "expected": [
+        [
+          13,
+          21
+        ],
+        [
+          14,
+          21
+        ],
+        [
+          15,
+          21
+        ],
+        [
+          15,
+          22
+        ],
+        [
+          14,
+          22
+        ],
+        [
+          13,
+          22
+        ],
+        [
+          13,
+          21
+        ]
+      ]
+    }
+  ],
+  "rewards": {
+    "before": "{\"loot\":{\"sequence\":1,\"receipts\":{\"battle/1\":{\"exp\":15,\"origins\":[{\"origin\":\"enemy/0\",\"enemyId\":1,\"rows\":[],\"candidates\":0,\"questSources\":[]}],\"received\":[],\"pending\":[],\"sources\":[]}},\"pending\":[]},\"exp\":15}",
+    "after": "{\"loot\":{\"sequence\":1,\"receipts\":{\"battle/1\":{\"exp\":15,\"origins\":[{\"origin\":\"enemy/0\",\"enemyId\":1,\"rows\":[],\"candidates\":0,\"questSources\":[]}],\"received\":[],\"pending\":[],\"sources\":[]}},\"pending\":[]},\"exp\":15}",
+    "defeated": true
+  },
+  "pureIncrementalSearchIterations": 8,
+  "errors": [],
+  "coverage": [
+    "Clean real Chrome boot; data contracts and existing campaign data unchanged",
+    "5/6 detection boundary,9/10 hysteresis, conservative corner LOS",
+    "Native autonomous chase and walking return; obstacle detour and conversation pause",
+    "Two simultaneous native contacts: one battle and reward receipt; defeated enemy absent after RAM serialization/load",
+    "Native Imperial door pages: no detection closed, detection open",
+    "Menu/fence/transfer pause; surviving enemy retains return mode after RAM and normal save/reload",
+    "Three Winterhold civilians move on authored native routes without enemy behaviour state"
+  ],
+  "limits": "Controlled isolated encounter positions and one controlled native victory; not a balance or full campaign evaluation. NPC native-motion evidence reused from winterhold-npcs-v01."
+}

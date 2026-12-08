@@ -2,6 +2,12 @@
 
 **Recomendação: não fechar o M02 ainda.** MQ02 está implementada de ponta a ponta e publicada para avaliação, mas a conclusão do percurso não comprova os mapas completos exigidos pelo [escopo vigente](MARCOS_DO_PROJETO.md#escopo-mínimo-funcional-vigente--decisão-de02112026). Restam acesso de Stonekeep, delimitação final da geometria/objetos de Fang Lair e M02-BAL. Não criar tag/release ou iniciar M03 por esta revisão. **O responsável adiou o teste da ilha de lava e autorizou esta revisão; teste pendente, sem aprovação presumida.**
 
+## Perseguição compartilhada e trio de Winterhold —08/12/2026
+
+O pedido do guarda/morador/moradora já foi atendido nos commits76eeed9/e47ac45, integrados na main eea5eb4. Reutilizar esses assets e a amostra existente; avaliação visual adiada, sem nova geração ou ativação de MQ03. A validação da perseguição também confere que os três civis continuam em suas rotas nativas.
+
+[Perseguição v0.3](plugins/Arena_Encounters.md#v03--perseguição-configurável-08122026): patrulha/perseguição/retorno, configuração por espécie, Manhattan≤5/≥10, linha de visão, busca limitada e retorno caminhando. Aplicação nos hostis que usam o adaptador compartilhado; circuitos especiais das ilhas preservados. Não implementa matilhas, reforços, agregação de batalhas, abertura de portas ou novas regras de respawn. Parâmetros provisórios, sem revisão de loot/balanceamento. [Resultado focal](evidencias/perseguicao-v01/resultado.json); roteiro de campanha no contrato do componente. Avaliação do responsável na próxima prévia, M02 continua aberto; esta entrega não comprova nem elimina as pendências da revisão de fechamento abaixo.
+
 ## Assets enquanto os testes estão adiados
 
 [Objetos de Fang Lair](FANG_CELAS_M02_06A.md#objetos-das-salas-centrosul--01122026):19representações, três suportes com colocação pendente, nenhuma nova recompensa ou correção presumida de geometria. Avaliações manuais/visuais continuam adiadas. A preparação autorizada de assets M03 não inicia MQ03 nem elimina os requisitos de fechamento do M02.

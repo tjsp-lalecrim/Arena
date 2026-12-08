@@ -1,8 +1,8 @@
 /*:
- * @plugindesc v0.2.0 Encontros visíveis, patrulha, contato e respawn condicionado.
+ * @plugindesc v0.3.0 Encontros visíveis, patrulha, perseguição/retorno e respawn condicionado.
  * @author Codex
  * @help Após MV_EncounterRules, Arena_Dungeon, Arena_Loot e Arena_BattleMotion.
- * Configuração: data/ArenaEncounters.json. Sem dependências externas.
+ * Configuração: data/ArenaEncounters.json e data/ArenaPursuit.json. Sem dependências externas.
  * API start(id), completeArea(), onExit(), startLab(). Ver doc/plugins/Arena_Encounters.md.
  * Não concede loot, cura recursos, completa quests ou cria encontros aleatórios.
  */
@@ -11,6 +11,15 @@ var ArenaEncounters;
     'use strict';
     if (!window.MVEncounterRules || !window.ArenaDungeon || !window.ArenaLoot || !window.ArenaBattleMotion) throw Error('Arena_Encounters: dependência ausente');
     DataManager._databaseFiles.push({name:'$arenaEncounters',src:'ArenaEncounters.json'});
+    DataManager._databaseFiles.push({name:'$arenaPursuit',src:'ArenaPursuit.json'});
+    var searches=new WeakMap(),databaseLoaded=DataManager.isDatabaseLoaded;
+    DataManager.isDatabaseLoaded=function(){
+        if(!databaseLoaded.apply(this,arguments))return false;
+        var c=$arenaPursuit;
+        if(!c||c.schemaVersion!==1||c.metric!=='manhattan'||!Number.isInteger(c.decisionFrames)||c.decisionFrames<6||!Number.isInteger(c.pathNodeLimit)||c.pathNodeLimit<16||!c.encounters||!c.species)throw Error('Perseguição: contrato inválido em ArenaPursuit.json.');
+        Object.keys(c.species).forEach(function(id){var v=c.species[id];if(!$dataEnemies[id]||typeof v.enabled!=='boolean'||!Number.isInteger(v.detect)||v.detect<1||!Number.isInteger(v.abandon)||v.abandon<=v.detect||!Number.isInteger(v.speed)||v.speed<1||v.speed>5)throw Error('Perseguição: espécie '+id+' inválida em ArenaPursuit.json.');});
+        return true;
+    };
     function configuration(areaId) {
         if(window.ArenaCampaignConfig&&ArenaCampaignConfig.ready())return ArenaCampaignConfig.encounters(areaId===undefined?$arenaEncounters.areaId:areaId);
         return areaId===undefined||areaId===$arenaEncounters.areaId?{ok:true,config:$arenaEncounters}:{ok:false,code:'unknown_areas'};
@@ -39,11 +48,60 @@ var ArenaEncounters;
             if(state(v).defeated)e.erase();
             else if(e._erased){e._erased=false;e.refresh();e.locate(v.origin[0],v.origin[1]);}
             if(!e._erased&&e.page()){var visual=config().mapVisuals[String(v.enemyId)];if(!visual||typeof visual.file!=='string')throw Error('Arena: caminhada de patrulha ausente.');e.setImage(visual.file,0);e.setWalkAnime(true);e.setStepAnime(false);}
+            // Position and defeat receipts remain native/persistent. Re-evaluate
+            // intent after load/battle; never serialize a path or stale target.
+            searches.delete(e);
+            if(['patrol','chase','return'].indexOf(e._arenaPursuitMode)<0||(e._arenaPursuitMode==='patrol'&&!home(e,v)))e._arenaPursuitMode=home(e,v)?'patrol':'return';
+            e._arenaPursuitNext=0;
         });
     }
-    function busy() { return $gameTemp._arenaEncounterLock || $gameParty.inBattle() || $gamePlayer.isTransferring() || $gameMessage.isBusy() || !(SceneManager._scene instanceof Scene_Map) || SceneManager.isSceneChanging(); }
+    function busy() { return $gameTemp._arenaEncounterLock || $gameTemp._arenaNarrativeFence || $gameParty.inBattle() || $gamePlayer.isTransferring() || $gameMessage.isBusy() || !(SceneManager._scene instanceof Scene_Map) || !SceneManager.isCurrentSceneStarted() || SceneManager.isSceneChanging(); }
+    function home(e,v){return MVEncounterRules.within(e.x,e.y,v.origin,v.radius);}
+    function pursuit(v){
+        var options=$arenaPursuit.species[String(v.enemyId)],exception=$arenaPursuit.encounters[v.id];
+        if(!options)throw Error('Perseguição: espécie '+v.enemyId+' sem cadastro.');
+        return Object.assign({},options,{enabled:options.enabled&&config().areaId.indexOf('technical.')!==0&&!(exception&&exception.enabled===false),fixed:!!(exception&&exception.fixed)});
+    }
+    function terrain(e,v,x,y,d){
+        var nx=$gameMap.roundXWithDirection(x,d),ny=$gameMap.roundYWithDirection(y,d);
+        return $gameMap.isValid(nx,ny)&&v.regions.indexOf($gameMap.regionId(nx,ny))>=0&&pass.call(e,x,y,d);
+    }
+    function sight(e,v){
+        // Conservative supercover. At a diagonal corner BOTH orthogonal
+        // approaches must be clear; native event bases include closed doors.
+        function edge(x,y,d){var nx=x+(d===6?1:d===4?-1:0),ny=y+(d===2?1:d===8?-1:0);return terrain(e,v,x,y,d)&&!$gameMap.eventsXyNt(nx,ny).some(function(o){return o!==e&&o.isNormalPriority();});}
+        var x=e.x,y=e.y,tx=$gamePlayer.x,ty=$gamePlayer.y,nx=Math.abs(tx-x),ny=Math.abs(ty-y),sx=tx>x?1:-1,sy=ty>y?1:-1,ix=0,iy=0;
+        while(ix<nx||iy<ny){var a=(1+2*ix)*ny,b=(1+2*iy)*nx,dx=sx>0?6:4,dy=sy>0?2:8;
+            if(a===b){if(!edge(x,y,dx)||!edge(x,y,dy)||!edge(x+sx,y,dy)||!edge(x,y+sy,dx))return false;x+=sx;y+=sy;ix++;iy++;}
+            else if(a<b){if(!edge(x,y,dx))return false;x+=sx;ix++;}
+            else{if(!edge(x,y,dy))return false;y+=sy;iy++;}
+        }return true;
+    }
+    function pursue(e,v){
+        var p=pursuit(v),mode=e._arenaPursuitMode||'patrol';
+        if(e._arenaPatrolSpeed===undefined)e._arenaPatrolSpeed=e.moveSpeed();
+        if(!p.enabled&&home(e,v)){e._arenaPursuitMode='patrol';e.setMoveSpeed(e._arenaPatrolSpeed);return false;}
+        if(Graphics.frameCount<(e._arenaPursuitNext||0))return mode!=='patrol';
+        e._arenaPursuitNext=Graphics.frameCount+$arenaPursuit.decisionFrames;
+        var distance=MVEncounterRules.distance(e.x,e.y,$gamePlayer.x,$gamePlayer.y),next=p.enabled?MVEncounterRules.pursuitMode(mode,distance,distance<=p.detect&&sight(e,v),home(e,v),p):'return';
+        if(next!==mode)searches.delete(e);e._arenaPursuitMode=next;e.setMoveSpeed(next==='patrol'?e._arenaPatrolSpeed:p.speed);
+        if(next==='patrol')return false;
+        var goal=next==='return'?function(x,y){return MVEncounterRules.within(x,y,v.origin,v.radius);}:function(x,y){return x===$gamePlayer.x&&y===$gamePlayer.y;};
+        var route=MVEncounterRules.route(e.x,e.y,goal,function(x,y,d){
+            var nx=$gameMap.roundXWithDirection(x,d),ny=$gameMap.roundYWithDirection(y,d);
+            if(p.fixed&&!MVEncounterRules.within(nx,ny,v.origin,v.radius))return false;
+            if(!terrain(e,v,x,y,d))return false;
+            if(nx===$gamePlayer.x&&ny===$gamePlayer.y)return next==='chase'&&!e.isCollidedWithEvents(nx,ny);
+            return e.canPass(x,y,d);
+        },$arenaPursuit.pathNodeLimit,next==='return'?searches.get(e):null);
+        e._arenaPursuitNodes=route.nodes;
+        if(next==='return'&&route.continuation)searches.set(e,route.continuation);else searches.delete(e);
+        if(route.direction)e.moveStraight(route.direction);
+        return true;
+    }
     ArenaEncounters={
         configuration:configuration,
+        pursuitOptions:function(id){var v=entries().filter(function(v){return v.id===id;})[0];return v?pursuit(v):null;},
         currentConfiguration:function(){var c=config();return c?{ok:true,config:c}:{ok:false,code:'unknown_map'};},
         start:function(id) {
             if(!config() || $gameMap.mapId()!==config().mapId || busy())return false;
@@ -95,7 +153,9 @@ var ArenaEncounters;
     var move=Game_Event.prototype.updateSelfMovement;
     Game_Event.prototype.updateSelfMovement=function(){
         var v=spec(this);if(!v)return move.apply(this,arguments);
-        if(this._erased || !this.page() || this._locked || this.isMoving() || !this.isNearTheScreen() || busy() || $gameMap.isEventRunning())return;
+        if(this._erased || !this.page() || this._locked || this.isMoving() || busy() || $gameMap.isEventRunning())return;
+        if(pursue(this,v))return;
+        if(!this.isNearTheScreen())return;
         this._arenaPatrolTick=(this._arenaPatrolTick||0)+1;
         if(this._arenaPatrolTick%v.interval!==0)return;
         var dirs=MVEncounterRules.directions(this._arenaPatrolTick/v.interval);
@@ -109,7 +169,7 @@ var ArenaEncounters;
     var pass=Game_Event.prototype.isMapPassable;
     var animationWait=Game_Event.prototype.animationWait;
     Game_Event.prototype.animationWait=function(){var v=spec(this);return v?config().mapVisuals[String(v.enemyId)].animationWait:animationWait.apply(this,arguments);};
-    Game_Event.prototype.isMapPassable=function(x,y,d){var v=spec(this);if(v){var nx=$gameMap.roundXWithDirection(x,d),ny=$gameMap.roundYWithDirection(y,d);if(!MVEncounterRules.within(nx,ny,v.origin,v.radius)||v.regions.indexOf($gameMap.regionId(nx,ny))<0)return false;}return pass.apply(this,arguments);};
+    Game_Event.prototype.isMapPassable=function(x,y,d){var v=spec(this);if(v){var nx=$gameMap.roundXWithDirection(x,d),ny=$gameMap.roundYWithDirection(y,d),p=pursuit(v),roaming=!p.fixed&&(this._arenaPursuitMode==='chase'||this._arenaPursuitMode==='return');if((!roaming&&!MVEncounterRules.within(nx,ny,v.origin,v.radius))||v.regions.indexOf($gameMap.regionId(nx,ny))<0)return false;}return pass.apply(this,arguments);};
     // Native character sheets: actual movement patterns and four authored directions.
     // Combat atlases/timelines are exclusively for battle, never map locomotion.
     var frame=Sprite_Character.prototype.updateFrame,position=Sprite_Character.prototype.updatePosition;
