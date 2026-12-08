@@ -3,7 +3,7 @@ const R=path.resolve(__dirname,'..'),O=path.join(R,'doc/evidencias/winterhold-gu
 for(let i=1;i<=23;i++){const f='data/Map'+String(i).padStart(3,'0')+'.json';if(fs.existsSync(path.join(R,f)))require('./assert-map-with-m03-preview.cjs')(read(f),old(f),f);}
 for(const n of ['ArenaCampaign','ArenaQuests','ArenaRihad','ArenaCourt','Items','Enemies','Troops','ArenaBattle','ArenaLoot'])assert.deepEqual(read('data/'+n+'.json'),old('data/'+n+'.json'),n);
 assert.deepEqual(read('data/Tilesets.json').slice(0,17),old('data/Tilesets.json'));assert.deepEqual(read('data/MapInfos.json').slice(0,25),old('data/MapInfos.json'));
-const a=read('data/Map024.json'),b=old('data/Map024.json');assert.deepEqual(a.data,b.data);assert.deepEqual(a.arenaArchitectureEntries,b.arenaArchitectureEntries);assert.deepEqual(a.events.filter(e=>e&&!e.name.startsWith('Mages Guild /')),b.events.filter(e=>e&&!e.name.startsWith('Mages Guild /')));
+const a=require('./assert-map-with-winterhold-npcs.cjs')(read('data/Map024.json')),b=old('data/Map024.json');assert.deepEqual(a.data,b.data);assert.deepEqual(a.arenaArchitectureEntries,b.arenaArchitectureEntries);assert.deepEqual(a.events.filter(e=>e&&!e.name.startsWith('Mages Guild /')),b.events.filter(e=>e&&!e.name.startsWith('Mages Guild /')));
 const names=['Map024','Map025','ArenaArchitectureLab','MapInfos','Tilesets'],frozen=names.map(n=>read('data/'+n+'.json'));
 for(const f of ['build-winterhold-guild.cjs','build-winterhold-sample.cjs','build-labyrinthian-sample.cjs','build-fortress-ice-sample.cjs','build-architecture-lab.cjs','build-rihad-arrival.cjs']){cp.execFileSync(process.execPath,['tools/'+f],{cwd:R,maxBuffer:40e6});names.forEach((n,i)=>assert.deepEqual(read('data/'+n+'.json'),frozen[i],f+'/'+n));}
 fs.mkdirSync(O,{recursive:true});
