@@ -1,4 +1,8 @@
-# Arena_BattleUI0.2.0
+# Arena_BattleUI0.3.0
+
+**Contatos de mapa agrupados:** membros com `_arenaEncounterOrigin`, em número≥2, usam grade à direita. `ArenaBattleUI.json.contactFormation` define colunas, faixa horizontal e margens. Dimensiona todos pelo mesmo fator, calculado pelo maior canvas e pelo espaço das barras; preserva proporções/apoios e não altera mestres/atlases. `enemyHomes` anteriores permanecem para batalha individual e tropas diretas/roteirizadas. O campo é validado na abertura, sem fallback silencioso.
+
+Nomes únicos nativos A/B, painéis individuais e alvos pelo índice do `Game_Enemy`, sem usar a espécie como chave. Painéis não se sobrepõem e deixam de mostrar derrotados após a animação. Seleção continua usando os vivos; um único sobrevivente mantém seleção automática existente. Ações únicas/múltiplas e custos continuam no sistema nativo, com movimentos pelo mesmo battler. Sem redesign dos menus. [Captura com3participantes](../evidencias/contatos-multiplos-v01/tres-mistos.png), [4direções](../evidencias/contatos-multiplos-v01/quatro-contatos.png) e [validação](../evidencias/contatos-multiplos-v01/resultado.json). Avaliação manual do conjunto permanece pendente.
 
 Extensão23/11/2026: `areaBackgrounds[areaId]` opcional, com arquivo/fit/y. ID capturado no setup via registro de área do mapa de origem, sem novo contexto persistente. API `backgroundForArea(id)` preserva o cenário global para desconhecidas/não configuradas; `cover` proporcional somente para o novo fundo. [Arredores/fontes/evidências](../ARREDORES_RIHAD_M02_03B.md#cenário-de-batalha-costeiro-v01--23112026).
 

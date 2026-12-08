@@ -1,5 +1,5 @@
 /*:
- * @plugindesc v0.1.0 Regras puras de patrulha delimitada e reativação de encontros.
+ * @plugindesc v0.2.0 Regras puras de contatos, perseguição e reativação de encontros.
  * @author Codex
  * @help Sem parâmetros, IDs de jogo, dependências ou efeitos colaterais.
  * MVEncounterRules.directions(tick), within(x,y,origin,radius), exit(area,enemies).
@@ -7,6 +7,12 @@
 var MVEncounterRules = (function() {
     'use strict';
     return {
+        // Only submitted, already validated contacts. Never recruit by radius.
+        contactGroup: function(contacts) {
+            var seen=Object.create(null),unique=contacts.filter(function(v){if(seen[v.id])return false;seen[v.id]=true;return true;});
+            if(!unique.length)return [];
+            return unique[0].exclusive?[unique[0]]:unique.filter(function(v){return !v.exclusive;});
+        },
         // Four-neighbour grid: the same metric for detection and hysteresis.
         distance: function(x,y,tx,ty) { return Math.abs(x-tx)+Math.abs(y-ty); },
         pursuitMode: function(mode,distance,visible,home,options) {

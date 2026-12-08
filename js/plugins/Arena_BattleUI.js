@@ -1,5 +1,5 @@
 /*:
- * @plugindesc v0.2.0 Batalha em slots, atalhos persistentes e jogador à esquerda.
+ * @plugindesc v0.3.0 Batalha em slots, formação de contatos e jogador à esquerda.
  * @author Codex
  * @help Após Arena_BattleMotion e MV_BattleSlots. Sem plugins externos.
  * Configuração data/ArenaBattleUI.json: dimensões, slots, comandos e posições.
@@ -13,6 +13,8 @@ var ArenaBattleUI;
     'use strict';
     if(!window.ArenaBattleMotion||!window.MVBattleSlots)throw Error('Arena_BattleUI requer Arena_BattleMotion e MV_BattleSlots.');
     DataManager._databaseFiles.push({name:'$arenaBattleUI',src:'ArenaBattleUI.json'});
+    var database=DataManager.isDatabaseLoaded;
+    DataManager.isDatabaseLoaded=function(){if(!database.apply(this,arguments))return false;var c=$arenaBattleUI.contactFormation;if(!c||!Number.isInteger(c.columns)||c.columns<1||c.columns>3||!(c.leftRatio>=0.4&&c.leftRatio<0.7)||['rightMargin','topMargin','bottomMargin','panelGap'].some(function(k){return !Number.isFinite(c[k])||c[k]<0||c[k]>32;}))throw Error('Arena UI: formação de contatos inválida em ArenaBattleUI.json.');return true;};
     // MV desktop normally keeps a fixed canvas when stretch is off. Only shrink
     // it when necessary; keep native aspect ratio and pointer coordinate mapping.
     var realScale=Graphics._updateRealScale;
@@ -59,7 +61,17 @@ var ArenaBattleUI;
     var damageOffset=Sprite_Actor.prototype.damageOffsetX;
     Sprite_Actor.prototype.damageOffsetX=function(){return -damageOffset.apply(this,arguments);};
     var eb=Sprite_Enemy.prototype.setBattler;
-    Sprite_Enemy.prototype.setBattler=function(b){eb.apply(this,arguments);var homes=config().enemyHomes[String($gameTroop.members().length)],p=ArenaBattleMotion.profile(b);if(!homes||!homes[b.index()])throw Error('Arena UI: formação de inimigos sem configuração.');var h=homes[b.index()];this.setHome(h[0],h[1]+p.cell[1]-p.ground);this.scale.x=-1;};
+    function contactFormation(b){
+        var members=$gameTroop.members(),n=members.length;if(!b._arenaEncounterOrigin||n<2)return null;
+        var c=config().contactFormation,cols=Math.min(c.columns,n),rows=Math.ceil(n/cols),left=Graphics.boxWidth*c.leftRatio,top=config().helpHeight+c.topMargin,width=Graphics.boxWidth-c.rightMargin-left,height=contentTop()-c.bottomMargin-top,sw=width/cols,sh=height/rows;
+        var maxW=0,maxH=0,panel=0;members.forEach(function(e){var p=ArenaBattleMotion.profile(e);maxW=Math.max(maxW,p.cell[0]);maxH=Math.max(maxH,p.cell[1]);panel=Math.max(panel,28+ArenaBattle.resources(e).length*24);});
+        var scale=Math.min(1,(sw-c.panelGap)/maxW,(sh-panel-c.panelGap)/maxH),col=b.index()%cols,row=Math.floor(b.index()/cols);
+        return {x:left+(col+.5)*sw,y:top+(row+1)*sh,scale:scale,panelX:left+col*sw+(sw-Math.min(148,sw-c.panelGap))/2,panelY:top+row*sh,panelWidth:Math.min(148,sw-c.panelGap)};
+    }
+    Sprite_Enemy.prototype.setBattler=function(b){eb.apply(this,arguments);var p=ArenaBattleMotion.profile(b),layout=contactFormation(b);this._arenaFormationLayout=layout;
+        if(layout){this.setHome(layout.x,layout.y+(p.cell[1]-p.ground)*layout.scale);this.scale.set(-layout.scale,layout.scale);return;}
+        var homes=config().enemyHomes[String($gameTroop.members().length)];if(!homes||!homes[b.index()])throw Error('Arena UI: formação de inimigos sem configuração.');var h=homes[b.index()];this.setHome(h[0],h[1]+p.cell[1]-p.ground);this.scale.set(-1,1);
+    };
     var anim=Sprite_Battler.prototype.startAnimation;
     Sprite_Battler.prototype.startAnimation=function(animation,mirror,delay){return anim.call(this,animation,ArenaBattleMotion.profile(this._battler)?!mirror:mirror,delay);};
     Spriteset_Battle.prototype.createBattleback=function(){
@@ -108,6 +120,9 @@ var ArenaBattleUI;
         var offsets=!b.isActor()&&config().enemyPanelOffsets[String($gameTroop.members().length)],offset=offsets&&offsets[b.index()];
         this.x=Math.max(4,Math.min(Graphics.boxWidth-this.width-4,s.x+(offset?offset[0]:-this.width/2)));
         this.y=Math.max(config().helpHeight+4,s.y-(p.cell[1]-p.ground)-94-this.height-8+(offset?offset[1]:0));
+        var layout=s._arenaFormationLayout;
+        if(layout){if(this.width!==layout.panelWidth){this.width=layout.panelWidth;this.createContents();this._stamp=null;}this.x=layout.panelX;this.y=layout.panelY;}
+        if(!b.isActor()){var motion=ArenaBattleMotion.sample(b);this.visible=b.isAppeared()&&(!b.isDead()||!motion||motion.key!=='defeat'||!motion.done);}
         var stamp=JSON.stringify([b.name(),rows]);
         if(stamp!==this._stamp){this._stamp=stamp;this.contents.clear();this.contents.fontSize=18;this.contents.outlineWidth=4;this.contents.drawText(b.name(),0,0,this.contentsWidth(),22,'center');rows.forEach(function(r,n){gauge(this,r,0,22+n*24,this.contentsWidth(),14);},this);}
     };

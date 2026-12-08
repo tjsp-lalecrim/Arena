@@ -1,5 +1,5 @@
 /*:
- * @plugindesc v0.3.0 Loot por inimigo e fallback variável de tesouros, com recibo único.
+ * @plugindesc v0.4.0 Loot por origem/geração, grupos e fallback variável de tesouros.
  * @author Codex
  * @help Após MV_LootRules, Arena_Inventory e Arena_Persistence. Config: ArenaLoot.json.
  * EXP nativa preservada; ouro/drops nativos substituídos, nunca somados.
@@ -10,9 +10,10 @@ var ArenaLoot;
     'use strict';
     if(!window.MVLootRules||!window.ArenaInventory||!window.ArenaPersistence)throw Error('Arena_Loot: dependências ausentes.');
     DataManager._databaseFiles.push({name:'$arenaLoot',src:'ArenaLoot.json'});
-    MVStateStore.register('arenaLoot',1,{sequence:0,receipts:{},pending:[]});
+    MVStateStore.register('arenaLoot',1,{sequence:0,receipts:{},pending:[],origins:{}});
     function state(){return MVStateStore.read('arenaLoot');}
     function save(s){MVStateStore.replace('arenaLoot',s);}
+    function originKey(id,areaId,generation){return 'encounter/'+areaId+'/'+id+'/generation/'+generation;}
     function object(row){return ArenaInventory.resolve(row);}
     function atomic(fn){
         var p=$gameParty,backup={items:Object.assign({},p._items),weapons:Object.assign({},p._weapons),armors:Object.assign({},p._armors),gold:p._gold,root:JsonEx.makeDeepCopy($gameSystem._persistentState),actors:$gameParty.allMembers().map(function(a){return [a,JsonEx.makeDeepCopy(a)];}),texts:$gameMessage._texts.slice()};
@@ -26,10 +27,13 @@ var ArenaLoot;
     function collectPending(){return atomic(function(){var s=state(),waiting=[],received=[];s.pending.forEach(function(row){var accepted=deliver(row);if(accepted)received.push(Object.assign({},row,{quantity:accepted}));if(accepted<row.quantity)waiting.push(Object.assign({},row,{quantity:row.quantity-accepted}));});s.pending=waiting;save(s);return received;});}
     function settle(token,origins,exp){return atomic(function(){
         var s=state();if(s.receipts[token])return s.receipts[token];var received=[],waiting=[],sources=[];
-        origins.forEach(function(origin){origin.rows.forEach(function(row){var r=Object.assign({},row,{origin:origin.origin}),accepted=deliver(r);if(accepted)received.push(Object.assign({},r,{quantity:accepted}));if(accepted<r.quantity)waiting.push(Object.assign({},r,{quantity:r.quantity-accepted}));});
+        var fresh=origins.filter(function(o){return !o.receiptKey||!s.origins[o.receiptKey];});
+        if(origins.some(function(o){return !!o.receiptKey;}))exp=fresh.reduce(function(n,o){return n+o.exp;},0);
+        fresh.forEach(function(origin){origin.rows.forEach(function(row){var r=Object.assign({},row,{origin:origin.origin}),accepted=deliver(r);if(accepted)received.push(Object.assign({},r,{quantity:accepted}));if(accepted<r.quantity)waiting.push(Object.assign({},r,{quantity:r.quantity-accepted}));});
             origin.questSources.forEach(function(id){var status=ArenaPersistence.sourceStatus(id);if(!status.active||!status.missing)return;var result=ArenaPersistence.claimSource(id);sources.push({origin:origin.origin,sourceId:id,result:result});if(result==='granted')received.push({kind:'item',id:status.itemId,quantity:status.missing,category:'quest',rare:false,origin:origin.origin});});
         });
         $gameParty.allMembers().forEach(function(a){a.gainExp(exp);});
+        fresh.forEach(function(o){if(o.receiptKey)s.origins[o.receiptKey]={battle:token,encounter:o.encounter,enemyId:o.enemyId,exp:o.exp,rows:o.rows,received:received.filter(function(r){return r.origin===o.origin;}),pending:waiting.filter(function(r){return r.origin===o.origin;})};});
         var record={exp:exp,origins:origins,received:received,pending:waiting,sources:sources};s.receipts[token]=record;s.pending=s.pending.concat(waiting);save(s);return record;
     });}
     function validate(){
@@ -61,11 +65,12 @@ var ArenaLoot;
     // Content adapters may select an explicit per-instance technical table.
     // Sorting/settlement/receipts remain exclusively in this existing pipeline.
     ArenaLoot.tableForEnemy=function(enemy){return $arenaLoot.enemies[String(enemy.enemyId())];};
+    ArenaLoot.encounterReceipt=function(id,areaId,generation){return state().origins[originKey(id,areaId,generation)]||null;};
     var setup=BattleManager.setup;
     BattleManager.setup=function(){setup.apply(this,arguments);var s=state();s.sequence+=1;save(s);this._arenaLootToken='battle/'+s.sequence;this._arenaLootPlan=null;this._arenaLootResult=null;this._arenaLootDisplay=null;this._arenaVictoryHandled=false;};
     BattleManager.makeRewards=function(){
         if(!this._arenaVictory)return false;
-        if(!this._arenaLootPlan){this._arenaLootPlan=$gameTroop.deadMembers().filter(function(e){return e.isAppeared();}).map(function(e){var table=ArenaLoot.tableForEnemy(e);if(!table)throw Error('Arena loot: tabela ausente para '+e.enemyId());var roll=MVLootRules.roll(table);return {origin:'enemy/'+e.index(),enemyId:e.enemyId(),rows:roll.rows,candidates:roll.candidates,questSources:table.questSources.slice()};});}
+        if(!this._arenaLootPlan){this._arenaLootPlan=$gameTroop.deadMembers().filter(function(e){return e.isAppeared();}).map(function(e){var table=ArenaLoot.tableForEnemy(e);if(!table)throw Error('Arena loot: tabela ausente para '+e.enemyId());var o=e._arenaEncounterOrigin,key=o&&originKey(o.id,o.areaId,o.generation),roll=key&&state().origins[key]?{rows:[],candidates:0}:MVLootRules.roll(table),plan={origin:key||'enemy/'+e.index(),enemyId:e.enemyId(),rows:roll.rows,candidates:roll.candidates,questSources:table.questSources.slice()};if(o){plan.receiptKey=key;plan.encounter={id:o.id,areaId:o.areaId,generation:o.generation};plan.exp=e.exp();}return plan;});}
         this._rewards={gold:0,items:[],exp:$gameTroop.expTotal()};
     };
     BattleManager.displayRewards=function(){}; // Summary follows native victory/level messages after receipt.

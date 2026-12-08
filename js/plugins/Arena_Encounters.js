@@ -1,5 +1,5 @@
 /*:
- * @plugindesc v0.3.0 Encontros visíveis, patrulha, perseguição/retorno e respawn condicionado.
+ * @plugindesc v0.4.0 Contatos simultâneos, patrulha, perseguição e respawn condicionado.
  * @author Codex
  * @help Após MV_EncounterRules, Arena_Dungeon, Arena_Loot e Arena_BattleMotion.
  * Configuração: data/ArenaEncounters.json e data/ArenaPursuit.json. Sem dependências externas.
@@ -16,7 +16,7 @@ var ArenaEncounters;
     DataManager.isDatabaseLoaded=function(){
         if(!databaseLoaded.apply(this,arguments))return false;
         var c=$arenaPursuit;
-        if(!c||c.schemaVersion!==1||c.metric!=='manhattan'||!Number.isInteger(c.decisionFrames)||c.decisionFrames<6||!Number.isInteger(c.pathNodeLimit)||c.pathNodeLimit<16||!c.encounters||!c.species)throw Error('Perseguição: contrato inválido em ArenaPursuit.json.');
+        if(!c||c.schemaVersion!==1||c.metric!=='manhattan'||!Number.isInteger(c.decisionFrames)||c.decisionFrames<6||!Number.isInteger(c.pathNodeLimit)||c.pathNodeLimit<16||!c.encounters||!c.species||!c.contactGrouping||typeof c.contactGrouping.enabled!=='boolean'||!Array.isArray(c.contactGrouping.exclusiveIds))throw Error('Perseguição/contatos: contrato inválido em ArenaPursuit.json.');
         Object.keys(c.species).forEach(function(id){var v=c.species[id];if(!$dataEnemies[id]||typeof v.enabled!=='boolean'||!Number.isInteger(v.detect)||v.detect<1||!Number.isInteger(v.abandon)||v.abandon<=v.detect||!Number.isInteger(v.speed)||v.speed<1||v.speed>5)throw Error('Perseguição: espécie '+id+' inválida em ArenaPursuit.json.');});
         return true;
     };
@@ -45,6 +45,7 @@ var ArenaEncounters;
             // Older saves contain168 serialized events. Append only the new IDs.
             var e=$gameMap.event(v.eventId);
             if(!e){e=new Game_Event(config().mapId,v.eventId);$gameMap._events[v.eventId]=e;}
+            if(!state(v).defeated&&ArenaLoot.encounterReceipt(v.id,config().areaId,state(v).generation))ArenaPersistence.setEnemy(v.id,config().areaId,v.questSpecific,true,state(v).generation);
             if(state(v).defeated)e.erase();
             else if(e._erased){e._erased=false;e.refresh();e.locate(v.origin[0],v.origin[1]);}
             if(!e._erased&&e.page()){var visual=config().mapVisuals[String(v.enemyId)];if(!visual||typeof visual.file!=='string')throw Error('Arena: caminhada de patrulha ausente.');e.setImage(visual.file,0);e.setWalkAnime(true);e.setStepAnime(false);}
@@ -99,26 +100,69 @@ var ArenaEncounters;
         if(route.direction)e.moveStraight(route.direction);
         return true;
     }
+    var contactActor=null;
+    function contact(v,source){
+        var e=v&&$gameMap.event(v.eventId);
+        if(!e||!e.page()||e._erased||e.isThrough()||!e.isNormalPriority()||e.isJumping()||state(v).defeated||$gamePlayer.isThrough())return false;
+        var dx=$gamePlayer.x-e.x,dy=$gamePlayer.y-e.y;
+        if(Math.abs(dx)+Math.abs(dy)!==1)return false;
+        var d=dx>0?6:dx<0?4:dy>0?2:8;
+        if(source==='player')return $gamePlayer.isMapPassable($gamePlayer.x,$gamePlayer.y,10-d)&&!$gameMap.eventsXyNt(e.x,e.y).some(function(o){return o!==e&&o.isNormalPriority();});
+        return e.isMapPassable(e.x,e.y,d)&&!e.isCollidedWithEvents($gamePlayer.x,$gamePlayer.y)&&!e.isCollidedWithVehicles($gamePlayer.x,$gamePlayer.y);
+    }
+    function exclusive(v){
+        var t=$dataTroops[v.troopId];
+        if(!t||t.members.length!==1||t.members[0].enemyId!==v.enemyId||t.members[0].hidden)throw Error('Contatos: tropa incompatível com origem '+v.id);
+        return !$arenaPursuit.contactGrouping.enabled||$arenaPursuit.contactGrouping.exclusiveIds.indexOf(v.id)>=0||t.pages.some(function(p){return p.list.some(function(c){return c.code!==0;});});
+    }
+    function queue(id,source){
+        if(!config()||busy())return false;
+        var c=config(),v=c.entries.filter(function(v){return v.id===id;})[0];if(!v)return false;
+        if(!state(v))ensure(c);source=source||'enemy';if(!contact(v,source))return false;
+        var pending=$gameTemp._arenaEncounterContacts;
+        if(!pending||pending.mapId!==c.mapId||pending.areaId!==c.areaId)pending=$gameTemp._arenaEncounterContacts={mapId:c.mapId,areaId:c.areaId,contacts:[],step:$gamePlayer.isMoving(),position:[$gamePlayer.x,$gamePlayer.y]};
+        if(!pending.contacts.some(function(v){return v.id===id;}))pending.contacts.push({id:id,source:source});
+        return true;
+    }
+    function flush(){
+        var pending=$gameTemp._arenaEncounterContacts;
+        if(!pending)return false;
+        if(busy()||$gameMap.isEventRunning()||$gameMap.events().some(function(e){return e.isStarting()&&!spec(e);})||!config()||pending.mapId!==$gameMap.mapId()||pending.areaId!==config().areaId){$gameTemp._arenaEncounterContacts=null;return false;}
+        // Finish only the player step already in progress. While stationary the
+        // window is exactly one updateMain cycle; no proximity/time recruitment.
+        if(pending.step&&$gamePlayer.isMoving()&&$gamePlayer.pos(pending.position[0],pending.position[1]))return false;
+        $gameTemp._arenaEncounterContacts=null;
+        var c=config(),valid=pending.contacts.map(function(r){var v=c.entries.filter(function(v){return v.id===r.id;})[0];return v&&contact(v,r.source)?Object.assign({},v,{exclusive:exclusive(v),generation:state(v).generation}):null;}).filter(Boolean);
+        var participants=MVEncounterRules.contactGroup(valid).map(function(v){return Object.freeze({id:v.id,eventId:v.eventId,enemyId:v.enemyId,troopId:v.troopId,areaId:c.areaId,generation:v.generation,questSpecific:v.questSpecific,exclusive:v.exclusive});});
+        if(!participants.length)return false;Object.freeze(participants);
+        participants.forEach(function(v){if(!$arenaBattle.enemies[v.enemyId]||!$arenaBattleMotion.enemies[v.enemyId])throw Error('Contatos: perfil de batalha ausente para '+v.id);});
+        $gameTemp._arenaEncounterLock={id:participants[0].id,participants:participants};
+        $gameTemp._arenaEncounterFormation=participants;
+        try{BattleManager.setup(participants[0].troopId,false,false);}finally{$gameTemp._arenaEncounterFormation=null;}
+        BattleManager.setEventCallback(function(result){
+            if(result===0&&$gameTroop.isAllDead()&&!$gameParty.isAllDead())participants.forEach(function(v){
+                ArenaPersistence.setEnemy(v.id,v.areaId,v.questSpecific,true,v.generation);
+                var e=$gameMap.event(v.eventId);if(e)e.erase();
+            });
+        });
+        $gameTemp.clearDestination();$gamePlayer.makeEncounterCount();SceneManager.push(Scene_Battle);return true;
+    }
+    // Native troop setup/unique names/actions are retained. The database and
+    // authored troop pages remain untouched; scripted troops stay exclusive.
+    var troopData=Game_Troop.prototype.troop,troopSetup=Game_Troop.prototype.setup;
+    Game_Troop.prototype.troop=function(){return this._arenaRuntimeTroop||troopData.apply(this,arguments);};
+    Game_Troop.prototype.setup=function(troopId){
+        var group=$gameTemp._arenaEncounterFormation;this._arenaRuntimeTroop=null;
+        if(group&&!group[0].exclusive)this._arenaRuntimeTroop={id:troopId,name:'Contatos simultâneos',members:group.map(function(v){return{enemyId:v.enemyId,x:650,y:380,hidden:false};}),pages:[]};
+        troopSetup.apply(this,arguments);
+        if(group)this.members().forEach(function(e,i){e._arenaEncounterOrigin=group[i];});
+    };
     ArenaEncounters={
         configuration:configuration,
         pursuitOptions:function(id){var v=entries().filter(function(v){return v.id===id;})[0];return v?pursuit(v):null;},
         currentConfiguration:function(){var c=config();return c?{ok:true,config:c}:{ok:false,code:'unknown_map'};},
-        start:function(id) {
-            if(!config() || $gameMap.mapId()!==config().mapId || busy())return false;
-            var c=config(),v=entries().filter(function(v){return v.id===id;})[0];if(!v)return false;
-            ensure();var e=$gameMap.event(v.eventId);
-            if(!e || !e.page() || e._erased || state(v).defeated || $gameMap.distance(e.x,e.y,$gamePlayer.x,$gamePlayer.y)>1)return false;
-            $gameTemp._arenaEncounterLock={id:id};
-            BattleManager.setup(v.troopId,false,false);
-            BattleManager.setEventCallback(function(result){
-                if(result===0 && $gameTroop.isAllDead()){
-                    ArenaPersistence.setEnemy(v.id,c.areaId,v.questSpecific,true,state(v).generation);
-                    e.erase();
-                }
-                // Keep the transition locked until the map actually resumes.
-            });
-            $gamePlayer.makeEncounterCount();SceneManager.push(Scene_Battle);return true;
-        },
+        start:queue,
+        flushContacts:flush,
         completeArea:function(areaId) { var r=configuration(areaId);if(!r.ok)return false;var a=area(r.config);a.completed=true;storeArea(a,r.config); },
         onExit:function(areaId) {
             var r=configuration(areaId);if(!r.ok)return false;var c=r.config;
@@ -144,7 +188,15 @@ var ArenaEncounters;
         loaded.apply(this,arguments);
     };
     var start=Scene_Map.prototype.start;
-    Scene_Map.prototype.start=function(){start.apply(this,arguments);$gameTemp._arenaEncounterLock=null;sync();};
+    Scene_Map.prototype.start=function(){start.apply(this,arguments);$gameTemp._arenaEncounterLock=null;$gameTemp._arenaEncounterContacts=null;sync();};
+    var updateMain=Scene_Map.prototype.updateMain;
+    Scene_Map.prototype.updateMain=function(){updateMain.apply(this,arguments);flush();};
+    var eventStart=Game_Event.prototype.start;
+    Game_Event.prototype.start=function(){var v=spec(this);return v?queue(v.id,contactActor?'player':'enemy'):eventStart.apply(this,arguments);};
+    var playerEvent=Game_Player.prototype.startMapEvent;
+    Game_Player.prototype.startMapEvent=function(){var previous=contactActor;contactActor=true;try{return playerEvent.apply(this,arguments);}finally{contactActor=previous;}};
+    var canMove=Game_Player.prototype.canMove;
+    Game_Player.prototype.canMove=function(){return !$gameTemp._arenaEncounterContacts&&canMove.apply(this,arguments);};
     var transfer=Game_Player.prototype.performTransfer;
     Game_Player.prototype.performTransfer=function(){
         if(config() && this.isTransferring() && $gameMap.mapId()===config().mapId && this._newMapId!==config().mapId)ArenaEncounters.onExit(config().areaId);
