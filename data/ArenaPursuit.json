@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "metric": "manhattan",
+  "decisionFrames": 12,
+  "pathNodeLimit": 512,
+  "species": {
+    "1": {
+      "name": "Rato",
+      "enabled": true,
+      "detect": 5,
+      "abandon": 10,
+      "speed": 4
+    },
+    "2": {
+      "name": "Goblin",
+      "enabled": true,
+      "detect": 5,
+      "abandon": 10,
+      "speed": 4
+    },
+    "3": {
+      "name": "Homem-lagarto",
+      "enabled": true,
+      "detect": 5,
+      "abandon": 10,
+      "speed": 4
+    },
+    "4": {
+      "name": "Esqueleto",
+      "enabled": true,
+      "detect": 5,
+      "abandon": 10,
+      "speed": 4
+    },
+    "5": {
+      "name": "Ghoul",
+      "enabled": true,
+      "detect": 5,
+      "abandon": 10,
+      "speed": 4
+    },
+    "6": {
+      "name": "Lobo",
+      "enabled": true,
+      "detect": 5,
+      "abandon": 10,
+      "speed": 4
+    },
+    "7": {
+      "name": "Orc",
+      "enabled": true,
+      "detect": 5,
+      "abandon": 10,
+      "speed": 4
+    },
+    "8": {
+      "name": "Minotauro",
+      "enabled": true,
+      "detect": 5,
+      "abandon": 10,
+      "speed": 4
+    },
+    "9": {
+      "name": "Aranha",
+      "enabled": true,
+      "detect": 5,
+      "abandon": 10,
+      "speed": 4
+    },
+    "10": {
+      "name": "Hell Hound",
+      "enabled": true,
+      "detect": 5,
+      "abandon": 10,
+      "speed": 4
+    },
+    "11": {
+      "name": "Fantasma",
+      "enabled": true,
+      "detect": 5,
+      "abandon": 10,
+      "speed": 4
+    },
+    "12": {
+      "name": "Lobo da Neve",
+      "enabled": true,
+      "detect": 5,
+      "abandon": 10,
+      "speed": 4
+    },
+    "13": {
+      "name": "Golem de Gelo",
+      "enabled": true,
+      "detect": 5,
+      "abandon": 10,
+      "speed": 4
+    },
+    "14": {
+      "name": "Warrior",
+      "enabled": true,
+      "detect": 5,
+      "abandon": 10,
+      "speed": 4
+    },
+    "15": {
+      "name": "Wraith",
+      "enabled": true,
+      "detect": 5,
+      "abandon": 10,
+      "speed": 4
+    },
+    "16": {
+      "name": "Zumbi",
+      "enabled": true,
+      "detect": 5,
+      "abandon": 10,
+      "speed": 4
+    },
+    "17": {
+      "name": "Troll",
+      "enabled": true,
+      "detect": 5,
+      "abandon": 10,
+      "speed": 4
+    },
+    "18": {
+      "name": "Golem de Ferro",
+      "enabled": true,
+      "detect": 5,
+      "abandon": 10,
+      "speed": 4
+    }
+  },
+  "encounters": {
+    "stonekeep.island.ghoul.01": {
+      "fixed": true,
+      "reason": "Circuito terrestre da ilha de Stonekeep preservado."
+    },
+    "stonekeep.island.ghoul.02": {
+      "fixed": true,
+      "reason": "Circuito terrestre da ilha de Stonekeep preservado."
+    },
+    "stonekeep.island.ghoul.03": {
+      "fixed": true,
+      "reason": "Circuito terrestre da ilha de Stonekeep preservado."
+    },
+    "stonekeep.island.ghoul.04": {
+      "fixed": true,
+      "reason": "Circuito terrestre da ilha de Stonekeep preservado."
+    },
+    "stonekeep.island.ghoul.05": {
+      "fixed": true,
+      "reason": "Circuito terrestre da ilha de Stonekeep preservado."
+    },
+    "stonekeep.island.ghoul.06": {
+      "fixed": true,
+      "reason": "Circuito terrestre da ilha de Stonekeep preservado."
+    },
+    "fang.2.enemy.mif84.61": {
+      "fixed": true,
+      "reason": "Guardiões da ilha de lava: preservar circuito e não entrar na travessia protegida do jogador."
+    },
+    "fang.2.enemy.mif87.61": {
+      "fixed": true,
+      "reason": "Guardiões da ilha de lava: preservar circuito e não entrar na travessia protegida do jogador."
+    }
+  }
+}
