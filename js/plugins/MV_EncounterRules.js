@@ -7,6 +7,25 @@
 var MVEncounterRules = (function() {
     'use strict';
     return {
+        // Four-neighbour grid: the same metric for detection and hysteresis.
+        distance: function(x,y,tx,ty) { return Math.abs(x-tx)+Math.abs(y-ty); },
+        pursuitMode: function(mode,distance,visible,home,options) {
+            if(mode==='return')return home?'patrol':'return';
+            if(mode==='chase')return distance>=options.abandon?'return':'chase';
+            return distance<=options.detect&&visible?'chase':home?'patrol':'return';
+        },
+        // Bounded BFS, evaluated on decision ticks, never once per frame.
+        route: function(x,y,goal,step,limit,continuation) {
+            var q=continuation?continuation.q:[{x:x,y:y,first:0}],seen=continuation?continuation.seen:{},start=continuation?continuation.at:0;seen[x+','+y]=true;
+            for(var at=start;at<q.length&&at<start+limit;at++){
+                var p=q[at];if(goal(p.x,p.y))return {direction:p.first,nodes:at-start+1,found:true};
+                var dirs=[2,4,6,8];for(var i=0;i<dirs.length;i++){
+                    var d=dirs[i],nx=p.x+(d===6?1:d===4?-1:0),ny=p.y+(d===2?1:d===8?-1:0),key=nx+','+ny;
+                    if(!seen[key]&&step(p.x,p.y,d)){seen[key]=true;q.push({x:nx,y:ny,first:p.first||d});}
+                }
+            }
+            return {direction:0,nodes:at-start,found:false,continuation:at<q.length?{q:q,seen:seen,at:at}:null};
+        },
         directions: function(tick) {
             var d = [2, 6, 8, 4], offset = Math.floor(tick / 4) % 4;
             return d.slice(offset).concat(d.slice(0, offset));
