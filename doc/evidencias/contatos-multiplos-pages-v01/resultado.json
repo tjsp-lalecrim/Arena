@@ -1,0 +1,39 @@
+{
+  "url": "https://tjsp-lalecrim.github.io/Arena/",
+  "sourceCommit": "3dc929fb6ace496766d66343978856cf783094c6",
+  "workflow": "https://github.com/tjsp-lalecrim/Arena/actions/runs/48187747408",
+  "infraCommit": "740621ba3d042f38c3e306d38bf17c79105abf6a",
+  "manifestSha256": "fd445faa1c55f48770e9a992553db107d77d604f0c0fed53f315b8a0625deb73",
+  "namespace": "arena:m01:save-v1",
+  "runtimeFiles": 513,
+  "totalBytes": 63107971,
+  "browser": "158.0.8127.108",
+  "status": {
+    "debug": false,
+    "title": [
+      "newGame",
+      "continue",
+      "options"
+    ],
+    "namespace": "arena:m01:save-v1",
+    "metric": "manhattan",
+    "species": 18,
+    "grouping": true,
+    "formation": 2,
+    "groupAPI": true,
+    "groupRule": [
+      "a",
+      "b"
+    ],
+    "pureReturn": "return",
+    "localKeys": []
+  },
+  "errors": [],
+  "retries": [],
+  "checks": [
+    "All public file sizes/SHA-256 and fixed manifest/source match",
+    "Clean isolated Chrome boots with grouped-contact module, origin receipts and dynamic formation loaded; same public origin/save namespace",
+    "Player profile debug disabled; NPC assets and prepared M03 resources included in runtime allowlist"
+  ],
+  "limits": "Publication validation only. Native contact formation, targets, origin receipts, victory/defeat, saves, respawn, legacy loot and New Game pursuit/campaign evidence reused from contatos-multiplos-v01. Owner manual grouped-battle evaluation pending; no release or personal storage access."
+}
