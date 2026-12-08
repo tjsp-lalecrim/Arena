@@ -1,0 +1,32 @@
+{
+  "url": "https://tjsp-lalecrim.github.io/Arena/",
+  "sourceCommit": "c13ff2db1619829c781a9da2f5ece35cb046250f",
+  "workflow": "https://github.com/tjsp-lalecrim/Arena/actions/runs/48060836516",
+  "infraCommit": "1c5af85a1f42f29e8866870a6e5b0d8fca0e3273",
+  "manifestSha256": "4b06afd7dd41e3ae52a81462bc6366deb7c0d11d5b03e9830035cbff12a7a865",
+  "namespace": "arena:m01:save-v1",
+  "runtimeFiles": 513,
+  "totalBytes": 63099307,
+  "browser": "158.0.8127.108",
+  "status": {
+    "debug": false,
+    "title": [
+      "newGame",
+      "continue",
+      "options"
+    ],
+    "namespace": "arena:m01:save-v1",
+    "metric": "manhattan",
+    "species": 18,
+    "pureReturn": "return",
+    "localKeys": []
+  },
+  "errors": [],
+  "retries": [],
+  "checks": [
+    "All public file sizes/SHA-256 and fixed manifest/source match",
+    "Clean isolated Chrome boots with pursuit module/data loaded; same public origin/save namespace",
+    "Player profile debug disabled; NPC assets and prepared M03 resources included in runtime allowlist"
+  ],
+  "limits": "Publication validation only. Campaign pursuit, native door/contact/save and civilian movement evidence reused from local perseguiçao-v01. Owner manual/visual evaluation pending; no MQ03 activation, release or personal storage access."
+}
