@@ -1,0 +1,18 @@
+{
+  "platform": "win32",
+  "sourceCommit": "c13ff2db1619829c781a9da2f5ece35cb046250f",
+  "testVersion": "m01-rc1",
+  "namespace": "arena:m01:save-v1",
+  "runtimeFiles": 513,
+  "totalBytes": 63099307,
+  "manifestSha256": "4b06afd7dd41e3ae52a81462bc6366deb7c0d11d5b03e9830035cbff12a7a865",
+  "checks": [
+    "exact inventory; runtime paths only; no symlinks/saves/references",
+    "SHA-256/size of every file",
+    "path capitalization/collisions; HTML/CSS relative resources",
+    "canonical plugins registry, referenced plugin files, stable namespace"
+  ],
+  "builds": 2,
+  "recipe": "Own selected checkout, LF as Linux; no normalization",
+  "limits": "Local validation on Windows; workflow must reproduce and validate on Linux before publication."
+}
