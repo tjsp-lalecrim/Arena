@@ -247,5 +247,11 @@
     "testVersion": "m01-rc1",
     "manifestSha256": "fd6ec53580f7ce1bafb2d48eebd6d6cda7490b4acac0f50bccc84ea94e790713",
     "crlfFiles": []
+  },
+  {
+    "sourceCommit": "77bb304557bcdc54d85d793835157ca2b5f6f5f0",
+    "testVersion": "m01-rc1",
+    "manifestSha256": "ea398d142da7b6e421f3c1e2f19fd52fbe6943045f01968565da6e61248d2a29",
+    "crlfFiles": []
   }
 ]
