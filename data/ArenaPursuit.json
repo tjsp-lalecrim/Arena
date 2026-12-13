@@ -169,6 +169,6 @@
     "enabled": true,
     "formationMs": 200,
     "exclusiveIds": [],
-    "radiusTiles": 2
+    "radiusTiles": 4
   }
 }
