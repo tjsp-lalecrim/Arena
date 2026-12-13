@@ -1,0 +1,909 @@
+{
+  "browser": "159.0.8154.58",
+  "formationMs": 200,
+  "radiusTiles": 2,
+  "cases": [
+    {
+      "mode": "single",
+      "pending": {
+        "first": 3,
+        "contacts": [
+          {
+            "id": "imperial.enemy.01",
+            "source": "enemy"
+          }
+        ],
+        "duration": 200,
+        "radius": 2
+      },
+      "ids": [
+        "imperial.enemy.01"
+      ],
+      "transitions": [
+        {
+          "tick": 15,
+          "ids": [
+            "imperial.enemy.01"
+          ]
+        }
+      ],
+      "names": [
+        "Rato"
+      ],
+      "layouts": [
+        null
+      ],
+      "panels": [
+        {
+          "id": 0,
+          "x": 576,
+          "y": 226,
+          "width": 148,
+          "height": 52
+        }
+      ],
+      "limit": {
+        "left": 391.68,
+        "right": 804,
+        "top": 96,
+        "bottom": 412
+      }
+    },
+    {
+      "mode": "two",
+      "pending": {
+        "first": 1,
+        "contacts": [
+          {
+            "id": "imperial.enemy.01",
+            "source": "enemy"
+          },
+          {
+            "id": "imperial.enemy.02",
+            "source": "nearby"
+          }
+        ],
+        "duration": 200,
+        "radius": 2
+      },
+      "ids": [
+        "imperial.enemy.01",
+        "imperial.enemy.02"
+      ],
+      "transitions": [
+        {
+          "tick": 13,
+          "ids": [
+            "imperial.enemy.01",
+            "imperial.enemy.02"
+          ]
+        }
+      ],
+      "names": [
+        "Rato A",
+        "Rato B"
+      ],
+      "layouts": [
+        {
+          "x": 664.5600000000001,
+          "y": 380,
+          "scale": 1,
+          "panelX": 604.5600000000001,
+          "panelY": 253,
+          "panelWidth": 116,
+          "bounds": {
+            "left": 606.5600000000001,
+            "right": 718.5600000000001,
+            "top": 313,
+            "bottom": 380
+          }
+        },
+        {
+          "x": 535.12,
+          "y": 380,
+          "scale": 1,
+          "panelX": 475.12,
+          "panelY": 253,
+          "panelWidth": 116,
+          "bounds": {
+            "left": 477.12,
+            "right": 589.12,
+            "top": 313,
+            "bottom": 380
+          }
+        }
+      ],
+      "panels": [
+        {
+          "id": 1,
+          "x": 604.5600000000001,
+          "y": 253,
+          "width": 116,
+          "height": 52
+        },
+        {
+          "id": 0,
+          "x": 475.12,
+          "y": 253,
+          "width": 116,
+          "height": 52
+        }
+      ],
+      "limit": {
+        "left": 391.68,
+        "right": 804,
+        "top": 96,
+        "bottom": 412
+      }
+    },
+    {
+      "mode": "three",
+      "pending": {
+        "first": 2,
+        "contacts": [
+          {
+            "id": "imperial.enemy.01",
+            "source": "enemy"
+          },
+          {
+            "id": "imperial.enemy.02",
+            "source": "nearby"
+          },
+          {
+            "id": "imperial.enemy.04",
+            "source": "nearby"
+          }
+        ],
+        "duration": 200,
+        "radius": 2
+      },
+      "ids": [
+        "imperial.enemy.01",
+        "imperial.enemy.02",
+        "imperial.enemy.04"
+      ],
+      "transitions": [
+        {
+          "tick": 14,
+          "ids": [
+            "imperial.enemy.01",
+            "imperial.enemy.02",
+            "imperial.enemy.04"
+          ]
+        }
+      ],
+      "names": [
+        "Rato A",
+        "Rato B",
+        "Goblin"
+      ],
+      "layouts": [
+        {
+          "x": 585.34,
+          "y": 380,
+          "scale": 1,
+          "panelX": 525.34,
+          "panelY": 253,
+          "panelWidth": 116,
+          "bounds": {
+            "left": 527.34,
+            "right": 639.34,
+            "top": 313,
+            "bottom": 380
+          }
+        },
+        {
+          "x": 455.9,
+          "y": 380,
+          "scale": 1,
+          "panelX": 395.9,
+          "panelY": 253,
+          "panelWidth": 116,
+          "bounds": {
+            "left": 397.9,
+            "right": 509.9,
+            "top": 313,
+            "bottom": 380
+          }
+        },
+        {
+          "x": 726.7800000000001,
+          "y": 380,
+          "scale": 1,
+          "panelX": 654.7800000000001,
+          "panelY": 243,
+          "panelWidth": 145,
+          "bounds": {
+            "left": 654.7800000000001,
+            "right": 799.7800000000001,
+            "top": 303,
+            "bottom": 380
+          }
+        }
+      ],
+      "panels": [
+        {
+          "id": 1,
+          "x": 525.34,
+          "y": 253,
+          "width": 116,
+          "height": 52
+        },
+        {
+          "id": 0,
+          "x": 395.9,
+          "y": 253,
+          "width": 116,
+          "height": 52
+        },
+        {
+          "id": 2,
+          "x": 654.7800000000001,
+          "y": 243,
+          "width": 145,
+          "height": 52
+        }
+      ],
+      "limit": {
+        "left": 391.68,
+        "right": 804,
+        "top": 96,
+        "bottom": 412
+      },
+      "saveReceiptCount": 3
+    },
+    {
+      "mode": "chain",
+      "pending": {
+        "first": 4,
+        "contacts": [
+          {
+            "id": "imperial.enemy.01",
+            "source": "enemy"
+          },
+          {
+            "id": "imperial.enemy.02",
+            "source": "nearby"
+          }
+        ],
+        "duration": 200,
+        "radius": 2
+      },
+      "ids": [
+        "imperial.enemy.01",
+        "imperial.enemy.02"
+      ],
+      "transitions": [
+        {
+          "tick": 16,
+          "ids": [
+            "imperial.enemy.01",
+            "imperial.enemy.02"
+          ]
+        }
+      ],
+      "names": [
+        "Rato A",
+        "Rato B"
+      ],
+      "layouts": [
+        {
+          "x": 664.5600000000001,
+          "y": 380,
+          "scale": 1,
+          "panelX": 604.5600000000001,
+          "panelY": 253,
+          "panelWidth": 116,
+          "bounds": {
+            "left": 606.5600000000001,
+            "right": 718.5600000000001,
+            "top": 313,
+            "bottom": 380
+          }
+        },
+        {
+          "x": 535.12,
+          "y": 380,
+          "scale": 1,
+          "panelX": 475.12,
+          "panelY": 253,
+          "panelWidth": 116,
+          "bounds": {
+            "left": 477.12,
+            "right": 589.12,
+            "top": 313,
+            "bottom": 380
+          }
+        }
+      ],
+      "panels": [
+        {
+          "id": 1,
+          "x": 604.5600000000001,
+          "y": 253,
+          "width": 116,
+          "height": 52
+        },
+        {
+          "id": 0,
+          "x": 475.12,
+          "y": 253,
+          "width": 116,
+          "height": 52
+        }
+      ],
+      "limit": {
+        "left": 391.68,
+        "right": 804,
+        "top": 96,
+        "bottom": 412
+      }
+    },
+    {
+      "mode": "idle",
+      "pending": {
+        "first": 2,
+        "contacts": [
+          {
+            "id": "imperial.enemy.01",
+            "source": "enemy"
+          }
+        ],
+        "duration": 200,
+        "radius": 2
+      },
+      "ids": [
+        "imperial.enemy.01"
+      ],
+      "transitions": [
+        {
+          "tick": 14,
+          "ids": [
+            "imperial.enemy.01"
+          ]
+        }
+      ],
+      "names": [
+        "Rato"
+      ],
+      "layouts": [
+        null
+      ],
+      "panels": [
+        {
+          "id": 0,
+          "x": 576,
+          "y": 226,
+          "width": 148,
+          "height": 52
+        }
+      ],
+      "limit": {
+        "left": 391.68,
+        "right": 804,
+        "top": 96,
+        "bottom": 412
+      }
+    },
+    {
+      "mode": "blocked",
+      "pending": {
+        "first": 3,
+        "contacts": [
+          {
+            "id": "imperial.enemy.01",
+            "source": "enemy"
+          }
+        ],
+        "duration": 200,
+        "radius": 2
+      },
+      "ids": [
+        "imperial.enemy.01"
+      ],
+      "transitions": [
+        {
+          "tick": 15,
+          "ids": [
+            "imperial.enemy.01"
+          ]
+        }
+      ],
+      "names": [
+        "Rato"
+      ],
+      "layouts": [
+        null
+      ],
+      "panels": [
+        {
+          "id": 0,
+          "x": 576,
+          "y": 226,
+          "width": 148,
+          "height": 52
+        }
+      ],
+      "limit": {
+        "left": 391.68,
+        "right": 804,
+        "top": 96,
+        "bottom": 412
+      }
+    },
+    {
+      "mode": "prune",
+      "pending": {
+        "first": 1,
+        "contacts": [
+          {
+            "id": "imperial.enemy.01",
+            "source": "enemy"
+          },
+          {
+            "id": "imperial.enemy.02",
+            "source": "nearby"
+          },
+          {
+            "id": "imperial.enemy.04",
+            "source": "nearby"
+          }
+        ],
+        "duration": 200,
+        "radius": 2
+      },
+      "ids": [
+        "imperial.enemy.01"
+      ],
+      "transitions": [
+        {
+          "tick": 13,
+          "ids": [
+            "imperial.enemy.01"
+          ]
+        }
+      ],
+      "names": [
+        "Rato"
+      ],
+      "layouts": [
+        null
+      ],
+      "panels": [
+        {
+          "id": 0,
+          "x": 576,
+          "y": 226,
+          "width": 148,
+          "height": 52
+        }
+      ],
+      "limit": {
+        "left": 391.68,
+        "right": 804,
+        "top": 96,
+        "bottom": 412
+      }
+    },
+    {
+      "mode": "leave",
+      "pending": {
+        "first": 2,
+        "contacts": [
+          {
+            "id": "imperial.enemy.01",
+            "source": "enemy"
+          },
+          {
+            "id": "imperial.enemy.02",
+            "source": "nearby"
+          }
+        ],
+        "duration": 200,
+        "radius": 2
+      },
+      "ids": [
+        "imperial.enemy.01"
+      ],
+      "transitions": [
+        {
+          "tick": 14,
+          "ids": [
+            "imperial.enemy.01"
+          ]
+        }
+      ],
+      "names": [
+        "Rato"
+      ],
+      "layouts": [
+        null
+      ],
+      "panels": [
+        {
+          "id": 0,
+          "x": 576,
+          "y": 226,
+          "width": 148,
+          "height": 52
+        }
+      ],
+      "limit": {
+        "left": 391.68,
+        "right": 804,
+        "top": 96,
+        "bottom": 412
+      }
+    },
+    {
+      "mode": "contact",
+      "pending": {
+        "first": 1,
+        "contacts": [
+          {
+            "id": "imperial.enemy.01",
+            "source": "enemy"
+          }
+        ],
+        "duration": 200,
+        "radius": 2
+      },
+      "ids": [
+        "imperial.enemy.01",
+        "imperial.enemy.02"
+      ],
+      "transitions": [
+        {
+          "tick": 13,
+          "ids": [
+            "imperial.enemy.01",
+            "imperial.enemy.02"
+          ]
+        }
+      ],
+      "names": [
+        "Rato A",
+        "Rato B"
+      ],
+      "layouts": [
+        {
+          "x": 664.5600000000001,
+          "y": 380,
+          "scale": 1,
+          "panelX": 604.5600000000001,
+          "panelY": 253,
+          "panelWidth": 116,
+          "bounds": {
+            "left": 606.5600000000001,
+            "right": 718.5600000000001,
+            "top": 313,
+            "bottom": 380
+          }
+        },
+        {
+          "x": 535.12,
+          "y": 380,
+          "scale": 1,
+          "panelX": 475.12,
+          "panelY": 253,
+          "panelWidth": 116,
+          "bounds": {
+            "left": 477.12,
+            "right": 589.12,
+            "top": 313,
+            "bottom": 380
+          }
+        }
+      ],
+      "panels": [
+        {
+          "id": 1,
+          "x": 604.5600000000001,
+          "y": 253,
+          "width": 116,
+          "height": 52
+        },
+        {
+          "id": 0,
+          "x": 475.12,
+          "y": 253,
+          "width": 116,
+          "height": 52
+        }
+      ],
+      "limit": {
+        "left": 391.68,
+        "right": 804,
+        "top": 96,
+        "bottom": 412
+      }
+    },
+    {
+      "mode": "exclusive",
+      "pending": {
+        "first": 1,
+        "contacts": [
+          {
+            "id": "imperial.enemy.01",
+            "source": "enemy"
+          }
+        ],
+        "duration": 0,
+        "radius": 2
+      },
+      "ids": [
+        "imperial.enemy.01"
+      ],
+      "transitions": [
+        {
+          "tick": 2,
+          "ids": [
+            "imperial.enemy.01"
+          ]
+        }
+      ],
+      "names": [
+        "Rato"
+      ],
+      "layouts": [
+        null
+      ],
+      "panels": [
+        {
+          "id": 0,
+          "x": 576,
+          "y": 226,
+          "width": 148,
+          "height": 52
+        }
+      ],
+      "limit": {
+        "left": 391.68,
+        "right": 804,
+        "top": 96,
+        "bottom": 412
+      }
+    },
+    {
+      "mode": "native wall flags within radius",
+      "wall": {
+        "source": [
+          3,
+          3
+        ],
+        "target": [
+          124,
+          73
+        ],
+        "scope": "Existing solid tile stack copied only in isolated RAM; no disk geometry change",
+        "contacts": [
+          {
+            "id": "imperial.enemy.01",
+            "source": "enemy"
+          }
+        ]
+      },
+      "ids": [
+        "imperial.enemy.01"
+      ],
+      "transitions": [
+        {
+          "tick": 14,
+          "ids": [
+            "imperial.enemy.01"
+          ]
+        }
+      ],
+      "names": [
+        "Rato"
+      ],
+      "layouts": [
+        null
+      ],
+      "panels": [
+        {
+          "id": 0,
+          "x": 576,
+          "y": 226,
+          "width": 148,
+          "height": 52
+        }
+      ],
+      "limit": {
+        "left": 391.68,
+        "right": 804,
+        "top": 96,
+        "bottom": 412
+      }
+    },
+    {
+      "mode": "native door closed",
+      "door": {
+        "open": false,
+        "radius": 4,
+        "contacts": [
+          {
+            "id": "imperial.enemy.01",
+            "source": "enemy"
+          }
+        ]
+      },
+      "ids": [
+        "imperial.enemy.01"
+      ],
+      "transitions": [
+        {
+          "tick": 13,
+          "ids": [
+            "imperial.enemy.01"
+          ]
+        }
+      ],
+      "names": [
+        "Rato"
+      ],
+      "layouts": [
+        null
+      ],
+      "panels": [
+        {
+          "id": 0,
+          "x": 576,
+          "y": 226,
+          "width": 148,
+          "height": 52
+        }
+      ],
+      "limit": {
+        "left": 391.68,
+        "right": 804,
+        "top": 96,
+        "bottom": 412
+      }
+    },
+    {
+      "mode": "native door open",
+      "door": {
+        "open": true,
+        "radius": 4,
+        "contacts": [
+          {
+            "id": "imperial.enemy.01",
+            "source": "enemy"
+          },
+          {
+            "id": "imperial.enemy.02",
+            "source": "nearby"
+          }
+        ]
+      },
+      "ids": [
+        "imperial.enemy.01",
+        "imperial.enemy.02"
+      ],
+      "transitions": [
+        {
+          "tick": 14,
+          "ids": [
+            "imperial.enemy.01",
+            "imperial.enemy.02"
+          ]
+        }
+      ],
+      "names": [
+        "Rato A",
+        "Rato B"
+      ],
+      "layouts": [
+        {
+          "x": 664.5600000000001,
+          "y": 380,
+          "scale": 1,
+          "panelX": 604.5600000000001,
+          "panelY": 253,
+          "panelWidth": 116,
+          "bounds": {
+            "left": 606.5600000000001,
+            "right": 718.5600000000001,
+            "top": 313,
+            "bottom": 380
+          }
+        },
+        {
+          "x": 535.12,
+          "y": 380,
+          "scale": 1,
+          "panelX": 475.12,
+          "panelY": 253,
+          "panelWidth": 116,
+          "bounds": {
+            "left": 477.12,
+            "right": 589.12,
+            "top": 313,
+            "bottom": 380
+          }
+        }
+      ],
+      "panels": [
+        {
+          "id": 1,
+          "x": 604.5600000000001,
+          "y": 253,
+          "width": 116,
+          "height": 52
+        },
+        {
+          "id": 0,
+          "x": 475.12,
+          "y": 253,
+          "width": 116,
+          "height": 52
+        }
+      ],
+      "limit": {
+        "left": 391.68,
+        "right": 804,
+        "top": 96,
+        "bottom": 412
+      }
+    },
+    {
+      "mode": "native shore excludes land pursuer",
+      "shore": {
+        "player": [
+          42,
+          12
+        ],
+        "first": [
+          41,
+          12
+        ],
+        "candidate": [
+          40,
+          12
+        ],
+        "d": 4,
+        "contacts": [
+          {
+            "id": "imperial.enemy.01",
+            "source": "player"
+          }
+        ]
+      },
+      "ids": [
+        "imperial.enemy.01"
+      ],
+      "transitions": [
+        {
+          "tick": 14,
+          "ids": [
+            "imperial.enemy.01"
+          ]
+        }
+      ],
+      "names": [
+        "Rato"
+      ],
+      "layouts": [
+        null
+      ],
+      "panels": [
+        {
+          "id": 0,
+          "x": 576,
+          "y": 226,
+          "width": 148,
+          "height": 52
+        }
+      ],
+      "limit": {
+        "left": 391.68,
+        "right": 804,
+        "top": 96,
+        "bottom": 412
+      }
+    }
+  ],
+  "errors": [],
+  "limits": "Isolated RAM fixture positions, native collision/contact/troop/selector and Save19/F5/load. HP0 settlement fixture, no balance approval, distribution or personal-save changes. Full original campaign approach recorded separately."
+}
