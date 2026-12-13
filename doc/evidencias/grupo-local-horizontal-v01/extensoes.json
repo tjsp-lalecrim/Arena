@@ -1,0 +1,203 @@
+{
+  "method": "Union of nonzero alpha bounds across all authored enemy motion frames, mirrored around cell centre and relative to ground. Includes weapons/defeat; no new assets.",
+  "sources": [
+    {
+      "enemyId": 1,
+      "file": "img/enemies/Arena_Combat_rat_r02.png",
+      "sha256": "69b1b1134d2c72ed446a045c9b4203253408af355e5860ca53fe782a9a01ba7b",
+      "alphaBounds": [
+        10,
+        7,
+        122,
+        74
+      ]
+    },
+    {
+      "enemyId": 2,
+      "file": "img/enemies/Arena_Combat_goblin_r03.png",
+      "sha256": "260415d2e7d19ef47e4fffebcd264febe8fe3221fe24a4d66f89143826c78ac0",
+      "alphaBounds": [
+        23,
+        27,
+        168,
+        104
+      ]
+    },
+    {
+      "enemyId": 3,
+      "file": "img/enemies/Arena_Combat_lizard_man_r03.png",
+      "sha256": "9649c60aa4be10f1f0da226eae3fd85a4e6422b6443d53dd2ab73071dd00e5cd",
+      "alphaBounds": [
+        23,
+        29,
+        171,
+        120
+      ]
+    },
+    {
+      "enemyId": 4,
+      "file": "img/enemies/Arena_Combat_skeleton_v01.png",
+      "sha256": "04aadc9af05bffe82e5251f8f4a672f29c7eb9724aba1118be18cc835c496dca",
+      "alphaBounds": [
+        44,
+        27,
+        172,
+        120
+      ]
+    },
+    {
+      "enemyId": 5,
+      "file": "img/enemies/Arena_Combat_ghoul_v01.png",
+      "sha256": "93d099b3c957667bc89dacb58d3c11c661341a33094627b40c7ac92cd6e72c53",
+      "alphaBounds": [
+        19,
+        22,
+        147,
+        120
+      ]
+    },
+    {
+      "enemyId": 6,
+      "file": "img/enemies/Arena_Combat_wolf_v01.png",
+      "sha256": "fac82d590cadcde7374e0c9617daf554d22e33b6d6813d191c73a6d4532784fb",
+      "alphaBounds": [
+        34,
+        41,
+        169,
+        120
+      ]
+    },
+    {
+      "enemyId": 7,
+      "file": "img/enemies/Arena_Combat_orc_v01.png",
+      "sha256": "4e2031a1cdb931d261994c376dc63d1c0bb16c43e91180e32b18f2193cb99646",
+      "alphaBounds": [
+        11,
+        16,
+        160,
+        120
+      ]
+    },
+    {
+      "enemyId": 8,
+      "file": "img/enemies/Arena_Combat_minotaur_v01.png",
+      "sha256": "33a837cc5ad42f4710b9de3e3788727e207e4def41b4bdc8337b6cd079deacfc",
+      "alphaBounds": [
+        56,
+        48,
+        167,
+        152
+      ]
+    },
+    {
+      "enemyId": 9,
+      "file": "img/enemies/Arena_Combat_spider_v01.png",
+      "sha256": "8146a4cdec7b81118cc8d1a671d6ee3b16209d1c0989f703888a201982ddae8c",
+      "alphaBounds": [
+        41,
+        49,
+        205,
+        152
+      ]
+    },
+    {
+      "enemyId": 10,
+      "file": "img/enemies/Arena_Combat_hell_hound_v01.png",
+      "sha256": "3c64165fe49ccf89d4209ae783ef910a0c21989089031e5ca6b17f9191e2acc8",
+      "alphaBounds": [
+        23,
+        48,
+        170,
+        120
+      ]
+    },
+    {
+      "enemyId": 11,
+      "file": "img/enemies/Arena_Combat_ghost_v01.png",
+      "sha256": "1de4712f437483745926dfd2f49ab233039c8dc86bb711d5b49a31cbbc45fe65",
+      "alphaBounds": [
+        61,
+        42,
+        153,
+        150
+      ]
+    },
+    {
+      "enemyId": 12,
+      "file": "img/enemies/Arena_Combat_snow_wolf_v01.png",
+      "sha256": "f45cbc0f669aff4e9e53bce789d8a043dff615348c865ac59daf1a9b811d8ac2",
+      "alphaBounds": [
+        24,
+        41,
+        168,
+        120
+      ]
+    },
+    {
+      "enemyId": 13,
+      "file": "img/enemies/Arena_Combat_ice_golem_v01.png",
+      "sha256": "ed925cb882ee77f0e2dbae8240d7fb054a172c01b242d302253f6e65bfbef775",
+      "alphaBounds": [
+        51,
+        44,
+        176,
+        152
+      ]
+    },
+    {
+      "enemyId": 14,
+      "file": "img/enemies/Arena_Combat_warrior_v01.png",
+      "sha256": "23f3b8ae660d952cb6440dce1a37b2d7adf91ac98203453627a51f5b8473ac40",
+      "alphaBounds": [
+        49,
+        59,
+        150,
+        152
+      ]
+    },
+    {
+      "enemyId": 15,
+      "file": "img/enemies/Arena_Combat_wraith_v01.png",
+      "sha256": "b1ed8fb27c0a2e97f73fa376285185ccb287c35049098618e32c3ae2c177f798",
+      "alphaBounds": [
+        60,
+        45,
+        141,
+        150
+      ]
+    },
+    {
+      "enemyId": 16,
+      "file": "img/enemies/Arena_Combat_zombie_v01.png",
+      "sha256": "61a6314e3345aa3f1103f853d1875f1cb759f32cfd96812fedc13cc91dc5a793",
+      "alphaBounds": [
+        47,
+        56,
+        137,
+        152
+      ]
+    },
+    {
+      "enemyId": 17,
+      "file": "img/enemies/Arena_Combat_troll_v01.png",
+      "sha256": "f83206f52f1079a60ba99dcb5f1d86f457b2114559fb00e7aca3195ac8437f2a",
+      "alphaBounds": [
+        63,
+        47,
+        195,
+        168
+      ]
+    },
+    {
+      "enemyId": 18,
+      "file": "img/enemies/Arena_Combat_iron_golem_v01.png",
+      "sha256": "68974372eda7c565f9d869be282553268ada8017ab4ce84f7dba44c3bf8450e8",
+      "alphaBounds": [
+        67,
+        65,
+        212,
+        184
+      ]
+    }
+  ]
+}

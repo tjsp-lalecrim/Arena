@@ -1,5 +1,5 @@
 /*:
- * @plugindesc v0.3.0 Batalha em slots, formação de contatos e jogador à esquerda.
+ * @plugindesc v0.4.0 Batalha em slots, formação horizontal e jogador à esquerda.
  * @author Codex
  * @help Após Arena_BattleMotion e MV_BattleSlots. Sem plugins externos.
  * Configuração data/ArenaBattleUI.json: dimensões, slots, comandos e posições.
@@ -14,7 +14,7 @@ var ArenaBattleUI;
     if(!window.ArenaBattleMotion||!window.MVBattleSlots)throw Error('Arena_BattleUI requer Arena_BattleMotion e MV_BattleSlots.');
     DataManager._databaseFiles.push({name:'$arenaBattleUI',src:'ArenaBattleUI.json'});
     var database=DataManager.isDatabaseLoaded;
-    DataManager.isDatabaseLoaded=function(){if(!database.apply(this,arguments))return false;var c=$arenaBattleUI.contactFormation;if(!c||!Number.isInteger(c.columns)||c.columns<1||c.columns>3||!(c.leftRatio>=0.4&&c.leftRatio<0.7)||['rightMargin','topMargin','bottomMargin','panelGap'].some(function(k){return !Number.isFinite(c[k])||c[k]<0||c[k]>32;}))throw Error('Arena UI: formação de contatos inválida em ArenaBattleUI.json.');return true;};
+    DataManager.isDatabaseLoaded=function(){if(!database.apply(this,arguments))return false;var c=$arenaBattleUI.contactFormation;if(!c||!(c.leftRatio>=0.4&&c.leftRatio<0.7)||['rightMargin','topMargin','bottomMargin','panelGap','minimumGap'].some(function(k){return !Number.isFinite(c[k])||c[k]<0||c[k]>32;})||!(c.gapRatio>=0&&c.gapRatio<=.5)||!(c.panelWidth>=80&&c.panelWidth<=148)||!c.extents)throw Error('Arena UI: formação horizontal inválida em ArenaBattleUI.json.');Object.keys($arenaBattleMotion.enemies).forEach(function(id){var e=c.extents[id];if(!e||['left','right','top','bottom'].some(function(k){return !Number.isFinite(e[k]);})||e.left>=e.right||e.top>=e.bottom)throw Error('Arena UI: extensão das animações ausente/inválida para inimigo '+id);});return true;};
     // MV desktop normally keeps a fixed canvas when stretch is off. Only shrink
     // it when necessary; keep native aspect ratio and pointer coordinate mapping.
     var realScale=Graphics._updateRealScale;
@@ -63,10 +63,13 @@ var ArenaBattleUI;
     var eb=Sprite_Enemy.prototype.setBattler;
     function contactFormation(b){
         var members=$gameTroop.members(),n=members.length;if(!b._arenaEncounterOrigin||n<2)return null;
-        var c=config().contactFormation,cols=Math.min(c.columns,n),rows=Math.ceil(n/cols),left=Graphics.boxWidth*c.leftRatio,top=config().helpHeight+c.topMargin,width=Graphics.boxWidth-c.rightMargin-left,height=contentTop()-c.bottomMargin-top,sw=width/cols,sh=height/rows;
-        var maxW=0,maxH=0,panel=0;members.forEach(function(e){var p=ArenaBattleMotion.profile(e);maxW=Math.max(maxW,p.cell[0]);maxH=Math.max(maxH,p.cell[1]);panel=Math.max(panel,28+ArenaBattle.resources(e).length*24);});
-        var scale=Math.min(1,(sw-c.panelGap)/maxW,(sh-panel-c.panelGap)/maxH),col=b.index()%cols,row=Math.floor(b.index()/cols);
-        return {x:left+(col+.5)*sw,y:top+(row+1)*sh,scale:scale,panelX:left+col*sw+(sw-Math.min(148,sw-c.panelGap))/2,panelY:top+row*sh,panelWidth:Math.min(148,sw-c.panelGap)};
+        var c=config().contactFormation,left=Graphics.boxWidth*c.leftRatio,top=config().helpHeight+c.topMargin,width=Graphics.boxWidth-c.rightMargin-left,bottom=contentTop()-c.bottomMargin,maxAbove=0,maxBelow=0,panel=0,total=0;
+        var slots=members.map(function(e,i){var bounds=c.extents[String(e.enemyId())],w=bounds.right-bounds.left,slot=Math.max(c.panelWidth,w),gap=i?Math.max(c.minimumGap,c.gapRatio*Math.min(w,c.extents[String(members[i-1].enemyId())].right-c.extents[String(members[i-1].enemyId())].left)):0;
+            maxAbove=Math.max(maxAbove,-bounds.top);maxBelow=Math.max(maxBelow,bounds.bottom);panel=Math.max(panel,28+ArenaBattle.resources(e).length*24);total+=slot+gap;return {bounds:bounds,width:slot,gap:gap};});
+        // One common scale preserves authored size differences. The envelope is
+        // measured across ALL poses (including weapons and defeat), not idle alone.
+        var scale=Math.min(1,width/total,(Math.min(config().playerHome[1],bottom)-top-panel-c.panelGap)/(maxAbove+maxBelow)),baseline=Math.min(config().playerHome[1],bottom-maxBelow*scale),cursor=left+(width-total*scale)/2,result;
+        slots.forEach(function(s,i){cursor+=s.gap*scale;var centre=cursor+s.width*scale/2,e=s.bounds;if(i===b.index())result={x:centre-(e.left+e.right)*scale/2,y:baseline,scale:scale,panelX:cursor,panelY:baseline+e.top*scale-(28+ArenaBattle.resources(b).length*24)-c.panelGap,panelWidth:Math.floor(s.width*scale),bounds:{left:centre-(e.right-e.left)*scale/2,right:centre+(e.right-e.left)*scale/2,top:baseline+e.top*scale,bottom:baseline+e.bottom*scale}};cursor+=s.width*scale;});return result;
     }
     Sprite_Enemy.prototype.setBattler=function(b){eb.apply(this,arguments);var p=ArenaBattleMotion.profile(b),layout=contactFormation(b);this._arenaFormationLayout=layout;
         if(layout){this.setHome(layout.x,layout.y+(p.cell[1]-p.ground)*layout.scale);this.scale.set(-layout.scale,layout.scale);return;}
@@ -113,6 +116,7 @@ var ArenaBattleUI;
     function ParticipantPanel(){this.initialize.apply(this,arguments);}
     ParticipantPanel.prototype=Object.create(Window_Base.prototype);ParticipantPanel.prototype.constructor=ParticipantPanel;
     ParticipantPanel.prototype.standardPadding=function(){return 3;};
+    ParticipantPanel.prototype.fieldVisible=function(){var b=this._participant,motion=!b.isActor()&&ArenaBattleMotion.sample(b);return b.isAppeared()&&(b.isActor()||!b.isDead()||!motion||motion.key!=='defeat'||!motion.done);};
     ParticipantPanel.prototype.initialize=function(b,s){this._participant=b;this._body=s;Window_Base.prototype.initialize.call(this,0,0,148,28+ArenaBattle.resources(b).length*24);this.opacity=0;this.deactivate();};
     ParticipantPanel.prototype.update=function(){
         Window_Base.prototype.update.call(this);var b=this._participant,s=this._body,p=ArenaBattleMotion.profile(b),rows=ArenaBattle.resources(b),height=28+rows.length*24;
@@ -122,9 +126,9 @@ var ArenaBattleUI;
         this.y=Math.max(config().helpHeight+4,s.y-(p.cell[1]-p.ground)-94-this.height-8+(offset?offset[1]:0));
         var layout=s._arenaFormationLayout;
         if(layout){if(this.width!==layout.panelWidth){this.width=layout.panelWidth;this.createContents();this._stamp=null;}this.x=layout.panelX;this.y=layout.panelY;}
-        if(!b.isActor()){var motion=ArenaBattleMotion.sample(b);this.visible=b.isAppeared()&&(!b.isDead()||!motion||motion.key!=='defeat'||!motion.done);}
+        if(!b.isActor())this.visible=this.fieldVisible();
         var stamp=JSON.stringify([b.name(),rows]);
-        if(stamp!==this._stamp){this._stamp=stamp;this.contents.clear();this.contents.fontSize=18;this.contents.outlineWidth=4;this.contents.drawText(b.name(),0,0,this.contentsWidth(),22,'center');rows.forEach(function(r,n){gauge(this,r,0,22+n*24,this.contentsWidth(),14);},this);}
+        if(stamp!==this._stamp){this._stamp=stamp;this.contents.clear();this.contents.fontSize=18;if(layout&&this.contents.measureTextWidth(b.name())>this.contentsWidth())this.contents.fontSize=Math.max(12,Math.floor(18*this.contentsWidth()/this.contents.measureTextWidth(b.name())));this.contents.outlineWidth=4;this.contents.drawText(b.name(),0,0,this.contentsWidth(),22,'center');rows.forEach(function(r,n){gauge(this,r,0,22+n*24,this.contentsWidth(),14);},this);}
     };
 
     // Reusable UI pictograms; not replacement artwork for participants or scenes.
@@ -254,7 +258,7 @@ var ArenaBattleUI;
         this._helpWindow.visible=input&&(listing||target||this._arenaHotbar.active);
         this._arenaBack.visible=input&&!this._actorCommandWindow.active;
         this._arenaEnemyResources.visible=false;
-        this._arenaParticipantPanels.forEach(function(p){p.visible=!message&&!result&&!listing&&p._participant.isAppeared();});
+        this._arenaParticipantPanels.forEach(function(p){p.visible=!message&&!result&&!listing&&p.fieldVisible();});
     };
     var sceneUpdate=Scene_Battle.prototype.update;
     Scene_Battle.prototype.update=function(){
