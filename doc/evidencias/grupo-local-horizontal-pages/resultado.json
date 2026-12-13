@@ -1,0 +1,41 @@
+{
+  "url": "https://tjsp-lalecrim.github.io/Arena/",
+  "sourceCommit": "a5d628b7a04872c2b39eafc916370970cb665b1b",
+  "workflow": "https://github.com/tjsp-lalecrim/Arena/actions/runs/49131187661",
+  "infraCommit": "496290bc0287c362b45d4c9ea850361e70de69b8",
+  "manifestSha256": "fd6ec53580f7ce1bafb2d48eebd6d6cda7490b4acac0f50bccc84ea94e790713",
+  "namespace": "arena:m01:save-v1",
+  "runtimeFiles": 513,
+  "totalBytes": 63116471,
+  "browser": "159.0.8154.58",
+  "status": {
+    "debug": false,
+    "title": [
+      "newGame",
+      "continue",
+      "options"
+    ],
+    "namespace": "arena:m01:save-v1",
+    "metric": "manhattan",
+    "species": 18,
+    "grouping": true,
+    "formationMs": 200,
+    "radiusTiles": 2,
+    "formation": "horizontal",
+    "groupAPI": true,
+    "groupRule": [
+      "a",
+      "b"
+    ],
+    "pureReturn": "return",
+    "localKeys": []
+  },
+  "errors": [],
+  "retries": [],
+  "checks": [
+    "All public file sizes/SHA-256 and fixed manifest/source match",
+    "Clean isolated Chrome boots with grouped-contact module, origin receipts and dynamic formation loaded; same public origin/save namespace",
+    "Player profile debug disabled; NPC assets and prepared M03 resources included in runtime allowlist"
+  ],
+  "limits": "Publication validation only. Active-time formation, focus/pause/transfer boundaries, delayed native contacts, per-origin persistence and New Game real-time video evidence reused from grupo-local-horizontal-v01, including normal New Game approach/video and save. Owner manual grouped-battle evaluation pending; no release or personal storage access."
+}
