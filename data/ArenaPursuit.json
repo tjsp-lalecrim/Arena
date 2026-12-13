@@ -167,6 +167,7 @@
   },
   "contactGrouping": {
     "enabled": true,
+    "formationMs": 350,
     "exclusiveIds": []
   }
 }

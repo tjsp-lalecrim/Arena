@@ -1,5 +1,5 @@
 /*:
- * @plugindesc v0.4.0 Contatos simultâneos, patrulha, perseguição e respawn condicionado.
+ * @plugindesc v0.4.1 Janela de contatos, patrulha, perseguição e respawn condicionado.
  * @author Codex
  * @help Após MV_EncounterRules, Arena_Dungeon, Arena_Loot e Arena_BattleMotion.
  * Configuração: data/ArenaEncounters.json e data/ArenaPursuit.json. Sem dependências externas.
@@ -16,7 +16,7 @@ var ArenaEncounters;
     DataManager.isDatabaseLoaded=function(){
         if(!databaseLoaded.apply(this,arguments))return false;
         var c=$arenaPursuit;
-        if(!c||c.schemaVersion!==1||c.metric!=='manhattan'||!Number.isInteger(c.decisionFrames)||c.decisionFrames<6||!Number.isInteger(c.pathNodeLimit)||c.pathNodeLimit<16||!c.encounters||!c.species||!c.contactGrouping||typeof c.contactGrouping.enabled!=='boolean'||!Array.isArray(c.contactGrouping.exclusiveIds))throw Error('Perseguição/contatos: contrato inválido em ArenaPursuit.json.');
+        if(!c||c.schemaVersion!==1||c.metric!=='manhattan'||!Number.isInteger(c.decisionFrames)||c.decisionFrames<6||!Number.isInteger(c.pathNodeLimit)||c.pathNodeLimit<16||!c.encounters||!c.species||!c.contactGrouping||typeof c.contactGrouping.enabled!=='boolean'||!Array.isArray(c.contactGrouping.exclusiveIds)||!Number.isInteger(c.contactGrouping.formationMs)||c.contactGrouping.formationMs<0||c.contactGrouping.formationMs>2000)throw Error('Perseguição/contatos: contrato inválido em ArenaPursuit.json (formationMs deve ser inteiro entre 0 e 2000).');
         Object.keys(c.species).forEach(function(id){var v=c.species[id];if(!$dataEnemies[id]||typeof v.enabled!=='boolean'||!Number.isInteger(v.detect)||v.detect<1||!Number.isInteger(v.abandon)||v.abandon<=v.detect||!Number.isInteger(v.speed)||v.speed<1||v.speed>5)throw Error('Perseguição: espécie '+id+' inválida em ArenaPursuit.json.');});
         return true;
     };
@@ -56,7 +56,14 @@ var ArenaEncounters;
             e._arenaPursuitNext=0;
         });
     }
-    function busy() { return $gameTemp._arenaEncounterLock || $gameTemp._arenaNarrativeFence || $gameParty.inBattle() || $gamePlayer.isTransferring() || $gameMessage.isBusy() || !(SceneManager._scene instanceof Scene_Map) || !SceneManager.isCurrentSceneStarted() || SceneManager.isSceneChanging(); }
+    var unfocused=document.hidden;
+    function discardFormation(){if(window.$gameTemp){$gameTemp._arenaEncounterContacts=null;$gameTemp.clearDestination();}}
+    // No wall-clock timeout survives blur, pause or navigation. Formation is
+    // Game_Temp only; enemy movement must NOT treat it as the battle lock.
+    window.addEventListener('blur',function(){unfocused=true;discardFormation();});
+    window.addEventListener('focus',function(){unfocused=document.hidden;});
+    document.addEventListener('visibilitychange',function(){unfocused=document.hidden||!document.hasFocus();if(unfocused)discardFormation();});
+    function busy() { return unfocused || $gameTemp._arenaEncounterLock || $gameTemp._arenaNarrativeFence || $gameParty.inBattle() || $gamePlayer.isTransferring() || $gameMessage.isBusy() || !(SceneManager._scene instanceof Scene_Map) || !SceneManager._scene.isActive() || !SceneManager.isCurrentSceneStarted() || SceneManager.isSceneChanging(); }
     function home(e,v){return MVEncounterRules.within(e.x,e.y,v.origin,v.radius);}
     function pursuit(v){
         var options=$arenaPursuit.species[String(v.enemyId)],exception=$arenaPursuit.encounters[v.id];
@@ -120,7 +127,13 @@ var ArenaEncounters;
         var c=config(),v=c.entries.filter(function(v){return v.id===id;})[0];if(!v)return false;
         if(!state(v))ensure(c);source=source||'enemy';if(!contact(v,source))return false;
         var pending=$gameTemp._arenaEncounterContacts;
-        if(!pending||pending.mapId!==c.mapId||pending.areaId!==c.areaId)pending=$gameTemp._arenaEncounterContacts={mapId:c.mapId,areaId:c.areaId,contacts:[],step:$gamePlayer.isMoving(),position:[$gamePlayer.x,$gamePlayer.y]};
+        if(!pending||pending.mapId!==c.mapId||pending.areaId!==c.areaId){
+            pending=$gameTemp._arenaEncounterContacts={mapId:c.mapId,areaId:c.areaId,contacts:[],elapsedMs:0,durationMs:exclusive(v)?0:$arenaPursuit.contactGrouping.formationMs,step:$gamePlayer.isMoving(),position:[$gamePlayer.x,$gamePlayer.y]};
+            $gameTemp.clearDestination();SceneManager._scene.menuCalling=false;
+        }
+        // The slow completion of an existing player step may delay transition,
+        // but never extends eligibility beyond the configured active interval.
+        if(pending.durationMs>0&&pending.elapsedMs+0.000001>=pending.durationMs)return false;
         if(!pending.contacts.some(function(v){return v.id===id;}))pending.contacts.push({id:id,source:source});
         return true;
     }
@@ -128,8 +141,8 @@ var ArenaEncounters;
         var pending=$gameTemp._arenaEncounterContacts;
         if(!pending)return false;
         if(busy()||$gameMap.isEventRunning()||$gameMap.events().some(function(e){return e.isStarting()&&!spec(e);})||!config()||pending.mapId!==$gameMap.mapId()||pending.areaId!==config().areaId){$gameTemp._arenaEncounterContacts=null;return false;}
-        // Finish only the player step already in progress. While stationary the
-        // window is exactly one updateMain cycle; no proximity/time recruitment.
+        if(pending.elapsedMs+0.000001<pending.durationMs)return false;
+        // A started step may finish, even if slower than the formation window.
         if(pending.step&&$gamePlayer.isMoving()&&$gamePlayer.pos(pending.position[0],pending.position[1]))return false;
         $gameTemp._arenaEncounterContacts=null;
         var c=config(),valid=pending.contacts.map(function(r){var v=c.entries.filter(function(v){return v.id===r.id;})[0];return v&&contact(v,r.source)?Object.assign({},v,{exclusive:exclusive(v),generation:state(v).generation}):null;}).filter(Boolean);
@@ -189,16 +202,29 @@ var ArenaEncounters;
     };
     var start=Scene_Map.prototype.start;
     Scene_Map.prototype.start=function(){start.apply(this,arguments);$gameTemp._arenaEncounterLock=null;$gameTemp._arenaEncounterContacts=null;sync();};
-    var updateMain=Scene_Map.prototype.updateMain;
-    Scene_Map.prototype.updateMain=function(){updateMain.apply(this,arguments);flush();};
+    var updateMap=Scene_Map.prototype.update;
+    Scene_Map.prototype.update=function(){
+        updateMap.apply(this,arguments);
+        var pending=$gameTemp._arenaEncounterContacts;
+        // MV advances scene simulation at 60 Hz. Count once per scene update,
+        // not per updateMain (event fast-forward can invoke that twice).
+        if(pending&&!busy())pending.elapsedMs+=SceneManager._deltaTime*1000;
+        flush();
+    };
+    var stopMap=Scene_Map.prototype.stop,stopManager=SceneManager.stop;
+    Scene_Map.prototype.stop=function(){discardFormation();stopMap.apply(this,arguments);};
+    SceneManager.stop=function(){discardFormation();stopManager.apply(this,arguments);};
+    var menuEnabled=Scene_Map.prototype.isMenuEnabled;
+    Scene_Map.prototype.isMenuEnabled=function(){return !$gameTemp._arenaEncounterContacts&&menuEnabled.apply(this,arguments);};
     var eventStart=Game_Event.prototype.start;
     Game_Event.prototype.start=function(){var v=spec(this);return v?queue(v.id,contactActor?'player':'enemy'):eventStart.apply(this,arguments);};
     var playerEvent=Game_Player.prototype.startMapEvent;
     Game_Player.prototype.startMapEvent=function(){var previous=contactActor;contactActor=true;try{return playerEvent.apply(this,arguments);}finally{contactActor=previous;}};
     var canMove=Game_Player.prototype.canMove;
-    Game_Player.prototype.canMove=function(){return !$gameTemp._arenaEncounterContacts&&canMove.apply(this,arguments);};
+    Game_Player.prototype.canMove=function(){return !unfocused&&!$gameTemp._arenaEncounterContacts&&canMove.apply(this,arguments);};
     var transfer=Game_Player.prototype.performTransfer;
     Game_Player.prototype.performTransfer=function(){
+        if(this.isTransferring())discardFormation();
         if(config() && this.isTransferring() && $gameMap.mapId()===config().mapId && this._newMapId!==config().mapId)ArenaEncounters.onExit(config().areaId);
         transfer.apply(this,arguments);
     };
