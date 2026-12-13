@@ -1,0 +1,41 @@
+{
+  "url": "https://tjsp-lalecrim.github.io/Arena/",
+  "sourceCommit": "77bb304557bcdc54d85d793835157ca2b5f6f5f0",
+  "workflow": "https://github.com/tjsp-lalecrim/Arena/actions/runs/49136638192",
+  "infraCommit": "135b70fa5616a417f2ad0f48eb3b9c278d389f5b",
+  "manifestSha256": "ea398d142da7b6e421f3c1e2f19fd52fbe6943045f01968565da6e61248d2a29",
+  "namespace": "arena:m01:save-v1",
+  "runtimeFiles": 513,
+  "totalBytes": 63116471,
+  "browser": "159.0.8154.58",
+  "status": {
+    "debug": false,
+    "title": [
+      "newGame",
+      "continue",
+      "options"
+    ],
+    "namespace": "arena:m01:save-v1",
+    "metric": "manhattan",
+    "species": 18,
+    "grouping": true,
+    "formationMs": 200,
+    "radiusTiles": 4,
+    "formation": "horizontal",
+    "groupAPI": true,
+    "groupRule": [
+      "a",
+      "b"
+    ],
+    "pureReturn": "return",
+    "localKeys": []
+  },
+  "errors": [],
+  "retries": [],
+  "checks": [
+    "All public file sizes/SHA-256 and fixed manifest/source match",
+    "Clean isolated Chrome boots with grouped-contact module, origin receipts and dynamic formation loaded; same public origin/save namespace",
+    "Player profile debug disabled; NPC assets and prepared M03 resources included in runtime allowlist"
+  ],
+  "limits": "Publication validation only. Active-time formation, focus/pause/transfer boundaries, delayed native contacts, per-origin persistence and New Game real-time video evidence reused from grupo-local-raio4-v01, with unchanged UI/reward/save contracts reused from grupo-local-horizontal-v01. Owner approved previous functionality and horizontal presentation; radius4 manual evaluation pending; no release or personal storage access."
+}
