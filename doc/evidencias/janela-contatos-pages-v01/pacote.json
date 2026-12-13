@@ -1,0 +1,15 @@
+{
+  "platform": "win32",
+  "sourceCommit": "114598663e068ecc53e52739fc7286aa72f0e5fb",
+  "testVersion": "m01-rc1",
+  "namespace": "arena:m01:save-v1",
+  "runtimeFiles": 513,
+  "totalBytes": 63110049,
+  "manifestSha256": "558d9edcd7b0fee0142a5c546247e032f9176238b8f3e640ef7a16e7b66ead93",
+  "checks": [
+    "exact inventory; runtime paths only; no symlinks/saves/references",
+    "SHA-256/size of every file",
+    "path capitalization/collisions; HTML/CSS relative resources",
+    "canonical plugins registry, referenced plugin files, stable namespace"
+  ]
+}
