@@ -1,0 +1,21 @@
+{
+  "jobs": [
+    {
+      "name": "build",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "deploy",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "run": {
+    "id": 49123495467,
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/tjsp-lalecrim/Arena/actions/runs/49123495467",
+    "head_sha": "7ef61c03010d4e10843915db1957245a1f7a26a4"
+  }
+}
