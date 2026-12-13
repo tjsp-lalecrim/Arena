@@ -7,7 +7,7 @@
 var MVEncounterRules = (function() {
     'use strict';
     return {
-        // Only submitted, already validated contacts. Never recruit by radius.
+        // Only submitted, already validated origins (contact or local chaser).
         contactGroup: function(contacts) {
             var seen=Object.create(null),unique=contacts.filter(function(v){if(seen[v.id])return false;seen[v.id]=true;return true;});
             if(!unique.length)return [];

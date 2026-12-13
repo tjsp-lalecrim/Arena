@@ -1,5 +1,5 @@
 /*:
- * @plugindesc v0.4.1 Janela de contatos, patrulha, perseguição e respawn condicionado.
+ * @plugindesc v0.5.0 Formação local de perseguidores e contatos, patrulha e persistência.
  * @author Codex
  * @help Após MV_EncounterRules, Arena_Dungeon, Arena_Loot e Arena_BattleMotion.
  * Configuração: data/ArenaEncounters.json e data/ArenaPursuit.json. Sem dependências externas.
@@ -16,7 +16,7 @@ var ArenaEncounters;
     DataManager.isDatabaseLoaded=function(){
         if(!databaseLoaded.apply(this,arguments))return false;
         var c=$arenaPursuit;
-        if(!c||c.schemaVersion!==1||c.metric!=='manhattan'||!Number.isInteger(c.decisionFrames)||c.decisionFrames<6||!Number.isInteger(c.pathNodeLimit)||c.pathNodeLimit<16||!c.encounters||!c.species||!c.contactGrouping||typeof c.contactGrouping.enabled!=='boolean'||!Array.isArray(c.contactGrouping.exclusiveIds)||!Number.isInteger(c.contactGrouping.formationMs)||c.contactGrouping.formationMs<0||c.contactGrouping.formationMs>2000)throw Error('Perseguição/contatos: contrato inválido em ArenaPursuit.json (formationMs deve ser inteiro entre 0 e 2000).');
+        if(!c||c.schemaVersion!==1||c.metric!=='manhattan'||!Number.isInteger(c.decisionFrames)||c.decisionFrames<6||!Number.isInteger(c.pathNodeLimit)||c.pathNodeLimit<16||!c.encounters||!c.species||!c.contactGrouping||typeof c.contactGrouping.enabled!=='boolean'||!Array.isArray(c.contactGrouping.exclusiveIds)||!Number.isInteger(c.contactGrouping.formationMs)||c.contactGrouping.formationMs<0||c.contactGrouping.formationMs>2000||!Number.isInteger(c.contactGrouping.radiusTiles)||c.contactGrouping.radiusTiles<0||c.contactGrouping.radiusTiles>6)throw Error('Perseguição/contatos: formationMs (0–2000) ou radiusTiles (0–6) inválido em ArenaPursuit.json.');
         Object.keys(c.species).forEach(function(id){var v=c.species[id];if(!$dataEnemies[id]||typeof v.enabled!=='boolean'||!Number.isInteger(v.detect)||v.detect<1||!Number.isInteger(v.abandon)||v.abandon<=v.detect||!Number.isInteger(v.speed)||v.speed<1||v.speed>5)throw Error('Perseguição: espécie '+id+' inválida em ArenaPursuit.json.');});
         return true;
     };
@@ -108,9 +108,13 @@ var ArenaEncounters;
         return true;
     }
     var contactActor=null;
+    function activeEnemy(v){
+        var e=v&&$gameMap.event(v.eventId),s=v&&state(v);
+        return !!(e&&e.page()&&!e._erased&&!e.isThrough()&&e.isNormalPriority()&&!e.isJumping()&&s&&!s.defeated&&!$gamePlayer.isThrough());
+    }
     function contact(v,source){
         var e=v&&$gameMap.event(v.eventId);
-        if(!e||!e.page()||e._erased||e.isThrough()||!e.isNormalPriority()||e.isJumping()||state(v).defeated||$gamePlayer.isThrough())return false;
+        if(!activeEnemy(v))return false;
         var dx=$gamePlayer.x-e.x,dy=$gamePlayer.y-e.y;
         if(Math.abs(dx)+Math.abs(dy)!==1)return false;
         var d=dx>0?6:dx<0?4:dy>0?2:8;
@@ -122,19 +126,53 @@ var ArenaEncounters;
         if(!t||t.members.length!==1||t.members[0].enemyId!==v.enemyId||t.members[0].hidden)throw Error('Contatos: tropa incompatível com origem '+v.id);
         return !$arenaPursuit.contactGrouping.enabled||$arenaPursuit.contactGrouping.exclusiveIds.indexOf(v.id)>=0||t.pages.some(function(p){return p.list.some(function(c){return c.code!==0;});});
     }
+    function nearby(v,pool){
+        if(!activeEnemy(v)||exclusive(v))return false;
+        var e=$gameMap.event(v.eventId),radius=$arenaPursuit.contactGrouping.radiusTiles;
+        if(e._arenaPursuitMode!=='chase'||!pursuit(v).enabled||MVEncounterRules.distance(e.x,e.y,$gamePlayer.x,$gamePlayer.y)>radius)return false;
+        var q=[{x:e.x,y:e.y,depth:0}],seen=Object.create(null),allowed=pool.map(function(v){return v.eventId;});seen[e.x+','+e.y]=true;
+        for(var at=0;at<q.length;at++){
+            var p=q[at];if(p.depth>0&&$gamePlayer.pos(p.x,p.y))return true;
+            if(p.depth>=radius)continue;
+            [2,4,6,8].forEach(function(d){
+                var x=$gameMap.roundXWithDirection(p.x,d),y=$gameMap.roundYWithDirection(p.y,d),key=x+','+y;
+                if(seen[key]||!$gameMap.isValid(x,y)||!e.isMapPassable(p.x,p.y,d)||e.isCollidedWithVehicles(x,y))return;
+                if($gameMap.eventsXyNt(x,y).some(function(o){return o!==e&&o.isNormalPriority()&&allowed.indexOf(o.eventId())<0;}))return;
+                seen[key]=true;q.push({x:x,y:y,depth:p.depth+1});
+            });
+        }return false;
+    }
+    function revalidate(pending,c){
+        var direct=[],local=[];
+        pending.contacts.forEach(function(r){var v=c.entries.filter(function(v){return v.id===r.id;})[0];if(r.source==='nearby'){if(v&&activeEnemy(v)&&!exclusive(v))local.push(v);}else if(v&&contact(v,r.source))direct.push(v);});
+        if(!direct.length)return [];
+        // Remove invalid intermediaries until stable: a rejected creature cannot
+        // make another route pass through its occupied tile. Radius stays player-centred.
+        var changed=true;while(changed){var pool=direct.concat(local),next=local.filter(function(v){return nearby(v,pool);});changed=next.length!==local.length;local=next;}
+        var accepted=direct.concat(local);
+        return pending.contacts.map(function(r){return accepted.filter(function(v){return v.id===r.id;})[0];}).filter(Boolean);
+    }
+    function seedNearby(pending,c){
+        var first=c.entries.filter(function(v){return v.id===pending.contacts[0].id;})[0];if(exclusive(first))return;
+        c.entries.forEach(function(v){var e=$gameMap.event(v.eventId);if(v.id!==first.id&&e&&e._arenaPursuitMode==='chase'&&MVEncounterRules.distance(e.x,e.y,$gamePlayer.x,$gamePlayer.y)<=$arenaPursuit.contactGrouping.radiusTiles&&activeEnemy(v)&&!exclusive(v))pending.contacts.push({id:v.id,source:'nearby'});});
+        var valid=revalidate(pending,c).map(function(v){return v.id;});pending.contacts=pending.contacts.filter(function(r){return valid.indexOf(r.id)>=0;});
+    }
     function queue(id,source){
         if(!config()||busy())return false;
         var c=config(),v=c.entries.filter(function(v){return v.id===id;})[0];if(!v)return false;
         if(!state(v))ensure(c);source=source||'enemy';if(!contact(v,source))return false;
         var pending=$gameTemp._arenaEncounterContacts;
-        if(!pending||pending.mapId!==c.mapId||pending.areaId!==c.areaId){
+        var created=!pending||pending.mapId!==c.mapId||pending.areaId!==c.areaId;
+        if(created){
             pending=$gameTemp._arenaEncounterContacts={mapId:c.mapId,areaId:c.areaId,contacts:[],elapsedMs:0,durationMs:exclusive(v)?0:$arenaPursuit.contactGrouping.formationMs,step:$gamePlayer.isMoving(),position:[$gamePlayer.x,$gamePlayer.y]};
             $gameTemp.clearDestination();SceneManager._scene.menuCalling=false;
         }
         // The slow completion of an existing player step may delay transition,
         // but never extends eligibility beyond the configured active interval.
         if(pending.durationMs>0&&pending.elapsedMs+0.000001>=pending.durationMs)return false;
-        if(!pending.contacts.some(function(v){return v.id===id;}))pending.contacts.push({id:id,source:source});
+        var existing=pending.contacts.filter(function(v){return v.id===id;})[0];
+        if(existing)existing.source=source;else pending.contacts.push({id:id,source:source});
+        if(created)seedNearby(pending,c);
         return true;
     }
     function flush(){
@@ -145,7 +183,7 @@ var ArenaEncounters;
         // A started step may finish, even if slower than the formation window.
         if(pending.step&&$gamePlayer.isMoving()&&$gamePlayer.pos(pending.position[0],pending.position[1]))return false;
         $gameTemp._arenaEncounterContacts=null;
-        var c=config(),valid=pending.contacts.map(function(r){var v=c.entries.filter(function(v){return v.id===r.id;})[0];return v&&contact(v,r.source)?Object.assign({},v,{exclusive:exclusive(v),generation:state(v).generation}):null;}).filter(Boolean);
+        var c=config(),valid=revalidate(pending,c).map(function(v){return Object.assign({},v,{exclusive:exclusive(v),generation:state(v).generation});});
         var participants=MVEncounterRules.contactGroup(valid).map(function(v){return Object.freeze({id:v.id,eventId:v.eventId,enemyId:v.enemyId,troopId:v.troopId,areaId:c.areaId,generation:v.generation,questSpecific:v.questSpecific,exclusive:v.exclusive});});
         if(!participants.length)return false;Object.freeze(participants);
         participants.forEach(function(v){if(!$arenaBattle.enemies[v.enemyId]||!$arenaBattleMotion.enemies[v.enemyId])throw Error('Contatos: perfil de batalha ausente para '+v.id);});
