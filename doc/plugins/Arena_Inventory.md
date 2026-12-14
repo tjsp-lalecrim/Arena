@@ -1,3 +1,16 @@
+## Comparação e confirmação de equipamentos — 0.3.2
+
+Recorte de qualidade atribuído pelo Análise/PO, branch `feature/qualidade-comparacao-equipamentos`, origem develop 776fd71. **Verificado tecnicamente; aprovação visual do responsável pendente.** Integração pelo Codex principal.
+
+- **Apresentação:** janela Comparison (784×536) e Confirm (784×64) no canvas 816×624. Cartões Atual/Selecionado com ícone, nome e slot; slot vazio explícito; Efeitos em duas linhas com rolagem (↑↓, roda ou toque/clique no texto); tabela Atributo/Atual/Após equipar/Variação (Após remover, na remoção) com ▲ +N, ▼ −N e 0; HP/MP separados dos seis atributos. Nomes longos quebram em até três linhas. Note permanece somente texto.
+- **Entrada:** a tecla que abre precisa ser solta antes de confirmar; ponteiro aguarda 250 ms para ignorar duplo clique. Enter/Esc agem uma vez por pressionamento na grade, nos slots e na confirmação. Antes, segurar Enter por 700 ms equipava a peça e segurar Esc por 900 ms saía do inventário.
+- **Foco:** cancelar ou confirmar devolve o foco à janela de origem: cartão ou, se a prévia abriu direto pelo slot, o slot (`offer(slot,ref,origin)`, terceiro argumento opcional).
+- **Preservado:** preview, validate, exchange, MV_EquipmentTransaction, restrições, aparência, itens, poções, arrasto e save. Confirmação de livros/itens usa a mesma janela maior, com o texto anterior.
+
+Reprodução: servir esta árvore; título → Inventário técnico → escolher peça. Teste: `ARENA_URL=http://127.0.0.1:<porta>/ node tools/test-equipment-comparison.cjs` (Playwright e Chrome, contextos descartáveis). Capturas antes/depois em 816×624 e 640×520 e [resultado](../evidencias/qualidade-comparacao-equipamentos/resultado.json) em `doc/evidencias/qualidade-comparacao-equipamentos/`.
+
+Pendente: avaliação visual do responsável e dispositivo físico. test-inventory-touch.cjs já excedia o tempo de espera na base 776fd71 e continua assim; o toque desta janela foi coberto por emulação no teste novo. validate-inventory.cjs também já falhava na base (espera 23 registros de plugins; há 70).
+
 ## Acesso funcional aos atributos — 0.3.1
 
 Integração opcional de Arena_Attributes0.2.0: opção Atributos (saldo) na faixa Inventário/Equipamentos/Voltar existente, sem comando extra no menu principal ou alteração da transação de itens/equipamento. Ao retornar, saldo e atributos são relidos; soltura protege a navegação de retorno. [Contrato e roteiro únicos](Arena_Attributes.md#aprovação-do-laboratório-e-acesso-funcional-r02). Não implementa a simplificação futura dos menus ou o refinamento visual definitivo.
