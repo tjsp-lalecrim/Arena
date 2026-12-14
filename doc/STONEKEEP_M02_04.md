@@ -1,20 +1,23 @@
 # M02-04 — Stonekeep: cobertura funcional e histórico
 
-## Revisão de fechamento — 01/12/2026
+## Acessos finais A3/C3 — 13/12/2026
 
-**Não concluída como mapa completo.** A [matriz vigente](#matriz-vigente) distingue cadastro de acesso: 180 encontros cadastrados, **165 alcançáveis**, 70 portas alcançadas/abertas. A [checagem focal atual](evidencias/m02-revisao-fechamento/stonekeep-acesso.json) reutilizou somente `coverage(page)` de `tools/test-stonekeep-coverage.cjs`, Chrome 158 em RAM: sem batalhas, partida pessoal, alterações de dados ou liberação de água incerta. Os mesmos 15 contatos continuam pendentes. Não se trata apenas de texto desatualizado.
+Implementação `3018b99`, na feature `feature/m02-stonekeep-acessos-a3-c3`; promoção pelo Git Flow após as verificações abaixo. Sem Pages, tag/release ou incorporação da branch paralela de equipamentos nesta entrega.
 
-| Componente pendente | Coordenadas MIF base-zero / espécie | Consequência |
+**180/180 encontros com contato alcançável no grafo; 70/70 portas alcançadas/abertas.** A auditoria de partida confirmou **165/180**, portanto a lacuna não era apenas documental. Duas ligações inferiores pela água corrigem a projeção conservadora de paredes comuns: C3 libera três homens-lagarto; A3 libera nove aranhas, dois ghouls e um esqueleto. Nenhum encontro foi movido, recadastrado ou rebalanceado. [Antes](evidencias/stonekeep-acessos-finais-v01/antes.json) · [Depois](evidencias/stonekeep-acessos-finais-v01/depois.json) · [Verificações focais](evidencias/stonekeep-acessos-finais-v01/resultado.json).
+
+| Ligação / MIF base zero | Dados originais e adaptação delimitada | Efeito |
 | --- | --- | --- |
-| A3 — 12 encontros | Aranhas (18,5),(10,6),(16,6),(17,12),(18,13),(9,15),(11,15),(8,16),(8,21); ghouls (20,6),(20,7); esqueleto (20,10) | Resolver acesso pelas camadas/alturas; nenhum novo asset é necessário |
-| C3 — 3 encontros | Homens-lagarto (14,77),(12,78),(13,78) → Map015 (228,234),(234,237),(231,237), eventos 552/554/555 | Primeiro recorte recomendado, conectado à investigação da sala C3; não duplicar encontros nem remover paredes por suposição |
-| Provisões | Tesouros A3 (21,4),(12,5),(11,13),(16,13); refúgio candidato (50,60) | 17 fontes de tesouro acessíveis e seis refúgios funcionais; quatro fontes e o candidato não são entregues. Adiamento opcional exige ressalva explícita; não dispensa a circulação da ala |
+| C3: margem (7,77) → paredes (8,77),(9,77),(10,77) → margem (11,77) | FLOR 0x0d00 contínuo sob MAP1 0x2828/0x2727/0x2828; margens sem MAP1. Água inferior e cobertura superior separadas, mantendo paredes laterais | Contato com (14,77),(12,78),(13,78), eventos 552/554/555; nenhuma alteração de posição |
+| A3: margem (17,28) → (16,28…22) → (15…13,22) → margem (12,22) | Dez registros de parede comum sobre água contínua; mesmos contratos de camadas, sem abrir volumes elevados ou diagonais | Doze contatos antes isolados e acesso geométrico às quatro posições de tesouro de A3 |
 
-Transformação Map015: `MV=(3+3×(89−X),3+3×Y)`. IDs individuais permanecem no [contrato das alas leste](mapas/STONEKEEP_ALAS_LESTE_M02.json), não substituídos por novos IDs nesta revisão. O grafo usa a regra de porta implementada, ignora ocupação transitória de patrulhas e exclui os volumes aquáticos incertos; não certifica cada colisão/altura do original. A pendência dos quatro blocos elevados de A1 permanece sem folga comprovada.
+Transformação: **MV=(3+3×(89−X),3+3×Y)**. A compilação abre **39 tiles MV**, somente a seção de um tile contínuo destes 13 registros originais, conserva a cobertura em sobreposição e usa a água/natação existentes. Transparência localizada permite ler a travessia; não há mergulho, oxigênio, recurso ou tecla nova. [Contrato de autoria e 15 IDs](mapas/STONEKEEP_ACESSOS_FINAIS_M02.json) · [Visão anotada das camadas](evidencias/stonekeep-acessos-finais-v01/camadas-acessos.png).
 
-O percurso MQ02/Map015 está integrado e tecnicamente validado; não se exige derrotar todos. O responsável adiou a avaliação completa e fez apenas avaliação preliminar satisfatória da construção. A porta relatada sem localização continua aberta para diagnóstico; 70 portas passarem no grafo não identifica nem invalida esse relato. “Forçar a porta”, determinístico e sem consumo, é adaptação documentada ainda a avaliar no teste integrado. M02-BAL não foi realizado. [Classificação de fechamento, ressalvas e próximo trabalho](BACKLOG_M02.md#matriz-de-pendências-e-decisão-de-fechamento) · [roteiro único](MQ02_ESPECIFICACAO.md#roteiro-integrado-de-mq02-no-chrome).
+**Evidência e limite:** MAP1/FLOR foram decodificados novamente do `39699021.MIF` instalado e comparados integralmente com a extração existente. O formato separa FLOR inferior de parede comum superior; o manual descreve túneis sob paredes. A passagem estreita e o recorte de cobertura são a adaptação à grade, não medidas de folga observadas no DOS. A wiki identifica a dungeon inundada e sua planta, mas não comprova isoladamente estas travessias. **Não houve observação da travessia no jogo original nesta entrega.** Não aplicar a regra a toda parede sobre água. Os quatro blocos elevados de A1, demais volumes aquáticos incertos e o volume seco (15,79) mantêm suas colisões anteriores.
 
-As seções datadas preservam a evolução da entrega; números de amostras antigas não substituem esta revisão e a matriz vigente.
+**Mapa ainda não declarado integralmente concluído.** Alturas/diagonais não triadas, quatro eventos de tesouro ausentes e o refúgio candidato (50,60) permanecem separados da cobertura dos encontros. A porta relatada sem localização continua pendente de diagnóstico. “Forçar a porta” ainda aguarda avaliação integrada; M02-BAL e os testes manuais adiados não foram aprovados por esta correção. Histórico da auditoria de 01/12: [resultado preservado](evidencias/m02-revisao-fechamento/stonekeep-acesso.json).
+
+**Acesso técnico:** Testes / Debug → Campanha e mapas → Stonekeep · base integral (RAM) → Esc → pontos da base integral → **A3 / passagem inferior de água (219,87)** ou **C3 / passagem inferior de água (249,234)**. São dois pontos no acesso existente, sem novo laboratório. Na campanha, a viagem de Rihad continua no Map015. Saves anteriores conservam posição, estados lógicos, recibos e portas: só foram removidos bloqueios da projeção; não há necessidade de migração nem alteração de namespace.
 
 ## Ferragens V01 — 19/11/2026
 
@@ -36,7 +39,7 @@ As12grades `PORTCULS.IMG` de B3 agora têm arte de grade elevatória, sem altera
 |Aranha /59 /20 |**Aprovado com ressalva** |**Aprovado com ressalva** |f5ebdba: preferência pela primeira geração de batalha; [revisão futura](ARANHA_M02.md), ativa preservada |Reutilizar; vinte registros distribuídos |
 |Ghoul /60 /21 |Disponível V01 |Disponível V01 |Batalha8ea06c9 aprovada; ghoul na ilha99203b2 e coleta relatados funcionais, sem aprovação de equilíbrio/persistência por inferência |Reutilizar |
 
-**Sequência vigente.** Rihad → Stonekeep → entrega do pergaminho já está integrado. Resolver os 15 acessos pendentes (C3, depois A3), revalidar cobertura e executar M02-BAL na rodada integrada; nenhum novo lote artístico é necessário para esses encontros.
+**Sequência vigente.** Rihad → Stonekeep → entrega do pergaminho já está integrado. Acessos A3/C3 resolvidos tecnicamente nesta entrega; concluir a triagem geométrica restante e executar M02-BAL na rodada integrada; nenhum novo lote artístico é necessário para esses encontros.
 
 ## Stonekeep na campanha — integração de 10/11/2026
 
@@ -48,28 +51,28 @@ A estrada de Rihad usa o Map015 depois de aceitar o pedido de Blubamka. A saída
 | --- | ---: | ---: | ---: |
 | A1 | 14/14 | 14 | 0/0 |
 | A2 | 19/19 | 19 | 13/13 |
-| A3 | 19/19 | 7 | 5/5 |
+| A3 | 19/19 | 19 | 5/5 |
 | B1 | 10/10 | 10 | 4/4 |
 | B2 | 25/25 | 25 | 18/18 |
 | B3 | 20/20 | 20 | 20/20 |
 | C1 | 19/19 | 19 | 6/6 |
 | C2 | 32/32 | 32 | 4/4 |
-| C3 | 22/22 | 19 | 0/0 |
-| **Total** | **180/180** | **165** | **70/70** |
+| C3 | 22/22 | 22 | 0/0 |
+| **Total** | **180/180** | **180** | **70/70** |
 
 A base 9c9b802 tinha 119 encontros e 46 portas. A extensão começa por C3 central/Y70–74, pela passagem seca MIF 30↔29/Y73 (MV 181↔182/Y222), completa C3 e segue pelas conexões de B3 e A3. Os 61 encontros e as 24 portas foram anexados aos IDs anteriores. Posições, espécies, eixos e LOCK foram conferidos no MIF/INF. As doze grades PORTCULS receberam exportação própria em 19/11; não são mais pendência de substituir porta comum. Cinco LOCK de B3 reutilizam a ação de forçar, conforme o nível declarado. [Fonte das alas leste](mapas/STONEKEEP_ALAS_LESTE_M02.json)
 
-A auditoria abre cada porta a partir de um lado já alcançável e respeita as fechaduras. Usa passabilidade nativa, considera as portas fechadas como bloqueios e desconsidera ocupação de patrulhas para medir a topologia. As rotas excluem volumes aquáticos incertos. Permanecem 12 encontros registrados num componente de A3 e três na sala C3 de MIF (14,77), (12,78) e (13,78), sem ligação comprovada no modelo atual. O grafo confirma a saída e o acesso ao pergaminho. A lista de IDs pendentes está no contrato das alas leste. As alturas e diagonais próximas precisam de evidência adicional antes de mudar colisões. O relato da porta sem localização continua aberto.
+A auditoria abre cada porta a partir de um lado já alcançável e respeita as fechaduras. Usa passabilidade nativa, considera portas fechadas e desconsidera ocupação transitória de patrulhas para medir a topologia. As águas incertas continuam excluídas. As duas listas explícitas de passagens inferiores A3/C3 agora conectam os 15 contatos antes isolados, preservando a saída, o pergaminho e as 70 portas. A cobertura **não certifica cada altura/diagonal do original** nem resolve o relato da porta sem localização.
 
 ### Provisões, saves e verificação
 
-Os 17 tesouros acessíveis correspondem aos ITEM2–8 de STKEEP1.INF, incluindo pilhas, equipamento, corpos e baús. Usam a tabela aprovada de tesouros e a reserva de 2–8 moedas quando a rolagem vier vazia. O recibo é individual por coordenada. Os baús usam a interação de tesouro existente, sem fechadura específica de baú. Quatro tesouros de A3 ficam pendentes de acesso. A chave de ferro de MIF (40,30) continua opcional e seu vínculo com uma fechadura específica segue sem confirmação.
+Os **18 eventos de tesouro existentes** (contagem conferida nos arquivos, corrigindo o resumo histórico de 17) correspondem aos ITEM2–8 de STKEEP1.INF, incluindo pilhas, equipamento, corpos e baús. Usam a tabela aprovada de tesouros e a reserva de 2–8 moedas quando a rolagem vier vazia. O recibo é individual por coordenada. Os baús usam a interação de tesouro existente, sem fechadura específica de baú. As quatro posições de A3 (21,4),(12,5),(11,13),(16,13) agora têm acesso geométrico, mas **continuam sem eventos de coleta**: são 22 posições inventariadas, 18 eventos funcionais. Esta correção não adiciona loot nem desloca IDs de refúgios. A chave de ferro de MIF (40,30) continua opcional e seu vínculo com uma fechadura específica segue sem confirmação.
 
 Seis plataformas secas acessíveis do tipo 0x1808 usam o descanso autorizado. MIF (50,60) é o sétimo candidato e aguarda comprovação de acesso. Recuperação ocorre por interação e preserva derrotas, quest e recibos. Balanceamento de provisões e encontros fica para depois do teste integrado.
 
 Ao carregar um save normal dentro do Map012, o jogo abre o Map015 e traduz a posição em X+24. Se a posição cair sobre um bloqueio ou evento, usa a entrada de Stonekeep. A troca de mapa durante a retomada preserva o estado lógico, sem registrar uma saída. O arquivo do slot só muda ao salvar. Saves fora de Stonekeep usam o Map015 na próxima viagem. Os laboratórios permanecem isolados em RAM.
 
-A automação em Chrome usa uma chegada sintética de nível 2, interações normais de MQ02 e slots descartáveis. Confere cobertura e acesso, persistência do delta, ida e volta a Stonekeep, entrega do pergaminho e retomada de um save sintético gravado pelo roteamento anterior. A vitória amostral e a velocidade de deslocamento foram controladas. [Evidências da integração](evidencias/m02-stonekeep-campanha/resultado.json)
+As evidências anteriores de integração usam uma chegada sintética de nível 2, interações normais de MQ02 e slots descartáveis. Confere cobertura e acesso, persistência do delta, ida e volta a Stonekeep, entrega do pergaminho e retomada de um save sintético gravado pelo roteamento anterior. A vitória amostral e a velocidade de deslocamento foram controladas. [Evidências da integração](evidencias/m02-stonekeep-campanha/resultado.json)
 
 
 ### Preparação anterior à integração de Rihad

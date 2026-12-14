@@ -22,7 +22,7 @@ Arena_Orc0.2.0: Enemy7/Troop8/batalha aprovada preservados; doze poses e um exem
 
 ## Acessos de Stonekeep — consumidor explícito Map015
 
-Arena_StonekeepAccess0.2.0 após Arena_StonekeepWhole: cinco fechaduras comuns verificadas, ação de força determinística adaptada, estado A/B nativo e cobertura visual local do corredor seco suspenso. Sem chaves fictícias, flags globais alteradas, novo namespace ou alterações no motor/MQ01. [Contrato e diferenças do original](plugins/Arena_StonekeepAccess.md). Contagens históricas abaixo não substituem js/plugins.js.
+Arena_StonekeepAccess0.3.0 após Arena_StonekeepWhole: fechaduras comuns verificadas, ação de força determinística adaptada, estado A/B nativo e coberturas visuais locais do corredor seco e das duas passagens inferiores de água A3/C3. Sem chaves fictícias, flags globais alteradas, novo namespace ou alterações no motor/MQ01. [Contrato e diferenças do original](plugins/Arena_StonekeepAccess.md). Contagens históricas abaixo não substituem js/plugins.js.
 
 ## Ghoul M02 — piloto de batalha
 

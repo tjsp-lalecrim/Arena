@@ -1,21 +1,5 @@
 {
-  "pendingAccess": [
-    "stonekeep.c3.enemy.mif14.77",
-    "stonekeep.c3.enemy.mif12.78",
-    "stonekeep.c3.enemy.mif13.78",
-    "stonekeep.a3.enemy.mif18.05",
-    "stonekeep.a3.enemy.mif10.06",
-    "stonekeep.a3.enemy.mif16.06",
-    "stonekeep.a3.enemy.mif20.06",
-    "stonekeep.a3.enemy.mif20.07",
-    "stonekeep.a3.enemy.mif20.10",
-    "stonekeep.a3.enemy.mif17.12",
-    "stonekeep.a3.enemy.mif18.13",
-    "stonekeep.a3.enemy.mif09.15",
-    "stonekeep.a3.enemy.mif11.15",
-    "stonekeep.a3.enemy.mif08.16",
-    "stonekeep.a3.enemy.mif08.21"
-  ],
+  "pendingAccess": [],
   "uncertainWater": [
     "67,3",
     "67,4",
@@ -1947,6 +1931,17 @@
       "C3": 3
     },
     "evidence": "../evidencias/m02-revisao-fechamento/stonekeep-acesso.json",
-    "status": "Map closure blocked by15pending contacts; no new gameplay or coordinate changes"
+    "status": "Map closure blocked by15pending contacts; no new gameplay or coordinate changes",
+    "historical": true,
+    "supersededBy": "resolvedAccess"
+  },
+  "resolvedAccess": {
+    "source": "doc/mapas/STONEKEEP_ACESSOS_FINAIS_M02.json",
+    "previousPending": 15,
+    "verifiedReachable": 180,
+    "scope": "A3/C3 lower water routes; no encounter relocation; other uncertain water candidates unchanged.",
+    "date": "2026-12-13",
+    "evidence": "../evidencias/stonekeep-acessos-finais-v01/depois.json",
+    "status": "Contact access resolved; geometry/provisions/manual evaluation remain separate."
   }
 }

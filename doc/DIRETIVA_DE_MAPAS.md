@@ -70,6 +70,8 @@ Somente onde a folga/conectividade estiver comprovada, compilar água transitáv
 
 Se a evidência não resolver a folga, conservar o candidato como **geometria provisória**, sem inventar abertura/fechamento definitivo. Continuar o trabalho independente quando houver caminho original aberto sustentado pelos dados; se for a única conexão, registrar a dependência concreta antes de fixá-la. Aprendizado aplicado e limites do A1 oeste em [Stonekeep](STONEKEEP_M02_04.md#a1-oeste--ligação-aberta-e-dois-ghouls). Nenhum underpass foi implementado nessa entrega: quatro blocos seguem candidatos não resolvidos, não referência aprovada de colisão.
 
+**Aplicação delimitada A3/C3 de Stonekeep (13/12/2026):** a releitura de FLOR/MAP1 identificou duas cadeias contínuas de água inferior entre margens vazias, sob paredes comuns de bytes iguais, não volumes elevados. O [contrato de autoria](mapas/STONEKEEP_ACESSOS_FINAIS_M02.json) enumera os13registros e o gerador abre somente39tiles de seção contínua, preservando a cobertura superior e os apoios laterais. A cobertura visual fica parcialmente recortada para revelar a rota; a água usa a natação atual. Trata-se da adaptação desses registros à grade, sem travessia DOS observada. Não generalizar para os quatro blocos elevados de A1, outras paredes sobre água ou diagonais; manter separadas a evidência de camada, a interpretação espacial e a adaptação.
+
 ## Critérios de validação pertinentes à alteração
 
 1. Ver um caso frontal e um lateral, ambos pelos dois lados, incluindo aberto, intermediário, fechado e travessia real.

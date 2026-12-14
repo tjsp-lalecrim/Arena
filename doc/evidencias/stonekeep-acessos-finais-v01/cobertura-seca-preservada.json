@@ -1,0 +1,18 @@
+{
+  "browser": "159.0.8154.58",
+  "dry": {
+    "roofs": 3,
+    "size": [
+      144,
+      1296
+    ],
+    "alpha": 0.4392156862745098,
+    "swimming": false,
+    "outsideWaterAlpha": [
+      0.7529411764705882,
+      0.7529411764705882
+    ]
+  },
+  "errors": [],
+  "scope": "Focal renderer regression only: existing dry passage alias, dimensions and opacity unchanged after shared roof extension."
+}

@@ -2,8 +2,8 @@ const assert = require('node:assert/strict');
 const { chromium } = require('playwright');
 const url = 'http://127.0.0.1:8774/';
 
-async function coverage(page) {
-    return page.evaluate(() => {
+async function coverage(page, positions = []) {
+    return page.evaluate(positions => {
         const config = $arenaStonekeepWhole;
         const start = [config.context.entry.x, config.context.entry.y];
         const dirs = [2, 4, 6, 8];
@@ -80,10 +80,11 @@ async function coverage(page) {
             source: seen.has(config.context.source.join(',')),
             exit: seen.has(config.context.exit.join(',')),
             dryCrossing: [[181,222],[182,222]].every(p => seen.has(p.join(','))),
+            positions: positions.map(position => ({ position, reachable: seen.has(position.join(',')) })),
             provisions: [...(config.treasures || []), ...$arenaRecovery.restPoints.filter(p => p.mapId === 15)]
                 .filter(p => !seen.has(key(p.x, p.y))).map(p => p.id)
         };
-    });
+    }, positions);
 }
 
 async function run() {
