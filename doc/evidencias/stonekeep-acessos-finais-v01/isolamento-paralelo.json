@@ -1,0 +1,13 @@
+{
+  "mainBase": "df336aef188e35dae496f72484227a852eb955dc",
+  "developBase": "776fd71d9307d25621fc4e47f5e0ab5e1e8782b3",
+  "parallelBranch": "feature/qualidade-comparacao-equipamentos",
+  "parallelCommit": "992749c1fdd0fc4f9cc2395075caa59b647c7c0b",
+  "overlappingFiles": [],
+  "protectedFilesSha256": {
+    "js/plugins/Arena_Inventory.js": "8ff98055e738b831528170d91675eca5f17df781de267114ea42c8962874636b",
+    "doc/plugins/Arena_Inventory.md": "c1ddfb8f852d605fc59e2563b2209607ede2390200911c05014b11d1c5837a6b"
+  },
+  "comparisonTest": "Absent on main; not copied from the parallel branch.",
+  "scope": "Read-only status/diff inspection of Claude worktree; branch not integrated. Other maps, pursuit radius4/200ms, engine and Pages workflow unchanged."
+}

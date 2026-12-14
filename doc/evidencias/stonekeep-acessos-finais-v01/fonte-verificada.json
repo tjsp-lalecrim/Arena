@@ -1,0 +1,21 @@
+{
+  "source": {
+    "file": "39699021.MIF",
+    "inf": "STKEEP1.INF",
+    "sha256": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b",
+    "coordinates": "MIF base zero, X original; MV X=3+3*(89-X), Y=3+3*Y; células originais 3x3."
+  },
+  "layers": {
+    "MAP1": {
+      "decodedBytes": 16200,
+      "sha256": "7df7374862e107933652ed9e94069e66df252b9601d46d5347fb4e3bc5e804da"
+    },
+    "FLOR": {
+      "decodedBytes": 16200,
+      "sha256": "b05da0a6335a5166332b4decf83ee2d624a1b683577603ceecbd51be1694f449"
+    }
+  },
+  "verifiedOrdinaryWalls": 13,
+  "verifiedEncounters": 15,
+  "observation": "Installed MIF readback, cached layers identical; no DOS traversal observation."
+}
