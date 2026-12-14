@@ -1,0 +1,371 @@
+{
+  "base": "df336aef188e35dae496f72484227a852eb955dc",
+  "browser": "159.0.8154.58",
+  "url": "http://127.0.0.1:8774/",
+  "changedTerrainTiles": 39,
+  "checks": [
+    "Native graph from entry:180/180 contacts,70/70 doors, source/exit,18 treasures/6 refuges;4 A3 treasure positions now reachable without events;50,60 refuge remains unreachable.",
+    "C3: native walking both directions, swimming/side solids, upper roof above actor/alpha, RAM reload under structure; each live target has native contact approach.",
+    "A3: native walking both directions, swimming/side solids, upper roof above actor/alpha, RAM reload under structure; each live target has native contact approach.",
+    "Two native keyboard contacts/unique transitions, controlled native victories, independent defeats/2 receipts, duplicate reward calls unchanged, RAM save/load and map return preserved; no personal save writes."
+  ],
+  "walks": [
+    {
+      "start": [
+        249,
+        234
+      ],
+      "end": [
+        244,
+        234
+      ],
+      "steps": 5,
+      "swimming": 5,
+      "through": false,
+      "mapId": 15
+    },
+    {
+      "start": [
+        244,
+        234
+      ],
+      "end": [
+        237,
+        234
+      ],
+      "steps": 7,
+      "swimming": 5,
+      "through": false,
+      "mapId": 15
+    },
+    {
+      "start": [
+        237,
+        234
+      ],
+      "end": [
+        249,
+        234
+      ],
+      "steps": 12,
+      "swimming": 11,
+      "through": false,
+      "mapId": 15
+    },
+    {
+      "start": [
+        249,
+        234
+      ],
+      "end": [
+        237,
+        234
+      ],
+      "steps": 12,
+      "swimming": 10,
+      "through": false,
+      "mapId": 15
+    },
+    {
+      "start": [
+        237,
+        234
+      ],
+      "end": [
+        229,
+        234
+      ],
+      "steps": 8,
+      "swimming": 0,
+      "through": false,
+      "mapId": 15
+    },
+    {
+      "start": [
+        229,
+        234
+      ],
+      "end": [
+        233,
+        237
+      ],
+      "steps": 7,
+      "swimming": 0,
+      "through": false,
+      "mapId": 15
+    },
+    {
+      "start": [
+        233,
+        237
+      ],
+      "end": [
+        232,
+        237
+      ],
+      "steps": 1,
+      "swimming": 0,
+      "through": false,
+      "mapId": 15
+    },
+    {
+      "start": [
+        219,
+        87
+      ],
+      "end": [
+        222,
+        72
+      ],
+      "steps": 18,
+      "swimming": 18,
+      "through": false,
+      "mapId": 15
+    },
+    {
+      "start": [
+        222,
+        72
+      ],
+      "end": [
+        234,
+        69
+      ],
+      "steps": 15,
+      "swimming": 15,
+      "through": false,
+      "mapId": 15
+    },
+    {
+      "start": [
+        234,
+        69
+      ],
+      "end": [
+        219,
+        87
+      ],
+      "steps": 33,
+      "swimming": 33,
+      "through": false,
+      "mapId": 15
+    },
+    {
+      "start": [
+        219,
+        87
+      ],
+      "end": [
+        234,
+        69
+      ],
+      "steps": 33,
+      "swimming": 33,
+      "through": false,
+      "mapId": 15
+    },
+    {
+      "start": [
+        234,
+        69
+      ],
+      "end": [
+        216,
+        19
+      ],
+      "steps": 72,
+      "swimming": 24,
+      "through": false,
+      "mapId": 15
+    },
+    {
+      "start": [
+        216,
+        19
+      ],
+      "end": [
+        239,
+        21
+      ],
+      "steps": 25,
+      "swimming": 0,
+      "through": false,
+      "mapId": 15
+    },
+    {
+      "start": [
+        239,
+        21
+      ],
+      "end": [
+        223,
+        21
+      ],
+      "steps": 16,
+      "swimming": 0,
+      "through": false,
+      "mapId": 15
+    },
+    {
+      "start": [
+        223,
+        21
+      ],
+      "end": [
+        210,
+        22
+      ],
+      "steps": 14,
+      "swimming": 0,
+      "through": false,
+      "mapId": 15
+    },
+    {
+      "start": [
+        210,
+        22
+      ],
+      "end": [
+        210,
+        23
+      ],
+      "steps": 1,
+      "swimming": 0,
+      "through": false,
+      "mapId": 15
+    },
+    {
+      "start": [
+        210,
+        23
+      ],
+      "end": [
+        209,
+        33
+      ],
+      "steps": 11,
+      "swimming": 0,
+      "through": false,
+      "mapId": 15
+    },
+    {
+      "start": [
+        209,
+        33
+      ],
+      "end": [
+        218,
+        39
+      ],
+      "steps": 15,
+      "swimming": 0,
+      "through": false,
+      "mapId": 15
+    },
+    {
+      "start": [
+        218,
+        39
+      ],
+      "end": [
+        217,
+        42
+      ],
+      "steps": 4,
+      "swimming": 0,
+      "through": false,
+      "mapId": 15
+    },
+    {
+      "start": [
+        217,
+        42
+      ],
+      "end": [
+        242,
+        48
+      ],
+      "steps": 83,
+      "swimming": 6,
+      "through": false,
+      "mapId": 15
+    },
+    {
+      "start": [
+        242,
+        48
+      ],
+      "end": [
+        238,
+        48
+      ],
+      "steps": 4,
+      "swimming": 0,
+      "through": false,
+      "mapId": 15
+    },
+    {
+      "start": [
+        238,
+        48
+      ],
+      "end": [
+        245,
+        51
+      ],
+      "steps": 10,
+      "swimming": 0,
+      "through": false,
+      "mapId": 15
+    },
+    {
+      "start": [
+        245,
+        51
+      ],
+      "end": [
+        245,
+        66
+      ],
+      "steps": 15,
+      "swimming": 0,
+      "through": false,
+      "mapId": 15
+    },
+    {
+      "start": [
+        245,
+        66
+      ],
+      "end": [
+        229,
+        234
+      ],
+      "steps": 982,
+      "swimming": 262,
+      "through": false,
+      "mapId": 15
+    },
+    {
+      "start": [
+        229,
+        234
+      ],
+      "end": [
+        216,
+        19
+      ],
+      "steps": 1040,
+      "swimming": 279,
+      "through": false,
+      "mapId": 15
+    }
+  ],
+  "battles": [
+    "stonekeep.c3.enemy.mif14.77",
+    "stonekeep.a3.enemy.mif18.05"
+  ],
+  "errors": [],
+  "missing": [],
+  "limits": "Clean Chrome RAM; native accelerated walks and controlled victories for delta isolation; graph ignores transient patrol occupancy. No full campaign/manual approval or DOS traversal observation."
+}

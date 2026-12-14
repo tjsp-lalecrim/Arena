@@ -1,0 +1,463 @@
+{
+  "version": 1,
+  "mapId": 15,
+  "source": {
+    "file": "39699021.MIF",
+    "inf": "STKEEP1.INF",
+    "sha256": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b",
+    "coordinates": "MIF base zero, X original; MV X=3+3*(89-X), Y=3+3*Y; células originais 3x3."
+  },
+  "evidence": {
+    "confirmed": "FLOR 0x0d00 contínuo entre margens MAP1 vazias; MAP1 igual entre bytes representa parede comum na camada superior, não volume elevado. Registros relidos da instalação, sem alterar o original.",
+    "interpretation": "Projeção inferior de água sob as paredes comuns destes 13 registros. Representação recortada de um tile com cobertura superior preservada. Não comprova toda parede sobre água nem os blocos elevados de A1.",
+    "mechanics": "Natação existente, sem mergulho, oxigênio, salto, custo ou tecla nova. Sem observação de travessia no DOS nesta entrega.",
+    "references": [
+      "doc/wiki/Arena_Fang Lair (quest) - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf, p.2: planta e Stonekeep inundada",
+      "Docs/Player Guide.pdf, página PDF80 / impressa72: Pitfalls permite túneis sob paredes; Passwall remove paredes. Aqui a camada inferior já contém água.",
+      "OpenTESArena 4f11a858f401ea23b2211e2d0485cadb58b32296, MapGeneration.cpp: FLOR levelY0, MAP1 levelY1 e distinção parede/volume elevado; consulta previamente extraída."
+    ]
+  },
+  "routes": [
+    {
+      "id": "stonekeep.c3.lower-water",
+      "sector": "C3",
+      "entryBank": {
+        "original": [
+          7,
+          77
+        ],
+        "map1": 0,
+        "flor": 3328
+      },
+      "under": [
+        {
+          "original": [
+            8,
+            77
+          ],
+          "map1": 10280,
+          "flor": 3328
+        },
+        {
+          "original": [
+            9,
+            77
+          ],
+          "map1": 10023,
+          "flor": 3328
+        },
+        {
+          "original": [
+            10,
+            77
+          ],
+          "map1": 10280,
+          "flor": 3328
+        }
+      ],
+      "exitBank": {
+        "original": [
+          11,
+          77
+        ],
+        "map1": 0,
+        "flor": 1536
+      },
+      "encounters": [
+        {
+          "id": "stonekeep.c3.enemy.mif14.77",
+          "eventId": 552,
+          "original": [
+            14,
+            77
+          ],
+          "origin": [
+            228,
+            234
+          ],
+          "enemyId": 3,
+          "map1": 32822
+        },
+        {
+          "id": "stonekeep.c3.enemy.mif12.78",
+          "eventId": 554,
+          "original": [
+            12,
+            78
+          ],
+          "origin": [
+            234,
+            237
+          ],
+          "enemyId": 3,
+          "map1": 32822
+        },
+        {
+          "id": "stonekeep.c3.enemy.mif13.78",
+          "eventId": 555,
+          "original": [
+            13,
+            78
+          ],
+          "origin": [
+            231,
+            237
+          ],
+          "enemyId": 3,
+          "map1": 32822
+        }
+      ],
+      "inspection": {
+        "name": "C3 / passagem inferior de água",
+        "position": [
+          249,
+          234
+        ]
+      },
+      "roofOpacityInside": 64,
+      "roofOpacityOutside": 192
+    },
+    {
+      "id": "stonekeep.a3.lower-water",
+      "sector": "A3",
+      "entryBank": {
+        "original": [
+          17,
+          28
+        ],
+        "map1": 0,
+        "flor": 3328
+      },
+      "under": [
+        {
+          "original": [
+            16,
+            28
+          ],
+          "map1": 5911,
+          "flor": 3328
+        },
+        {
+          "original": [
+            16,
+            27
+          ],
+          "map1": 6168,
+          "flor": 3328
+        },
+        {
+          "original": [
+            16,
+            26
+          ],
+          "map1": 5654,
+          "flor": 3328
+        },
+        {
+          "original": [
+            16,
+            25
+          ],
+          "map1": 5654,
+          "flor": 3328
+        },
+        {
+          "original": [
+            16,
+            24
+          ],
+          "map1": 5397,
+          "flor": 3328
+        },
+        {
+          "original": [
+            16,
+            23
+          ],
+          "map1": 10537,
+          "flor": 3328
+        },
+        {
+          "original": [
+            16,
+            22
+          ],
+          "map1": 10537,
+          "flor": 3328
+        },
+        {
+          "original": [
+            15,
+            22
+          ],
+          "map1": 10537,
+          "flor": 3328
+        },
+        {
+          "original": [
+            14,
+            22
+          ],
+          "map1": 10537,
+          "flor": 3328
+        },
+        {
+          "original": [
+            13,
+            22
+          ],
+          "map1": 10023,
+          "flor": 3328
+        }
+      ],
+      "exitBank": {
+        "original": [
+          12,
+          22
+        ],
+        "map1": 0,
+        "flor": 3328
+      },
+      "encounters": [
+        {
+          "id": "stonekeep.a3.enemy.mif18.05",
+          "eventId": 794,
+          "original": [
+            18,
+            5
+          ],
+          "origin": [
+            216,
+            18
+          ],
+          "enemyId": 9,
+          "map1": 32827
+        },
+        {
+          "id": "stonekeep.a3.enemy.mif10.06",
+          "eventId": 795,
+          "original": [
+            10,
+            6
+          ],
+          "origin": [
+            240,
+            21
+          ],
+          "enemyId": 9,
+          "map1": 32827
+        },
+        {
+          "id": "stonekeep.a3.enemy.mif16.06",
+          "eventId": 796,
+          "original": [
+            16,
+            6
+          ],
+          "origin": [
+            222,
+            21
+          ],
+          "enemyId": 9,
+          "map1": 32827
+        },
+        {
+          "id": "stonekeep.a3.enemy.mif20.06",
+          "eventId": 797,
+          "original": [
+            20,
+            6
+          ],
+          "origin": [
+            210,
+            21
+          ],
+          "enemyId": 5,
+          "map1": 32828
+        },
+        {
+          "id": "stonekeep.a3.enemy.mif20.07",
+          "eventId": 798,
+          "original": [
+            20,
+            7
+          ],
+          "origin": [
+            210,
+            24
+          ],
+          "enemyId": 5,
+          "map1": 32828
+        },
+        {
+          "id": "stonekeep.a3.enemy.mif20.10",
+          "eventId": 799,
+          "original": [
+            20,
+            10
+          ],
+          "origin": [
+            210,
+            33
+          ],
+          "enemyId": 4,
+          "map1": 32825
+        },
+        {
+          "id": "stonekeep.a3.enemy.mif17.12",
+          "eventId": 800,
+          "original": [
+            17,
+            12
+          ],
+          "origin": [
+            219,
+            39
+          ],
+          "enemyId": 9,
+          "map1": 32827
+        },
+        {
+          "id": "stonekeep.a3.enemy.mif18.13",
+          "eventId": 801,
+          "original": [
+            18,
+            13
+          ],
+          "origin": [
+            216,
+            42
+          ],
+          "enemyId": 9,
+          "map1": 32827
+        },
+        {
+          "id": "stonekeep.a3.enemy.mif09.15",
+          "eventId": 803,
+          "original": [
+            9,
+            15
+          ],
+          "origin": [
+            243,
+            48
+          ],
+          "enemyId": 9,
+          "map1": 32827
+        },
+        {
+          "id": "stonekeep.a3.enemy.mif11.15",
+          "eventId": 804,
+          "original": [
+            11,
+            15
+          ],
+          "origin": [
+            237,
+            48
+          ],
+          "enemyId": 9,
+          "map1": 32827
+        },
+        {
+          "id": "stonekeep.a3.enemy.mif08.16",
+          "eventId": 805,
+          "original": [
+            8,
+            16
+          ],
+          "origin": [
+            246,
+            51
+          ],
+          "enemyId": 9,
+          "map1": 32827
+        },
+        {
+          "id": "stonekeep.a3.enemy.mif08.21",
+          "eventId": 810,
+          "original": [
+            8,
+            21
+          ],
+          "origin": [
+            246,
+            66
+          ],
+          "enemyId": 9,
+          "map1": 32827
+        }
+      ],
+      "inspection": {
+        "name": "A3 / passagem inferior de água",
+        "position": [
+          219,
+          87
+        ]
+      },
+      "roofOpacityInside": 64,
+      "roofOpacityOutside": 192
+    }
+  ],
+  "reachableTreasuresNotInstantiated": [
+    [
+      21,
+      4
+    ],
+    [
+      12,
+      5
+    ],
+    [
+      11,
+      13
+    ],
+    [
+      16,
+      13
+    ]
+  ],
+  "preserved": [
+    {
+      "original": [
+        15,
+        79
+      ],
+      "map1": 12296,
+      "flor": 1536
+    },
+    {
+      "original": [
+        83,
+        8
+      ],
+      "map1": 4104,
+      "flor": 3328
+    },
+    {
+      "original": [
+        84,
+        8
+      ],
+      "map1": 6408,
+      "flor": 3328
+    },
+    {
+      "original": [
+        85,
+        8
+      ],
+      "map1": 6408,
+      "flor": 3328
+    },
+    {
+      "original": [
+        86,
+        8
+      ],
+      "map1": 4104,
+      "flor": 3328
+    }
+  ],
+  "limits": "Correção de circulação apenas. 18 eventos de tesouro e seis refúgios existentes preservados; quatro posições originais de tesouro passam a ter acesso, mas não recebem novos eventos nesta entrega. Refúgio (50,60), outras alturas/diagonais e volumes aquáticos incertos continuam pendentes."
+}

@@ -1,0 +1,13 @@
+{
+  "generator": "tools/build-stonekeep-whole.cjs",
+  "runs": 2,
+  "canonicalSha256": {
+    "data/Map015.json": "20476ae7aa6963cf18e19065706209a0de16dfdd666bef12b8b45e937c497a1a",
+    "data/ArenaStonekeepWhole.json": "77931c52c7e1fe506d6cdeb0f94235bc609cf58e11937a9040d813a781d8ff9b"
+  },
+  "changedDataOnly": [
+    "data/ArenaStonekeepWhole.json",
+    "data/Map015.json"
+  ],
+  "unchanged": "All other tracked data/maps; events/encounter IDs/door definitions/rewards unchanged by delta test; no original assets generated."
+}
