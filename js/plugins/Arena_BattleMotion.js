@@ -1,5 +1,5 @@
 /*:
- * @plugindesc v0.4.1 Movimentos desenhados, armas separadas e impacto nativo.
+ * @plugindesc v0.4.2 Movimentos desenhados, armas separadas e impacto nativo.
  * @author Codex
  * @help Após Arena_Battle e MV_MotionTimeline. Sem dependências externas.
  * ArenaBattleMotion.json: cobertura explícita, frames/tempos/apoios/armas.
@@ -7,6 +7,8 @@
  * Inimigos: actionMotion configura o movimento da ação cadastrada (strike/bite).
  * Não aplica dano nem cobra recursos. Pausa apresentação até o impacto nativo.
  * API ArenaBattleMotion.profile(battler), sample(battler).
+ * weaponPoses pode trazer rect opcional: outro quadro do mesmo atlas para o corpo,
+ * mantendo duração/impacto do movimento (v0.4.2, amostra da estocada da adaga).
  */
 var ArenaBattleMotion;
 (function(){
@@ -45,13 +47,22 @@ var ArenaBattleMotion;
             cover.x=r[0]-p.cell[0]/2;cover.y=r[1]-p.cell[1];cover.visible=true;
         }
     }
+    // Opt-in body frame from the same atlas for one identity/weapon/motion/frame.
+    // Durations and impact stay those of the motion; absent rect keeps the profile frame.
+    function authoredFrame(s,frame,motion,index){
+        var w=s._battler.isActor()&&currentWeapon(s._battler),poses=$arenaBattleMotion.weaponPoses;
+        if(!w||!poses)return frame;
+        var byId=poses[ArenaPersistence.identity().baseVisualId],pose=byId&&byId[String(w.id)]&&byId[String(w.id)][motion]&&byId[String(w.id)][motion][index];
+        if(!pose||!pose.rect)return frame;
+        var copy={};for(var k in frame)copy[k]=frame[k];copy.rect=pose.rect;return copy;
+    }
     function update(s,body){
         var p=profile(s._battler);if(!p)return false;
         if(!s._arenaTimeline)play(s,'idle',false);
         var t=s._arenaTimeline,m=p.motions[t.key],v=MVMotionTimeline.sample(m,t.tick);
         if(s._battler.isDead()&&t.key!=='defeat'){play(s,'defeat',false);t=s._arenaTimeline;m=p.motions.defeat;v=MVMotionTimeline.sample(m,0);}
         else if(v.done&&t.key!=='defeat'){play(s,'idle',false);t=s._arenaTimeline;m=p.motions.idle;v=MVMotionTimeline.sample(m,0);}
-        body.setFrame.apply(body,v.frame.rect);updateWeapon(s,p,v.frame,t.key,v.index);
+        var frame=authoredFrame(s,v.frame,t.key,v.index);body.setFrame.apply(body,frame.rect);updateWeapon(s,p,frame,t.key,v.index);
         s._arenaState=t.key==='idle'?'wait':t.key==='hurt'||t.key==='defeat'?t.key:'action';s._arenaFrame=v.index;
         s._arenaMotionSample={key:t.key,index:v.index,tick:t.tick,total:v.total,done:v.done,impactTick:MVMotionTimeline.impactTick(m),released:t.released,weaponId:s._arenaVisibleWeapon||null};
         t.tick=MVMotionTimeline.advance(m,t.tick,t.released);return true;

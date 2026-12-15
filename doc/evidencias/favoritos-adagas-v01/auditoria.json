@@ -1,0 +1,235 @@
+{
+  "base": "5e340caa1f2ab7ed593ac2bbf0abbd3f957b7b91",
+  "changedRuntimeFiles": [
+    "data/ArenaBattleMotion.json",
+    "js/plugins/Arena_BattleMotion.js",
+    "js/plugins/Arena_BattleUI.js",
+    "js/plugins/Arena_Persistence.js"
+  ],
+  "excluded": [
+    {
+      "branch": "feature/qualidade-fundo-batalha-imperial",
+      "sha": "f4eaa8ef4dee21c9b75774fc2b08d1683a7941d7",
+      "url": "https://github.com/tjsp-lalecrim/Arena/tree/feature/qualidade-fundo-batalha-imperial"
+    },
+    {
+      "branch": "feature/qualidade-contraste-pisos-stonekeep",
+      "sha": "a02ccb45265eafd5329fa37655f9c5fefc1135b8",
+      "url": "https://github.com/tjsp-lalecrim/Arena/tree/feature/qualidade-contraste-pisos-stonekeep"
+    },
+    {
+      "branch": "feature/qualidade-retratos-raciais",
+      "sha": "bdc36277680a7c99dc20addd9cd96388f250b2d7",
+      "url": "https://github.com/tjsp-lalecrim/Arena/tree/feature/qualidade-retratos-raciais"
+    },
+    {
+      "branch": "feature/qualidade-porta-lateral",
+      "sha": "4b29bcd7fc0137af6dd7343990b3f572086a84fe",
+      "url": "https://github.com/tjsp-lalecrim/Arena/tree/feature/qualidade-porta-lateral"
+    },
+    {
+      "branch": "feature/qualidade-porta-inicial-shift-gate",
+      "sha": "db6f1e13aed2cc41f29cdfb78ece0f75922f154d",
+      "url": "https://github.com/tjsp-lalecrim/Arena/tree/feature/qualidade-porta-inicial-shift-gate"
+    },
+    {
+      "branch": "feature/qualidade-aranha-geracoes",
+      "sha": "899b71a77cdd940ae0baa44f8945f84d47a30c97",
+      "url": "https://github.com/tjsp-lalecrim/Arena/tree/feature/qualidade-aranha-geracoes"
+    },
+    {
+      "branch": "feature/qualidade-composicao-narrativa",
+      "sha": "e57055d7a3852e6a2ab021c80f0b2c7c4add9af5",
+      "url": "https://github.com/tjsp-lalecrim/Arena/tree/feature/qualidade-composicao-narrativa"
+    },
+    {
+      "branch": "feature/qualidade-paleta-menus",
+      "sha": "9d36e340a8f7603604b48b79f4825f4d26add9c8",
+      "url": "https://github.com/tjsp-lalecrim/Arena/tree/feature/qualidade-paleta-menus"
+    },
+    {
+      "branch": "feature/qualidade-prototipo-menu",
+      "sha": "529350a274c5dedddb8ada58397c13951e985475",
+      "url": "https://github.com/tjsp-lalecrim/Arena/tree/feature/qualidade-prototipo-menu"
+    },
+    {
+      "branch": "feature/qualidade-titulo-modernizacao",
+      "sha": "ab30ecaebc568d8de5997cddc8c3533c8834b725",
+      "url": "https://github.com/tjsp-lalecrim/Arena/tree/feature/qualidade-titulo-modernizacao"
+    },
+    {
+      "branch": "feature/qualidade-blocos-narrativos",
+      "sha": "d7d974ed5b5b0c9afe9a691300fa09368505bbaf",
+      "url": "https://github.com/tjsp-lalecrim/Arena/tree/feature/qualidade-blocos-narrativos"
+    },
+    {
+      "branch": "feature/qualidade-revisao-loot",
+      "sha": "a9bb28db682a501d2858e84dc4f83f36a81c87d6",
+      "url": "https://github.com/tjsp-lalecrim/Arena/tree/feature/qualidade-revisao-loot"
+    },
+    {
+      "branch": "feature/qualidade-janela-desktop",
+      "sha": "89af1812514fce29b591a8a8f988f5c7850f90a7",
+      "url": "https://github.com/tjsp-lalecrim/Arena/tree/feature/qualidade-janela-desktop"
+    }
+  ],
+  "worktrees": [
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/consulta-habilidades/Arena",
+      "commit": "4b6194fa68303bdf4c0fdda02849379a655792a5",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-analise-menu/Arena",
+      "commit": "e25e9a51cb69e57da6bacba558a35d82ccbd521c",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-aranha-geracoes/Arena",
+      "commit": "899b71a77cdd940ae0baa44f8945f84d47a30c97",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-arma-maos/Arena",
+      "commit": "98b6588dbcba7ca71b873ece249759fa6c2a2ea6",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-avisos-quests/Arena",
+      "commit": "be5cd5f52730eb154e8636b6fd609b92a4e44853",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-blocos-narrativos/Arena",
+      "commit": "d7d974ed5b5b0c9afe9a691300fa09368505bbaf",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-composicao-narrativa/Arena",
+      "commit": "e57055d7a3852e6a2ab021c80f0b2c7c4add9af5",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-contraste-pisos-stonekeep/Arena",
+      "commit": "a02ccb45265eafd5329fa37655f9c5fefc1135b8",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-destaque-loot/Arena",
+      "commit": "ebcca51b75c3b13decfbc29eb3691006893755e4",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-equipamentos/Arena",
+      "commit": "992749c1fdd0fc4f9cc2395075caa59b647c7c0b",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-estocada-adaga/Arena",
+      "commit": "bf4d794f4ca0a260159529067c046c7603e59a63",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-favoritos-atalhos/Arena",
+      "commit": "d70072285114e1ab64b5852f6090b0242a55c70f",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-fundo-batalha-imperial/Arena",
+      "commit": "f4eaa8ef4dee21c9b75774fc2b08d1683a7941d7",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-janela-desktop/Arena",
+      "commit": "89af1812514fce29b591a8a8f988f5c7850f90a7",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-paleta-menus/Arena",
+      "commit": "9d36e340a8f7603604b48b79f4825f4d26add9c8",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-porta-inicial-shift-gate/Arena",
+      "commit": "db6f1e13aed2cc41f29cdfb78ece0f75922f154d",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-porta-lateral/Arena",
+      "commit": "4b29bcd7fc0137af6dd7343990b3f572086a84fe",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-prototipo-menu/Arena",
+      "commit": "529350a274c5dedddb8ada58397c13951e985475",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-retratos-raciais/Arena",
+      "commit": "bdc36277680a7c99dc20addd9cd96388f250b2d7",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-revisao-loot/Arena",
+      "commit": "a9bb28db682a501d2858e84dc4f83f36a81c87d6",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-tela-atributos/Arena",
+      "commit": "ff3fece121ab4b85a2b91ec95aacf8da9e68dafd",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-titulo-modernizacao/Arena",
+      "commit": "ab30ecaebc568d8de5997cddc8c3533c8834b725",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-transicao-descanso/Arena",
+      "commit": "2dd57bd4dc27c81628a3d0f1e81bf896554e9d93",
+      "modifiedFiles": 40,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/roteiro-avaliacao-qualidade/Arena",
+      "commit": "404818bd19bb6f26b210cf4c79cd4d0dc2c28d16",
+      "modifiedFiles": 0,
+      "preserved": true
+    }
+  ],
+  "grouping": {
+    "enabled": true,
+    "formationMs": 200,
+    "exclusiveIds": [],
+    "radiusTiles": 4
+  },
+  "stonekeep": {
+    "encounters": 180,
+    "doors": 70,
+    "submergedPassages": 2,
+    "pendingContacts": 0
+  },
+  "unchanged": "All runtime files outside the exact four listed files, including plugin registry/order, maps, visual assets, previous six quality modules, progress/combat/loot tables and save namespace."
+}
