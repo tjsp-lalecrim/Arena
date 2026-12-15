@@ -1,0 +1,41 @@
+{
+  "reference": "REF17",
+  "status": "candidate, not active; owner visual evaluation pending",
+  "active": "img/tilesets/Arena_Shared_Castle_Stone_V01_C.png",
+  "activeSha256": "2c88cd935b7a56ad4fcde0675ea410020c692d678f45fd2b146c596e5c3892fd",
+  "candidate": "img/tilesets/Arena_Shared_Castle_Stone_V01_C_REF17.png",
+  "candidateSha256": "b3722bb3df0548626d2a7ed35eddb154916a7e52b5d93fa6e8919ed97974a453",
+  "curve": {
+    "region": [
+      0,
+      0,
+      192,
+      192
+    ],
+    "midScale": 0.82,
+    "knee": 0.35,
+    "highlightSlope": 0.3
+  },
+  "luminance": {
+    "floorBefore": {
+      "mean": 0.2753,
+      "std": 0.0991,
+      "highlightShare": 0.0105
+    },
+    "floorAfter": {
+      "mean": 0.217,
+      "std": 0.0618,
+      "highlightShare": 0
+    },
+    "wolf": {
+      "mean": 0.2751,
+      "std": 0.092,
+      "highlightShare": 0.0008
+    },
+    "deltaWolfMinusFloor": {
+      "before": -0.0002,
+      "after": 0.0581
+    }
+  },
+  "method": "Per-pixel luminance curve on the mottled floor region only, RGB scaled by the same factor (hue and saturation ratio kept); no repaint, no generation. Other regions of the sheet are byte-identical in pixels."
+}

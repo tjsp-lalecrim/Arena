@@ -1,0 +1,101 @@
+{
+  "browser": "159.0.8154.58",
+  "resolution": [
+    816,
+    624
+  ],
+  "spots": [
+    {
+      "mode": "antes",
+      "name": "lobo-01",
+      "wolf": 19,
+      "at": [
+        90,
+        51
+      ],
+      "player": [
+        92,
+        51
+      ],
+      "info": {
+        "tile": [
+          282,
+          0,
+          0,
+          0
+        ],
+        "passable": true
+      }
+    },
+    {
+      "mode": "antes",
+      "name": "lobo-03",
+      "wolf": 21,
+      "at": [
+        99,
+        54
+      ],
+      "player": [
+        101,
+        54
+      ],
+      "info": {
+        "tile": [
+          275,
+          0,
+          0,
+          0
+        ],
+        "passable": true
+      }
+    },
+    {
+      "mode": "depois",
+      "name": "lobo-01",
+      "wolf": 19,
+      "at": [
+        90,
+        51
+      ],
+      "player": [
+        92,
+        51
+      ],
+      "info": {
+        "tile": [
+          282,
+          0,
+          0,
+          0
+        ],
+        "passable": true
+      }
+    },
+    {
+      "mode": "depois",
+      "name": "lobo-03",
+      "wolf": 21,
+      "at": [
+        99,
+        54
+      ],
+      "player": [
+        101,
+        54
+      ],
+      "info": {
+        "tile": [
+          275,
+          0,
+          0,
+          0
+        ],
+        "passable": true
+      }
+    }
+  ],
+  "errors": [],
+  "antes": "img/tilesets/Arena_Shared_Castle_Stone_V01_C.png",
+  "depois": "img/tilesets/Arena_Shared_Castle_Stone_V01_C.png",
+  "ownerEvaluation": "Pending: visual comparison REF17; candidate not active."
+}
