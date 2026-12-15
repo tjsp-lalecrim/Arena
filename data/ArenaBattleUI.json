@@ -165,6 +165,11 @@
     "10": "fire"
   },
   "areaBackgrounds": {
+    "imperial-dungeons": {
+      "file": "Arena_Imperial_Battle_V01",
+      "fit": "cover",
+      "y": 0
+    },
     "rihad.outskirts": {
       "file": "Arena_Rihad_Outskirts_Battle_V01",
       "fit": "cover",

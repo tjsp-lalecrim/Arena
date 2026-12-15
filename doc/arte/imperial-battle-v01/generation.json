@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-15",
+  "reference": "REF03",
+  "tool": "Canvas montage in headless Chrome (tools/build-imperial-battle-backdrop.cjs); no image generator, no hand painting",
+  "brief": "Generic lateral battle backdrop for imperial-dungeons only: back wall of the approved dungeon masonry with two pilasters, flagstone floor projected as a ground plane, ceiling falling into shadow, diffuse light from the upper left. No characters, text, key, slab/table, chains, bars, doors or other cell narrative objects. Floor and empty staging for the player at left and enemies at right; wall/floor junction above every existing enemy home.",
+  "sources": [
+    "art/masters/integracao-r04/superficies-r04.png: approved orthogonal surfaces of the Imperial Dungeons (left half flagstone floor, right half masonry wall), the same master packed into img/tilesets/Arena_Prison_R04 and continued by Arena_Dungeon_M14_R03 (Map008)",
+    "img/pictures/arena_dungeon_estudo_r02.png (cell concept R02): consulted for palette and material continuity only; not cropped or reused, and kept unchanged as the global default"
+  ],
+  "references": [
+    "doc/arte/INTEGRACAO_R04.md: origin of superficies-r04 and of the cell concept",
+    "doc/ARREDORES_RIHAD_M02_03B.md: areaBackgrounds/cover contract reused without engine change",
+    "Original Arena fidelity follows the materials already approved for Map008 (DUNGEON_M01_14*, INTEGRACAO_R04); no new reading of the original game or first-person observation of the DOS executable is claimed"
+  ],
+  "master": "art/masters/imperial-battle-v01/source.png",
+  "export": "img/pictures/Arena_Imperial_Battle_V01.png",
+  "adaptation": "Lateral staging, pilasters and lighting are artistic adaptation for the battle screen; the room does not represent a specific Map008 location.",
+  "variants": "None. Single integrated proposal.",
+  "approval": "Pending owner visual evaluation (REF03)"
+}

@@ -1,0 +1,262 @@
+{
+  "browser": "159.0.8154.58",
+  "areas": {
+    "8": {
+      "area": "imperial-dungeons",
+      "file": "Arena_Imperial_Battle_V01"
+    },
+    "9": {
+      "area": "rihad",
+      "file": "arena_dungeon_estudo_r02"
+    },
+    "10": {
+      "area": "rihad.outskirts",
+      "file": "Arena_Rihad_Outskirts_Battle_V01"
+    },
+    "11": {
+      "area": "rihad.court",
+      "file": "arena_dungeon_estudo_r02"
+    },
+    "12": {
+      "area": "stonekeep",
+      "file": "arena_dungeon_estudo_r02"
+    },
+    "13": {
+      "area": "fang-lair.upper",
+      "file": "arena_dungeon_estudo_r02"
+    },
+    "17": {
+      "area": "fang-lair.lower",
+      "file": "arena_dungeon_estudo_r02"
+    },
+    "18": {
+      "area": "rihad.inn",
+      "file": "arena_dungeon_estudo_r02"
+    },
+    "none": "arena_dungeon_estudo_r02",
+    "unknown": "arena_dungeon_estudo_r02",
+    "global": "arena_dungeon_estudo_r02"
+  },
+  "results": {
+    "um": {
+      "area": "imperial-dungeons",
+      "url": "img/pictures/Arena_Imperial_Battle_V01.png",
+      "enemies": [
+        [
+          650,
+          388,
+          -1
+        ]
+      ],
+      "names": [
+        "Goblin"
+      ],
+      "actor": [
+        [
+          160,
+          388
+        ]
+      ]
+    },
+    "trio-legado": {
+      "area": "imperial-dungeons",
+      "url": "img/pictures/Arena_Imperial_Battle_V01.png",
+      "enemies": [
+        [
+          550,
+          266,
+          -1
+        ],
+        [
+          700,
+          353,
+          -1
+        ],
+        [
+          540,
+          438,
+          -1
+        ]
+      ],
+      "names": [
+        "Rato",
+        "Goblin",
+        "Homem-lagarto"
+      ],
+      "actor": [
+        [
+          160,
+          388
+        ]
+      ]
+    },
+    "trio-contato": {
+      "area": "imperial-dungeons",
+      "url": "img/pictures/Arena_Imperial_Battle_V01.png",
+      "enemies": [
+        [
+          448,
+          386,
+          -0.937
+        ],
+        [
+          736,
+          387,
+          -0.937
+        ],
+        [
+          581,
+          387,
+          -0.937
+        ]
+      ],
+      "names": [
+        "Rato",
+        "Goblin",
+        "Homem-lagarto"
+      ],
+      "actor": [
+        [
+          160,
+          388
+        ]
+      ]
+    }
+  },
+  "layouts": [
+    {
+      "battle": "um",
+      "viewport": {
+        "width": 1100,
+        "height": 850
+      },
+      "canvas": {
+        "x": 142,
+        "y": 113,
+        "width": 816,
+        "height": 624
+      },
+      "cover": {
+        "uniform": true,
+        "w": 816,
+        "h": 459,
+        "x": 0,
+        "y": -23.5,
+        "top": 412
+      }
+    },
+    {
+      "battle": "um",
+      "viewport": {
+        "width": 640,
+        "height": 480
+      },
+      "canvas": {
+        "x": 6.15625,
+        "y": 0,
+        "width": 627.6875,
+        "height": 480
+      },
+      "cover": {
+        "uniform": true,
+        "w": 816,
+        "h": 459,
+        "x": 0,
+        "y": -23.5,
+        "top": 412
+      }
+    },
+    {
+      "battle": "trio-legado",
+      "viewport": {
+        "width": 1100,
+        "height": 850
+      },
+      "canvas": {
+        "x": 142,
+        "y": 113,
+        "width": 816,
+        "height": 624
+      },
+      "cover": {
+        "uniform": true,
+        "w": 816,
+        "h": 459,
+        "x": 0,
+        "y": -23.5,
+        "top": 412
+      }
+    },
+    {
+      "battle": "trio-legado",
+      "viewport": {
+        "width": 640,
+        "height": 480
+      },
+      "canvas": {
+        "x": 6.15625,
+        "y": 0,
+        "width": 627.6875,
+        "height": 480
+      },
+      "cover": {
+        "uniform": true,
+        "w": 816,
+        "h": 459,
+        "x": 0,
+        "y": -23.5,
+        "top": 412
+      }
+    },
+    {
+      "battle": "trio-contato",
+      "viewport": {
+        "width": 1100,
+        "height": 850
+      },
+      "canvas": {
+        "x": 142,
+        "y": 113,
+        "width": 816,
+        "height": 624
+      },
+      "cover": {
+        "uniform": true,
+        "w": 816,
+        "h": 459,
+        "x": 0,
+        "y": -23.5,
+        "top": 412
+      }
+    },
+    {
+      "battle": "trio-contato",
+      "viewport": {
+        "width": 640,
+        "height": 480
+      },
+      "canvas": {
+        "x": 6.15625,
+        "y": 0,
+        "width": 627.6875,
+        "height": 480
+      },
+      "cover": {
+        "uniform": true,
+        "w": 816,
+        "h": 459,
+        "x": 0,
+        "y": -23.5,
+        "top": 412
+      }
+    }
+  ],
+  "checks": [
+    "Only imperial-dungeons (Map008) selects Arena_Imperial_Battle_V01; Stonekeep, Fang Lair upper/lower, Rihad city/court/inn keep the global arena_dungeon_estudo_r02; outskirts keeps its own; null/unknown fall back to global.",
+    "One goblin, legacy trio (rat/goblin/lizardman: three sprite sizes) and contact-formation trio: area id imperial-dungeons, backdrop loaded, actor and enemy homes/scales identical to develop c8abc67.",
+    "Real Map008 contact (imperial.enemy.04) opens the battle with the generic backdrop; victory returns to Map008 with the enemy recorded as defeated."
+  ],
+  "errors": [],
+  "missing": [],
+  "ownerEvaluation": "Visual assessment pending (REF03); single proposal, no variants."
+}

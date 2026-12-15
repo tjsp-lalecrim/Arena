@@ -1,0 +1,39 @@
+{
+  "source": "art/masters/integracao-r04/superficies-r04.png",
+  "sourceSha256": "5dd8d9e04a65efc3b267a4d4d07e053cbffc92b7555e84a0886ce15b19445bb5",
+  "master": "art/masters/imperial-battle-v01/source.png",
+  "masterSize": [
+    1632,
+    918
+  ],
+  "masterSha256": "a1b13c80290b61a7ba872b362a7e15817e088683247d339f0d182b4658f40092",
+  "export": "img/pictures/Arena_Imperial_Battle_V01.png",
+  "size": [
+    816,
+    459
+  ],
+  "sha256": "07c979b92e95fac95d11b7c1e9459474e781ad4d7518d498c5fcf1d0183681ba",
+  "layout": {
+    "horizon": 300,
+    "wallBase": 494,
+    "wallTile": 240,
+    "floorTile": 760,
+    "cameraHeight": 989,
+    "pilasters": [
+      [
+        0,
+        150
+      ],
+      [
+        1482,
+        1632
+      ]
+    ],
+    "light": [
+      0.24,
+      0.18
+    ]
+  },
+  "method": "Canvas montage in disposable Chrome: approved wall panel tiled as back wall/pilasters, approved flagstone panel projected as a ground plane, gradients for shadow/light only; 2x master downscaled once. No generated or hand-painted imagery, no characters, text or cell narrative objects.",
+  "fit": "cover (ArenaBattleUI areaBackgrounds[\"imperial-dungeons\"])"
+}
