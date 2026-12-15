@@ -1,44 +1,80 @@
 # Porta inicial e Shift Gate versus ilustrações (item 6 · REF08)
 
-Estado: **diagnóstico registrado, sem ajuste proposto**. Nenhum asset, mapa, evento ou gatilho foi alterado.
+Estado: **parcialmente atendido**. O diagnóstico está revisado e as candidatas visuais estão em preparação, uma de cada vez (seções A e B). Nenhum asset ativo, ilustração, mapa, evento, colisão ou gatilho foi alterado.
 
-Pendência de origem: REF08 em [REFINAMENTOS_POS_INTEGRACAO_M01.md](REFINAMENTOS_POS_INTEGRACAO_M01.md). Pede para comparar formas, materiais e função, distinguir adaptação de fato original e ajustar só o cenário, se houver defeito, preservando as ilustrações.
+## Critério vigente: orientação do responsável
 
-## Fontes comparadas
+O responsável orientou explicitamente, e isso é o critério de aceite desta pendência:
 
-- Ilustrações aprovadas: `Arena_intro_R03_r02` (parede norte da cela com a chave e a porta ao fundo) e `Arena_intro_R06_r02` (passagem para o Shift Gate). Os prompts registrados em `doc/arte/m01-integracao-r02/prompts.json` declaram que as composições ambientais são interpretações, não reconstruções documentais.
-- Mapa: `door.07` (porta da cela, registro trancado, eixo leste/oeste, centro 139,73) e Shift Gate (visual 13,148; contato 13,145), capturados no Map008 real.
+1. A **porta da cela inicial** deve ser coerente com a porta exibida na ilustração aprovada.
+2. O **Shift Gate** do mapa deve se aproximar da ilustração aprovada de encerramento.
+3. As **ilustrações** devem ser preservadas.
 
-## Porta inicial
+A primeira versão deste documento (0532cf5) concluiu que nenhum ajuste era necessário. **Essa conclusão está revogada.** Ela tratava a diferença de material como efeito da projeção e dava prioridade a uma decisão anterior sobre a cor do Gate, contrariando a orientação acima.
 
-| Aspecto | Ilustração R03 | Mapa | Leitura |
-| --- | --- | --- | --- |
-| Função | porta da cela, aberta pela chave | mesma função: trancada até a chave, abre por interação | coerente |
-| Forma | grade de ferro em vão arqueado, vista frontal | folha lateral vista de cima (projeção ortogonal do projeto) | adaptação da projeção aprovada |
-| Material | ferro | madeira com ferragens, folha compartilhada das 14 portas | simplificação documentada em DUNGEON_M01_14.md ("arte frontal compartilhada é simplificação") |
+## Ilustrações de referência (somente as aprovadas e identificadas no repositório)
 
-Não há defeito demonstrável que peça ajuste só nesta porta. Trocar o material para grade exigiria arte nova e uma exceção na folha compartilhada aprovada (`!$Arena_Doors_M14_R03`). A única deficiência visível é a espessura e o contraste da folha lateral, que já está tratada na amostra do item 5 ([PORTA_LATERAL_QUALIDADE.md](PORTA_LATERAL_QUALIDADE.md), branch `feature/qualidade-porta-lateral`). Essa amostra vale também para esta porta, que é lateral.
+| Uso | Arquivo | Onde é usado |
+| --- | --- | --- |
+| Porta da cela | `img/pictures/Arena_intro_R03_r02.png`. A mesma grade aparece em R01 e R05 | R03 é o bloco da chave: "Ela abrirá a porta" |
+| Shift Gate | `img/pictures/Arena_intro_R06_r02.png` | R06, passagem para o Gate, **e encerramento F01** (`endingPicture` em `data/ArenaNarrative.json`) |
 
-## Shift Gate
+O que as ilustrações mostram:
 
-| Aspecto | Ilustração R06 | Mapa | Leitura |
-| --- | --- | --- | --- |
-| Função | portal no fim do corredor sudoeste | superfície terminal no fim do corredor sudoeste, contato na frente | coerente |
-| Forma | arco de pedra elevado sobre degraus, vista em perspectiva | quadrado 3×3 com moldura de pedra, visto de cima | projeção do mapa |
-| Cor | azul-violeta luminoso | azul saturado com centro escuro | **fato original**: DIRECAO_DE_ARTE.md e DUNGEON_M01_14.md registram que o azul do Gate vem do print do Arena, sem trocar por portal genérico |
+- **Porta da cela (R01, R03, R05):** grade de **ferro** escuro, com barras verticais e duas travessas horizontais, num vão de pedra arqueado. Não há folha de madeira.
+- **Gate (R06):** portal de pedra austero e elevado sobre **degraus**. Tem moldura em pilares escalonados, um anel ou óculo no topo e um vão interno de energia **azul-violeta** turbulenta, com centro escuro e brilho que se derrama sobre o piso.
 
-Aproximar o mapa da ilustração (violeta, brilho ou arco) contrariaria a decisão registrada de seguir o print original. A divergência é da ilustração, que é uma interpretação artística preservada. Também não há problema de leitura funcional: o Gate fica no fim de um corredor sem saída e tem contato na frente.
+## Diferenças: projeção inevitável versus o que é corrigível
 
-## Conclusão
+### Porta inicial (`door.07`, evento visual 62, folha `!$Arena_Doors_M14_R03`, linha "direita", quadro 144×144)
 
-Nenhum ajuste de cenário é proposto para REF08. As diferenças são de projeção (vista de cima no mapa e em perspectiva na ilustração) ou de interpretação artística, e o mapa segue a fonte original ou a convenção aprovada. Se o responsável preferir aproximar o Gate da ilustração, isso muda uma decisão de fidelidade já registrada e precisa de orientação explícita.
+| Diferença | Tipo | Tratamento |
+| --- | --- | --- |
+| Vista frontal na ilustração; folha vista de cima (fina) no mapa | **projeção**, inevitável na convenção ortogonal aprovada | manter: a porta continua uma linha fina no eixo do vão |
+| Arco de pedra do vão | projeção e geometria do mapa (paredes em tiles) | fora do alcance de um sprite de porta; pendente, sem alterar o mapa |
+| **Madeira com ferragens no mapa e ferro em grade na ilustração** | **material, corrigível**. Não é efeito da perspectiva | candidata A: material de ferro |
+| **Folha lisa no mapa e barras com travessas na ilustração** | **forma e acabamento, corrigíveis** | candidata A: a grade vista de cima, com seções das barras como nós e a travessa como banda |
+| Animação de abrir (três fases em diagonal) | função | preservada: mesmos quadros, âncora, dobradiças e máscara de movimento |
 
-## Evidências
+### Shift Gate (eventos 128–136, tiles B 36–38/44–46/52–54 de `Arena_Dungeon_M14_R03`, 3×3 em 12..14 × 147..149)
+
+| Diferença | Tipo | Tratamento |
+| --- | --- | --- |
+| Arco elevado em perspectiva; quadrado visto de cima | **projeção** | a planta continua 3×3 no fim do corredor |
+| Moldura de blocos simples e azul uniforme | **forma e acabamento, corrigíveis** | candidata B: moldura de pedra em pilares escalonados, degraus no lado de acesso, anel no lado oposto |
+| **Azul saturado uniforme e azul-violeta turbulento na ilustração** | **cor e acabamento, corrigíveis** | candidata B: vão azul-violeta com energia, mantendo o centro escuro |
+| Posição, contato (12..14 × 145..146), exigência de nível, colisão e gatilho | função | **não alterados** |
+
+## Conflito de referências e decisão aplicada
+
+[DIRECAO_DE_ARTE.md](DIRECAO_DE_ARTE.md) e [DUNGEON_M01_14.md](DUNGEON_M01_14.md) registram que o "Gate quadrado azul" segue o print original do Arena, sem portal genérico. A orientação posterior do responsável pede que o Gate se aproxime da ilustração de encerramento. **Prevalece a orientação mais recente.**
+
+A candidata B preserva da decisão antiga o que não conflita:
+
+- forma quadrada na planta;
+- predominância azul;
+- não ser um portal circular genérico.
+
+A cor e a moldura se aproximam da ilustração.
+
+O mesmo vale para a porta. DUNGEON_M01_14.md diz que a "arte frontal compartilhada é simplificação". Essa simplificação continua valendo para as **outras 13 portas**, mas não para a porta da cela, que agora tem critério próprio.
+
+## Fidelidade e adaptação
+
+- **Fato original do Arena:** a existência da cela trancada, da chave e do Shift Gate no fim da prisão, e o portal azul no print original.
+- **Adaptação artística autorizada:** o ferro em grade da porta e a moldura e a cor do Gate seguem as ilustrações aprovadas. As ilustrações são interpretações registradas em `doc/arte/m01-integracao-r02/prompts.json` ("não reconstruções documentais"). As candidatas herdam esse estado: são adaptação, não evidência do original.
+
+## Candidatas
+
+- **A. Porta da cela:** em preparação.
+- **B. Shift Gate:** depois da A, conforme a cadência pedida.
+
+## Evidências da revisão anterior
 
 `doc/evidencias/porta-inicial-shift-gate/`:
 
-- `comparacao-porta-inicial.png` e `comparacao-shift-gate.png`: ilustração aprovada e mapa lado a lado;
-- `porta-inicial-cela.png`, `porta-inicial-fechada.png`, `shift-gate.png`, `shift-gate-aproximacao.png`: canvas do jogo;
-- `resultado.json`: posições, configuração e tiles do entorno do Gate.
+- `comparacao-porta-inicial.png` e `comparacao-shift-gate.png`;
+- as capturas do canvas;
+- `resultado.json`.
 
-Ferramentas: `tools/capture-initial-door-shift-gate.cjs` (só leitura; os contatos do M01-15 ficam retidos durante as capturas) e `tools/build-initial-door-shift-gate-board.cjs`.
+Ferramentas: `tools/capture-initial-door-shift-gate.cjs` e `tools/build-initial-door-shift-gate-board.cjs`.
