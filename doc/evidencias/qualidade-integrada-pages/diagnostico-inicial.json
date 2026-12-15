@@ -1,0 +1,12 @@
+{
+  "workflow": "https://github.com/tjsp-lalecrim/Arena/actions/runs/49585704278",
+  "step": "Conferir checkout, empacotar duas vezes e validar no Linux",
+  "error": "Package differs from the approved manifest",
+  "linuxManifest": "d95cb71a189a75119a2b595ce97c550c1e45b1e0aec6bc5e068e969f2cc000ae",
+  "initialLocalManifest": "6920129bcea848a4779e62b956adbfa8d8b2189cc0064a30cf221357bba95266",
+  "sourceCommit": "205e472cae9f146af6514963b0601e26d232774b",
+  "differences": 176,
+  "allCrLfOnly": true,
+  "cause": "Existing checkout retained CRLF bytes despite checkout-index; clean Git status did not prove byte identity with source blobs. Rebuild from a fresh command-local autocrlf=false checkout and verify bytes explicitly.",
+  "deployment": "Skipped; previous public revision preserved."
+}
