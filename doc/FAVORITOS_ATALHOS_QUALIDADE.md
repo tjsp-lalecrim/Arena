@@ -38,6 +38,29 @@ Regressões com servidor estático próprio (`ARENA_URL`): `test-battle-slots` (
 
 Capturas: [01 marcação](evidencias/qualidade-favoritos-atalhos/01-seletor-marcacao.png), [02 favoritos primeiro](evidencias/qualidade-favoritos-atalhos/02-favoritos-primeiro.png), [03 estrela por mouse](evidencias/qualidade-favoritos-atalhos/03-itens-estrela-mouse.png), [04 favorito esgotado](evidencias/qualidade-favoritos-atalhos/04-favorito-esgotado.png), [05 restrição de arma](evidencias/qualidade-favoritos-atalhos/05-restricao-arma.png), [06 janela 640×480](evidencias/qualidade-favoritos-atalhos/06-janela-640x480.png).
 
+## Persistência e integração
+
+**Extensão compatível do save.** A única mudança de formato é o campo novo `favorites[]` dentro do namespace `arena`, que continua na **versão 1**. Não há migração, mudança de versão nem alteração em outros campos. Um save sem o campo carrega `favorites = []` pelo default do `MV_StateStore`. Um save com o campo, aberto por um build sem esta mudança, simplesmente não usa a lista.
+
+**O que foi verificado com saves antigos** (`tools/test-shortcut-favorites.cjs`):
+- Foi gravado, num perfil descartável, um save sem o campo `favorites` e com um atalho associado (`battle.4` → item 2), e confirmado no arquivo que o campo não existe.
+- Ao carregar esse save: `favorites = []`, o atalho ficou preservado e os demais dados também.
+- O ciclo salvar/carregar com favoritos preserva a lista.
+
+**Limite desta verificação:** o save "antigo" é produzido pelo build atual com o campo removido, o que reproduz o formato anterior. Nenhum arquivo de save real gravado por um build anterior foi carregado, e saves pessoais do responsável não foram usados.
+
+**Integração:** `js/plugins/Arena_Persistence.js` e `js/plugins/Arena_BattleUI.js` são compartilhados com a campanha. Em conflito, preserve `favorites`, `isFavorite` e `setFavorite` e a validação comum de referência.
+
+## Estado dos testes
+
+| Situação | Teste |
+| --- | --- |
+| Executado e aprovado | `test-shortcut-favorites` (11 verificações), `test-battle-slots` (12 cenários), `test-battle-slots-pointer` |
+| Falha também na base `5e340ca`, no mesmo ponto | `test-inventory` (linha 23), `test-abilities` (save M01-08, linha 17), `test-local-groups` (linha 8), `test-persistence` (acesso "Laboratório técnico" do título, linha 54) |
+| Não executado | os demais testes do repositório; toque em aparelho físico |
+
+A suíte **não** está aprovada como um todo: há falhas preexistentes, não corrigidas por estarem fora do escopo, e há cobertura pendente.
+
 ## Limitações
 
 - Aprovação visual e funcional do responsável pendente. Toque em aparelho físico não testado; o toque na estrela usa o mesmo caminho do clique.
