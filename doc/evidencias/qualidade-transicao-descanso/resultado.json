@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-15T12:53:09.555Z",
+  "browser": "159.0.8154.58",
+  "durationsMs": {
+    "out": 200,
+    "hold": 150,
+    "fadeIn": 250
+  },
+  "checks": [
+    "Common refuge: one accepted rest recovers once at acceptance; fade-out visible, label/bars hidden, movement/menu/action blocked; Enter/arrow/Esc/click while dark ignored",
+    "Fade-in shows existing recovery bars; afterwards overlay 0, $gameScreen untouched, movement/menu restored, position unchanged",
+    "Repeated Enter after the fade with full resources keeps the existing \"Recursos completos\" path without fade or recovery; movement restored",
+    "Eight quick Enter presses across the transition: exactly one recovery and controls back afterwards",
+    "Scene change (menu push/pop, map transfer) mid-transition clears it: overlay 0, controls free, no second recovery",
+    "With an existing $gameScreen fade running, rest recovers once and shows bars immediately, without a second fade",
+    "restTransition durations are read at use time; 0/0/0 disables the fade, 60/40/80 finishes within ~180 ms",
+    "Transition lives only in Game_Temp; save contents do not include it",
+    "Rihad inn bed at level 1: one recovery, fade under the existing guidance message, MQ02 stage and Ria vision unchanged, controls back after the message",
+    "Ria vision rest (level 2): one recovery, narrative scene opens exactly as before, rest fade never drawn and nothing left pending"
+  ],
+  "screenshots": [
+    "01-antes.png",
+    "02-escurecendo.png",
+    "03-escuro.png",
+    "04-clareando.png",
+    "05-depois.png",
+    "06-pousada-nivel1.png",
+    "07-visao-ria.png"
+  ]
+}
