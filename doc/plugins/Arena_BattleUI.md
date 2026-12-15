@@ -61,3 +61,5 @@ Exportação aditiva ArenaBattleUI.theme(window) aplica o acabamento às janelas
 ## Encaixe focal R01 — 28/10/2026
 
 O espelhamento do jogador inclui o recorte opcional `_arenaGripCover` produzido por Arena_BattleMotion0.4.1. Somente os apoios configurados para Bretã feminina/espada curta/Estocada pesada o utilizam; não altera comandos, custos, posição de batalha ou outras combinações. Contrato e evidência em [Arena_BattleMotion.md](Arena_BattleMotion.md).
+
+Exportação aditiva `ArenaBattleUI.itemIcon(window,item,x,y,size)` (REF15): reutiliza os ícones da batalha na consulta de habilidades do menu. Não altera a batalha.
