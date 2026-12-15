@@ -1,0 +1,79 @@
+{
+ "base": "5e340ca",
+ "nota": "Listas e tela Personagem existem só nesta captura; o jogo não foi alterado.",
+ "report": {
+  "atual": {
+   "labels": [
+    "Item|item",
+    "Habilidade|skill",
+    "Equipar|equip",
+    "Status|status",
+    "Recursos / evolução|arenaResources",
+    "Diário|arenaJournal",
+    "Mapa mundial|arenaWorldMap",
+    "Opções|options",
+    "Salvar|save",
+    "Sair|gameEnd"
+   ],
+   "reach": {
+    "item": "Scene_ArenaInventory",
+    "item>equipamentos": "equipment",
+    "skill": "Scene_Skill",
+    "equip": "Scene_ArenaInventory",
+    "status": "Scene_Status",
+    "arenaResources": "Scene_ArenaResources",
+    "arenaJournal": "Scene_ArenaJournal",
+    "arenaWorldMap": "Scene_ArenaWorldMap",
+    "options": "Scene_Options",
+    "gameEnd": "Scene_GameEnd"
+   }
+  },
+  "enxuta": {
+   "labels": [
+    "Inventário|item",
+    "Personagem|arenaCharacterProto",
+    "Habilidades|skill",
+    "Diário|arenaJournal",
+    "Mapa mundial|arenaWorldMap",
+    "Opções|options",
+    "Salvar|save",
+    "Voltar ao título|gameEnd"
+   ],
+   "reach": {
+    "item": "Scene_ArenaInventory",
+    "item>equipamentos": "equipment",
+    "arenaCharacterProto": "Scene_ArenaCharacterProto",
+    "personagem>recursos": "Scene_ArenaResources",
+    "skill": "Scene_Skill",
+    "arenaJournal": "Scene_ArenaJournal",
+    "arenaWorldMap": "Scene_ArenaWorldMap",
+    "options": "Scene_Options",
+    "gameEnd": "Scene_GameEnd"
+   }
+  },
+  "minima": {
+   "labels": [
+    "Item|item",
+    "Habilidade|skill",
+    "Status|status",
+    "Recursos / evolução (2)|arenaResources",
+    "Diário|arenaJournal",
+    "Mapa mundial|arenaWorldMap",
+    "Opções|options",
+    "Salvar|save",
+    "Voltar ao título|gameEnd"
+   ],
+   "reach": {
+    "item": "Scene_ArenaInventory",
+    "item>equipamentos": "equipment",
+    "skill": "Scene_Skill",
+    "status": "Scene_Status",
+    "arenaResources": "Scene_ArenaResources",
+    "arenaJournal": "Scene_ArenaJournal",
+    "arenaWorldMap": "Scene_ArenaWorldMap",
+    "options": "Scene_Options",
+    "gameEnd": "Scene_GameEnd"
+   }
+  }
+ }
+}
