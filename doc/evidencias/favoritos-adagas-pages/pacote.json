@@ -1,0 +1,24 @@
+{
+  "directory": "C:\\Users\\hplea\\.codex\\worktrees\\m02-favoritos-pages\\Arena\\dist\\web\\m01-rc1-d976d65\\Arena",
+  "sourceCommit": "d976d655c233321d654b989bdb1aec4c8459406c",
+  "testVersion": "m01-rc1",
+  "runtimeFiles": 514,
+  "runtimeBytes": 63081720,
+  "totalBytes": 63170519,
+  "manifestSha256": "b18c6153ddbff27949c997293568baa91dcc72b110265d157c804c82199d0122",
+  "sourceBytesComparedToGit": 515,
+  "repeatBuildIdentical": true,
+  "previousPublicSource": "205e472cae9f146af6514963b0601e26d232774b",
+  "changedRuntimeFiles": [
+    "data/ArenaBattleMotion.json",
+    "js/plugins/Arena_BattleMotion.js",
+    "js/plugins/Arena_BattleUI.js",
+    "js/plugins/Arena_Persistence.js"
+  ],
+  "excludedCandidates": "No file added; only exact four approved runtime files differ from previous public package",
+  "publicProfile": {
+    "enabled": false,
+    "profile": "player",
+    "sourceSha256": "a6e760e40fabef6bdef55d630dbfad61056e21090f609c455d17740dca5bd461"
+  }
+}
