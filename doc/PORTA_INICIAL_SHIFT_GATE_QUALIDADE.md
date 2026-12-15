@@ -66,8 +66,39 @@ O mesmo vale para a porta. DUNGEON_M01_14.md diz que a "arte frontal compartilha
 
 ## Candidatas
 
-- **A. Porta da cela:** em preparação.
+- **A. Porta da cela:** candidata v01 pronta para avaliação (detalhes abaixo).
 - **B. Shift Gate:** depois da A, conforme a cadência pedida.
+
+## A. Candidata da porta da cela (v01)
+
+**Arquivo:** `art/candidates/porta-cela-inicial-v01/!$Arena_Door_Cell_M14_v01.png`. É uma folha própria só para a porta da cela, com o mesmo layout da folha compartilhada (432×576, 3×4 quadros de 144×144). A folha compartilhada `!$Arena_Doors_M14_R03` não foi alterada; o hash dela é conferido no script.
+
+**Adaptações à projeção:**
+- A porta continua uma linha fina no eixo do vão, como as demais.
+- Vista de cima, uma grade aparece como a **travessa** (banda fina de ferro) com as **seções das barras verticais** em intervalos de 8 px. Entre as barras o piso aparece, o que comunica grade e não folha maciça.
+- O material passa de madeira a **ferro escuro**, com realce frio. As pontas das dobradiças ficam em ferro maciço.
+- Os quadros frontais (linhas de cima e de baixo) não são usados por `door.07`. Para manter a folha coerente, viraram grade de ferro com moldura, duas travessas e barras sobre fundo escuro.
+- O **arco de pedra** não cabe num sprite de porta sem alterar paredes ou tiles do mapa. Essa parcela fica **pendente**, sem mudança no mapa.
+
+**Preservado:** mesmas posições das folhas e das dobradiças, sem pixel fora do envelope da folha original, mesmos quadros (fechada, intermediária e aberta), âncora, colisão e travessia.
+
+**Como foi exibida:** só no ambiente de captura. A imagem candidata é servida por rota e o nome de imagem do evento 62 (visual de `door.07`) é sobrescrito em memória. As outras 13 portas continuam com a folha compartilhada.
+
+**Verificação** (`node tools/capture-cell-door-candidate.cjs`, PASS):
+- Mesmo evento (139,74), mesmo sprite (408,384, âncora 0,5/1) e mesmos quadros nas duas execuções: fechada (0,288) e aberta (288,288). A intermediária (144,288) foi conferida na captura.
+- A colisão da porta fechada está ativa e a da aberta está liberada.
+- A travessia de 4 passos pela porta aberta é igual nas duas execuções.
+- As 13 outras portas continuam com a folha compartilhada.
+- A abertura usa a transição de porta do próprio jogo, acionada diretamente na captura. O fluxo da chave e da quest não foi exercitado nesta captura.
+
+**Evidências** em `doc/evidencias/porta-cela-inicial-v01/`:
+- `comparacao-porta-cela.png`: ilustração R03, quadro atual e candidato em escala real, e a porta no mapa (2×);
+- `{fechada,intermediaria,aberta,aberta-lado-de-fora}-{atual,candidata}.png`;
+- `folha.json` e `resultado.json`.
+
+Ferramentas: `tools/build-cell-door-candidate.cjs`, `tools/capture-cell-door-candidate.cjs` e `tools/build-cell-door-board.cjs`.
+
+Nenhuma variante adicional foi feita; a próxima rodada depende do retorno do responsável.
 
 ## Evidências da revisão anterior
 

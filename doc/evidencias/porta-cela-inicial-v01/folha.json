@@ -1,0 +1,212 @@
+{
+ "source": "img/characters/!$Arena_Doors_M14_R03.png",
+ "sourceSha256": "50842de0af87fb0b53bf1b0748d9cc8ccb904befcddb18e51eabe9c8c896d39b",
+ "candidate": "art/candidates/porta-cela-inicial-v01/!$Arena_Door_Cell_M14_v01.png",
+ "candidateSha256": "d144126da3849610e85c8d3a463810729f8dede20c49cb1efa93242f2b6f7361",
+ "size": [
+  432,
+  576
+ ],
+ "components": [
+  {
+   "frame": [
+    0,
+    0
+   ],
+   "pixels": 13056,
+   "len": 135,
+   "halfWidth": 47.5,
+   "kind": "face"
+  },
+  {
+   "frame": [
+    1,
+    0
+   ],
+   "pixels": 3264,
+   "len": 95,
+   "halfWidth": 16.5,
+   "kind": "face"
+  },
+  {
+   "frame": [
+    1,
+    0
+   ],
+   "pixels": 3264,
+   "len": 95,
+   "halfWidth": 16.5,
+   "kind": "face"
+  },
+  {
+   "frame": [
+    2,
+    0
+   ],
+   "pixels": 576,
+   "len": 95,
+   "halfWidth": 2.5,
+   "kind": "leaf"
+  },
+  {
+   "frame": [
+    2,
+    0
+   ],
+   "pixels": 576,
+   "len": 95,
+   "halfWidth": 2.5,
+   "kind": "leaf"
+  },
+  {
+   "frame": [
+    0,
+    1
+   ],
+   "pixels": 1120,
+   "len": 139,
+   "halfWidth": 3.5,
+   "kind": "leaf"
+  },
+  {
+   "frame": [
+    1,
+    1
+   ],
+   "pixels": 647,
+   "len": 71,
+   "halfWidth": 7.4,
+   "kind": "leaf"
+  },
+  {
+   "frame": [
+    1,
+    1
+   ],
+   "pixels": 645,
+   "len": 73,
+   "halfWidth": 4.8,
+   "kind": "leaf"
+  },
+  {
+   "frame": [
+    2,
+    1
+   ],
+   "pixels": 592,
+   "len": 71,
+   "halfWidth": 6.4,
+   "kind": "leaf"
+  },
+  {
+   "frame": [
+    2,
+    1
+   ],
+   "pixels": 576,
+   "len": 71,
+   "halfWidth": 3.5,
+   "kind": "leaf"
+  },
+  {
+   "frame": [
+    0,
+    2
+   ],
+   "pixels": 1120,
+   "len": 139,
+   "halfWidth": 3.5,
+   "kind": "leaf"
+  },
+  {
+   "frame": [
+    1,
+    2
+   ],
+   "pixels": 647,
+   "len": 71,
+   "halfWidth": 7.4,
+   "kind": "leaf"
+  },
+  {
+   "frame": [
+    1,
+    2
+   ],
+   "pixels": 645,
+   "len": 73,
+   "halfWidth": 4.8,
+   "kind": "leaf"
+  },
+  {
+   "frame": [
+    2,
+    2
+   ],
+   "pixels": 592,
+   "len": 71,
+   "halfWidth": 6.4,
+   "kind": "leaf"
+  },
+  {
+   "frame": [
+    2,
+    2
+   ],
+   "pixels": 576,
+   "len": 71,
+   "halfWidth": 3.5,
+   "kind": "leaf"
+  },
+  {
+   "frame": [
+    0,
+    3
+   ],
+   "pixels": 13003,
+   "len": 135,
+   "halfWidth": 47.6,
+   "kind": "face"
+  },
+  {
+   "frame": [
+    1,
+    3
+   ],
+   "pixels": 3264,
+   "len": 95,
+   "halfWidth": 16.5,
+   "kind": "face"
+  },
+  {
+   "frame": [
+    1,
+    3
+   ],
+   "pixels": 3211,
+   "len": 95,
+   "halfWidth": 16.9,
+   "kind": "face"
+  },
+  {
+   "frame": [
+    2,
+    3
+   ],
+   "pixels": 576,
+   "len": 95,
+   "halfWidth": 2.5,
+   "kind": "leaf"
+  },
+  {
+   "frame": [
+    2,
+    3
+   ],
+   "pixels": 523,
+   "len": 95,
+   "halfWidth": 2.8,
+   "kind": "leaf"
+  }
+ ]
+}

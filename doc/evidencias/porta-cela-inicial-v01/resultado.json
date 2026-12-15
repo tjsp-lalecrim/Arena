@@ -1,0 +1,51 @@
+{
+ "door": "door.07",
+ "states": [
+  {
+   "event": [
+    139,
+    74
+   ],
+   "sprite": [
+    408,
+    384,
+    0.5,
+    1
+   ],
+   "frame": [
+    0,
+    288,
+    144,
+    144
+   ],
+   "blocked": true
+  },
+  {
+   "event": [
+    139,
+    74
+   ],
+   "sprite": [
+    408,
+    384,
+    0.5,
+    1
+   ],
+   "frame": [
+    288,
+    288,
+    144,
+    144
+   ],
+   "blocked": false
+  }
+ ],
+ "identicalGeometry": true,
+ "crossing": [
+  137,
+  73
+ ],
+ "otherDoorsWithSharedSheet": 13,
+ "errors": [],
+ "note": "Opening uses the game door transition set directly in the capture (same frames as the key interaction); the key/quest flow itself was not exercised here."
+}
