@@ -225,6 +225,46 @@ São99células de poço na união destes quatro ramos (uma já pertencia à rota
 
 **Avaliação curta posterior:** com Fang Lair conhecida, viajar pelo portão de Rihad, observar a face acima do ponto de chegada e usar a interação Retornar a Rihad. Salvar/carregar na entrada pode ser agrupado ao roteiro existente. A próxima investigação concreta dos vagonetes deve focar os dois volumes citados; não abrir outro catálogo geral. Exterior do dragon gate, Servo e ilustrações continuam seguindo suas próprias fontes/orientações.
 
+## Pesquisa delimitada — dragon gate, vagonetes e Servo de Tharn (15/12/2026)
+
+Esta foi uma rodada única, só de leitura. Partiu do levantamento de 20/11 acima e usou, nesta ordem: a instalação original (`DUNGEON.TXT`, `CITYDATA.00`, `42068779.MIF`), as extrações locais já existentes (FANG1/FANG2.INF e camadas MAP1), as páginas UESP salvas em `doc/wiki/` e uma busca web curta.
+
+A verificação reproduzível está em `node tools/check-fang-reference-research.cjs`, que lê os arquivos originais e as extrações ignoradas em `tmp/`. Resultado e hashes em [resultado.json](evidencias/fang-pesquisa-referencias/resultado.json).
+
+Nada foi gerado ou implementado. O Servo provisório, os mapas e a campanha não mudaram.
+
+### 1. Dragon gate
+
+| Tipo | Conteúdo |
+| --- | --- |
+| **Confirmado (original)** | A frase "dragon gate of Fang Lair" vem de `DUNGEON.TXT`, na entrada *Fang Lair*: é o texto de chegada da masmorra. O ponto inicial do `42068779.MIF` (MHDR 576,320 ÷ 128) é a célula **MIF(4,2)**, com a face MSU (*LEVELUP*, escada de saída) logo ao norte, em (4,1). Esse ponto corresponde exatamente à chegada atual em Map013, MV(288,9). |
+| **Confirmado (original)** | Perto da chegada, o primeiro nível tem só postes de tocha em (8,2), (4,7) e (7,7), e o flat EQUIPMEN em (2,4). Não há nenhum flat de estátua posicionado no primeiro nível, embora `wstatue1/2.dfa` estejam declarados no INF. |
+| **Confirmado (original), sem relação** | "Dragon Gate" é também o nome de um dos 32 povoados de Hammerfell em `CITYDATA.00` (31º da lista, antes de Cliff Keep, Fang Lair e Stonekeep). É outro lugar; não deve ser usado como referência da entrada. |
+| **Interpretação** | Nos dados consultados, o jogador começa **dentro** da mina, ao pé da escada, e a "porta do dragão" existe só como texto narrativo. Não há fachada exterior a reproduzir por fidelidade. A face MSU integrada já representa a entrada que o original mostra. |
+| **Não confirmado** | Um resultado de busca atribui à UESP a frase "dragon statues decorating the approach". A página respondeu 403 e não pôde ser lida, e os dados do primeiro nível não têm estátuas posicionadas. Também não está confirmado se o original desenha algum exterior ao sair da masmorra. |
+| **Pendência** | **Resolvida em parte:** fica descartada a necessidade de uma fachada exterior derivada do original. A confirmação visual final depende de **observar no DOSBox** a viagem a Fang Lair e a saída pela escada; nenhuma das duas foi feita. |
+
+### 2. Vagonetes
+
+| Tipo | Conteúdo |
+| --- | --- |
+| **Confirmado (wiki)** | A UESP (guia local, p.3) cita *tram tracks, trams* como decoração. |
+| **Confirmado (original)** | FANG1.INF e FANG2.INF não declaram nenhum flat, parede, caixa ou piso com nome de carro, *tram* ou vagão. Os trilhos existem como pisos `floor_c*`. Os únicos carros do jogo, NCART1/SCART1, estão declarados para cidades. |
+| **Confirmado (original)** | Os dois candidatos anteriores, (87,21) `0x4065` e (88,21) `0x5865`, são volumes elevados. Todas as texturas de caixa e parede de Fang (MINEA–F, A1–C1) são rocha, madeira escorada ou lava, conferidas visualmente na extração local. Nenhuma mostra um vagonete. Esses dois volumes **não são vagonetes**. |
+| **Interpretação** | Nos dados instalados não há representação de vagonete em Fang Lair. A menção da wiki pode descrever outra versão ou confundir os trilhos com veículos. |
+| **Pendência** | **Resolvida quanto aos candidatos:** não há posição nem asset a produzir. Continua sem confirmação se o jogo em execução mostra *trams*; uma passagem no DOSBox pelo trecho de trilhos perto de (88,20) responderia. Até lá, recomenda-se não criar vagonetes. |
+
+### 3. Servo de Tharn após o fragmento
+
+| Tipo | Conteúdo |
+| --- | --- |
+| **Confirmado (original)** | Fala e ameaça em `TEMPLATE.DAT #1392`: Tharn envia *minions* pela ponte dos sonhos (inventário textual existente). |
+| **Confirmado (wiki)** | O guia de Fang Lair diz que, após a visão, o jogador é atacado por *one of his minions*, quando um encontro aleatório seria possível. A página de Jagar Tharn diz que isso ocorre ao descansar depois de cada peça. As duas fontes divergem sobre o momento e **nenhuma nomeia a espécie**. A busca web não trouxe nenhuma fonte que a nomeie. |
+| **Interpretação** | Nenhuma: a espécie continua não identificada. A ligação com encontros aleatórios sugere uma criatura comum de encontro, não um tipo próprio, mas isso **não é evidência** suficiente para escolher uma espécie. |
+| **Pendência** | **Não resolvida.** O esqueleto provisório continua sendo adaptação autorizada, não identidade original. Próximo meio concreto: no DOSBox, a partir de um save com o primeiro fragmento, provocar o encontro (descanso ou viagem) e registrar a criatura em mais de uma tentativa, para saber se ela é fixa ou sorteada. A alternativa é localizar no `ACD.EXE` a rotina que escolhe o atacante, uma investigação de engenharia reversa fora desta rodada. |
+
+**Arena original e outras fontes:** tudo acima vem do Arena de 1994, pela instalação original ou pelas páginas UESP sobre ele. Battlespire e recriações não foram usados.
+
 ## Cenário confirmado V01 — 20/11/2026
 
 **Produzido e integrado, avaliação visual pendente no próximo teste de MQ02.** Três folhas geradas: dois painéis de Stonekeep, oito adereços urbanos e três objetos de missão. Mestres em `art/masters/m02-scenery-v01`; [prompts](arte/m02-scenery-v01/prompts.json), [fontes/hashes/adaptações](arte/m02-scenery-v01/sources.json), [exportações](arte/m02-scenery-v01/exports.json) e [ocorrências](mapas/M02_CENARIO_CONFIRMADO_V01.json). Originais consultados em modo somente leitura; extrações ignoradas em `tmp/m02-scenery`, fora do pacote. Não houve nova observação de partida DOS.
@@ -274,9 +314,9 @@ Conferência de arquivos, configurações e ocorrências, sem geração nem apro
 | Carpete REDRUG de Stonekeep | Recurso confirmado; trechos ainda usam piso de suporte | **Reutilizado e aplicado** em1.431tiles; não exige nova geração |
 | Costa e adereços específicos de Rihad | SEAWALLD/NWELL/PALM/CACTUS e demais famílias declaradas em DCN, inventário urbano existente | 117ocorrências de poço/cacto/palmeira/fonte atendidas; fonte reutilizada. Costa e outros objetos continuam separados, sem duplicar os já produzidos |
 | Objetos de missão no mapa | Pergaminho Map015/evento2, chave Map013/evento3 e fragmento Map017/evento5 têm representação integrada conforme PARCHFLT/KEY/CHAOS1 | **Entregues** conforme PARCHFLT/KEY/CHAOS1; fontes e IDs preservados, sem nova pendência de geração desses três objetos |
-| Dragon gate | Nome confirmado no texto, mas FANG1/2 não declaram DGATE; saída existente associada a MSU.IMG em(4,1) | **Exterior ainda incerto**. Face interna MSU confirmada e integrada acima; DGATE/WDUNGDR não têm vínculo exterior comprovado com Fang Lair |
-| Vagonetes | Wiki cita trams; NCART1/SCART1 não associados às ocorrências dos blocos atuais | **Ainda não produzidos**: conferir volumes MIF(87,21)/(88,21) junto ao trilho(88,20); NCART/SCART não vinculados a Fang. Trilhos/suportes já estão entregues |
-| Servo de Tharn definitivo | `ArenaFangCells.json.retaliation.encounter`: enemy4/troop5, **esqueleto existente** apresentado como Servo. Identidade da espécie não estabelecida por TEMPLATE#1392/wiki | Escolha provisória funcional autorizada; identificação ou orientação artística antes de criar conjunto próprio. Não contar como12ªespécie original confirmada |
+| Dragon gate | Nome confirmado no texto, mas FANG1/2 não declaram DGATE; saída existente associada a MSU.IMG em(4,1) | **Exterior ainda incerto**. Face interna MSU confirmada e integrada acima; DGATE/WDUNGDR não têm vínculo exterior comprovado com Fang Lair. **15/12/2026:** o original começa dentro, em MIF(4,2), diante da MSU; não há fachada exterior a reproduzir; [pesquisa delimitada](#pesquisa-delimitada--dragon-gate-vagonetes-e-servo-de-tharn-15122026) |
+| Vagonetes | Wiki cita trams; NCART1/SCART1 não associados às ocorrências dos blocos atuais | **Ainda não produzidos**: conferir volumes MIF(87,21)/(88,21) junto ao trilho(88,20); NCART/SCART não vinculados a Fang. Trilhos/suportes já estão entregues. **15/12/2026:** os dois volumes não são vagonetes, e nenhum asset de Fang os representa; [pesquisa delimitada](#pesquisa-delimitada--dragon-gate-vagonetes-e-servo-de-tharn-15122026) |
+| Servo de Tharn definitivo | `ArenaFangCells.json.retaliation.encounter`: enemy4/troop5, **esqueleto existente** apresentado como Servo. Identidade da espécie não estabelecida por TEMPLATE#1392/wiki | Escolha provisória funcional autorizada; identificação ou orientação artística antes de criar conjunto próprio. Não contar como12ªespécie original confirmada. **15/12/2026:** a espécie continua sem fonte; próximo passo é a observação no DOSBox ([pesquisa](#pesquisa-delimitada--dragon-gate-vagonetes-e-servo-de-tharn-15122026)) |
 | Ilustrações narrativas | Blocos ordenados e fontes em [CAMPANHA_PRINCIPAL](CAMPANHA_PRINCIPAL.md#inventário-textual), incluindo Ria, audiência e retaliação | Apresentar texto e aguardar orientação visual de cada bloco; uma ilustração por entrega. Retrato de Blubamka não substitui esses blocos |
 
 As11espécies confirmadas do M02 possuem os dois conjuntos; não falta novo bestiário para corrigir este inventário. A revisão da aranha e modernização do título são melhorias futuras de qualidade, não assets ausentes do percurso. Contagens de desenhos/atlas restantes não são fechadas enquanto reuso, correspondências e orientação estiverem em aberto. Histórico abaixo é evidência datada, não lista vigente de pendências.

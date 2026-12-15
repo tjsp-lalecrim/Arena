@@ -1,0 +1,65 @@
+{
+ "install": "D:/SteamLibrary/steamapps/common/The Elder Scrolls Arena/ARENA",
+ "files": {
+  "DUNGEON.TXT": "ea02727d0b38cbcc1f9c2ff630a103e7bcea44c341cab0d401741001a7cc7844",
+  "CITYDATA.00": "05b78406901d72f3064985ea28a0a8d13a5dd7513325eb058dd0b7cb47d84cf2",
+  "42068779.MIF": "582f039f79a5c428d94a838a8c8ffc0124b35c742dacd41d911d6400e16b02e7"
+ },
+ "arrivalTextEntry": "DUNGEON.TXT · Fang Lair",
+ "hammerfell": {
+  "settlements": 32,
+  "dragonGateIndex": 30,
+  "dungeons": [
+   "Fang Lair",
+   "Stonekeep"
+  ]
+ },
+ "start": {
+  "raw": [
+   576,
+   320
+  ],
+  "voxel": [
+   4,
+   2
+  ],
+  "mv": [
+   288,
+   9
+  ],
+  "northFace": "MAP1 0x1515 = MSU (LEVELUP) at (4,1)"
+ },
+ "level1PlacedFlats": {
+  "torchpst.dfa": 49,
+  "ghoul.dfa": 9,
+  "brazier.dfa": 41,
+  "bagage1.img": 50,
+  "equipmen.img": 9,
+  "skeleton.dfa": 14,
+  "treasre3.img": 6,
+  "barrel.img": 138,
+  "spider.dfa": 24,
+  "ogre.dfa": 19,
+  "treasre2.img": 7,
+  "ncolumn4.img": 4,
+  "orc.dfa": 9,
+  "nfount1t.dfa": 4,
+  "vase.img": 2,
+  "ncolumn1.img": 4,
+  "deadbody.img": 2,
+  "ncolumn6.img": 4,
+  "ghost.dfa": 1,
+  "key.img": 3
+ },
+ "nearStart": [
+  "torchpst.dfa@8,2",
+  "torchpst.dfa@4,7",
+  "torchpst.dfa@7,7",
+  "equipmen.img@2,4"
+ ],
+ "candidates": {
+  "87,21": "0x4065",
+  "88,21": "0x5865",
+  "note": "raised volumes; all Fang box/wall textures are mine rock, timber or lava sets (visual inspection), no cart texture"
+ }
+}
