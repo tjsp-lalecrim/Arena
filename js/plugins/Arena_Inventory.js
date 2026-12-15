@@ -1,5 +1,5 @@
 /*:
- * @plugindesc v0.3.1 Inventário, equipamentos, recursos e acesso opcional aos atributos.
+ * @plugindesc v0.3.2 Inventário, equipamentos, recursos e acesso opcional aos atributos.
  * @author Codex
  * @help Após Arena_BattleUI e MV_EquipmentTransaction. Sem dependências externas.
  * Configuração/IDs: data/ArenaInventory.json. Não altera regras de combate.
@@ -127,19 +127,95 @@ var ArenaInventory,Scene_ArenaInventory;
         if(rows.length>max)rows=rows.slice(0,max-1).concat(rows.slice(max-1).join(' '));
         rows.forEach(function(row,n){w.contents.drawText(row,x,y+n*height,width,height);});
     }
-    Note.prototype.setText=function(t){if(t!==this._text||this._comparison){this._comparison=null;this._text=t;this.refresh();}};
-    Note.prototype.setComparison=function(p,old,item){this._comparison={preview:p,old:old,item:item};this._text=null;this.refresh();};
-    Note.prototype.refresh=function(){
-        this.contents.clear();var model=this._comparison;
-        if(!model){lines(this,this._text,0,0,this.contentsWidth(),3,20);return;}
-        var p=model.preview,w=this.contentsWidth(),half=(w-16)/2;
-        this.resetTextColor();this.contents.fontSize=22;this.contents.drawText('Comparar · '+$dataSystem.equipTypes[actor().equipSlots()[p.slot]],0,0,w,27);
-        [model.old,model.item].forEach(function(item,n){var x=n*(half+16);this.contents.fillRect(x,34,half,80,'rgba(11,26,29,.85)');this.changeTextColor('#cbb785');this.contents.fontSize=18;this.contents.drawText(n?'Selecionado':'Atual',x+9,38,half-18,24);this.resetTextColor();if(item)icon(this,item,x+9,70,36);else{this.changeTextColor('#8e9b98');this.contents.drawText('—',x+9,70,36,34,'center');this.resetTextColor();}fittedName(this,item?item.name:'Sem equipamento',x+54,65,half-63,2,22);},this);
-        this.changeTextColor('#b7c1bc');lines(this,p.effects,0,122,w,2,16);
-        var columns=[[0,260,'Atributo','left'],[260,120,'Atual','center'],[380,160,'Após a troca','center'],[540,w-540,'Diferença','center']];
-        this.changeTextColor('#cbb785');this.contents.fontSize=18;columns.forEach(function(c){this.contents.drawText(c[2],c[0],174,c[1],27,c[3]);},this);
-        for(var id=0;id<8;id++){var y=207+id*31,d=p.after[id]-p.before[id];if(id%2===0)this.contents.fillRect(0,y,w,29,'rgba(25,44,47,.55)');this.resetTextColor();this.contents.fontSize=19;this.contents.drawText(TextManager.param(id),8,y,244,27);this.contents.drawText(String(p.before[id]),260,y,120,27,'center');this.contents.drawText(String(p.after[id]),380,y,160,27,'center');this.changeTextColor(d>0?'#9cda9b':d<0?'#f09c91':'#8e9b98');this.contents.drawText(d>0?'+'+d:d<0?String(d):'0',540,y,w-540,27,'center');}
+    Note.prototype.setText=function(t){if(t!==this._text){this._text=t;this.refresh();}};
+    Note.prototype.refresh=function(){this.contents.clear();lines(this,this._text,0,0,this.contentsWidth(),3,20);};
+    // Modal de confirmação: texto simples para itens ou comparação de equipamento.
+    function Comparison(){this.initialize.apply(this,arguments);}
+    Comparison.prototype=Object.create(Note.prototype);Comparison.prototype.constructor=Comparison;
+    Comparison.prototype.standardPadding=function(){return 14;};
+    Comparison.prototype.setText=function(t){this._comparison=null;this._text=t;this.refresh();};
+    Comparison.prototype.setComparison=function(p,old,item){this._comparison={preview:p,old:old,item:item};this._text=null;this._effectTop=0;this.refresh();};
+    var EFFECTS={y:132,line:24,rows:2,label:104},TABLE={y:194,row:34,gap:8};
+    // Full word wrap; a single word wider than the column is broken, never clipped.
+    function wrap(w,text,width){
+        var rows=[],row='';
+        String(text||'').split(/\s+/).forEach(function(word){
+            if(!word)return;
+            if(row&&w.textWidth(row+' '+word)<=width){row+=' '+word;return;}
+            if(row)rows.push(row);
+            while(word.length>1&&w.textWidth(word)>width){var n=word.length-1;while(n>1&&w.textWidth(word.slice(0,n))>width)n--;rows.push(word.slice(0,n));word=word.slice(n);}
+            row=word;
+        });
+        if(row)rows.push(row);return rows;
+    }
+    Comparison.prototype.rule=function(y){this.contents.fillRect(0,y,this.contentsWidth(),1,'#4d5a55');};
+    Comparison.prototype.text=function(text,x,y,width,size,color,align){this.contents.fontSize=size;this.changeTextColor(color||this.normalColor());this.contents.drawText(text,x,y,width,size+8,align);};
+    Comparison.prototype.drawCard=function(item,x,y,width,label,emptyNote,selected){
+        var c=this.contents,h=82,edge=selected?'#cbb785':'#56635f';
+        c.fillRect(x,y,width,h,edge);c.fillRect(x+1,y+1,width-2,h-2,'#0d1c1f');
+        this.text(label,x+12,y+3,width-24,16,selected?'#e2cf9c':'#aeb9b4');
+        if(!item){
+            c.fillRect(x+12,y+30,44,44,'#56635f');c.fillRect(x+13,y+31,42,42,'#0d1c1f');
+            this.text('—',x+12,y+38,44,20,'#8e9b98','center');
+            this.text('Sem equipamento',x+68,y+27,width-80,20,'#b7c1bc');
+            this.text(emptyNote,x+68,y+51,width-80,16,'#8e9b98');return;
+        }
+        icon(this,item,x+12,y+30,44);
+        var size=20,line=24,rows;c.fontSize=size;rows=wrap(this,item.name,width-80);
+        if(rows.length>2){size=16;line=17;c.fontSize=size;rows=wrap(this,item.name,width-80);}
+        if(rows.length>3){fittedName(this,item.name,x+68,y+27,width-80,3,17);return;}
+        this.resetTextColor();c.fontSize=size;
+        var top=y+28+Math.floor((48-rows.length*line)/2);
+        rows.forEach(function(row,n){c.drawText(row,x+68,top+n*line,width-80,line);});
+    };
+    Comparison.prototype.effectRows=function(){this.contents.fontSize=18;return wrap(this,this._comparison.preview.effects,this.contentsWidth()-EFFECTS.label-12);};
+    Comparison.prototype.drawEffects=function(){
+        var rows=this.effectRows(),hidden=rows.length-EFFECTS.rows,width=this.contentsWidth(),y=EFFECTS.y;
+        this._effectMax=Math.max(0,hidden);this._effectTop=Math.min(this._effectTop,this._effectMax);
+        this.text('Efeitos',0,y,EFFECTS.label,18,'#cbb785');
+        this.text(rows.length?'':'Sem efeitos adicionais.',EFFECTS.label,y,width-EFFECTS.label,18,'#8e9b98');
+        rows.slice(this._effectTop,this._effectTop+EFFECTS.rows).forEach(function(row,n){this.text(row,EFFECTS.label,y+n*EFFECTS.line,width-EFFECTS.label-12,18,'#d3d9d3');},this);
+        if(!this._effectMax)return;
+        this.text('↑↓ '+Math.min(rows.length,this._effectTop+EFFECTS.rows)+'/'+rows.length,0,y+EFFECTS.line,EFFECTS.label-8,16,'#aeb9b4');
+        var track=EFFECTS.rows*EFFECTS.line,bar=Math.max(10,Math.round(track*EFFECTS.rows/rows.length));
+        this.contents.fillRect(width-5,y,4,track,'#293237');this.contents.fillRect(width-5,y+Math.round((track-bar)*this._effectTop/this._effectMax),4,bar,'#cbb785');
+    };
+    Comparison.prototype.drawTable=function(){
+        var p=this._comparison.preview,w=this.contentsWidth(),y=TABLE.y,number=Math.floor(w*.2),name=w-number*3,muted='#8e9b98';
+        ['Atributo','Atual',this._comparison.item?'Após equipar':'Após remover','Variação'].forEach(function(title,n){this.text(title,n?name+(n-1)*number:10,y,n?number:name-10,18,'#cbb785',n?'center':'left');},this);
+        this.rule(y+27);
+        for(var id=0;id<8;id++){
+            // Máximos de HP/MP separados dos seis atributos.
+            var top=y+31+id*TABLE.row+(id>1?TABLE.gap:0),d=p.after[id]-p.before[id],color=d>0?'#9cda9b':d<0?'#f09c91':muted;
+            this.contents.fillRect(0,top,w,TABLE.row-3,d>0?'rgba(62,110,70,.34)':d<0?'rgba(124,56,50,.34)':'rgba(25,44,47,.45)');
+            if(d)this.contents.fillRect(0,top,3,TABLE.row-3,color);
+            this.text(TextManager.param(id),10,top+1,name-10,20);
+            this.text(String(p.before[id]),name,top+1,number,20,null,'center');
+            this.text(String(p.after[id]),name+number,top+1,number,20,d?color:null,'center');
+            this.text(d>0?'▲ +'+d:d<0?'▼ −'+-d:'0',name+number*2,top+1,number,20,color,'center');
+        }
         this.resetTextColor();
+    };
+    Comparison.prototype.refresh=function(){
+        var model=this._comparison;if(!model){Note.prototype.refresh.call(this);return;}
+        this.contents.clear();
+        var w=this.contentsWidth(),gap=40,half=(w-gap)/2,slot=$dataSystem.equipTypes[actor().equipSlots()[model.preview.slot]];
+        this.text(model.item?'Comparar equipamento':'Remover equipamento',0,-2,w,22);this.rule(31);
+        this.drawCard(model.old,0,40,half,'Atual · '+slot,'Slot vazio',false);
+        this.text('→',half,68,gap,22,'#cbb785','center');
+        this.drawCard(model.item,half+gap,40,half,'Selecionado · '+slot,'O slot ficará vazio',true);
+        this.drawEffects();this.rule(TABLE.y-8);this.drawTable();
+    };
+    Comparison.prototype.scrollEffects=function(delta){var top=Math.max(0,Math.min(this._effectMax,this._effectTop+delta));if(top===this._effectTop)return;this._effectTop=top;SoundManager.playCursor();this.refresh();};
+    Comparison.prototype.update=function(){
+        Note.prototype.update.call(this);if(!this.visible||!this._comparison||!this._effectMax)return;
+        if(Input.isRepeated('down')||TouchInput.wheelY>=20)this.scrollEffects(1);
+        else if(Input.isRepeated('up')||TouchInput.wheelY<=-20)this.scrollEffects(-1);
+        else if(TouchInput.isTriggered()){
+            // Toque/clique na descrição avança a leitura e volta ao início no fim.
+            var x=this.canvasToLocalX(TouchInput.x)-this.padding,y=this.canvasToLocalY(TouchInput.y)-this.padding;
+            if(x>=0&&x<this.contentsWidth()&&y>=EFFECTS.y&&y<EFFECTS.y+EFFECTS.rows*EFFECTS.line)this.scrollEffects(this._effectTop<this._effectMax?EFFECTS.rows:-this._effectMax);
+        }
     };
     function Nav(){this.initialize.apply(this,arguments);}
     Nav.prototype=Object.create(Window_HorzCommand.prototype);Nav.prototype.constructor=Nav;
@@ -148,6 +224,9 @@ var ArenaInventory,Scene_ArenaInventory;
     function Grid(){this.initialize.apply(this,arguments);}
     Grid.prototype=Object.create(Window_Selectable.prototype);Grid.prototype.constructor=Grid;
     Grid.prototype.standardPadding=function(){return 12;};Grid.prototype.maxCols=function(){return config().columns;};Grid.prototype.itemHeight=function(){return config().cardHeight;};Grid.prototype.maxItems=function(){return this._data?this._data.length:0;};Grid.prototype.item=function(){return this._data&&this._data[this.index()]||null;};
+    // One action per press: holding the key must not reopen or leave after a modal closes.
+    function pressOnly(K){K.prototype.isOkTriggered=function(){return Input.isTriggered('ok');};K.prototype.isCancelTriggered=function(){return Input.isTriggered('cancel');};}
+    pressOnly(Grid);
     Grid.prototype.refresh=function(){this.contents.clear();this.drawAllItems();};
     Grid.prototype.processTouch=function(){}; // Scene handles press/release to distinguish drag.
     Grid.prototype.drawItem=function(index){var r=this.itemRect(index),i=this._data[index];this.contents.fillRect(r.x+3,r.y+3,r.width-6,r.height-6,'rgba(11,26,29,.65)');this.contents.fillRect(r.x+3,r.y+3,r.width-6,1,'#65716a');if(i){icon(this,i,r.x+(r.width-38)/2,r.y+9,38);fittedName(this,i.name,r.x+8,r.y+53,r.width-16,2,18);this.contents.fontSize=16;this.contents.drawText(important(i)?'Importante':'×'+$gameParty.numItems(i),r.x+7,r.y+101,r.width-14,20,'right');}else{lines(this,'Remover equipamento',r.x+8,r.y+42,r.width-16,2,18);}};
@@ -155,6 +234,7 @@ var ArenaInventory,Scene_ArenaInventory;
     function Slots(){this.initialize.apply(this,arguments);}
     Slots.prototype=Object.create(Window_Selectable.prototype);Slots.prototype.constructor=Slots;
     Slots.prototype.standardPadding=function(){return 12;};Slots.prototype.maxItems=function(){return actor().equipSlots().length;};Slots.prototype.itemHeight=function(){return 49;};
+    pressOnly(Slots);
     Slots.prototype.refresh=function(){this.contents.clear();this.drawAllItems();};
     Slots.prototype.drawItem=function(index){var r=this.itemRect(index),i=actor().equips()[index],s=SceneManager._scene;this.contents.fontSize=14;this.changeTextColor('#aaad9b');this.contents.drawText($dataSystem.equipTypes[actor().equipSlots()[index]],r.x+48,r.y,r.width-53,17);this.resetTextColor();if(i){icon(this,i,r.x+6,r.y+8,32);fittedName(this,i.name,r.x+48,r.y+17,r.width-53,2,15);}else{this.changeTextColor('#71807c');this.contents.fillRect(r.x+8,r.y+9,28,28,'rgba(70,85,81,.16)');this.contents.fontSize=17;this.contents.drawText('—',r.x+8,r.y+9,28,28,'center');this.contents.drawText('Sem equipamento',r.x+48,r.y+18,r.width-53,26);this.resetTextColor();}if(s._drag&&s._drag.moving){var valid=!validate(actor(),index,resolve(s._drag.ref));this.contents.fillRect(r.x,r.y+r.height-2,r.width,2,valid?'#81b775':'#a25151');}};
     Slots.prototype.update=function(){Window_Selectable.prototype.update.call(this);var stamp=JSON.stringify(actor().equips().map(function(i){return i?[ref(i),i.name,i.iconIndex]:null;}));if(stamp!==this._equipStamp){this._equipStamp=stamp;this.refresh();}};
@@ -207,9 +287,23 @@ var ArenaInventory,Scene_ArenaInventory;
     Pager.prototype.windowWidth=function(){return config().leftWidth;};Pager.prototype.windowHeight=function(){return 64;};Pager.prototype.maxCols=function(){return 3;};Pager.prototype.standardPadding=function(){return 8;};Pager.prototype.standardFontSize=function(){return 18;};
     Pager.prototype.makeCommandList=function(){var s=SceneManager._scene;var pages=Math.max(1,Math.ceil((s._entries||[]).length/config().pageSize));this.addCommand('‹ Anterior','previous',pages>1);this.addCommand((s._page+1)+' / '+pages,'page',false);this.addCommand('Próxima ›','next',pages>1);};
     function Confirm(){this.initialize.apply(this,arguments);}
-    Confirm.prototype=Object.create(Window_HorzCommand.prototype);Confirm.prototype.constructor=Confirm;Confirm.prototype.windowWidth=function(){return 720;};Confirm.prototype.windowHeight=function(){return 64;};Confirm.prototype.standardPadding=function(){return 8;};Confirm.prototype.maxCols=function(){return 2;};Confirm.prototype.standardFontSize=function(){return 22;};
+    Confirm.prototype=Object.create(Window_HorzCommand.prototype);Confirm.prototype.constructor=Confirm;Confirm.prototype.windowWidth=function(){return 784;};Confirm.prototype.windowHeight=function(){return 64;};Confirm.prototype.standardPadding=function(){return 8;};Confirm.prototype.maxCols=function(){return 2;};Confirm.prototype.standardFontSize=function(){return 22;};
     Confirm.prototype.makeCommandList=function(){this.addCommand('Confirmar','confirm');this.addCommand('Cancelar','cancel');};
-    Confirm.prototype.onTouch=function(triggered){if(!triggered)return;var i=this.hitTest(this.canvasToLocalX(TouchInput.x),this.canvasToLocalY(TouchInput.y));if(i>=0){this.select(i);this.processOk();}};
+    pressOnly(Confirm);
+    Confirm.prototype.itemHeight=function(){return 48;};
+    // The press that opened the modal must be released first; the pointer also waits out a double click.
+    Confirm.prototype.arm=function(){this._armed=false;this._openedAt=Date.now();};
+    Confirm.prototype.isOkEnabled=function(){return !!this._armed;};
+    Confirm.prototype.update=function(){if(!this._armed&&!Input.isPressed('ok')&&!TouchInput.isPressed())this._armed=true;Window_HorzCommand.prototype.update.call(this);};
+    Confirm.prototype.select=function(index){Window_HorzCommand.prototype.select.call(this,index);if(this._list&&this.contents&&this._drawn!==index){this._drawn=index;this.refresh();}};
+    Confirm.prototype.drawItem=function(index){
+        var r=this.itemRect(index),focus=index===this.index(),c=this.contents,edge=focus?'#e2cf9c':'#56635f',size=focus?2:1;
+        c.fillRect(r.x,r.y,r.width,size,edge);c.fillRect(r.x,r.y+r.height-size,r.width,size,edge);c.fillRect(r.x,r.y,size,r.height,edge);c.fillRect(r.x+r.width-size,r.y,size,r.height,edge);
+        c.fontSize=22;this.changeTextColor(focus?'#fff3d0':'#b7c1bc');
+        c.drawText((focus?'› ':'')+this.commandName(index),r.x+8,r.y+6,r.width-16,36,'center');
+        c.fontSize=15;this.changeTextColor('#aeb9b4');c.drawText([focus?'Enter':'',index?'Esc':''].filter(Boolean).join(' / '),r.x+r.width-112,r.y+6,100,36,'right');this.resetTextColor();
+    };
+    Confirm.prototype.onTouch=function(triggered){if(!triggered||!this._armed||Date.now()-this._openedAt<250)return;var i=this.hitTest(this.canvasToLocalX(TouchInput.x),this.canvasToLocalY(TouchInput.y));if(i>=0){this.select(i);this.processOk();}};
     Scene_ArenaInventory=function(){this.initialize.apply(this,arguments);};
     Scene_ArenaInventory.prototype=Object.create(Scene_ItemBase.prototype);Scene_ArenaInventory.prototype.constructor=Scene_ArenaInventory;
     Scene_ArenaInventory.prototype.createBackground=function(){this._backgroundSprite=new Sprite(new Bitmap(Graphics.width,Graphics.height));this._backgroundSprite.bitmap.gradientFillRect(0,0,Graphics.width,Graphics.height,'#142027','#080f13',true);this.addChild(this._backgroundSprite);};
@@ -222,8 +316,8 @@ var ArenaInventory,Scene_ArenaInventory;
         this._stats=theme(new Stats(config().leftWidth,424,Graphics.boxWidth-config().leftWidth,200));this._stats.refresh();this.addWindow(this._stats);
         this._pager=theme(new Pager(0,560));this._pager.setHandler('previous',this.page.bind(this,-1));this._pager.setHandler('next',this.page.bind(this,1));this._pager.setHandler('cancel',this.cancelGrid.bind(this));this._pager.deactivate();this.addWindow(this._pager);
         this.createActorWindow();this._actorWindow.hide();this._actorWindow.deactivate();
-        this._detail=theme(new Note(48,32,720,490));this._detail.hide();this.addWindow(this._detail);
-        this._confirm=theme(new Confirm(48,522));this._confirm.hide();this._confirm.deactivate();this._confirm.setHandler('confirm',this.commit.bind(this));this._confirm.setHandler('cancel',this.cancelConfirm.bind(this));this.addWindow(this._confirm);
+        this._detail=theme(new Comparison(16,12,784,536));this._detail.hide();this.addWindow(this._detail);
+        this._confirm=theme(new Confirm(16,548));this._confirm.hide();this._confirm.deactivate();this._confirm.setHandler('confirm',this.commit.bind(this));this._confirm.setHandler('cancel',this.cancelConfirm.bind(this));this.addWindow(this._confirm);
         this._dragSprite=new Sprite(new Bitmap(170,44));this.addChild(this._dragSprite);this._dragSprite.visible=false;
         this.refreshEntries();this._nav.deactivate();this._nav.select(this._mode==='equipment'?1:0);this._itemWindow.activate();this._itemWindow.select(0);
     };
@@ -235,7 +329,7 @@ var ArenaInventory,Scene_ArenaInventory;
     Scene_ArenaInventory.prototype.focus=function(w){[this._nav,this._itemWindow,this._slots,this._pager].forEach(function(n){n.deactivate();});w.activate();if(w.index()<0)w.select(0);if(w.callUpdateHelp)w.callUpdateHelp();};
     Scene_ArenaInventory.prototype.refreshEntries=function(){var a=actor(),entries=$gameParty.allItems().filter(function(i){return this._mode!=='equipment'||gear(i);},this);if(this._filter!==null)entries=[null].concat(entries.filter(function(i){return gear(i)&&i.etypeId===a.equipSlots()[this._filter]&&a.canEquip(i);},this));this._entries=entries;var pages=Math.max(1,Math.ceil(entries.length/config().pageSize));this._page=Math.min(this._page,pages-1);this._itemWindow._data=entries.slice(this._page*config().pageSize,(this._page+1)*config().pageSize);this._itemWindow.refresh();this._itemWindow.select(Math.min(Math.max(0,this._itemWindow.index()),this._itemWindow.maxItems()-1));this._slots.refresh();this._stats.refresh();this._pager.refresh();};
     Scene_ArenaInventory.prototype.page=function(delta){var pages=Math.max(1,Math.ceil(this._entries.length/config().pageSize));this._page=(this._page+delta+pages)%pages;this.refreshEntries();this.focus(this._itemWindow);this._itemWindow.select(0);};
-    Scene_ArenaInventory.prototype.filterSlot=function(){var slot=this._slots.index(),current=actor().equips()[slot],choices=$gameParty.equipItems().filter(function(i){return !validate(actor(),slot,i);});if(current)choices.unshift(null);if(choices.length===1){this.offer(slot,ref(choices[0]));return;}if(!choices.length){this.focus(this._slots);this._helpWindow.setText('Não há peças compatíveis disponíveis e o slot está vazio.');return;}this._filter=slot;this._mode='equipment';this._page=0;this.refreshEntries();this.focus(this._itemWindow);this._itemWindow.select(0);};
+    Scene_ArenaInventory.prototype.filterSlot=function(){var slot=this._slots.index(),current=actor().equips()[slot],choices=$gameParty.equipItems().filter(function(i){return !validate(actor(),slot,i);});if(current)choices.unshift(null);if(choices.length===1){this.offer(slot,ref(choices[0]),this._slots);return;}if(!choices.length){this.focus(this._slots);this._helpWindow.setText('Não há peças compatíveis disponíveis e o slot está vazio.');return;}this._filter=slot;this._mode='equipment';this._page=0;this.refreshEntries();this.focus(this._itemWindow);this._itemWindow.select(0);};
     Scene_ArenaInventory.prototype.cancelGrid=function(){if(this._filter!==null){this._filter=null;this._page=0;this.refreshEntries();this.focus(this._slots);}else this.popScene();};
     Scene_ArenaInventory.prototype.updateDescription=function(){if(this._confirm&&this._confirm.visible)return;var i=this._itemWindow.item();this._helpWindow.setText(i?i.name+(important(i)?' · Importante; não pode descartar/vender.':'')+ '\n'+i.description:this._filter!==null?'Remover a peça atual e devolver ao inventário.':'Inventário vazio. Tab alterna inventário, slots, páginas e comandos.');};
     Scene_ArenaInventory.prototype.onContentOk=function(){
@@ -244,10 +338,11 @@ var ArenaInventory,Scene_ArenaInventory;
         if(important(i)){this._helpWindow.setText('Item importante protegido. Uso narrativo pertence à quest.');this.focus(this._itemWindow);return;}
         this._pending={kind:'use',ref:ref(i)};this._detail.setText(i.name+'\n'+i.description+'\nConfirmar usa uma unidade somente se o efeito for válido.');this.showConfirm();
     };
-    Scene_ArenaInventory.prototype.offer=function(slot,r){var p=ArenaInventory.preview(slot,r);if(!p.ok){this.focus(this._itemWindow);this._helpWindow.setText(p.reason);return;}this._pending={kind:'equip',slot:slot,ref:r};this._detail.setComparison(p,actor().equips()[slot],resolve(r));this.showConfirm();};
-    Scene_ArenaInventory.prototype.showConfirm=function(){[this._nav,this._itemWindow,this._slots,this._pager].forEach(function(w){w.deactivate();});this._detail.show();this._confirm.show();this._confirm.select(0);this._confirm.activate();};
-    Scene_ArenaInventory.prototype.cancelConfirm=function(){this._pending=null;this._detail.hide();this._confirm.hide();this._confirm.deactivate();this.focus(this._itemWindow);this.updateDescription();};
-    Scene_ArenaInventory.prototype.commit=function(){var p=this._pending,result;if(!p)return;this._confirm.deactivate();if(p.kind==='equip')result=ArenaInventory.equip(p.slot,p.ref);else{var i=resolve(p.ref),definition=i&&i.meta.ArenaLearnSkill;if(definition){var learned=ArenaAbilities.learnBook(actor(),i);result={ok:learned==='learned',reason:learned==='already-known'?'Magia já conhecida; livro preservado.':'Não foi possível aprender.'};}else{this._arenaUseItem=i;try{if(i&&$gameParty.hasItem(i)&&actor().canUse(i)&&this.canUse()){Scene_ItemBase.prototype.useItem.call(this);result={ok:true};}else result={ok:false,reason:'Sem efeito válido; item preservado.'};}finally{this._arenaUseItem=null;}}}this.cancelConfirm();this.refreshEntries();this._helpWindow.setText(result.ok?'Operação concluída.':result.reason);};
+    // origin: window that regains focus when the modal closes (item card by default).
+    Scene_ArenaInventory.prototype.offer=function(slot,r,origin){var p=ArenaInventory.preview(slot,r);if(!p.ok){this.focus(origin||this._itemWindow);this._helpWindow.setText(p.reason);return;}this._origin=origin;this._pending={kind:'equip',slot:slot,ref:r};this._detail.setComparison(p,actor().equips()[slot],resolve(r));this.showConfirm();};
+    Scene_ArenaInventory.prototype.showConfirm=function(){[this._nav,this._itemWindow,this._slots,this._pager].forEach(function(w){w.deactivate();});this._detail.show();this._confirm.show();this._confirm.select(0);this._confirm.arm();this._confirm.activate();};
+    Scene_ArenaInventory.prototype.cancelConfirm=function(){this._pending=null;this._detail.hide();this._confirm.hide();this._confirm.deactivate();var origin=this._origin||this._itemWindow;this._origin=null;this.focus(origin);};
+    Scene_ArenaInventory.prototype.commit=function(){var p=this._pending,result;if(!p)return;this._pending=null;this._confirm.deactivate();if(p.kind==='equip')result=ArenaInventory.equip(p.slot,p.ref);else{var i=resolve(p.ref),definition=i&&i.meta.ArenaLearnSkill;if(definition){var learned=ArenaAbilities.learnBook(actor(),i);result={ok:learned==='learned',reason:learned==='already-known'?'Magia já conhecida; livro preservado.':'Não foi possível aprender.'};}else{this._arenaUseItem=i;try{if(i&&$gameParty.hasItem(i)&&actor().canUse(i)&&this.canUse()){Scene_ItemBase.prototype.useItem.call(this);result={ok:true};}else result={ok:false,reason:'Sem efeito válido; item preservado.'};}finally{this._arenaUseItem=null;}}}this.cancelConfirm();this.refreshEntries();this._helpWindow.setText(result.ok?'Operação concluída.':result.reason);};
     function hit(w,x,y){return w.visible&&x>=w.x&&y>=w.y&&x<w.x+w.width&&y<w.y+w.height?w.hitTest(x-w.x,y-w.y):-1;}
     [Nav,Slots,Pager].forEach(function(K){K.prototype.processTouch=function(){};});
     var prevent=Input._shouldPreventDefault;Input._shouldPreventDefault=function(key){return key===9&&SceneManager._scene instanceof Scene_ArenaInventory||prevent.apply(this,arguments);};

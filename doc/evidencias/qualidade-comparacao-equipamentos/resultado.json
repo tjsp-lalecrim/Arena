@@ -1,0 +1,25 @@
+{
+  "browser": "159.0.8154.58",
+  "checks": [
+    "816x624: slot vazio; abrir e cancelar preservam o save integral, sem transação",
+    "816x624: aumento, redução, manutenção e remoção: oito parâmetros da prévia iguais aos finais, uma transação por troca",
+    "816x624: Enter mantido só abre; Esc mantido só cancela; foco volta ao mesmo cartão",
+    "816x624: confirmação mantida ou repetida executa uma troca",
+    "816x624: setas alternam Confirmar/Cancelar; Enter em Cancelar não altera nada; fundo bloqueado",
+    "816x624: duplo clique não confirma; Cancelar/botão direito preservam; arrastar, soltar e confirmar troca uma vez",
+    "816x624: cancelar prévia aberta pelo slot devolve o foco ao slot",
+    "816x624: nomes longos quebram em linhas; descrição rola por setas e roda, sem confirmar; nenhum texto cortado, comprimido ou sobreposto",
+    "640x520: slot vazio; abrir e cancelar preservam o save integral, sem transação",
+    "640x520: aumento, redução, manutenção e remoção: oito parâmetros da prévia iguais aos finais, uma transação por troca",
+    "640x520: Enter mantido só abre; Esc mantido só cancela; foco volta ao mesmo cartão",
+    "640x520: confirmação mantida ou repetida executa uma troca",
+    "640x520: setas alternam Confirmar/Cancelar; Enter em Cancelar não altera nada; fundo bloqueado",
+    "640x520: duplo clique não confirma; Cancelar/botão direito preservam; arrastar, soltar e confirmar troca uma vez",
+    "640x520: cancelar prévia aberta pelo slot devolve o foco ao slot",
+    "640x520: nomes longos quebram em linhas; descrição rola por setas e roda, sem confirmar; nenhum texto cortado, comprimido ou sobreposto",
+    "toque emulado 916x412: abrir, cancelar e confirmar uma vez"
+  ],
+  "errors": [],
+  "isolation": "Contextos descartáveis do Chrome; nenhum save pessoal. Nomes longos existem só na memória do teste.",
+  "limits": "Não substitui aprovação visual do responsável; sem dispositivo físico."
+}
