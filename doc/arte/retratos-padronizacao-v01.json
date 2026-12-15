@@ -1,0 +1,638 @@
+{
+  "reference": "Item 4 da fila de qualidade (retratos raciais)",
+  "status": "sample, not active; owner visual decision pending",
+  "mask": {
+    "cx": 72,
+    "cy": 62,
+    "rx": 72,
+    "ry": 78,
+    "feather": 3
+  },
+  "method": "Alpha multiplied by a common lower-half oval (cx,cy,rx,ry) with a feather; RGB, scale, position and direction unchanged. Upper half untouched so crests, ears and snouts are never clipped.",
+  "inventory": [
+    {
+      "id": "argonian.male.base",
+      "active": "img/faces/Arena_argonian_male_pose_r03.png",
+      "activeSha256": "6f80ff5c35ee976f512aafca7ed06e24dd1f55d6c61f50030535e3044555ccf2",
+      "candidate": "art/candidates/retratos-padronizacao-v01/Arena_argonian_male_pose_r03.png",
+      "candidateSha256": "1bdce7127784049a6aafc493cf8ad4fdba9866fa1be4209ec7a119f375c6e17d",
+      "before": {
+        "alphaBox": [
+          0,
+          15,
+          143,
+          143
+        ],
+        "topMargin": 15,
+        "edgePixels": {
+          "bottom": 144,
+          "left": 22,
+          "right": 2
+        },
+        "bottomEdge": "corte reto na borda inferior",
+        "leftEdge": "corte na borda esquerda"
+      },
+      "after": {
+        "alphaBox": [
+          16,
+          15,
+          132,
+          139
+        ],
+        "topMargin": 15,
+        "edgePixels": {
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "bottomEdge": "oval/vinheta antes da borda",
+        "leftEdge": "margem"
+      }
+    },
+    {
+      "id": "argonian.female.base",
+      "active": "img/faces/Arena_argonian_female_pose_r03.png",
+      "activeSha256": "cce9bcc430c97ea1e40aeeea85dc2d724e10134762fbe02ca58ac588fc01b334",
+      "candidate": "art/candidates/retratos-padronizacao-v01/Arena_argonian_female_pose_r03.png",
+      "candidateSha256": "01e2c8fda31bf614fccad82fded055c2258ca3e6de5119ae56713609b70d5e7b",
+      "before": {
+        "alphaBox": [
+          0,
+          16,
+          143,
+          143
+        ],
+        "topMargin": 16,
+        "edgePixels": {
+          "bottom": 144,
+          "left": 18,
+          "right": 1
+        },
+        "bottomEdge": "corte reto na borda inferior",
+        "leftEdge": "corte na borda esquerda"
+      },
+      "after": {
+        "alphaBox": [
+          13,
+          16,
+          133,
+          139
+        ],
+        "topMargin": 16,
+        "edgePixels": {
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "bottomEdge": "oval/vinheta antes da borda",
+        "leftEdge": "margem"
+      }
+    },
+    {
+      "id": "breton.male.base",
+      "active": "img/faces/Arena_breton_male_r02.png",
+      "activeSha256": "b39d01d5606478890e2ac0a3186fb3bac3330dce1f5b57a4f0ea98272de33e91",
+      "candidate": "art/candidates/retratos-padronizacao-v01/Arena_breton_male_r02.png",
+      "candidateSha256": "fb8f8d819ccf41515fec4cdb5838448a7791de490d1350797c95738f1b01aa40",
+      "before": {
+        "alphaBox": [
+          2,
+          9,
+          135,
+          143
+        ],
+        "topMargin": 9,
+        "edgePixels": {
+          "bottom": 79,
+          "left": 0,
+          "right": 0
+        },
+        "bottomEdge": "corte reto na borda inferior",
+        "leftEdge": "margem"
+      },
+      "after": {
+        "alphaBox": [
+          14,
+          9,
+          125,
+          139
+        ],
+        "topMargin": 9,
+        "edgePixels": {
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "bottomEdge": "oval/vinheta antes da borda",
+        "leftEdge": "margem"
+      }
+    },
+    {
+      "id": "breton.female.base",
+      "active": "img/faces/Arena_breton_female_r02.png",
+      "activeSha256": "bf47691e23d4685347abb2c8921709af7bb0d23294d5ea37debdf8d380950a9e",
+      "candidate": "art/candidates/retratos-padronizacao-v01/Arena_breton_female_r02.png",
+      "candidateSha256": "7d4e13982b6b9bdccf62647560063970722a1f92254047ac7e3551f8aa8dcc6e",
+      "before": {
+        "alphaBox": [
+          3,
+          9,
+          135,
+          143
+        ],
+        "topMargin": 9,
+        "edgePixels": {
+          "bottom": 127,
+          "left": 0,
+          "right": 0
+        },
+        "bottomEdge": "corte reto na borda inferior",
+        "leftEdge": "margem"
+      },
+      "after": {
+        "alphaBox": [
+          16,
+          9,
+          122,
+          139
+        ],
+        "topMargin": 9,
+        "edgePixels": {
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "bottomEdge": "oval/vinheta antes da borda",
+        "leftEdge": "margem"
+      }
+    },
+    {
+      "id": "dark_elf.male.base",
+      "active": "img/faces/Arena_dark_elf_male_r02.png",
+      "activeSha256": "e666aef6a5c16edaf0227e09b0e16fb139059735d64413bbe43645677cea37cc",
+      "candidate": "art/candidates/retratos-padronizacao-v01/Arena_dark_elf_male_r02.png",
+      "candidateSha256": "d72fea3891d157030b90e092ba9bf384f586c27f38734b1f1f928d3d1cb667cf",
+      "before": {
+        "alphaBox": [
+          10,
+          6,
+          137,
+          136
+        ],
+        "topMargin": 6,
+        "edgePixels": {
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "bottomEdge": "oval/vinheta antes da borda",
+        "leftEdge": "margem"
+      },
+      "after": {
+        "alphaBox": [
+          10,
+          6,
+          132,
+          136
+        ],
+        "topMargin": 6,
+        "edgePixels": {
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "bottomEdge": "oval/vinheta antes da borda",
+        "leftEdge": "margem"
+      }
+    },
+    {
+      "id": "dark_elf.female.base",
+      "active": "img/faces/Arena_dark_elf_female_r02.png",
+      "activeSha256": "253fbb6aa25f2dbb72ff445d24c3cc72c8f609c0f58067d3e5d032d45319a23e",
+      "candidate": "art/candidates/retratos-padronizacao-v01/Arena_dark_elf_female_r02.png",
+      "candidateSha256": "2f434079a9e05d6dc38786e86ae619c2b9b5e6edc9c602dcd1bd600df7d1e651",
+      "before": {
+        "alphaBox": [
+          6,
+          7,
+          132,
+          143
+        ],
+        "topMargin": 7,
+        "edgePixels": {
+          "bottom": 57,
+          "left": 0,
+          "right": 0
+        },
+        "bottomEdge": "corte reto na borda inferior",
+        "leftEdge": "margem"
+      },
+      "after": {
+        "alphaBox": [
+          12,
+          7,
+          125,
+          139
+        ],
+        "topMargin": 7,
+        "edgePixels": {
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "bottomEdge": "oval/vinheta antes da borda",
+        "leftEdge": "margem"
+      }
+    },
+    {
+      "id": "high_elf.male.base",
+      "active": "img/faces/Arena_high_elf_male_r02.png",
+      "activeSha256": "72a09646c005e0e5edc649bd18c3b6ac26ef5a7f84fba2b8977fb7441906c8a0",
+      "candidate": "art/candidates/retratos-padronizacao-v01/Arena_high_elf_male_r02.png",
+      "candidateSha256": "16d35516c753b4dc457b136258e2ba079de21e4c9c6db9be4cebaf8187f3f40f",
+      "before": {
+        "alphaBox": [
+          6,
+          9,
+          134,
+          143
+        ],
+        "topMargin": 9,
+        "edgePixels": {
+          "bottom": 78,
+          "left": 0,
+          "right": 0
+        },
+        "bottomEdge": "corte reto na borda inferior",
+        "leftEdge": "margem"
+      },
+      "after": {
+        "alphaBox": [
+          13,
+          9,
+          123,
+          139
+        ],
+        "topMargin": 9,
+        "edgePixels": {
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "bottomEdge": "oval/vinheta antes da borda",
+        "leftEdge": "margem"
+      }
+    },
+    {
+      "id": "high_elf.female.base",
+      "active": "img/faces/Arena_high_elf_female_r02.png",
+      "activeSha256": "74ba4e1263128d0af40204dd64d0514c97989ce993fc77f9f7dbc8e24e659a90",
+      "candidate": "art/candidates/retratos-padronizacao-v01/Arena_high_elf_female_r02.png",
+      "candidateSha256": "fc972ba13672712cd8386d7037d81cbf1129f5679318794c50d41bac7b41e0eb",
+      "before": {
+        "alphaBox": [
+          6,
+          9,
+          130,
+          143
+        ],
+        "topMargin": 9,
+        "edgePixels": {
+          "bottom": 70,
+          "left": 0,
+          "right": 0
+        },
+        "bottomEdge": "corte reto na borda inferior",
+        "leftEdge": "margem"
+      },
+      "after": {
+        "alphaBox": [
+          13,
+          9,
+          121,
+          139
+        ],
+        "topMargin": 9,
+        "edgePixels": {
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "bottomEdge": "oval/vinheta antes da borda",
+        "leftEdge": "margem"
+      }
+    },
+    {
+      "id": "khajiit.male.base",
+      "active": "img/faces/Arena_khajiit_male_pose_r03.png",
+      "activeSha256": "5dbf7182638e7e7674f053297588ddbda6140016c7a6b767daa4a1c10acc0a7e",
+      "candidate": "art/candidates/retratos-padronizacao-v01/Arena_khajiit_male_pose_r03.png",
+      "candidateSha256": "12eb16ba005d79c056cfa6aba3dbadb54e17290e8c9aca1d717b0955a53885ac",
+      "before": {
+        "alphaBox": [
+          8,
+          7,
+          136,
+          143
+        ],
+        "topMargin": 7,
+        "edgePixels": {
+          "bottom": 47,
+          "left": 0,
+          "right": 0
+        },
+        "bottomEdge": "corte reto na borda inferior",
+        "leftEdge": "margem"
+      },
+      "after": {
+        "alphaBox": [
+          17,
+          7,
+          126,
+          139
+        ],
+        "topMargin": 7,
+        "edgePixels": {
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "bottomEdge": "oval/vinheta antes da borda",
+        "leftEdge": "margem"
+      }
+    },
+    {
+      "id": "khajiit.female.base",
+      "active": "img/faces/Arena_khajiit_female_pose_r03.png",
+      "activeSha256": "b6be187944803bce3b6bc868947792c6191b714d40fb1e94339dddf06df37020",
+      "candidate": "art/candidates/retratos-padronizacao-v01/Arena_khajiit_female_pose_r03.png",
+      "candidateSha256": "5a46925b6d3e5802cdd0d5f059698afc64fb0302fff978cc232adc068bd6a541",
+      "before": {
+        "alphaBox": [
+          7,
+          5,
+          136,
+          143
+        ],
+        "topMargin": 5,
+        "edgePixels": {
+          "bottom": 68,
+          "left": 0,
+          "right": 0
+        },
+        "bottomEdge": "corte reto na borda inferior",
+        "leftEdge": "margem"
+      },
+      "after": {
+        "alphaBox": [
+          18,
+          5,
+          126,
+          139
+        ],
+        "topMargin": 5,
+        "edgePixels": {
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "bottomEdge": "oval/vinheta antes da borda",
+        "leftEdge": "margem"
+      }
+    },
+    {
+      "id": "nord.male.base",
+      "active": "img/faces/Arena_nord_male_r02.png",
+      "activeSha256": "5b658ec7a16e96783a6a0b57a09771cc036f3b3afd064e76efba42618c9de517",
+      "candidate": "art/candidates/retratos-padronizacao-v01/Arena_nord_male_r02.png",
+      "candidateSha256": "e6b9ed31ab77fc57fc741c41ff7da0d4254434bba77984390de0ad935b6c5342",
+      "before": {
+        "alphaBox": [
+          0,
+          10,
+          140,
+          143
+        ],
+        "topMargin": 10,
+        "edgePixels": {
+          "bottom": 136,
+          "left": 25,
+          "right": 0
+        },
+        "bottomEdge": "corte reto na borda inferior",
+        "leftEdge": "corte na borda esquerda"
+      },
+      "after": {
+        "alphaBox": [
+          12,
+          10,
+          117,
+          139
+        ],
+        "topMargin": 10,
+        "edgePixels": {
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "bottomEdge": "oval/vinheta antes da borda",
+        "leftEdge": "margem"
+      }
+    },
+    {
+      "id": "nord.female.base",
+      "active": "img/faces/Arena_nord_female_r02.png",
+      "activeSha256": "217f340e04bed6d40941594e32f3b1d33f1621176af4e2afaaac0d364c53f350",
+      "candidate": "art/candidates/retratos-padronizacao-v01/Arena_nord_female_r02.png",
+      "candidateSha256": "0d63322beb2f231879ed2f4392972f923e3177fd8f825ba10834f3fadbc5b70e",
+      "before": {
+        "alphaBox": [
+          0,
+          13,
+          133,
+          143
+        ],
+        "topMargin": 13,
+        "edgePixels": {
+          "bottom": 134,
+          "left": 21,
+          "right": 0
+        },
+        "bottomEdge": "corte reto na borda inferior",
+        "leftEdge": "corte na borda esquerda"
+      },
+      "after": {
+        "alphaBox": [
+          9,
+          13,
+          114,
+          139
+        ],
+        "topMargin": 13,
+        "edgePixels": {
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "bottomEdge": "oval/vinheta antes da borda",
+        "leftEdge": "margem"
+      }
+    },
+    {
+      "id": "redguard.male.base",
+      "active": "img/faces/Arena_redguard_male_r02.png",
+      "activeSha256": "7f71f9a4e0e33f5bd631645eb3210a9ed12f147a31ac04bd1474c243ac09332a",
+      "candidate": "art/candidates/retratos-padronizacao-v01/Arena_redguard_male_r02.png",
+      "candidateSha256": "cff0d20b6c58e3885539ab8646580e22605032d3303d105c95945972f54b62ae",
+      "before": {
+        "alphaBox": [
+          0,
+          15,
+          136,
+          143
+        ],
+        "topMargin": 15,
+        "edgePixels": {
+          "bottom": 78,
+          "left": 5,
+          "right": 0
+        },
+        "bottomEdge": "corte reto na borda inferior",
+        "leftEdge": "margem"
+      },
+      "after": {
+        "alphaBox": [
+          12,
+          15,
+          128,
+          139
+        ],
+        "topMargin": 15,
+        "edgePixels": {
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "bottomEdge": "oval/vinheta antes da borda",
+        "leftEdge": "margem"
+      }
+    },
+    {
+      "id": "redguard.female.base",
+      "active": "img/faces/Arena_redguard_female_r02.png",
+      "activeSha256": "f96d981c1381735b5032087806a82026d692b69e7c59e3401007df821f200d8d",
+      "candidate": "art/candidates/retratos-padronizacao-v01/Arena_redguard_female_r02.png",
+      "candidateSha256": "5314f9126b71deea31a2149c25873ea5689bbe7a6991dead4b76ea970cac05f4",
+      "before": {
+        "alphaBox": [
+          5,
+          7,
+          133,
+          142
+        ],
+        "topMargin": 7,
+        "edgePixels": {
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "bottomEdge": "toca a borda inferior parcialmente",
+        "leftEdge": "margem"
+      },
+      "after": {
+        "alphaBox": [
+          13,
+          7,
+          125,
+          139
+        ],
+        "topMargin": 7,
+        "edgePixels": {
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "bottomEdge": "oval/vinheta antes da borda",
+        "leftEdge": "margem"
+      }
+    },
+    {
+      "id": "wood_elf.male.base",
+      "active": "img/faces/Arena_wood_elf_male_r02.png",
+      "activeSha256": "2e9361c5df3ff908ee56c41aa347623e91efd4ac572b85d405a10da2f8125b17",
+      "candidate": "art/candidates/retratos-padronizacao-v01/Arena_wood_elf_male_r02.png",
+      "candidateSha256": "9df5abf307af86f623005fcb08bb9bb09153181e57cf890baa35a489a6d533df",
+      "before": {
+        "alphaBox": [
+          11,
+          5,
+          128,
+          137
+        ],
+        "topMargin": 5,
+        "edgePixels": {
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "bottomEdge": "oval/vinheta antes da borda",
+        "leftEdge": "margem"
+      },
+      "after": {
+        "alphaBox": [
+          12,
+          5,
+          128,
+          137
+        ],
+        "topMargin": 5,
+        "edgePixels": {
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "bottomEdge": "oval/vinheta antes da borda",
+        "leftEdge": "margem"
+      }
+    },
+    {
+      "id": "wood_elf.female.base",
+      "active": "img/faces/Arena_wood_elf_female_r02.png",
+      "activeSha256": "467ff24bcb8a5db2ae29e093ed9adbe4479f0063790addc08ec4141d2ad8a4e5",
+      "candidate": "art/candidates/retratos-padronizacao-v01/Arena_wood_elf_female_r02.png",
+      "candidateSha256": "f48f876f8d1c245b0743bb84aaf1291c5b86622faea953ea10fbb364f5797577",
+      "before": {
+        "alphaBox": [
+          1,
+          10,
+          136,
+          143
+        ],
+        "topMargin": 10,
+        "edgePixels": {
+          "bottom": 63,
+          "left": 0,
+          "right": 0
+        },
+        "bottomEdge": "corte reto na borda inferior",
+        "leftEdge": "margem"
+      },
+      "after": {
+        "alphaBox": [
+          8,
+          10,
+          125,
+          139
+        ],
+        "topMargin": 10,
+        "edgePixels": {
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "bottomEdge": "oval/vinheta antes da borda",
+        "leftEdge": "margem"
+      }
+    }
+  ]
+}
