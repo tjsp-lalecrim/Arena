@@ -1,0 +1,97 @@
+{
+ "escopo": "Scene_ArenaInventory, só no navegador da captura",
+ "ativa": {
+  "back": [
+   "rgba(18,32,34,0.96)",
+   "rgba(8,17,20,0.94)",
+   "rgba(4,10,13,0.97)"
+  ],
+  "outer": "#82775c",
+  "inner": "#34494b",
+  "top": "#b4a581",
+  "cursor": [
+   "#376669",
+   "#173539"
+  ],
+  "cursorLine": "#aa9b72",
+  "scene": [
+   "#142027",
+   "#080f13"
+  ]
+ },
+ "candidata": {
+  "back": [
+   "rgba(35,38,43,0.96)",
+   "rgba(23,25,29,0.95)",
+   "rgba(14,15,18,0.97)"
+  ],
+  "outer": "#a58a55",
+  "inner": "#343a40",
+  "top": "#d8ccaf",
+  "cursor": [
+   "#5c4232",
+   "#33261d"
+  ],
+  "cursorLine": "#d28b43",
+  "scene": [
+   "#1f2226",
+   "#0e0f12"
+  ]
+ },
+ "contraste": {
+  "ativa": {
+   "fundo": "#081114",
+   "cursor": "#376669",
+   "texto comum #b7c1bc": {
+    "fundo": 10.33,
+    "cursor": 3.48
+   },
+   "texto focado #fff3d0": {
+    "fundo": 17.25,
+    "cursor": 5.81
+   },
+   "título #e2cf9c": {
+    "fundo": 12.39,
+    "cursor": 4.17
+   },
+   "dica #aeb9b4": {
+    "fundo": 9.45,
+    "cursor": 3.18
+   }
+  },
+  "pedra-latao": {
+   "fundo": "#17191d",
+   "cursor": "#5c4232",
+   "texto comum #b7c1bc": {
+    "fundo": 9.53,
+    "cursor": 4.98
+   },
+   "texto focado #fff3d0": {
+    "fundo": 15.91,
+    "cursor": 8.32
+   },
+   "título #e2cf9c": {
+    "fundo": 11.43,
+    "cursor": 5.98
+   },
+   "dica #aeb9b4": {
+    "fundo": 8.71,
+    "cursor": 4.56
+   }
+  }
+ },
+ "capturas": [
+  "normal-ativa-itens.png",
+  "normal-ativa-equipamento.png",
+  "normal-ativa-confirmacao.png",
+  "normal-pedra-latao-itens.png",
+  "normal-pedra-latao-equipamento.png",
+  "normal-pedra-latao-confirmacao.png",
+  "menor-ativa-itens.png",
+  "menor-ativa-equipamento.png",
+  "menor-ativa-confirmacao.png",
+  "menor-pedra-latao-itens.png",
+  "menor-pedra-latao-equipamento.png",
+  "menor-pedra-latao-confirmacao.png"
+ ]
+}
