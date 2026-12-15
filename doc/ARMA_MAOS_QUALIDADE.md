@@ -28,7 +28,6 @@ Não muda arte, perfil da personagem, tempos, impacto, dano, custo, ações, có
 - **Atacar** e **Corte leve — adaga**: um uso e um efeito por comando, 22 de dano e Vigor 0/5, iguais antes e depois.
 - A cobertura da pega aparece só nos quadros 2–4 dos dois comandos, e os quadros 0, 1 e 5 ficam idênticos.
 
-`validate-battle-motion.cjs` já falha na base `5e340ca` (lista de inimigos esperada desatualizada), igual com e sem esta mudança.
 
 ## Evidências
 
@@ -44,6 +43,22 @@ Playtest → Combate técnico (piloto) com Alta-elfa e Adaga equipada. Use **Ata
 
 Não cobertos: Adaga rara (arma 3), espada e as outras identidades.
 
+## Estado dos testes
+
+| Situação | Teste | Resultado |
+| --- | --- | --- |
+| Executado e aprovado | `tools/test-high-elf-dagger-grip.cjs` | PASS, como descrito acima |
+| Falha também na base | `tools/validate-battle-motion.cjs` | Falha na asserção da lista de inimigos esperada (`'1','2','3'` contra `'1'…'6'`). Reexecutado em 15/12/2026 numa worktree destacada em `5e340ca`, com o mesmo resultado; também falha nesta branch. Não foi corrigido por estar fora do escopo. |
+| Não executado | `tools/test-weapon-grip-focused.cjs`, teste do piloto da adaga da Bretã e demais testes de combate | Não cobertos por esta entrega. |
+
+A suíte de combate **não** está aprovada como um todo: há uma falha preexistente e há cobertura pendente.
+
 ## Integração
 
-O único arquivo de dados alterado é `data/ArenaBattleMotion.json`, compartilhado com o trabalho de combate do Codex. A mudança é só a inclusão de uma chave nova em `weaponPoses`. Se houver conflito, basta reaplicar esse bloco.
+O único arquivo de dados alterado é `data/ArenaBattleMotion.json`, compartilhado com o trabalho de combate do Codex. A mudança é só uma chave nova: `weaponPoses["high_elf.female.base"]["1"].light`.
+
+**Cuidado com o item 9** (`feature/qualidade-estocada-adaga`, estocada pesada). Ele também altera `data/ArenaBattleMotion.json`, mas em outro ponto: `weaponPoses["breton.female.base"]["1"].heavy`. Além disso, depende do campo opcional `rect` de `js/plugins/Arena_BattleMotion.js` v0.4.2. A integração precisa **manter as duas mudanças**.
+
+Conferido em 15/12/2026 com `git merge-tree` entre `15a597d` e `4675098`: a fusão textual é limpa. O JSON resultante é válido e contém as duas chaves, e o pesado da Bretã mantém o `rect`. Isso não substitui reexecutar os dois testes focais, `test-high-elf-dagger-grip.cjs` e `test-dagger-thrust-sample.cjs`, sobre o resultado integrado. Esses testes **não** foram executados juntos.
+
+Se houver conflito com o trabalho do Codex, reaplique cada bloco separadamente, sem escolher um lado inteiro do arquivo.
