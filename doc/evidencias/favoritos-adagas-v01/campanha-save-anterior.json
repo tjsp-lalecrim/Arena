@@ -1,0 +1,867 @@
+{
+  "oldBuild": "205e472cae9f146af6514963b0601e26d232774b",
+  "archivedHistoricalFixture": false,
+  "description": "Save generated now by actual prior build in disposable Chrome; not an archived historical save, not a current-build field-deletion fixture.",
+  "checks": [
+    "Actual prior-code normal campaign save has no favorites field; origin/source SHA recorded.",
+    "Current build supplies favorites=[] while preserving all Arena fields, other namespaces, shortcuts, native inventory/equipment/level/gold, quest/receipts/switches and map position.",
+    "Normal New Game/creation/intro/cell in both identities; existing rat contact, favorite/shortcut UI, native action and single cost, real victory/reward guard, normal save/load with favorites/association retained. Dagger grant/equipment, positions and enemy HP/RNG are controlled fixtures; no laboratory or full campaign replay."
+  ],
+  "campaign": [
+    {
+      "race": "breton",
+      "skill": 6,
+      "vigorSpent": 12,
+      "lab": false,
+      "mapId": 8,
+      "favorites": [
+        {
+          "kind": "skill",
+          "id": 6
+        }
+      ],
+      "hotbar": {
+        "battle.1": {
+          "kind": "skill",
+          "id": 6
+        },
+        "battle.2": {
+          "kind": "item",
+          "id": 2
+        }
+      },
+      "enemyReceipts": {
+        "imperial.enemy.01": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": true,
+          "generation": 0
+        },
+        "imperial.enemy.02": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.03": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.04": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.05": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.06": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.07": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.08": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.09": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.10": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.11": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.12": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.13": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.14": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.15": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.16": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.17": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.18": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.19": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.20": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.21": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.22": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.23": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.24": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.25": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.26": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.27": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.28": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.29": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.30": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.31": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.32": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.33": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.34": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.35": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.36": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.37": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.38": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.39": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.40": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.41": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.42": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.43": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.44": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.45": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.46": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.47": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.48": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.49": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.50": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.51": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.52": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.53": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.54": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.55": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.56": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.57": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.58": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.59": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.60": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.61": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.62": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.63": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.64": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.65": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.66": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.67": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        }
+      }
+    },
+    {
+      "race": "high_elf",
+      "skill": 5,
+      "vigorSpent": 5,
+      "lab": false,
+      "mapId": 8,
+      "favorites": [
+        {
+          "kind": "skill",
+          "id": 5
+        }
+      ],
+      "hotbar": {
+        "battle.1": {
+          "kind": "skill",
+          "id": 5
+        }
+      },
+      "enemyReceipts": {
+        "imperial.enemy.01": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": true,
+          "generation": 0
+        },
+        "imperial.enemy.02": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.03": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.04": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.05": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.06": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.07": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.08": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.09": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.10": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.11": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.12": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.13": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.14": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.15": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.16": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.17": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.18": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.19": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.20": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.21": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.22": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.23": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.24": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.25": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.26": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.27": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.28": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.29": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.30": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.31": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.32": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.33": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.34": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.35": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.36": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.37": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.38": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.39": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.40": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.41": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.42": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.43": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.44": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.45": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.46": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.47": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.48": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.49": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.50": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.51": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.52": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.53": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.54": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.55": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.56": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.57": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.58": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.59": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.60": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.61": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.62": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.63": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.64": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.65": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.66": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "imperial.enemy.67": {
+          "areaId": "imperial-dungeons",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        }
+      }
+    }
+  ],
+  "saveSha256": "a9113f4ddf4dc07c2f7572600db3cd025b0fafcc672aba911133b9ea5c1fc7cd",
+  "oldPluginSha256": "70f8e1578efdc7b26fd99c01a579f301f6facc2193aedfe8b55afc95a2246631",
+  "browser": "159.0.8154.58",
+  "errors": [],
+  "manual": "Pending; no visual approval, balance or full playthrough inferred."
+}

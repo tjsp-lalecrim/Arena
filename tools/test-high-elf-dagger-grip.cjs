@@ -5,12 +5,13 @@
 // and grip covers, and that every other identity/weapon/motion is byte-identical.
 const fs=require('fs'),path=require('path'),http=require('http'),cp=require('child_process'),assert=require('assert/strict');
 const {chromium}=require(process.env.ARENA_PLAYWRIGHT||'playwright');
-const root=path.resolve(__dirname,'..'),out=path.join(root,'doc/evidencias/qualidade-arma-maos'),base=process.env.ARENA_BASE||'5e340ca';
+const root=path.resolve(__dirname,'..'),out=process.env.ARENA_EVIDENCE_DIR||path.join(root,'doc/evidencias/qualidade-arma-maos'),base=process.env.ARENA_BASE||'5e340ca';
 const types={'.html':'text/html','.js':'text/javascript','.json':'application/json','.png':'image/png','.ogg':'audio/ogg','.m4a':'audio/mp4','.css':'text/css','.ttf':'font/ttf','.woff':'font/woff'};
 const server=http.createServer((q,s)=>{const p=path.join(root,decodeURIComponent(q.url.split('?')[0]).replace(/^\/$/,'/index.html'));fs.readFile(p,(e,b)=>{if(e){s.writeHead(404);s.end();}else{s.writeHead(200,{'Content-Type':types[path.extname(p)]||'application/octet-stream'});s.end(b);}});});
 const oldJson=cp.execFileSync('git',['show',base+':data/ArenaBattleMotion.json'],{cwd:root});
 // Data isolation: only weaponPoses['high_elf.female.base'] was added.
-{const a=JSON.parse(oldJson),b=JSON.parse(fs.readFileSync(path.join(root,'data/ArenaBattleMotion.json')));const added=b.weaponPoses['high_elf.female.base'];delete b.weaponPoses['high_elf.female.base'];assert.deepEqual(b,a,'only the new weaponPoses entry may differ');assert.deepEqual(Object.keys(added),['1']);assert.deepEqual(Object.keys(added['1']),['light']);}
+require('./assert-integrated-dagger-config.cjs')(root,base);
+fs.mkdirSync(out,{recursive:true});
 (async()=>{await new Promise(r=>server.listen(0,'127.0.0.1',r));const url=process.env.ARENA_URL||`http://127.0.0.1:${server.address().port}/`;
  const browser=await chromium.launch({channel:'chrome',headless:true});const runs={};
  try{for(const phase of ['antes','depois']){

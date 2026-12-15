@@ -5,11 +5,12 @@
 // the six body frames actually shown, and the short sword heavy (skill 8) unchanged.
 const fs=require('fs'),path=require('path'),http=require('http'),cp=require('child_process'),assert=require('assert/strict');
 const {chromium}=require(process.env.ARENA_PLAYWRIGHT||'playwright');
-const root=path.resolve(__dirname,'..'),out=path.join(root,'doc/evidencias/qualidade-estocada-adaga'),base=process.env.ARENA_BASE||'5e340ca';
+const root=path.resolve(__dirname,'..'),out=process.env.ARENA_EVIDENCE_DIR||path.join(root,'doc/evidencias/qualidade-estocada-adaga'),base=process.env.ARENA_BASE||'5e340ca';
 const types={'.html':'text/html','.js':'text/javascript','.json':'application/json','.png':'image/png','.ogg':'audio/ogg','.m4a':'audio/mp4','.css':'text/css','.ttf':'font/ttf','.woff':'font/woff'};
 const server=http.createServer((q,s)=>{const p=path.join(root,decodeURIComponent(q.url.split('?')[0]).replace(/^\/$/,'/index.html'));fs.readFile(p,(e,b)=>{if(e){s.writeHead(404);s.end();}else{s.writeHead(200,{'Content-Type':types[path.extname(p)]||'application/octet-stream'});s.end(b);}});});
 const old=f=>cp.execFileSync('git',['show',base+':'+f],{cwd:root});
-{const a=JSON.parse(old('data/ArenaBattleMotion.json')),b=JSON.parse(fs.readFileSync(path.join(root,'data/ArenaBattleMotion.json')));const h=b.weaponPoses['breton.female.base']['1'].heavy;b.weaponPoses['breton.female.base']['1'].heavy=a.weaponPoses['breton.female.base']['1'].heavy;assert.deepEqual(b,a,'only Breton/Adaga/heavy may differ');assert.equal(h.length,6);}
+require('./assert-integrated-dagger-config.cjs')(root,base);
+fs.mkdirSync(out,{recursive:true});
 async function run(browser,url,phase,weapon,skill){
  const page=await browser.newPage({viewport:{width:1100,height:800}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
  if(phase==='antes')for(const f of ['data/ArenaBattleMotion.json','js/plugins/Arena_BattleMotion.js'])await page.route('**/'+f,r=>r.fulfill({body:old(f),contentType:f.endsWith('.json')?'application/json':'application/javascript'}));

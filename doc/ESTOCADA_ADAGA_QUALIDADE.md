@@ -1,5 +1,7 @@
 # Estocada pesada da adaga: amostra com identidade de perfuração (item 9 · REF09)
 
+**Integração vigente para teste:** revisão conjunta das três entregas e limites de aprovação no [roteiro](ROTEIRO_AVALIACAO_QUALIDADE.md#favoritos-e-duas-amostras-de-adaga--integração-para-teste-15122026). Evidências individuais abaixo preservadas como histórico; avaliação do responsável permanece pendente.
+
 Estado: **amostra implementada para avaliação**. Cobre uma combinação: Bretã feminina, Adaga (arma 1) e golpe pesado (habilidade 6).
 
 ## Problema

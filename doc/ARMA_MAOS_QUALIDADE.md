@@ -1,5 +1,7 @@
 # Arma e mãos: Alta-elfa / adaga, golpe leve (item 8 · REF09)
 
+**Integração vigente para teste:** revisão conjunta das três entregas e limites de aprovação no [roteiro](ROTEIRO_AVALIACAO_QUALIDADE.md#favoritos-e-duas-amostras-de-adaga--integração-para-teste-15122026). Evidências individuais abaixo preservadas como histórico; avaliação do responsável permanece pendente.
+
 Estado: **implementado para revisão**, uma única combinação.
 
 ## Defeito encontrado

@@ -22,12 +22,12 @@ const server=http.createServer((req,res)=>{const p=new URL(req.url,'http://local
 
  await page.goto(url);await title();await ev(()=>ArenaBattle.startLab());await lab();await ev(()=>{ArenaBattle.prepare();Math.random=()=>.5;});
  assert.deepEqual((await snap()).favorites,[]);checks.push('New game: favorites start as an empty list in the existing arena namespace.');
- // A save written before REF01: same namespace/version, no favorites field.
+ // Synthetic current-build fixture with favorites removed; not an actual prior-build save.
  await ev(()=>{ArenaPersistence.setShortcut('battle.4',{kind:'item',id:2});const st=$gameSystem._persistentState.namespaces.arena;delete st.data.favorites;$gameSystem.onBeforeSave();if(!DataManager.saveGame(19))throw Error('save');});
  const legacy=await ev(()=>JSON.parse(StorageManager.load(19)));assert.equal('favorites' in legacy.system._persistentState.namespaces.arena.data,false);
  await page.reload();await title();await ev(()=>{if(!DataManager.loadGame(19))throw Error('load');$gameSystem.onAfterLoad();SceneManager.goto(Scene_Map);});await lab();
  let s=await snap();assert.deepEqual(s.favorites,[]);assert.deepEqual(s.hotbar['battle.4'],{kind:'item',id:2});
- checks.push('Legacy save without favorites loads with favorites=[]; its shortcut association and other data are preserved.');
+ checks.push('Synthetic current-build save without favorites loads with favorites=[]; its shortcut association and other data are preserved.');
 
  await enter();const before=await inventory();
  // Keyboard: mark in the picker; order stays fixed while open; cancel associates nothing.

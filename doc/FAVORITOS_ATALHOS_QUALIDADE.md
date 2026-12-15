@@ -1,5 +1,7 @@
 # Favoritos para a barra de atalhos (REF01)
 
+**Integração vigente para teste:** revisão conjunta das três entregas e limites de aprovação no [roteiro](ROTEIRO_AVALIACAO_QUALIDADE.md#favoritos-e-duas-amostras-de-adaga--integração-para-teste-15122026). Evidências individuais abaixo preservadas como histórico; avaliação do responsável permanece pendente.
+
 Base: `origin/develop` 5e340ca, já com a integração de qualidade. Branch `feature/qualidade-favoritos-atalhos`.
 
 ## Inventário antes da mudança
