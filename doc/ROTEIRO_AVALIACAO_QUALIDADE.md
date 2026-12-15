@@ -12,6 +12,8 @@ Fonte jogável promovida à main: `205e472cae9f146af6514963b0601e26d232774b` (co
 
 O registro mantém todas as entradas anteriores, com **um único** `Arena_QuestNotices`, após Journal e antes de Recovery. Exportação aditiva `ArenaBattleUI.itemIcon`; regras/tabelas de atributos, habilidades, progressão, loot e combate sem alteração. Dados/mapas/namespace/estrutura de save não mudaram. As oito worktrees originais foram preservadas;40 arquivos locais modificados na worktree de descanso não entraram na integração.
 
+**Prévia disponível e verificada:** [jogo no Pages](https://tjsp-lalecrim.github.io/Arena/), fonte `205e472cae9f146af6514963b0601e26d232774b`, [execução49587207926](https://github.com/tjsp-lalecrim/Arena/actions/runs/49587207926). Manifesto/514arquivos e abertura no Chrome conferidos; perfil público sem debug. [Resultado](evidencias/qualidade-integrada-pages/resultado.json). Os testes manuais abaixo permanecem pendentes.
+
 ### Percurso público curto, sem laboratório
 
 1. Retomar uma partida da campanha ou iniciar **Novo Jogo**. Na cela, pegar a chave e abrir a porta: um aviso por etapa, após fechar o texto, sem confirmação adicional.

@@ -4,7 +4,7 @@
 
 ## Qualidade integrada para avaliação — 15/12/2026
 
-Seis melhorias de Claude reunidas e verificadas na campanha: comparação de equipamentos, avisos de quests, tela de atributos, transição de descanso, destaque de loot raro e consulta de habilidades. [Branches/SHAs, correção de interação e roteiro público](ROTEIRO_AVALIACAO_QUALIDADE.md#integração-conjunta--15122026). Comparação aprovada visualmente; demais testes manuais continuam adiados, sem aprovação presumida. Proposta de simplificação do menu permanece documental, sem remoção de comandos/Personagem. Stonekeep180/180,200ms/raio4, fórmulas, tabelas e saves preservados. A publicação autorizada não fecha M02 nem substitui M02-BAL ou os testes integrados pendentes.
+Seis melhorias de Claude reunidas e verificadas na campanha: comparação de equipamentos, avisos de quests, tela de atributos, transição de descanso, destaque de loot raro e consulta de habilidades. [Branches/SHAs, correção de interação e roteiro público](ROTEIRO_AVALIACAO_QUALIDADE.md#integração-conjunta--15122026). Comparação aprovada visualmente; demais testes manuais continuam adiados, sem aprovação presumida. Proposta de simplificação do menu permanece documental, sem remoção de comandos/Personagem. Stonekeep180/180,200ms/raio4, fórmulas, tabelas e saves preservados. A publicação autorizada não fecha M02 nem substitui M02-BAL ou os testes integrados pendentes. Prévia pública `205e472` conferida em [execução49587207926](https://github.com/tjsp-lalecrim/Arena/actions/runs/49587207926); manifesto/514arquivos e Chrome sem erros, debug desabilitado.
 
 ## Perseguição compartilhada e trio de Winterhold —08/12/2026
 
