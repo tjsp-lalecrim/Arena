@@ -1,0 +1,314 @@
+[
+ {
+  "id": "1366x768-janela",
+  "w": 1366,
+  "h": 641,
+  "dpr": 1,
+  "note": "notebook 1366×768, Chrome em janela maximizada",
+  "padrao": {
+   "stretch": false,
+   "realScale": 1,
+   "game": [
+    816,
+    624
+   ],
+   "css": [
+    816,
+    624
+   ],
+   "areaPct": 58.2,
+   "backing": [
+    816,
+    624
+   ],
+   "devicePxPerGamePx": 1,
+   "fullscreen": false
+  },
+  "f3": {
+   "stretch": true,
+   "realScale": 1.027,
+   "game": [
+    816,
+    624
+   ],
+   "css": [
+    838,
+    641
+   ],
+   "areaPct": 61.4,
+   "backing": [
+    816,
+    624
+   ],
+   "devicePxPerGamePx": 1.03,
+   "fullscreen": false
+  },
+  "f4AfterKey": {
+   "fullscreen": true,
+   "css": [
+    816,
+    624
+   ]
+  }
+ },
+ {
+  "id": "1536x864-janela",
+  "w": 1536,
+  "h": 737,
+  "dpr": 1.25,
+  "note": "monitor 1920×1080 com escala do Windows 125%, janela maximizada",
+  "padrao": {
+   "stretch": false,
+   "realScale": 1,
+   "game": [
+    816,
+    624
+   ],
+   "css": [
+    816,
+    624
+   ],
+   "areaPct": 45,
+   "backing": [
+    816,
+    624
+   ],
+   "devicePxPerGamePx": 1.25,
+   "fullscreen": false
+  },
+  "f3": {
+   "stretch": true,
+   "realScale": 1.181,
+   "game": [
+    816,
+    624
+   ],
+   "css": [
+    964,
+    737
+   ],
+   "areaPct": 62.7,
+   "backing": [
+    816,
+    624
+   ],
+   "devicePxPerGamePx": 1.48,
+   "fullscreen": false
+  },
+  "f4AfterKey": {
+   "fullscreen": true,
+   "css": [
+    816,
+    624
+   ]
+  }
+ },
+ {
+  "id": "1920x1080-janela",
+  "w": 1920,
+  "h": 953,
+  "dpr": 1,
+  "note": "monitor 1920×1080 (100%), janela maximizada",
+  "padrao": {
+   "stretch": false,
+   "realScale": 1,
+   "game": [
+    816,
+    624
+   ],
+   "css": [
+    816,
+    624
+   ],
+   "areaPct": 27.8,
+   "backing": [
+    816,
+    624
+   ],
+   "devicePxPerGamePx": 1,
+   "fullscreen": false
+  },
+  "f3": {
+   "stretch": true,
+   "realScale": 1.527,
+   "game": [
+    816,
+    624
+   ],
+   "css": [
+    1246,
+    953
+   ],
+   "areaPct": 64.9,
+   "backing": [
+    816,
+    624
+   ],
+   "devicePxPerGamePx": 1.53,
+   "fullscreen": false
+  },
+  "f4AfterKey": {
+   "fullscreen": true,
+   "css": [
+    816,
+    624
+   ]
+  }
+ },
+ {
+  "id": "1920x1080-tela-cheia",
+  "w": 1920,
+  "h": 1080,
+  "dpr": 1,
+  "note": "monitor 1920×1080 sem interface do navegador (equivale a F11/F4)",
+  "padrao": {
+   "stretch": false,
+   "realScale": 1,
+   "game": [
+    816,
+    624
+   ],
+   "css": [
+    816,
+    624
+   ],
+   "areaPct": 24.6,
+   "backing": [
+    816,
+    624
+   ],
+   "devicePxPerGamePx": 1,
+   "fullscreen": false
+  },
+  "f3": {
+   "stretch": true,
+   "realScale": 1.731,
+   "game": [
+    816,
+    624
+   ],
+   "css": [
+    1412,
+    1080
+   ],
+   "areaPct": 73.6,
+   "backing": [
+    816,
+    624
+   ],
+   "devicePxPerGamePx": 1.73,
+   "fullscreen": false
+  },
+  "f4AfterKey": {
+   "fullscreen": true,
+   "css": [
+    816,
+    624
+   ]
+  }
+ },
+ {
+  "id": "2560x1440-janela",
+  "w": 2560,
+  "h": 1313,
+  "dpr": 1,
+  "note": "monitor 2560×1440 (100%), janela maximizada",
+  "padrao": {
+   "stretch": false,
+   "realScale": 1,
+   "game": [
+    816,
+    624
+   ],
+   "css": [
+    816,
+    624
+   ],
+   "areaPct": 15.1,
+   "backing": [
+    816,
+    624
+   ],
+   "devicePxPerGamePx": 1,
+   "fullscreen": false
+  },
+  "f3": {
+   "stretch": true,
+   "realScale": 2.104,
+   "game": [
+    816,
+    624
+   ],
+   "css": [
+    1717,
+    1313
+   ],
+   "areaPct": 67.1,
+   "backing": [
+    816,
+    624
+   ],
+   "devicePxPerGamePx": 2.1,
+   "fullscreen": false
+  },
+  "f4AfterKey": {
+   "fullscreen": true,
+   "css": [
+    816,
+    624
+   ]
+  }
+ },
+ {
+  "id": "1100x850-janela",
+  "w": 1100,
+  "h": 850,
+  "dpr": 1,
+  "note": "janela média usada nas capturas do projeto",
+  "padrao": {
+   "stretch": false,
+   "realScale": 1,
+   "game": [
+    816,
+    624
+   ],
+   "css": [
+    816,
+    624
+   ],
+   "areaPct": 54.5,
+   "backing": [
+    816,
+    624
+   ],
+   "devicePxPerGamePx": 1,
+   "fullscreen": false
+  },
+  "f3": {
+   "stretch": true,
+   "realScale": 1.348,
+   "game": [
+    816,
+    624
+   ],
+   "css": [
+    1100,
+    841
+   ],
+   "areaPct": 99,
+   "backing": [
+    816,
+    624
+   ],
+   "devicePxPerGamePx": 1.35,
+   "fullscreen": false
+  },
+  "f4AfterKey": {
+   "fullscreen": true,
+   "css": [
+    816,
+    624
+   ]
+  }
+ }
+]
