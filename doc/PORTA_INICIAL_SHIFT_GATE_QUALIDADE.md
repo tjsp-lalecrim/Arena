@@ -1,6 +1,6 @@
 # Porta inicial e Shift Gate versus ilustrações (item 6 · REF08)
 
-Estado: **parcialmente atendido**. O diagnóstico está revisado e as candidatas visuais estão em preparação, uma de cada vez (seções A e B). Nenhum asset ativo, ilustração, mapa, evento, colisão ou gatilho foi alterado.
+Estado: **parcialmente atendido**. O diagnóstico está revisado e há duas candidatas visuais aguardando avaliação: A, a porta da cela, e B, o Shift Gate. Nenhum asset ativo, ilustração, mapa, evento, colisão ou gatilho foi alterado.
 
 ## Critério vigente: orientação do responsável
 
@@ -67,7 +67,7 @@ O mesmo vale para a porta. DUNGEON_M01_14.md diz que a "arte frontal compartilha
 ## Candidatas
 
 - **A. Porta da cela:** candidata v01 pronta para avaliação (detalhes abaixo).
-- **B. Shift Gate:** depois da A, conforme a cadência pedida.
+- **B. Shift Gate:** candidata v01 pronta para avaliação (detalhes abaixo).
 
 ## A. Candidata da porta da cela (v01)
 
@@ -99,6 +99,52 @@ O mesmo vale para a porta. DUNGEON_M01_14.md diz que a "arte frontal compartilha
 Ferramentas: `tools/build-cell-door-candidate.cjs`, `tools/capture-cell-door-candidate.cjs` e `tools/build-cell-door-board.cjs`.
 
 Nenhuma variante adicional foi feita; a próxima rodada depende do retorno do responsável.
+
+## B. Candidata do Shift Gate (v01)
+
+**Referência:** somente `img/pictures/Arena_intro_R06_r02.png`, a ilustração de R06 e do encerramento F01 (`endingPicture`).
+
+**Arquivos:**
+- `art/candidates/shift-gate-v01/Arena_ShiftGate_M14_v01.png`: o Gate em 144×144, que corresponde aos 3×3 tiles 36–38/44–46/52–54;
+- `art/candidates/shift-gate-v01/Arena_Dungeon_M14_R03_previa-gate-v01.png`: tileset de prévia. É idêntico byte a byte ao aprovado fora da área de 144×144 do Gate (0 pixels diferentes fora dela). Serve só para a captura.
+
+O tileset aprovado não foi alterado. Só os eventos 128–136 do Map008 usam esses tiles; isso foi conferido em todos os mapas com este tileset.
+
+**Tradução da ilustração para a vista de cima** (acesso pelo norte, como no mapa):
+
+| Ilustração | Candidata |
+| --- | --- |
+| Degraus diante do portal | duas pisadas de pedra na faixa norte, com bordas iluminadas e espelhos sombreados |
+| Pilares escalonados | dois níveis de pedra a oeste e a leste, com luz violeta na face interna |
+| Anel ou óculo no alto do arco | anel de pedra com centro escuro na borda sul, onde o arco seria visto de cima |
+| Energia azul-violeta turbulenta com centro escuro | vão com energia predominantemente azul, realces lavanda, filamentos em espiral e centro escuro |
+| Luz derramada no piso | brilho suave sobre os degraus e as faces internas |
+
+A pedra vem do próprio tileset aprovado (bloco de parede e moldura do Gate atual), em escala nativa. Nenhuma imagem foi gerada por IA.
+
+**Limitações de projeção:**
+- A altura do arco e a silhueta vertical não aparecem numa vista de cima; ficam sugeridas pelos pilares e pelo anel.
+- Os degraus ocupam a primeira fileira do Gate, que continua dentro da mesma planta 3×3. Não avançam sobre o corredor, para não mexer em tiles do mapa.
+
+**Preservado** (`node tools/capture-shift-gate-candidate.cjs`, PASS):
+- os 15 eventos do Gate com mesmas posições, tiles, prioridade, gatilho e travessia;
+- a passabilidade de 11..15 × 144..150 nas quatro direções, igual antes e depois;
+- posição, área de contato (12..14 × 145..146), exigência de nível, colisão e gatilho. Nenhum arquivo de dados foi tocado.
+
+As capturas de aproximação não pisam nos contatos, então o gatilho não foi disparado aqui.
+
+**Evidências** em `doc/evidencias/shift-gate-v01/`:
+- `comparacao-shift-gate.png`: ilustração, Gate atual e candidata em 1:1 e 2×, e o mapa;
+- `{aproximacao,diante-do-gate}-{atual,candidata}.png`;
+- `resultado.json`.
+
+Ferramentas: `tools/build-shift-gate-candidate.cjs` (usa `pngjs` do runtime para a prévia exata), `tools/capture-shift-gate-candidate.cjs` e `tools/build-shift-gate-board.cjs`.
+
+Nenhuma variante adicional foi feita.
+
+## Estado
+
+**Parcialmente atendido**, aguardando avaliação do responsável. As duas candidatas, A e B, estão prontas. O arco de pedra da porta e a elevação do Gate ficam como limitações de projeção registradas. Nada foi integrado aos assets ativos.
 
 ## Evidências da revisão anterior
 
