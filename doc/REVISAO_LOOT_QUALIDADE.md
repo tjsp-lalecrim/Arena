@@ -8,7 +8,7 @@ Estado: **diagnóstico, sem defeito concreto e sem alteração**. Base `origin/d
 | --- | --- |
 | Etiqueta **RARO**, faixa dourada e fundo âmbar | Só aparecem em linhas raras (sorteio do ramo raro ou `<ArenaRare>`), também em reserva. Gold, poções e equipamento comum ficam como antes |
 | Foco | Linha rara focada fica visivelmente mais clara que as raras vizinhas e mantém o cursor nativo. Linha comum focada entre raras mantém o cursor nativo |
-| Nomes | Nenhum nome do banco (19 itens, armas e armaduras) ultrapassa a coluna, mesmo com "Reserva · " e a etiqueta (o maior ocupa 361 de 419 px) |
+| Nomes | Nenhum nome do banco (19 itens, armas e armaduras) ultrapassa a coluna, mesmo com "Reserva · " e a etiqueta |
 | Linha de ajuda (2 linhas) | Todas as descrições cabem com o prefixo "Item raro.". A única que passaria de 2 linhas é a da Poção de resistência ao fogo (item 11), que vem da provisão de Fang Lair pela janela de mensagem e nunca aparece no resumo de loot |
 | Rolagem, 640×480 e janela dentro do canvas | Preservados |
 | Concessão | Recibo único; a diferença de inventário e ouro é igual ao recibo; navegar e fechar não concede de novo |
