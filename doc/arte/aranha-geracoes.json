@@ -1,0 +1,637 @@
+{
+ "reference": "doc/arte/spider-v01/comparacao-futura.json",
+ "status": "comparison only; active asset unchanged",
+ "activeRuntime": "img/enemies/Arena_Combat_spider_v01.png",
+ "activeRuntimeSha256": "8146a4cdec7b81118cc8d1a671d6ee3b16209d1c0989f703888a201982ddae8c",
+ "note": "Canvas port of export-stonekeep-spider.py (LANCZOS replaced by browser high-quality smoothing); the active re-export is included only to show the port matches the runtime placement.",
+ "exports": [
+  {
+   "source": "art/masters/stonekeep-spider-v01/sheet-v01.png",
+   "sourceSha256": "986ba013c011e79adcadc544b618e03e75b871664580a6bbc40da3cb1661253b",
+   "output": "art/candidates/aranha-geracoes/Arena_Combat_spider_first_v01.png",
+   "outputSha256": "6cbe83c5d582458f0f8f0cadb9a9a23784e0a2786192ad5d163e3cfbecf0bfbd",
+   "scale": 0.43243243243243246,
+   "idle0SourceWidth": 333,
+   "frames": [
+    {
+     "row": 0,
+     "col": 0,
+     "sourceRect": [
+      24,
+      87,
+      357,
+      217
+     ],
+     "axis": 149.5,
+     "placement": [
+      47,
+      96
+     ],
+     "size": [
+      144,
+      56
+     ]
+    },
+    {
+     "row": 0,
+     "col": 1,
+     "sourceRect": [
+      409,
+      74,
+      742,
+      215
+     ],
+     "axis": 135,
+     "placement": [
+      54,
+      91
+     ],
+     "size": [
+      144,
+      61
+     ]
+    },
+    {
+     "row": 0,
+     "col": 2,
+     "sourceRect": [
+      791,
+      88,
+      1126,
+      218
+     ],
+     "axis": 135.5,
+     "placement": [
+      53,
+      96
+     ],
+     "size": [
+      145,
+      56
+     ]
+    },
+    {
+     "row": 0,
+     "col": 3,
+     "sourceRect": [
+      1177,
+      87,
+      1510,
+      216
+     ],
+     "axis": 133,
+     "placement": [
+      54,
+      96
+     ],
+     "size": [
+      144,
+      56
+     ]
+    },
+    {
+     "row": 1,
+     "col": 0,
+     "sourceRect": [
+      23,
+      348,
+      351,
+      474
+     ],
+     "axis": 138.5,
+     "placement": [
+      52,
+      98
+     ],
+     "size": [
+      142,
+      54
+     ]
+    },
+    {
+     "row": 1,
+     "col": 1,
+     "sourceRect": [
+      408,
+      308,
+      734,
+      474
+     ],
+     "axis": 134.5,
+     "placement": [
+      54,
+      80
+     ],
+     "size": [
+      141,
+      72
+     ]
+    },
+    {
+     "row": 1,
+     "col": 2,
+     "sourceRect": [
+      792,
+      344,
+      1139,
+      474
+     ],
+     "axis": 159,
+     "placement": [
+      43,
+      96
+     ],
+     "size": [
+      150,
+      56
+     ]
+    },
+    {
+     "row": 1,
+     "col": 3,
+     "sourceRect": [
+      1177,
+      344,
+      1507,
+      474
+     ],
+     "axis": 133,
+     "placement": [
+      54,
+      96
+     ],
+     "size": [
+      143,
+      56
+     ]
+    },
+    {
+     "row": 2,
+     "col": 0,
+     "sourceRect": [
+      25,
+      600,
+      359,
+      730
+     ],
+     "axis": 149.5,
+     "placement": [
+      47,
+      96
+     ],
+     "size": [
+      144,
+      56
+     ]
+    },
+    {
+     "row": 2,
+     "col": 1,
+     "sourceRect": [
+      410,
+      575,
+      735,
+      728
+     ],
+     "axis": 128.5,
+     "placement": [
+      56,
+      86
+     ],
+     "size": [
+      141,
+      66
+     ]
+    },
+    {
+     "row": 2,
+     "col": 2,
+     "sourceRect": [
+      795,
+      595,
+      1132,
+      730
+     ],
+     "axis": 126,
+     "placement": [
+      58,
+      94
+     ],
+     "size": [
+      146,
+      58
+     ]
+    },
+    {
+     "row": 2,
+     "col": 3,
+     "sourceRect": [
+      1177,
+      600,
+      1510,
+      730
+     ],
+     "axis": 133.5,
+     "placement": [
+      54,
+      96
+     ],
+     "size": [
+      144,
+      56
+     ]
+    },
+    {
+     "row": 3,
+     "col": 0,
+     "sourceRect": [
+      25,
+      863,
+      347,
+      986
+     ],
+     "axis": 148,
+     "placement": [
+      48,
+      99
+     ],
+     "size": [
+      139,
+      53
+     ]
+    },
+    {
+     "row": 3,
+     "col": 1,
+     "sourceRect": [
+      409,
+      876,
+      725,
+      986
+     ],
+     "axis": 133.5,
+     "placement": [
+      54,
+      104
+     ],
+     "size": [
+      137,
+      48
+     ]
+    },
+    {
+     "row": 3,
+     "col": 2,
+     "sourceRect": [
+      792,
+      890,
+      1113,
+      977
+     ],
+     "axis": 141.5,
+     "placement": [
+      51,
+      114
+     ],
+     "size": [
+      139,
+      38
+     ]
+    },
+    {
+     "row": 3,
+     "col": 3,
+     "sourceRect": [
+      1182,
+      894,
+      1486,
+      972
+     ],
+     "axis": 139.5,
+     "placement": [
+      52,
+      118
+     ],
+     "size": [
+      131,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "source": "art/masters/stonekeep-spider-v01/sheet-v04-alpha.png",
+   "sourceSha256": "9572a520965dc8692d7cceb8ba00a55d8dc10f2c5f40216e89afd720a6f9fe25",
+   "output": "art/candidates/aranha-geracoes/Arena_Combat_spider_active_reexport.png",
+   "outputSha256": "4feefafce277533896d7e80a82ccfee6afef81ebc494b072a72f9d6b6114609b",
+   "scale": 0.47368421052631576,
+   "idle0SourceWidth": 304,
+   "frames": [
+    {
+     "row": 0,
+     "col": 0,
+     "sourceRect": [
+      39,
+      21,
+      343,
+      238
+     ],
+     "axis": 121.5,
+     "placement": [
+      54,
+      49
+     ],
+     "size": [
+      144,
+      103
+     ]
+    },
+    {
+     "row": 0,
+     "col": 1,
+     "sourceRect": [
+      425,
+      21,
+      717,
+      236
+     ],
+     "axis": 116,
+     "placement": [
+      57,
+      50
+     ],
+     "size": [
+      138,
+      102
+     ]
+    },
+    {
+     "row": 0,
+     "col": 2,
+     "sourceRect": [
+      780,
+      33,
+      1078,
+      239
+     ],
+     "axis": 113.5,
+     "placement": [
+      58,
+      54
+     ],
+     "size": [
+      141,
+      98
+     ]
+    },
+    {
+     "row": 0,
+     "col": 3,
+     "sourceRect": [
+      1161,
+      30,
+      1463,
+      238
+     ],
+     "axis": 118.5,
+     "placement": [
+      56,
+      53
+     ],
+     "size": [
+      143,
+      99
+     ]
+    },
+    {
+     "row": 1,
+     "col": 0,
+     "sourceRect": [
+      39,
+      287,
+      346,
+      489
+     ],
+     "axis": 120,
+     "placement": [
+      55,
+      56
+     ],
+     "size": [
+      145,
+      96
+     ]
+    },
+    {
+     "row": 1,
+     "col": 1,
+     "sourceRect": [
+      424,
+      282,
+      721,
+      492
+     ],
+     "axis": 116.5,
+     "placement": [
+      57,
+      53
+     ],
+     "size": [
+      141,
+      99
+     ]
+    },
+    {
+     "row": 1,
+     "col": 2,
+     "sourceRect": [
+      776,
+      303,
+      1100,
+      496
+     ],
+     "axis": 126.5,
+     "placement": [
+      52,
+      61
+     ],
+     "size": [
+      153,
+      91
+     ]
+    },
+    {
+     "row": 1,
+     "col": 3,
+     "sourceRect": [
+      1161,
+      291,
+      1462,
+      489
+     ],
+     "axis": 120.5,
+     "placement": [
+      55,
+      58
+     ],
+     "size": [
+      143,
+      94
+     ]
+    },
+    {
+     "row": 2,
+     "col": 0,
+     "sourceRect": [
+      41,
+      548,
+      342,
+      750
+     ],
+     "axis": 119.5,
+     "placement": [
+      55,
+      56
+     ],
+     "size": [
+      143,
+      96
+     ]
+    },
+    {
+     "row": 2,
+     "col": 1,
+     "sourceRect": [
+      423,
+      533,
+      716,
+      737
+     ],
+     "axis": 107.5,
+     "placement": [
+      61,
+      55
+     ],
+     "size": [
+      139,
+      97
+     ]
+    },
+    {
+     "row": 2,
+     "col": 2,
+     "sourceRect": [
+      779,
+      551,
+      1082,
+      750
+     ],
+     "axis": 115.5,
+     "placement": [
+      57,
+      58
+     ],
+     "size": [
+      144,
+      94
+     ]
+    },
+    {
+     "row": 2,
+     "col": 3,
+     "sourceRect": [
+      1161,
+      544,
+      1462,
+      751
+     ],
+     "axis": 119,
+     "placement": [
+      56,
+      54
+     ],
+     "size": [
+      143,
+      98
+     ]
+    },
+    {
+     "row": 3,
+     "col": 0,
+     "sourceRect": [
+      41,
+      818,
+      347,
+      1007
+     ],
+     "axis": 119.5,
+     "placement": [
+      55,
+      62
+     ],
+     "size": [
+      145,
+      90
+     ]
+    },
+    {
+     "row": 3,
+     "col": 1,
+     "sourceRect": [
+      416,
+      837,
+      739,
+      1006
+     ],
+     "axis": 132,
+     "placement": [
+      49,
+      72
+     ],
+     "size": [
+      153,
+      80
+     ]
+    },
+    {
+     "row": 3,
+     "col": 2,
+     "sourceRect": [
+      765,
+      851,
+      1092,
+      1004
+     ],
+     "axis": 150.5,
+     "placement": [
+      41,
+      80
+     ],
+     "size": [
+      155,
+      72
+     ]
+    },
+    {
+     "row": 3,
+     "col": 3,
+     "sourceRect": [
+      1140,
+      874,
+      1482,
+      997
+     ],
+     "axis": 150,
+     "placement": [
+      41,
+      94
+     ],
+     "size": [
+      162,
+      58
+     ]
+    }
+   ]
+  }
+ ]
+}

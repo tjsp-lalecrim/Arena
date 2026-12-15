@@ -1,0 +1,40 @@
+{
+ "rec": {
+  "ativa": {
+   "info": {
+    "enemy": 9,
+    "home": [
+     650,
+     388
+    ],
+    "bitmap": "img/enemies/Arena_Combat_spider_v01.png",
+    "frame": [
+     672,
+     0,
+     224,
+     160
+    ]
+   },
+   "strikeCaptured": true
+  },
+  "primeira": {
+   "info": {
+    "enemy": 9,
+    "home": [
+     650,
+     388
+    ],
+    "bitmap": "img/enemies/Arena_Combat_spider_v01.png",
+    "frame": [
+     672,
+     0,
+     224,
+     160
+    ]
+   },
+   "strikeCaptured": true
+  }
+ },
+ "errors": [],
+ "note": "Same troop, home and frame rectangles; only the sheet image differs between runs."
+}
