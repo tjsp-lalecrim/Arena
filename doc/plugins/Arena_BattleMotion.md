@@ -65,3 +65,7 @@ Testes/gravações em REVISAO_COMBATE_M01_10_R02.md. Editor/NW.js, Galaxy A56, m
 ## R02 de integração — v0.4
 
 Frames com hand precisam declarar weaponLayer como front ou back. O sprite da arma muda de plano em relação a _mainSprite quando a pose exige, mantendo coordenadas de mão/pega/ângulo/tamanho e o espelhamento da disposição aprovada. Preparação leve1 e pesada2 usam back; demais apoios front. Poses sem hand recolhem a arma. Não aplica custos/dano. Todas16 identidades e ambas armas verificadas por sondagem de apoios; batalhas reais de Bretã/rato verificadas separadamente. Nenhuma imagem/temporização de batalha regenerada.
+
+## v0.4.2 — `rect` opcional em weaponPoses (amostra, 15/12/2026)
+
+Um registro `weaponPoses[identidade][armaId][movimento][quadro]` pode trazer `rect`: outro quadro do mesmo atlas para o corpo naquela posição. Tempos e impacto continuam os do movimento; sem `rect`, nada muda. Primeiro uso: amostra da estocada da Bretã/adaga ([ESTOCADA_ADAGA_QUALIDADE.md](../ESTOCADA_ADAGA_QUALIDADE.md)), aguardando avaliação.
