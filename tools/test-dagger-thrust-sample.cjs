@@ -2,7 +2,7 @@
 // "antes" serves ArenaBattleMotion.json and Arena_BattleMotion.js from the base commit;
 // "depois" uses this worktree. Same native battle, same random/variance controls.
 // Checks: one use/effect, same damage and 12 Vigor, same tick count and impact frame,
-// the six body frames actually shown, and the short sword heavy (skill 8) unchanged.
+// the six body frames actually shown, short sword heavy unchanged, and exact combined data isolation.
 const fs=require('fs'),path=require('path'),http=require('http'),cp=require('child_process'),assert=require('assert/strict');
 const {chromium}=require(process.env.ARENA_PLAYWRIGHT||'playwright');
 const root=path.resolve(__dirname,'..'),out=process.env.ARENA_EVIDENCE_DIR||path.join(root,'doc/evidencias/qualidade-estocada-adaga'),base=process.env.ARENA_BASE||'5e340ca';
