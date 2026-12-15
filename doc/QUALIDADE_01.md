@@ -1,5 +1,9 @@
 # QUALIDADE-01 — refinamento técnico focal
 
+## Estado vigente — 15/12/2026
+
+As entregas de qualidade já começaram, em recortes autorizados pelo responsável: nove entregas integradas e publicadas para teste, propostas visuais separadas e estudos documentais. O estado de cada recorte está em [ROTEIRO_AVALIACAO_QUALIDADE.md](ROTEIRO_AVALIACAO_QUALIDADE.md#estado-vigente-consolidado--15122026), que prevalece sobre a frase "planejado, não iniciado" e sobre a fila inicial abaixo. **QUALIDADE-01 não está concluído**, e os critérios de saída abaixo continuam valendo. Itens da fila atendidos tecnicamente: REF01 favoritos, REF06, REF12 fade, REF15 visual (atributos e habilidades), destaque de raros e as duas amostras de REF09. Testes manuais pendentes não são aprovação.
+
 ## Limites confirmados na revisão do M02 — 01/12/2026
 
 [Revisão de fechamento](BACKLOG_M02.md#matriz-de-pendências-e-decisão-de-fechamento): REF07/08/16/17, comparação da aranha e acabamento visual continuam nesta fila futura, sem novo item duplicado ou início automático. **Não absorver** os 15acessos de encontros de Stonekeep, a comprovação de geometria/função de Fang Lair ou M02-BAL: são requisitos do marco ativo. Se a colisão da fonte ou uma porta necessária falhar no teste, a correção física também pertence ao backlog funcional. Testes manuais adiados não são aprovação nem defeito confirmado; a ressalva de cobertura precisa decisão própria.

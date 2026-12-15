@@ -1,5 +1,21 @@
 # Roteiro de avaliação conjunta — melhorias de qualidade
 
+## Estado vigente consolidado — 15/12/2026
+
+**Precedência:** esta seção é a fonte única do estado da qualidade. Ela prevalece sobre tabelas históricas que ainda tratam estes recortes como ausentes ou "não iniciados", inclusive em [REFINAMENTOS_POS_INTEGRACAO_M01.md](REFINAMENTOS_POS_INTEGRACAO_M01.md), [QUALIDADE_01.md](QUALIDADE_01.md) e [INICIO_NO_CODEX.md](INICIO_NO_CODEX.md). As seções seguintes preservam o histórico de cada integração. **QUALIDADE-01 e M02 continuam abertos.** Publicação e teste automatizado não são aprovação manual.
+
+**Versão jogável e registro posterior.** O jogo servido no Pages vem da fonte `d976d655` (promoção de favoritos e adagas). Os commits seguintes de `develop`, até `f0c6f75`, alteram só `doc/` e `tools/`: registram evidências, manifesto e publicação. Entre `d976d655` e `f0c6f75` não há diferença em `js/`, `data/`, `img/`, `audio/`, `fonts/` nem `index.html`. A prévia anterior, `205e472`, está preservada no histórico abaixo.
+
+| Situação | Itens | Fonte |
+| --- | --- | --- |
+| **Integradas e publicadas para teste** | Comparação de equipamentos (**aprovada visualmente**); avisos de quests (REF06); tela de atributos (REF15 visual); transição de descanso (REF12, fade); destaque de loot raro; consulta de habilidades (REF15 visual), publicadas primeiro em `205e472`; favoritos de atalhos (REF01), arma na mão da Alta-elfa e amostra de estocada da Bretã (REF09), acrescentados em `d976d655`. As nove estão na fonte servida `d976d655` | seções abaixo; documentos `*_QUALIDADE.md` de cada entrega |
+| **Propostas visuais separadas, não ativadas** | fundo de batalha imperial (REF03); contraste de pisos de Stonekeep (REF17); retratos raciais (amostra única: nórdico M; 16 candidatos não aprovados); porta lateral; porta inicial e Shift Gate (REF08, candidatas A e B); gerações da aranha; composição narrativa; paleta dos menus; protótipo de menu; modernização do título (REF16) | branches `feature/qualidade-…` de mesmo nome; nenhuma é ancestral de `develop` |
+| **Estudos documentais concluídos** | análise do menu principal (integrada como documento, sem remover comandos); roteiro de avaliação; blocos narrativos por ilustração (REF07); revisão de loot; uso da janela desktop (REF14) | `ANALISE_MENU_PRINCIPAL_QUALIDADE.md` e este roteiro em `develop`; os demais nas branches `qualidade-blocos-narrativos`, `qualidade-revisao-loot` e `qualidade-janela-desktop` |
+| **Testes manuais pendentes** | todos os recortes integrados, exceto a comparação de equipamentos: percurso público curto e roteiro de favoritos e adagas abaixo. Aparelho físico e toque real não foram testados em nenhuma entrega | seções "Percurso público curto" e "Roteiro público" |
+| **Decisões do responsável** | avaliação visual de cada proposta separada; manter ou renomear "Estocada pesada — adaga" (alternativa registrada: "Punhalada"); se a proposta de reorganização do menu avança; arco de pedra da porta inicial, que exigiria alterar o mapa; extensão de REF09 a outras identidades; estudos de surpresa e respawn no descanso (REF12); seleção da próxima janela de QUALIDADE-01 | documentos de cada item; [QUALIDADE_01.md](QUALIDADE_01.md) |
+
+Manutenção técnica fora do runtime: `validate-battle-motion.cjs` e `validate-narrative.cjs` foram recuperados na branch `feature/qualidade-validadores`, ainda não integrada (`doc/VALIDADORES_QUALIDADE.md` nessa branch). A suíte completa não está aprovada.
+
 ## Favoritos e duas amostras de adaga — integração para teste (15/12/2026)
 
 **Estado vigente:** três entregas autorizadas reunidas em `feature/m02-integracao-favoritos-adagas`, baseada em `develop 5e340ca`. Remotos confirmados: favoritos `d70072285114e1ab64b5852f6090b0242a55c70f`, mãos `98b6588dbcba7ca71b873ece249759fa6c2a2ea6`, estocada `bf4d794f4ca0a260159529067c046c7603e59a63`. Merges `30ee9a4`, `57e293a`, `20a281e`; nenhum merge repetido. Publicação e promoção são autorização técnica para teste, **sem aprovação manual/visual presumida**. As seis melhorias anteriores, seus aceites específicos e os testes integrados adiados continuam válidos nos limites registrados abaixo.

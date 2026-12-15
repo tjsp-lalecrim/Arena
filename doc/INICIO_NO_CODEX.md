@@ -24,6 +24,8 @@ Atualizado em **10/11/2026**. **M01 concluído/publicado**, tag anotada [m01](ht
 
 **Base preservada:** [M02-04 — amostra de Stonekeep](STONEKEEP_M02_04.md), sobre faccbec: estrada condicionada à missão, passagem/água/ilha, fonte única do pergaminho e retorno/diário50. Map012 usa contorno recortado do original e materiais de reuso. Passagem/ilha com sete esqueletos e seis ghouls; três ratos dos aposentos incluídos e quatro lobos integrados nas posições confirmadas; arte do item provisória e entrega na corte confirmada funcional em4357999. Audiência fe99ac3 mantém confirmação de diálogo/quest e limites estéticos; visão ad4af0e preservada. Direção dos cinco materiais73ae86e aprovada pelo responsável; aplicação R02/bc3e4d7 testada pelo responsável no editor, com autorização de avanço e sem casos adicionais presumidos. CASK/CASL90ad460 testadas e aprovadas visualmente pelo responsável no editor; aplicação ampliada às ocorrências regulares, sem painéis novos. Bloqueio de inicialização diagnosticado: Items1–6 vindo de disk cache, comprovado pelo responsável. Revisão da URL HTTP do banco corrigiu a reprodução com cache aquecido; abertura real8774/viagem/coleta e reconstrução preservando IDs futuros verificadas em STONEKEEP_M02_04.md. Aprovações anteriores preservadas; não estender a novos assets.
 
+**Qualidade — estado em 15/12/2026:** nove entregas de qualidade foram integradas e publicadas para teste no Pages (fonte jogável `d976d655`; os commits seguintes até `f0c6f75` só registram evidências). Só a comparação de equipamentos está aprovada visualmente; os testes manuais das demais continuam pendentes. As propostas visuais seguem em branches separadas, sem ativação. A fonte única do estado, com precedência sobre tabelas históricas, é a seção [Estado vigente consolidado](ROTEIRO_AVALIACAO_QUALIDADE.md#estado-vigente-consolidado--15122026). QUALIDADE-01 e M02 continuam abertos. O trecho "QUALIDADE-01 é janela futura" abaixo descreve o planejamento original.
+
 **Alvo vigente:** navegador desktop, inicialmente Chrome; preservar toque. [MOBILE-01](MOBILE_01.md) concentra mobile/APK, sem data/tecnologia escolhidas ou validação física a cada entrega. Pages permanece manual, sem atualização nesta tarefa. QUALIDADE-01 é janela futura limitada, a reavaliar depois da entrega funcional M02; não é pré-requisito automático.
 
 ## Leitura curta e fontes principais
@@ -43,6 +45,7 @@ Ler esta entrada e somente as fontes pertinentes ao recorte. Decisões vigentes 
 | Plataformas mobile/Android | [MOBILE-01](MOBILE_01.md) |
 | Cadeia, viagens e decisões de continuidade | [M02](BACKLOG_M02.md), [especificação M02-01](MQ02_ESPECIFICACAO.md) |
 | Triagem/janela técnica de refinamento | [QUALIDADE-01](QUALIDADE_01.md), critérios detalhados no registro de refinamentos |
+| Estado vigente da qualidade: integradas, propostas, estudos, testes e decisões | [ROTEIRO_AVALIACAO_QUALIDADE.md](ROTEIRO_AVALIACAO_QUALIDADE.md#estado-vigente-consolidado--15122026) |
 | Pacote reproduzível e publicação manual separada | [Pacote](PACOTE_WEB_M01_19.md), [publicação](PUBLICACAO_TESTE_PAGES_M01_19.md) |
 
 ## Aprovações e limites de cobertura
