@@ -2,7 +2,7 @@
 
 ## Integração conjunta — 15/12/2026
 
-As oito branches foram reunidas em `feature/m02-integracao-qualidade-claude`, a partir de `develop c8abc67`; merges preservados até `6031ec8`. SHAs remotos conferidos antes da integração: comparação `992749c`, avisos `be5cd5f`, atributos `ff3fece`, descanso `2dd57bd`, loot `ebcca51`, habilidades `4b6194f`, análise `e25e9a5` e roteiro `404818b`. A análise do menu permanece **proposta documental**: nenhum comando foi removido/reordenado e nenhuma tela Personagem foi criada.
+Fonte jogável promovida à main: `205e472cae9f146af6514963b0601e26d232774b` (correção conjunta `a88f816`). As oito branches foram reunidas em `feature/m02-integracao-qualidade-claude`, a partir de `develop c8abc67`; merges preservados até `6031ec8`. SHAs remotos conferidos antes da integração: comparação `992749c`, avisos `be5cd5f`, atributos `ff3fece`, descanso `2dd57bd`, loot `ebcca51`, habilidades `4b6194f`, análise `e25e9a5` e roteiro `404818b`. A análise do menu permanece **proposta documental**: nenhum comando foi removido/reordenado e nenhuma tela Personagem foi criada.
 
 **Aprovação recebida:** comparação de equipamentos aprovada visualmente pelo responsável; referência local `doc/prints/aprovacao-comparacao-equipamentos-bbbef5d9.png`. As demais cinco melhorias continuam com avaliação manual/visual adiada. A integração técnica não substitui esses aceites nem encerra M02. Agrupamento com raio4 confirmado anteriormente;200ms/caminho local/sem cadeia e correções A3/C3 de Stonekeep preservados.
 

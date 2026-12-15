@@ -1,0 +1,27 @@
+{
+  "directory": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\pages-rc1-infra\\dist\\web\\m01-rc1-205e472\\Arena",
+  "sourceCommit": "205e472cae9f146af6514963b0601e26d232774b",
+  "testVersion": "m01-rc1",
+  "runtimeFiles": 514,
+  "runtimeBytes": 63197113,
+  "totalBytes": 63285915,
+  "manifestSha256": "6920129bcea848a4779e62b956adbfa8d8b2189cc0064a30cf221357bba95266",
+  "builds": 2,
+  "identical": true,
+  "input": "Existing clean main worktree; command-local LF checkout matches Git blobs/Linux. No user worktrees or saves modified.",
+  "localValidation": {
+    "platform": "win32",
+    "sourceCommit": "205e472cae9f146af6514963b0601e26d232774b",
+    "testVersion": "m01-rc1",
+    "namespace": "arena:m01:save-v1",
+    "runtimeFiles": 514,
+    "totalBytes": 63285915,
+    "manifestSha256": "6920129bcea848a4779e62b956adbfa8d8b2189cc0064a30cf221357bba95266",
+    "checks": [
+      "exact inventory; runtime paths only; no symlinks/saves/references",
+      "SHA-256/size of every file",
+      "path capitalization/collisions; HTML/CSS relative resources",
+      "canonical plugins registry, referenced plugin files, stable namespace"
+    ]
+  }
+}
