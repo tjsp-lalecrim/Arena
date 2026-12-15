@@ -14142,6 +14142,78 @@
           }
         ]
       }
+    },
+    "high_elf.female.base": {
+      "1": {
+        "light": [
+          {
+            "hand": [
+              72,
+              50,
+              -35
+            ],
+            "weaponLayer": "front"
+          },
+          {
+            "hand": [
+              79,
+              45,
+              10
+            ],
+            "weaponLayer": "back"
+          },
+          {
+            "hand": [
+              42,
+              44,
+              -70
+            ],
+            "weaponLayer": "front",
+            "gripCover": [
+              38,
+              40,
+              9,
+              9
+            ]
+          },
+          {
+            "hand": [
+              38,
+              41,
+              -90
+            ],
+            "weaponLayer": "front",
+            "gripCover": [
+              34,
+              37,
+              9,
+              9
+            ]
+          },
+          {
+            "hand": [
+              58,
+              44,
+              -65
+            ],
+            "weaponLayer": "front",
+            "gripCover": [
+              54,
+              39,
+              8,
+              10
+            ]
+          },
+          {
+            "hand": [
+              72,
+              50,
+              -35
+            ],
+            "weaponLayer": "front"
+          }
+        ]
+      }
     }
   }
 }

@@ -1,0 +1,416 @@
+{
+ "base": "5e340ca",
+ "combination": "high_elf.female.base / weapon 1 (Adaga) / light",
+ "runs": {
+  "antes": {
+   "commands": [
+    {
+     "cmd": "atacar",
+     "uses": [
+      1
+     ],
+     "effects": [
+      {
+       "skill": 1,
+       "damage": 22
+      }
+     ],
+     "vigorSpent": 0
+    },
+    {
+     "cmd": "corte-leve",
+     "uses": [
+      5
+     ],
+     "effects": [
+      {
+       "skill": 5,
+       "damage": 22
+      }
+     ],
+     "vigorSpent": 5
+    }
+   ],
+   "frames": {
+    "atacar:0": {
+     "index": 0,
+     "weapon": [
+      -8,
+      -62,
+      0.6109
+     ],
+     "cover": null,
+     "origin": [
+      160,
+      388
+     ]
+    },
+    "atacar:1": {
+     "index": 1,
+     "weapon": [
+      -15,
+      -67,
+      -0.1745
+     ],
+     "cover": null,
+     "origin": [
+      160,
+      388
+     ]
+    },
+    "atacar:2": {
+     "index": 2,
+     "weapon": [
+      32,
+      -72,
+      1.2217
+     ],
+     "cover": null,
+     "origin": [
+      160,
+      388
+     ]
+    },
+    "atacar:3": {
+     "index": 3,
+     "weapon": [
+      38,
+      -74,
+      1.5708
+     ],
+     "cover": null,
+     "origin": [
+      160,
+      388
+     ]
+    },
+    "atacar:4": {
+     "index": 4,
+     "weapon": [
+      15,
+      -71,
+      1.1345
+     ],
+     "cover": null,
+     "origin": [
+      160,
+      388
+     ]
+    },
+    "atacar:5": {
+     "index": 5,
+     "weapon": [
+      -8,
+      -62,
+      0.6109
+     ],
+     "cover": null,
+     "origin": [
+      160,
+      388
+     ]
+    },
+    "corte-leve:0": {
+     "index": 0,
+     "weapon": [
+      -8,
+      -62,
+      0.6109
+     ],
+     "cover": null,
+     "origin": [
+      160,
+      388
+     ]
+    },
+    "corte-leve:1": {
+     "index": 1,
+     "weapon": [
+      -15,
+      -67,
+      -0.1745
+     ],
+     "cover": null,
+     "origin": [
+      160,
+      388
+     ]
+    },
+    "corte-leve:2": {
+     "index": 2,
+     "weapon": [
+      32,
+      -72,
+      1.2217
+     ],
+     "cover": null,
+     "origin": [
+      160,
+      388
+     ]
+    },
+    "corte-leve:3": {
+     "index": 3,
+     "weapon": [
+      38,
+      -74,
+      1.5708
+     ],
+     "cover": null,
+     "origin": [
+      160,
+      388
+     ]
+    },
+    "corte-leve:4": {
+     "index": 4,
+     "weapon": [
+      15,
+      -71,
+      1.1345
+     ],
+     "cover": null,
+     "origin": [
+      160,
+      388
+     ]
+    },
+    "corte-leve:5": {
+     "index": 5,
+     "weapon": [
+      -8,
+      -62,
+      0.6109
+     ],
+     "cover": null,
+     "origin": [
+      160,
+      388
+     ]
+    }
+   }
+  },
+  "depois": {
+   "commands": [
+    {
+     "cmd": "atacar",
+     "uses": [
+      1
+     ],
+     "effects": [
+      {
+       "skill": 1,
+       "damage": 22
+      }
+     ],
+     "vigorSpent": 0
+    },
+    {
+     "cmd": "corte-leve",
+     "uses": [
+      5
+     ],
+     "effects": [
+      {
+       "skill": 5,
+       "damage": 22
+      }
+     ],
+     "vigorSpent": 5
+    }
+   ],
+   "frames": {
+    "atacar:0": {
+     "index": 0,
+     "weapon": [
+      -8,
+      -62,
+      0.6109
+     ],
+     "cover": null,
+     "origin": [
+      160,
+      388
+     ]
+    },
+    "atacar:1": {
+     "index": 1,
+     "weapon": [
+      -15,
+      -67,
+      -0.1745
+     ],
+     "cover": null,
+     "origin": [
+      160,
+      388
+     ]
+    },
+    "atacar:2": {
+     "index": 2,
+     "weapon": [
+      22,
+      -68,
+      1.2217
+     ],
+     "cover": [
+      26,
+      -72,
+      9,
+      9
+     ],
+     "origin": [
+      160,
+      388
+     ]
+    },
+    "atacar:3": {
+     "index": 3,
+     "weapon": [
+      26,
+      -71,
+      1.5708
+     ],
+     "cover": [
+      30,
+      -75,
+      9,
+      9
+     ],
+     "origin": [
+      160,
+      388
+     ]
+    },
+    "atacar:4": {
+     "index": 4,
+     "weapon": [
+      6,
+      -68,
+      1.1345
+     ],
+     "cover": [
+      10,
+      -73,
+      8,
+      10
+     ],
+     "origin": [
+      160,
+      388
+     ]
+    },
+    "atacar:5": {
+     "index": 5,
+     "weapon": [
+      -8,
+      -62,
+      0.6109
+     ],
+     "cover": null,
+     "origin": [
+      160,
+      388
+     ]
+    },
+    "corte-leve:0": {
+     "index": 0,
+     "weapon": [
+      -8,
+      -62,
+      0.6109
+     ],
+     "cover": null,
+     "origin": [
+      160,
+      388
+     ]
+    },
+    "corte-leve:1": {
+     "index": 1,
+     "weapon": [
+      -15,
+      -67,
+      -0.1745
+     ],
+     "cover": null,
+     "origin": [
+      160,
+      388
+     ]
+    },
+    "corte-leve:2": {
+     "index": 2,
+     "weapon": [
+      22,
+      -68,
+      1.2217
+     ],
+     "cover": [
+      26,
+      -72,
+      9,
+      9
+     ],
+     "origin": [
+      160,
+      388
+     ]
+    },
+    "corte-leve:3": {
+     "index": 3,
+     "weapon": [
+      26,
+      -71,
+      1.5708
+     ],
+     "cover": [
+      30,
+      -75,
+      9,
+      9
+     ],
+     "origin": [
+      160,
+      388
+     ]
+    },
+    "corte-leve:4": {
+     "index": 4,
+     "weapon": [
+      6,
+      -68,
+      1.1345
+     ],
+     "cover": [
+      10,
+      -73,
+      8,
+      10
+     ],
+     "origin": [
+      160,
+      388
+     ]
+    },
+    "corte-leve:5": {
+     "index": 5,
+     "weapon": [
+      -8,
+      -62,
+      0.6109
+     ],
+     "cover": null,
+     "origin": [
+      160,
+      388
+     ]
+    }
+   }
+  }
+ },
+ "pending": [
+  "owner visual approval",
+  "Adaga rara (weapon 3) and other identities not covered"
+ ]
+}
