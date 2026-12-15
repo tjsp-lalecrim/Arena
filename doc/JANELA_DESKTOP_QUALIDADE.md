@@ -20,9 +20,9 @@ Este documento mede as três.
 | Tela cheia | **F4**, também nativo e sem indicação, usa a API de tela cheia. No Chrome, a chamada é aceita | `rpg_core.js` 2842/2900 |
 | Telas que já se adaptam | Narrativa e Diário redimensionam a resolução interna **só quando a janela é menor** que 816×624 | `Arena_Narrative.js` 77, `Arena_QuestJournal.js` 146 |
 
-## Medidas (Chrome 1.x headless, Inventário como tela de amostra)
+## Medidas (Chrome headless, com o Inventário como tela de amostra)
 
-`node tools/measure-desktop-window-use.cjs` gera `doc/evidencias/qualidade-janela-desktop/medidas.json`. As janelas maximizadas descontam cerca de 87 px da interface do Chrome e 40 px da barra de tarefas.
+`node tools/measure-desktop-window-use.cjs` gera `doc/evidencias/qualidade-janela-desktop/medidas.json` e as capturas, e `node tools/build-desktop-window-boards.cjs` monta os dois quadros. As janelas maximizadas descontam cerca de 87 px da interface do Chrome e 40 px da barra de tarefas.
 
 | Situação | Padrão: canvas CSS e % da janela | F3: canvas CSS e % da janela | Ampliação com F3 |
 | --- | --- | --- | --- |
