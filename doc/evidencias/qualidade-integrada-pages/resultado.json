@@ -1,0 +1,56 @@
+{
+  "url": "https://tjsp-lalecrim.github.io/Arena/",
+  "sourceCommit": "205e472cae9f146af6514963b0601e26d232774b",
+  "workflow": "https://github.com/tjsp-lalecrim/Arena/actions/runs/49587207926",
+  "infraCommit": "6fcea43653c8bc7213b6934956d7771f5d9bfb0a",
+  "manifestSha256": "d95cb71a189a75119a2b595ce97c550c1e45b1e0aec6bc5e068e969f2cc000ae",
+  "namespace": "arena:m01:save-v1",
+  "runtimeFiles": 514,
+  "totalBytes": 63163896,
+  "browser": "159.0.8154.58",
+  "status": {
+    "debug": false,
+    "title": [
+      "newGame",
+      "continue",
+      "options"
+    ],
+    "namespace": "arena:m01:save-v1",
+    "metric": "manhattan",
+    "species": 18,
+    "grouping": true,
+    "formationMs": 200,
+    "radiusTiles": 4,
+    "formation": "horizontal",
+    "groupAPI": true,
+    "groupRule": [
+      "a",
+      "b"
+    ],
+    "pureReturn": "return",
+    "localKeys": []
+  },
+  "quality": {
+    "inventory": true,
+    "attributes": true,
+    "skills": true,
+    "loot": true,
+    "rest": true,
+    "notices": true,
+    "stonekeep": {
+      "encounters": 180,
+      "doors": 70,
+      "submergedRoutes": 2,
+      "pendingContacts": 0
+    },
+    "registry": "unique; QuestJournal < QuestNotices < Recovery"
+  },
+  "errors": [],
+  "retries": [],
+  "checks": [
+    "All public file sizes/SHA-256 and fixed manifest/source match",
+    "Clean isolated Chrome boots with grouped-contact module, origin receipts and dynamic formation loaded; same public origin/save namespace",
+    "Player profile debug disabled; NPC assets and prepared M03 resources included in runtime allowlist"
+  ],
+  "limits": "Exact public package/514files and six loaded improvements; joint normal-campaign proof in qualidade-integrada-v01 reused. Equipment comparison visually approved, other manual tests deferred; no release or personal storage access."
+}

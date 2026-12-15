@@ -1,5 +1,9 @@
 # Menu principal: inventário de funções e proposta de simplificação (REF15)
 
+## Atualização da integração — 15/12/2026
+
+Esta análise preserva o estado da base c8abc67. As apresentações de Habilidade e Atributos foram integradas por suas entregas próprias; isso não implementa a proposta de simplificação abaixo. D1–D7, remoção/reordenação de comandos e tela Personagem continuam propostas sem execução nesta integração. Estado e roteiro atuais em [ROTEIRO_AVALIACAO_QUALIDADE.md](ROTEIRO_AVALIACAO_QUALIDADE.md#integração-conjunta--15122026).
+
 Base: `origin/develop` c8abc67. **Análise e proposta, sem implementação.** Nenhum comando foi removido ou alterado. Escopo: menu de jogo (Esc no mapa) na campanha desktop. Não é uma auditoria de todos os menus. A parcela mobile continua em MOBILE-01.2.
 
 Fonte: código dos plugins nesta base e capturas de uma partida sintética de campanha, nível 3, no mapa da dungeon ([evidências](evidencias/qualidade-analise-menu/)).
