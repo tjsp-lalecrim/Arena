@@ -1,3 +1,7 @@
+## Arena_Recovery0.6.0 — transição do descanso
+
+Fade transitório (ScreenSprite abaixo das janelas) somente após usePoint aceito, com trava de movimento/ação/menu/toque enquanto dura. Recuperação, validação e APIs inalteradas; restTransition opcional em ArenaRecovery.json (padrão 200/150/250 ms). Detalhes, casos preservados e evidências em [TRANSICAO_DESCANSO_QUALIDADE.md](../TRANSICAO_DESCANSO_QUALIDADE.md).
+
 ## Extensão M02-03A
 
 `authorizedRefuge:true` habilita indicação/proteção e recomposição de evento também fora da dungeon. Única nova origem: MQ02.rihad.rest/Map009/evento2/(15,10); sem alterar40 pontos MQ01, regras, recursos ou respawn. [Configuração/limites](Arena_Rihad.md).

@@ -1,0 +1,397 @@
+{
+  "base": "c8abc67c0b3e5cfb34132f98ce966901d66935ea",
+  "browser": "159.0.8154.58",
+  "url": "http://127.0.0.1:8774/",
+  "checks": [
+    "Real New Game/creation/intro/cell; native walk and key interaction produce one notice after dialogue, no lab.",
+    "One normal refuge recovery/fade; queued/current quest notice pauses, then resumes once; brightness/movement restored.",
+    "Campaign menu -> equipment comparison cancel/commit -> attributes cancel/commit and inventory return -> skill consultation: no unintended costs; level2/weapon2 are explicit preparation fixtures.",
+    "Campaign native goblin contact/one transition, forced rare branch uses actual table; tag/summary, unique reward, normal save/load and no retroactive notices.",
+    "Same campaign character -> real cell-door receipt/Gate/continuation -> Rihad/inn bed -> Ria pages -> one MQ02 notice only after narrative; repeated rest/save-load do not repeat vision/notice or leave a dark screen. Door/Gate/inn positions are preparation fixtures."
+  ],
+  "observed": {
+    "fade": [
+      {
+        "ms": 0,
+        "active": true,
+        "fade": 22,
+        "notice": 111,
+        "move": false
+      },
+      {
+        "ms": 13,
+        "active": true,
+        "fade": 42,
+        "notice": 63,
+        "move": false
+      },
+      {
+        "ms": 30,
+        "active": true,
+        "fade": 62,
+        "notice": 15,
+        "move": false
+      },
+      {
+        "ms": 47,
+        "active": true,
+        "fade": 85,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 63,
+        "active": true,
+        "fade": 106,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 79,
+        "active": true,
+        "fade": 126,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 102,
+        "active": true,
+        "fade": 154,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 119,
+        "active": true,
+        "fade": 176,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 135,
+        "active": true,
+        "fade": 196,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 152,
+        "active": true,
+        "fade": 218,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 168,
+        "active": true,
+        "fade": 238,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 186,
+        "active": true,
+        "fade": 255,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 203,
+        "active": true,
+        "fade": 255,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 218,
+        "active": true,
+        "fade": 255,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 234,
+        "active": true,
+        "fade": 255,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 252,
+        "active": true,
+        "fade": 255,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 268,
+        "active": true,
+        "fade": 255,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 286,
+        "active": true,
+        "fade": 255,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 299,
+        "active": true,
+        "fade": 255,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 315,
+        "active": true,
+        "fade": 255,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 336,
+        "active": true,
+        "fade": 251,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 351,
+        "active": true,
+        "fade": 236,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 368,
+        "active": true,
+        "fade": 217,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 384,
+        "active": true,
+        "fade": 201,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 402,
+        "active": true,
+        "fade": 183,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 418,
+        "active": true,
+        "fade": 167,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 434,
+        "active": true,
+        "fade": 150,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 453,
+        "active": true,
+        "fade": 131,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 467,
+        "active": true,
+        "fade": 116,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 484,
+        "active": true,
+        "fade": 99,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 502,
+        "active": true,
+        "fade": 81,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 517,
+        "active": true,
+        "fade": 65,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 534,
+        "active": true,
+        "fade": 48,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 551,
+        "active": true,
+        "fade": 31,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 567,
+        "active": true,
+        "fade": 14,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 585,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 601,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 619,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 634,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 652,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 667,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 684,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 705,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 717,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 734,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 751,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 768,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      }
+    ],
+    "loot": {
+      "rows": [
+        {
+          "kind": "gold",
+          "quantity": 2,
+          "category": "gold",
+          "rare": false,
+          "origin": "encounter/imperial-dungeons/imperial.enemy.04/generation/0"
+        },
+        {
+          "kind": "item",
+          "id": 2,
+          "quantity": 1,
+          "category": "potions",
+          "rare": false,
+          "origin": "encounter/imperial-dungeons/imperial.enemy.04/generation/0"
+        },
+        {
+          "kind": "armor",
+          "id": 1,
+          "quantity": 1,
+          "category": "equipment",
+          "rare": false,
+          "origin": "encounter/imperial-dungeons/imperial.enemy.04/generation/0"
+        },
+        {
+          "kind": "item",
+          "id": 5,
+          "quantity": 1,
+          "category": "rare",
+          "rare": true,
+          "origin": "encounter/imperial-dungeons/imperial.enemy.04/generation/0"
+        }
+      ],
+      "texts": [
+        "Recompensas · 25 EXP",
+        "G",
+        "Ouro",
+        "×2",
+        "Poção de cura",
+        "×1",
+        "Couraça de couro",
+        "×1",
+        "RARO",
+        "Livro de Cura",
+        "×1",
+        "Moedas adicionadas ao ouro do grupo.",
+        "Enter / toque: continuar · setas: detalhes"
+      ]
+    }
+  },
+  "errors": [],
+  "limits": "Isolated Chrome normal campaign; accelerated movement, level2/weapon2, forced rare roll/HP0 and door/Gate/inn positions are explicit fixtures. Real quest/continuation receipts. No balance conclusion, full dungeon playthrough, manual approval or personal data access."
+}

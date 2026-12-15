@@ -1,0 +1,321 @@
+{
+  "testedTree": "6031ec8273905500ec4f710c4af36842d0eb5fc7",
+  "results": [
+    {
+      "name": "test-equipment-comparison",
+      "code": 0,
+      "durationSeconds": 53,
+      "error": null,
+      "stdout": "PASS 17 cenários de comparação de equipamentos",
+      "stderr": "",
+      "report": {
+        "browser": "159.0.8154.58",
+        "checks": [
+          "816x624: slot vazio; abrir e cancelar preservam o save integral, sem transação",
+          "816x624: aumento, redução, manutenção e remoção: oito parâmetros da prévia iguais aos finais, uma transação por troca",
+          "816x624: Enter mantido só abre; Esc mantido só cancela; foco volta ao mesmo cartão",
+          "816x624: confirmação mantida ou repetida executa uma troca",
+          "816x624: setas alternam Confirmar/Cancelar; Enter em Cancelar não altera nada; fundo bloqueado",
+          "816x624: duplo clique não confirma; Cancelar/botão direito preservam; arrastar, soltar e confirmar troca uma vez",
+          "816x624: cancelar prévia aberta pelo slot devolve o foco ao slot",
+          "816x624: nomes longos quebram em linhas; descrição rola por setas e roda, sem confirmar; nenhum texto cortado, comprimido ou sobreposto",
+          "640x520: slot vazio; abrir e cancelar preservam o save integral, sem transação",
+          "640x520: aumento, redução, manutenção e remoção: oito parâmetros da prévia iguais aos finais, uma transação por troca",
+          "640x520: Enter mantido só abre; Esc mantido só cancela; foco volta ao mesmo cartão",
+          "640x520: confirmação mantida ou repetida executa uma troca",
+          "640x520: setas alternam Confirmar/Cancelar; Enter em Cancelar não altera nada; fundo bloqueado",
+          "640x520: duplo clique não confirma; Cancelar/botão direito preservam; arrastar, soltar e confirmar troca uma vez",
+          "640x520: cancelar prévia aberta pelo slot devolve o foco ao slot",
+          "640x520: nomes longos quebram em linhas; descrição rola por setas e roda, sem confirmar; nenhum texto cortado, comprimido ou sobreposto",
+          "toque emulado 916x412: abrir, cancelar e confirmar uma vez"
+        ],
+        "errors": [],
+        "isolation": "Contextos descartáveis do Chrome; nenhum save pessoal. Nomes longos existem só na memória do teste.",
+        "limits": "Não substitui aprovação visual do responsável; sem dispositivo físico."
+      }
+    },
+    {
+      "name": "test-attribute-screen",
+      "code": 0,
+      "durationSeconds": 13,
+      "error": null,
+      "stdout": "same 15 commands, order and handlers\nvisual keyboard map: ←/→ inside row and bottom buttons, ↑/↓ by row, no wrap\nkeyboard add/remove updates draft and preview without applying\nmouse hits the drawn −/+ buttons\nconfirmation shows summary; Escape cancels set, nothing applied\nkeyboard confirm applies one point through the existing apply()\nwindows/buttons inside 816x624; smaller viewport canvas 628x480\nEscape on table leaves the screen",
+      "stderr": "",
+      "report": {
+        "browser": "159.0.8154.58",
+        "checks": [
+          "same 15 commands, order and handlers",
+          "visual keyboard map: ←/→ inside row and bottom buttons, ↑/↓ by row, no wrap",
+          "keyboard add/remove updates draft and preview without applying",
+          "mouse hits the drawn −/+ buttons",
+          "confirmation shows summary; Escape cancels set, nothing applied",
+          "keyboard confirm applies one point through the existing apply()",
+          "windows/buttons inside 816x624; smaller viewport canvas 628x480",
+          "Escape on table leaves the screen"
+        ],
+        "bounds": [
+          {
+            "k": "_info",
+            "x": 0,
+            "y": 0,
+            "w": 816,
+            "h": 104,
+            "inside": true
+          },
+          {
+            "k": "_choices",
+            "x": 0,
+            "y": 104,
+            "w": 816,
+            "h": 460,
+            "inside": true
+          },
+          {
+            "k": "_help",
+            "x": 0,
+            "y": 564,
+            "w": 816,
+            "h": 60,
+            "inside": true
+          },
+          {
+            "k": "_prompt",
+            "x": 218,
+            "y": 196,
+            "w": 380,
+            "h": 112,
+            "inside": true
+          },
+          {
+            "k": "_confirm",
+            "x": 218,
+            "y": 308,
+            "w": 380,
+            "h": 108,
+            "inside": true
+          }
+        ],
+        "errors": []
+      }
+    },
+    {
+      "name": "test-skill-menu",
+      "code": 0,
+      "durationSeconds": 13,
+      "error": null,
+      "stdout": "native Window_SkillList/SkillType/BattleSkill prototypes unchanged (2 cols, 240 px, battle subclass native)\nsame categories from the database and same native handlers\nEnter on a battle-only technique keeps the list; Vigor/Mana unchanged\nkeyboard: Enter/↑/↓/Esc between categories and list, Magias shows Mana costs\nmouse selects category and skill rows\nempty category shows message; Enter/Esc stay predictable\n8 entries scroll (topRow 3); long name shrinks/ellipsizes; long description limited to 3 lines\nmouse wheel over list keeps native scrolling\nwindows inside 816x624; smaller viewport canvas 628x480\nEsc from categories closes the screen\nno resource spent during the whole consultation",
+      "stderr": "",
+      "report": {
+        "browser": "159.0.8154.58",
+        "fixtures": "nova partida sintética; Espada curta; Cura/Dardo de fogo; 6 cópias temporárias de Dardo de fogo em memória",
+        "checks": [
+          "native Window_SkillList/SkillType/BattleSkill prototypes unchanged (2 cols, 240 px, battle subclass native)",
+          "same categories from the database and same native handlers",
+          "Enter on a battle-only technique keeps the list; Vigor/Mana unchanged",
+          "keyboard: Enter/↑/↓/Esc between categories and list, Magias shows Mana costs",
+          "mouse selects category and skill rows",
+          "empty category shows message; Enter/Esc stay predictable",
+          "8 entries scroll (topRow 3); long name shrinks/ellipsizes; long description limited to 3 lines",
+          "mouse wheel over list keeps native scrolling",
+          "windows inside 816x624; smaller viewport canvas 628x480",
+          "Esc from categories closes the screen",
+          "no resource spent during the whole consultation"
+        ],
+        "bounds": [
+          {
+            "k": "_statusWindow",
+            "x": 0,
+            "y": 0,
+            "w": 816,
+            "h": 100,
+            "inside": true
+          },
+          {
+            "k": "_skillTypeWindow",
+            "x": 0,
+            "y": 100,
+            "w": 212,
+            "h": 288,
+            "inside": true
+          },
+          {
+            "k": "_itemWindow",
+            "x": 212,
+            "y": 100,
+            "w": 604,
+            "h": 288,
+            "inside": true
+          },
+          {
+            "k": "_helpWindow",
+            "x": 0,
+            "y": 388,
+            "w": 816,
+            "h": 176,
+            "inside": true
+          },
+          {
+            "k": "_keysWindow",
+            "x": 0,
+            "y": 564,
+            "w": 816,
+            "h": 60,
+            "inside": true
+          }
+        ],
+        "errors": []
+      }
+    },
+    {
+      "name": "test-loot-rarity",
+      "code": 0,
+      "durationSeconds": 14,
+      "error": null,
+      "stdout": "PASS 5 loot rarity groups",
+      "stderr": "",
+      "report": {
+        "date": "2026-12-15T14:15:47.482Z",
+        "browser": "159.0.8154.58",
+        "checks": [
+          "Rare = roll rare flag or <ArenaRare> in the database only; gold, potion, same book without flag, normal weapon and a name containing \"rara\" without metadata are not rare",
+          "Real goblin battle with forced roll: only the rare-branch book shows the RARO tag and gold frame; gold, gear and potion unchanged; help line says \"Item raro.\" only on it",
+          "Grant happens once: inventory/gold delta equals the receipt; arrow navigation and Enter close keep the same totals",
+          "FIXTURE summary (no grant): legacy <ArenaRare> armour/weapon (also in reserve) and the rare-branch book tagged; same book without flag, gold, potion and normal gear plain; quantities kept; scroll to the last row",
+          "640×480 window: same layout scaled with the canvas, tag and names readable (see capture)"
+        ],
+        "screenshots": [
+          "01-batalha-real-livro-raro.png",
+          "02-fixture-legado-reserva.png",
+          "03-fixture-rolagem.png",
+          "04-fixture-janela-640x480.png"
+        ],
+        "fixtures": "Rows in groups 3/4 are FIXTURES injected only into the summary display; nothing granted or saved."
+      }
+    },
+    {
+      "name": "test-rest-transition",
+      "code": 0,
+      "durationSeconds": 22,
+      "error": null,
+      "stdout": "PASS 10 rest transition groups",
+      "stderr": "",
+      "report": {
+        "date": "2026-12-15T14:16:09.643Z",
+        "browser": "159.0.8154.58",
+        "durationsMs": {
+          "out": 200,
+          "hold": 150,
+          "fadeIn": 250
+        },
+        "checks": [
+          "Common refuge: one accepted rest recovers once at acceptance; fade-out visible, label/bars hidden, movement/menu/action blocked; Enter/arrow/Esc/click while dark ignored",
+          "Fade-in shows existing recovery bars; afterwards overlay 0, $gameScreen untouched, movement/menu restored, position unchanged",
+          "Repeated Enter after the fade with full resources keeps the existing \"Recursos completos\" path without fade or recovery; movement restored",
+          "Eight quick Enter presses across the transition: exactly one recovery and controls back afterwards",
+          "Scene change (menu push/pop, map transfer) mid-transition clears it: overlay 0, controls free, no second recovery",
+          "With an existing $gameScreen fade running, rest recovers once and shows bars immediately, without a second fade",
+          "restTransition durations are read at use time; 0/0/0 disables the fade, 60/40/80 finishes within ~180 ms",
+          "Transition lives only in Game_Temp; save contents do not include it",
+          "Rihad inn bed at level 1: one recovery, fade under the existing guidance message, MQ02 stage and Ria vision unchanged, controls back after the message",
+          "Ria vision rest (level 2): one recovery, narrative scene opens exactly as before, rest fade never drawn and nothing left pending"
+        ],
+        "screenshots": [
+          "01-antes.png",
+          "02-escurecendo.png",
+          "03-escuro.png",
+          "04-clareando.png",
+          "05-depois.png",
+          "06-pousada-nivel1.png",
+          "07-visao-ria.png"
+        ]
+      }
+    },
+    {
+      "name": "test-quest-notices",
+      "code": 0,
+      "durationSeconds": 33,
+      "error": null,
+      "stdout": "lab start arms baseline at stage 10 without retroactive notices\nstep notice queued during dialogue, shown after it with quest title and step text; player keeps control\nrepeated reconcile/takeKey emits no duplicate\nsuccessive step transitions shown one after another in order\nload re-arms baseline: pending/retroactive notices (MQ01 30, MQ02 20) not shown\ncompletion during battle shown only after return to map; single quest notice (final step absorbed)\nobjective-only step notice, then final MQ02 completion with remaining step absorbed\nsmaller window: canvas 560x428, card 420x76 inside 816x624",
+      "stderr": "",
+      "report": {
+        "browser": "159.0.8154.58",
+        "url": "http://127.0.0.1:8774/",
+        "checks": [
+          "lab start arms baseline at stage 10 without retroactive notices",
+          "step notice queued during dialogue, shown after it with quest title and step text; player keeps control",
+          "repeated reconcile/takeKey emits no duplicate",
+          "successive step transitions shown one after another in order",
+          "load re-arms baseline: pending/retroactive notices (MQ01 30, MQ02 20) not shown",
+          "completion during battle shown only after return to map; single quest notice (final step absorbed)",
+          "objective-only step notice, then final MQ02 completion with remaining step absorbed",
+          "smaller window: canvas 560x428, card 420x76 inside 816x624"
+        ],
+        "errors": [],
+        "isolation": "Disposable Chrome context, lab new game, slot 18"
+      }
+    }
+  ],
+  "retestedAfterIntegrationFix": [
+    {
+      "name": "test-rest-transition",
+      "code": 0,
+      "seconds": 23,
+      "stdout": "PASS 10 rest transition groups\n",
+      "stderr": "",
+      "report": {
+        "date": "2026-12-15T16:04:16.196Z",
+        "browser": "159.0.8154.58",
+        "durationsMs": {
+          "out": 200,
+          "hold": 150,
+          "fadeIn": 250
+        },
+        "checks": [
+          "Common refuge: one accepted rest recovers once at acceptance; fade-out visible, label/bars hidden, movement/menu/action blocked; Enter/arrow/Esc/click while dark ignored",
+          "Fade-in shows existing recovery bars; afterwards overlay 0, $gameScreen untouched, movement/menu restored, position unchanged",
+          "Repeated Enter after the fade with full resources keeps the existing \"Recursos completos\" path without fade or recovery; movement restored",
+          "Eight quick Enter presses across the transition: exactly one recovery and controls back afterwards",
+          "Scene change (menu push/pop, map transfer) mid-transition clears it: overlay 0, controls free, no second recovery",
+          "With an existing $gameScreen fade running, rest recovers once and shows bars immediately, without a second fade",
+          "restTransition durations are read at use time; 0/0/0 disables the fade, 60/40/80 finishes within ~180 ms",
+          "Transition lives only in Game_Temp; save contents do not include it",
+          "Rihad inn bed at level 1: one recovery, fade under the existing guidance message, MQ02 stage and Ria vision unchanged, controls back after the message",
+          "Ria vision rest (level 2): one recovery, narrative scene opens exactly as before, rest fade never drawn and nothing left pending"
+        ],
+        "screenshots": [
+          "01-antes.png",
+          "02-escurecendo.png",
+          "03-escuro.png",
+          "04-clareando.png",
+          "05-depois.png",
+          "06-pousada-nivel1.png",
+          "07-visao-ria.png"
+        ]
+      }
+    },
+    {
+      "name": "test-quest-notices",
+      "code": 0,
+      "seconds": 33,
+      "stdout": "lab start arms baseline at stage 10 without retroactive notices\nstep notice queued during dialogue, shown after it with quest title and step text; player keeps control\nrepeated reconcile/takeKey emits no duplicate\nsuccessive step transitions shown one after another in order\nload re-arms baseline: pending/retroactive notices (MQ01 30, MQ02 20) not shown\ncompletion during battle shown only after return to map; single quest notice (final step absorbed)\nobjective-only step notice, then final MQ02 completion with remaining step absorbed\nsmaller window: canvas 560x428, card 420x76 inside 816x624\n",
+      "stderr": "",
+      "report": {
+        "browser": "159.0.8154.58",
+        "url": "http://127.0.0.1:8774/",
+        "checks": [
+          "lab start arms baseline at stage 10 without retroactive notices",
+          "step notice queued during dialogue, shown after it with quest title and step text; player keeps control",
+          "repeated reconcile/takeKey emits no duplicate",
+          "successive step transitions shown one after another in order",
+          "load re-arms baseline: pending/retroactive notices (MQ01 30, MQ02 20) not shown",
+          "completion during battle shown only after return to map; single quest notice (final step absorbed)",
+          "objective-only step notice, then final MQ02 completion with remaining step absorbed",
+          "smaller window: canvas 560x428, card 420x76 inside 816x624"
+        ],
+        "errors": [],
+        "isolation": "Disposable Chrome context, lab new game, slot 18"
+      }
+    }
+  ],
+  "fixedPluginSha256": "e2885fbbfe2f6d420365e10767ae443d9127e61a6ffb6671b13b41a1a213df02"
+}

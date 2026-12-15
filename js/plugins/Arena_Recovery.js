@@ -1,9 +1,11 @@
 /*:
- * @plugindesc v0.5.0 Poções e descanso autorizado em refúgios configurados da dungeon.
+ * @plugindesc v0.6.0 Poções e descanso autorizado em refúgios configurados da dungeon.
  * @author Codex
  * @help Após Arena_Resources, Arena_Inventory e Arena_BattleUI. Sem dependências externas.
  * Configuração: data/ArenaRecovery.json. Não há parâmetros no gerenciador.
  * menuIntervalMs: inteiro >=0, padrão500; mesmo com0 exige nova pressão/soltura.
+ * restTransition (opcional): {fadeOutMs,holdMs,fadeInMs}, inteiros 0..1000;
+ * padrão 200/150/250. Fade transitório só após usePoint aceito; não é salvo.
  * ArenaRecovery.restAt(id, interpreter) valida o ponto antes de ArenaResources.rest().
  * Eventos: passar this (Game_Interpreter). Não concede itens ou altera progressão.
  * Poções configuradas usam o fluxo nativo existente, sem confirmação intermediária.
@@ -36,6 +38,7 @@ var ArenaRecovery;
                     ids[p.id] = true; return true;
                 })) throw new Error('Arena: configuração de recuperação inválida. Confira ArenaRecovery.json.');
         if (c.menuIntervalMs !== undefined && (!Number.isInteger(c.menuIntervalMs) || c.menuIntervalMs < 0)) throw new Error('Arena: menuIntervalMs deve ser inteiro não negativo.');
+        if (c.restTransition !== undefined && (!c.restTransition || ['fadeOutMs','holdMs','fadeInMs'].some(function(k){var v=c.restTransition[k];return v!==undefined&&(!Number.isInteger(v)||v<0||v>1000);}))) throw new Error('Arena: restTransition exige durações inteiras entre 0 e 1000 ms.');
         var positions={},events={};
         if(c.restPoints.filter(function(p){return p.dungeonPilot;}).length>1||c.restPoints.some(function(p){
             var eventKey=p.mapId+':'+p.eventId;if(events[eventKey])return true;events[eventKey]=true;
@@ -88,9 +91,53 @@ var ArenaRecovery;
             return {ok:false,reason:'full'};
         }
         var result=this.restAt(id,interpreter);
-        if(result.ok){$gameTemp._arenaRestStatusUntil=0;$gameTemp._arenaRestFeedback={before:before,time:Date.now()};}
+        if(result.ok){$gameTemp._arenaRestStatusUntil=0;$gameTemp._arenaRestFeedback={before:before,time:Date.now()};startTransition($gameTemp._arenaRestFeedback);}
         return result;
     };
+    // Rest transition (REF12 visual refinement): presentation only. Recovery has
+    // already happened once in restAt; this never calls rest, never touches
+    // $gameScreen (saved) and lives in Game_Temp, so loads/new games drop it.
+    function transitionTimes(){
+        var c=$arenaRecovery.restTransition||{},pick=function(k,d){return c[k]===undefined?d:c[k];};
+        return {out:pick('fadeOutMs',200),hold:pick('holdMs',150),fadeIn:pick('fadeInMs',250)};
+    }
+    function screenFading(){
+        return $gameScreen.brightness()<255||$gameScreen._fadeOutDuration>0||$gameScreen._fadeInDuration>0;
+    }
+    function startTransition(feedback){
+        var t=transitionTimes(),total=t.out+t.hold+t.fadeIn;
+        if(!total||!(SceneManager._scene instanceof Scene_Map)||SceneManager.isSceneChanging()||screenFading())return;
+        $gameTemp._arenaRestTransition={start:Date.now(),out:t.out,hold:t.hold,fadeIn:t.fadeIn,feedback:feedback};
+        feedback.time+=t.out+t.hold;
+    }
+    function transitionActive(){
+        var t=$gameTemp&&$gameTemp._arenaRestTransition;if(!t)return false;
+        if(Date.now()-t.start>=t.out+t.hold+t.fadeIn||t.feedback!==$gameTemp._arenaRestFeedback){
+            endTransition();return false;
+        }
+        return true;
+    }
+    function endTransition(){
+        var t=$gameTemp&&$gameTemp._arenaRestTransition;if(!t)return;
+        $gameTemp._arenaRestTransition=null;
+        // A cancelled transition (scene change, narrative takeover) must not leave delayed bars behind.
+        if(t.feedback===$gameTemp._arenaRestFeedback&&Date.now()<t.feedback.time)t.feedback.time=Date.now();
+    }
+    function transitionOpacity(){
+        if(!transitionActive())return 0;var t=$gameTemp._arenaRestTransition,e=Date.now()-t.start;
+        if(e<t.out)return Math.round(255*e/Math.max(1,t.out));
+        if(e<t.out+t.hold)return 255;
+        return Math.round(255*(1-(e-t.out-t.hold)/Math.max(1,t.fadeIn)));
+    }
+    ArenaRecovery.transitionActive=transitionActive;
+    ArenaRecovery.transitionTimes=transitionTimes;
+    var restCanMove=Game_Player.prototype.canMove,restTrigger=Game_Player.prototype.triggerAction;
+    Game_Player.prototype.canMove=function(){return !transitionActive()&&restCanMove.apply(this,arguments);};
+    Game_Player.prototype.triggerAction=function(){if(transitionActive())return false;return restTrigger.apply(this,arguments);};
+    var restMenuEnabled=Scene_Map.prototype.isMenuEnabled;
+    Scene_Map.prototype.isMenuEnabled=function(){return !transitionActive()&&restMenuEnabled.apply(this,arguments);};
+    var restTerminate=Scene_Map.prototype.terminate;
+    Scene_Map.prototype.terminate=function(){endTransition();restTerminate.apply(this,arguments);};
     function pilot(){return $arenaRecovery.restPoints.filter(function(p){return p.dungeonPilot;})[0];}
     function nearestRefuge(){
         var points=$arenaRecovery.restPoints.filter(function(p){return (p.dungeonPilot||p.dungeonRefuge||p.authorizedRefuge)&&p.mapId===$gameMap.mapId()&&$gameMap.event(p.eventId)&&!$gameMap.event(p.eventId)._erased;});
@@ -114,7 +161,7 @@ var ArenaRecovery;
     RestFeedback.prototype.initialize=function(){Window_Base.prototype.initialize.call(this,12,Graphics.boxHeight-178,Math.min(288,Graphics.boxWidth-24),164);this.hide();};
     RestFeedback.prototype.update=function(){
         Window_Base.prototype.update.call(this);var f=$gameTemp._arenaRestFeedback,elapsed=f?Date.now()-f.time:2000;
-        if(!f||elapsed>=1500){this.hide();return;}
+        if(!f||elapsed<0||elapsed>=1500){this.hide();return;}
         this.show();this.opacity=this.contentsOpacity=elapsed<1300?255:Math.round(255*(1500-elapsed)/200);
         this.contents.clear();this.contents.fontSize=20;this.drawText('Descanso',0,0,this.contentsWidth());
         var current=ArenaResources.snapshot(),t=Math.min(1,elapsed/240),self=this;
@@ -127,6 +174,9 @@ var ArenaRecovery;
     var mapWindows=Scene_Map.prototype.createAllWindows;
     Scene_Map.prototype.createAllWindows=function(){
         mapWindows.apply(this,arguments);this._arenaRestFeedback=new RestFeedback();this.addWindow(this._arenaRestFeedback);
+        // Same layer as the native screen fade: dims the map, keeps messages/feedback readable.
+        this._arenaRestFade=new ScreenSprite();this._arenaRestFade.setBlack();this._arenaRestFade.opacity=0;
+        this.addChildAt(this._arenaRestFade,this.getChildIndex(this._windowLayer));
         this._arenaRestLabel=new Sprite(new Bitmap(288,36));this.addChild(this._arenaRestLabel);
     };
     var mapTouch=Scene_Map.prototype.processMapTouch;
@@ -147,7 +197,7 @@ var ArenaRecovery;
     }
     Scene_Map.prototype.processMapTouch=function(){
         if(!TouchInput.isPressed())this._arenaRestPointer=false;
-        if($gameTemp._arenaRestAwaitRelease){$gameTemp.clearDestination();this._touchCount=0;return;}
+        if($gameTemp._arenaRestAwaitRelease||transitionActive()){$gameTemp.clearDestination();this._touchCount=0;return;}
         var label=this._arenaRestLabel,p=nearestRefuge(),e=p&&$gameMap.event(p.eventId);
         var tileX=$gameMap.canvasToMapX(TouchInput.x),tileY=$gameMap.canvasToMapY(TouchInput.y);
         var hitBed=p&&p.footprint&&e&&pointTiles(p,e).some(function(tile){return tile[0]===tileX&&tile[1]===tileY;});
@@ -178,7 +228,8 @@ var ArenaRecovery;
                 $gameTemp._arenaRestApproach=null;$gameTemp.clearDestination();e.start();
             }
         }
-        if(!label)return;var near=e&&pointDistance(p,e)<=3;
+        if(this._arenaRestFade)this._arenaRestFade.opacity=transitionOpacity();
+        if(!label)return;var near=e&&pointDistance(p,e)<=3&&!transitionActive();
         label.visible=!!near;if(!near)return;
         label.x=Math.max(8,Math.min(Graphics.boxWidth-296,e.screenX()-144));label.y=Math.max(8,Math.min(e.screenY()-128,$gamePlayer.screenY()-112));
         label.opacity=pointDistance(p,e)<=1?255:180;

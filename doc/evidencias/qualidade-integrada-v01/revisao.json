@@ -1,0 +1,56 @@
+{
+  "baseDevelop": "c8abc67c0b3e5cfb34132f98ce966901d66935ea",
+  "integrationMergeHead": "6031ec8273905500ec4f710c4af36842d0eb5fc7",
+  "branches": [
+    {
+      "branch": "feature/qualidade-consulta-habilidades",
+      "commit": "4b6194fa68303bdf4c0fdda02849379a655792a5",
+      "localModifiedFilesPreserved": 0
+    },
+    {
+      "branch": "feature/qualidade-analise-menu",
+      "commit": "e25e9a51cb69e57da6bacba558a35d82ccbd521c",
+      "localModifiedFilesPreserved": 0
+    },
+    {
+      "branch": "feature/qualidade-avisos-quests",
+      "commit": "be5cd5f52730eb154e8636b6fd609b92a4e44853",
+      "localModifiedFilesPreserved": 0
+    },
+    {
+      "branch": "feature/qualidade-destaque-loot",
+      "commit": "ebcca51b75c3b13decfbc29eb3691006893755e4",
+      "localModifiedFilesPreserved": 0
+    },
+    {
+      "branch": "feature/qualidade-comparacao-equipamentos",
+      "commit": "992749c1fdd0fc4f9cc2395075caa59b647c7c0b",
+      "localModifiedFilesPreserved": 0
+    },
+    {
+      "branch": "feature/qualidade-tela-atributos",
+      "commit": "ff3fece121ab4b85a2b91ec95aacf8da9e68dafd",
+      "localModifiedFilesPreserved": 0
+    },
+    {
+      "branch": "feature/qualidade-transicao-descanso",
+      "commit": "2dd57bd4dc27c81628a3d0f1e81bf896554e9d93",
+      "localModifiedFilesPreserved": 40
+    },
+    {
+      "branch": "feature/qualidade-roteiro-avaliacao",
+      "commit": "404818bd19bb6f26b210cf4c79cd4d0dc2c28d16",
+      "localModifiedFilesPreserved": 0
+    }
+  ],
+  "textConflicts": [],
+  "correction": "Quest notice presentation also pauses during transient rest fade; queue/age/deduplication preserved.",
+  "registry": "Only one additive QuestNotices entry after QuestJournal and before Recovery; all previous entries/parameters preserved.",
+  "unchanged": [
+    "All data/maps including Stonekeep A3/C3",
+    "Pursuit grouping 200ms/radius4",
+    "MV engine, progression, attributes rules, loot tables, combat formulas",
+    "Original eight worktree branch heads and40 local modified files in rest worktree"
+  ],
+  "evaluation": "Equipment comparison visually approved; other manual/visual tests deferred; M02 remains open."
+}
