@@ -1,15 +1,15 @@
 // Item 8 (REF09): one concrete combination, High Elf female / Adaga (weapon 1) / light
 // motion (Atacar and Corte leve — adaga). Runs the native battle twice: "antes" serves
-// data/ArenaBattleMotion.json from origin/develop (route), "depois" uses the worktree.
+// data/ArenaBattleMotion.json from the frozen pre-integration base (route), "depois" uses the worktree.
 // Checks one use/effect per command, same damage and Vigor, the corrected hand points
-// and grip covers, and that every other identity/weapon/motion is byte-identical.
+// and grip covers, and that only the exact two authorized dagger samples differ from base.
 const fs=require('fs'),path=require('path'),http=require('http'),cp=require('child_process'),assert=require('assert/strict');
 const {chromium}=require(process.env.ARENA_PLAYWRIGHT||'playwright');
 const root=path.resolve(__dirname,'..'),out=process.env.ARENA_EVIDENCE_DIR||path.join(root,'doc/evidencias/qualidade-arma-maos'),base=process.env.ARENA_BASE||'5e340ca';
 const types={'.html':'text/html','.js':'text/javascript','.json':'application/json','.png':'image/png','.ogg':'audio/ogg','.m4a':'audio/mp4','.css':'text/css','.ttf':'font/ttf','.woff':'font/woff'};
 const server=http.createServer((q,s)=>{const p=path.join(root,decodeURIComponent(q.url.split('?')[0]).replace(/^\/$/,'/index.html'));fs.readFile(p,(e,b)=>{if(e){s.writeHead(404);s.end();}else{s.writeHead(200,{'Content-Type':types[path.extname(p)]||'application/octet-stream'});s.end(b);}});});
 const oldJson=cp.execFileSync('git',['show',base+':data/ArenaBattleMotion.json'],{cwd:root});
-// Data isolation: only weaponPoses['high_elf.female.base'] was added.
+// Combined data isolation: exact Elf light and Breton heavy samples only.
 require('./assert-integrated-dagger-config.cjs')(root,base);
 fs.mkdirSync(out,{recursive:true});
 (async()=>{await new Promise(r=>server.listen(0,'127.0.0.1',r));const url=process.env.ARENA_URL||`http://127.0.0.1:${server.address().port}/`;
