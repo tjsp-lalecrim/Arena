@@ -1,3 +1,7 @@
+# Arena_Loot0.4.1 — destaque de raridade no resumo
+
+Somente apresentação: linha com rare=true do sorteio ou item <ArenaRare> recebe etiqueta RARO, faixa dourada e prefixo "Item raro." na ajuda. Sorteio, recibos, reservas e concessão inalterados. Fontes, lacunas e evidências em [DESTAQUE_LOOT_QUALIDADE.md](../DESTAQUE_LOOT_QUALIDADE.md).
+
 # Arena_Loot0.4.0 — origens de encontros
 
 Contatos agrupados reutilizam `tableForEnemy`, `MVLootRules.roll`, entrega transacional e resumo existentes. Cada membro tem seu próprio sorteio, ainda que repita a espécie. O plano identifica `encounter/<areaId>/<id>/generation/<n>` e EXP nativa daquele membro. `arenaLoot.origins` guarda o recibo com batalha, origem, espécie, EXP, linhas recebidas e pendentes. `arenaLoot.receipts[battle/n]` continua sendo o resumo único da batalha; não foi substituído nem apagado. Nomes A/B pertencem à apresentação, IDs lógicos distinguem as origens.
