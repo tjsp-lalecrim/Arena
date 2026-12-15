@@ -1,6 +1,16 @@
 # Retratos raciais: inventário e amostra de padronização (item 4)
 
-Estado: **proposta aguardando decisão visual**. Nada ativo foi alterado: `data/ArenaCharacterVisuals.json` e `img/faces/*` estão iguais à base `5e340ca`.
+Estado: **amostra única aguardando avaliação; padronização não concluída**. Nada ativo foi alterado: `data/ArenaCharacterVisuals.json` e `img/faces/*` estão iguais à base `5e340ca`.
+
+## Correção de cadência (revisão das entregas)
+
+A orientação era começar com **uma** amostra. Esta entrega gerou **16 candidatos por processamento automático** (a mesma máscara aplicada a todos os retratos) antes de qualquer avaliação. O desvio fica registrado aqui. Para corrigir:
+
+- Os 16 arquivos em `art/candidates/retratos-padronizacao-v01/` permanecem como **candidatos não aprovados**. Não foram apagados nem aplicados, e o jogo não os carrega.
+- A primeira avaliação usa **um único retrato representativo: nórdico masculino**. É o caso mais comum do inventário: corte reto embaixo, borda esquerda cortada, sem crista nem orelhas que mascarem o efeito, e com cabelo, roupa e fundo bem legíveis.
+- Comparação para avaliação: `doc/evidencias/retratos-padronizacao-v01/primeira-avaliacao-nord-m.png`. Ela mostra o retrato ativo e o candidato em 1:1 e 2× e, abaixo, a tela de criação de personagem antes e depois, com o candidato trocado só no navegador. Ferramenta: `tools/build-portrait-first-review.cjs`. Ela só monta a prancha e não gera novo candidato.
+- Os retratos ativos não foram substituídos. Nenhuma variante nova foi criada e o tratamento não foi estendido. As pranchas de 16 (`comparacao-16.png`, `detalhe-2x.png`) ficam como material de referência, **não** como proposta de aplicação em lote.
+- A padronização **não está concluída**. Só depois do retorno sobre o nórdico M cabe decidir se o tratamento, ajustado ou não, deve ser avaliado em outro retrato.
 
 ## Inventário (célula 0, 144×144, dos 16 retratos ativos)
 
@@ -45,10 +55,10 @@ Uma máscara oval comum aplicada apenas à metade inferior (abaixo de y 62), com
 - `detalhe-2x.png`: elfo negro M, nórdico M, argoniano M e khajiit F ampliados.
 - `criacao-<raça>-<gênero>-antes|depois(-retrato).png`: tela de criação a 1100×850 para elfo negro M (já oval), nórdico M e argoniana F.
 
-## Se aprovada
+## Se a amostra for aprovada
 
-A aplicação seria copiar as 16 candidatas sobre `img/faces/` (mesmos nomes) e registrar a revisão nos documentos de arte. Não há mudança de dados, save, regras ou interface. O retrato aparece também no menu e no status; nessas telas vale uma conferência visual antes da aplicação.
+Não há aplicação em lote prevista. O próximo passo seria avaliar o tratamento em outro retrato, um de cada vez, antes de qualquer cópia sobre `img/faces/`. Não há mudança de dados, save, regras ou interface. O retrato aparece também no menu e no status; nessas telas vale uma conferência visual antes da aplicação.
 
 ## Pendente
 
-Avaliação visual do responsável. Variações (outro raio, vinheta mais suave, tratamento do topo) só com retorno sobre esta amostra.
+Avaliação visual do responsável sobre a amostra única (nórdico M). Variações (outro raio, vinheta mais suave, tratamento do topo) só com retorno sobre essa amostra.
