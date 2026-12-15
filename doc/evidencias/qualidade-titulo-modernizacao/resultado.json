@@ -1,0 +1,72 @@
+{
+ "aprovadoIntacto": {
+  "svg": "89edd15f916a981369cbd02153aab352fce527ff25cde6377adc3773de6ae49b",
+  "png": "6b8f3765cb2502c242d500b66660e4bb6550295216863c78433608a2a2874a3f"
+ },
+ "candidato": {
+  "svg": "496e78d30542e27e2d147e8f866cf0a6849aafeb8d9b2af9ddbaaeba111f0149",
+  "png": "f36926f5ed6c19afa84dd6183d3046b70fc3decba850b23c539244c02a385b5a"
+ },
+ "posicionamento": [
+  {
+   "size": "normal",
+   "v": "aprovado",
+   "logo": [
+    408,
+    138,
+    393,
+    243
+   ],
+   "menuY": 348,
+   "bitmap": [
+    2000,
+    1240
+   ]
+  },
+  {
+   "size": "normal",
+   "v": "candidato",
+   "logo": [
+    408,
+    138,
+    393,
+    243
+   ],
+   "menuY": 348,
+   "bitmap": [
+    2000,
+    1240
+   ]
+  },
+  {
+   "size": "menor",
+   "v": "aprovado",
+   "logo": [
+    408,
+    138,
+    393,
+    243
+   ],
+   "menuY": 348,
+   "bitmap": [
+    2000,
+    1240
+   ]
+  },
+  {
+   "size": "menor",
+   "v": "candidato",
+   "logo": [
+    408,
+    138,
+    393,
+    243
+   ],
+   "menuY": 348,
+   "bitmap": [
+    2000,
+    1240
+   ]
+  }
+ ]
+}
