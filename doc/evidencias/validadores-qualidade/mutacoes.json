@@ -1,0 +1,268 @@
+{
+ "clean": {
+  "validate-battle-motion.cjs": {
+   "exit": 0,
+   "message": "",
+   "where": "",
+   "stdout": "PASS16 identities/18 enemies, documented frame counts/atlas bounds, approved R02 bytes/profiles preserved, variable timings, separate grips, stowed cast/item, c"
+  },
+  "validate-narrative.cjs": {
+   "exit": 0,
+   "message": "",
+   "where": "",
+   "stdout": "PASS 126 pagination cases;32 canonical plugin records preserved in order; engine/resources/races/loot tables/approved battle assets preserved;17 walk sheets;14 "
+  }
+ },
+ "cases": [
+  {
+   "validator": "validate-battle-motion.cjs",
+   "case": "actor motion loses a frame (high_elf.female.base light)",
+   "file": "data/ArenaBattleMotion.json",
+   "detected": true,
+   "exit": 1,
+   "message": "AssertionError [ERR_ASSERTION]: sv_actors high_elf.female.base light frame count / 5 !== 6",
+   "where": "validate-battle-motion.cjs:14:91",
+   "stdout": ""
+  },
+  {
+   "validator": "validate-battle-motion.cjs",
+   "case": "enemy profile removed (18, iron golem)",
+   "file": "data/ArenaBattleMotion.json",
+   "detected": true,
+   "exit": 1,
+   "message": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal: / + actual - expected / [ / '1', / '2', / '3',",
+   "where": "validate-battle-motion.cjs:7:154",
+   "stdout": ""
+  },
+  {
+   "validator": "validate-battle-motion.cjs",
+   "case": "enemy frame count changed (9, spider idle 4->3)",
+   "file": "data/ArenaBattleMotion.json",
+   "detected": true,
+   "exit": 1,
+   "message": "AssertionError [ERR_ASSERTION]: enemies 9 idle frame count / 3 !== 4",
+   "where": "validate-battle-motion.cjs:14:91",
+   "stdout": ""
+  },
+  {
+   "validator": "validate-battle-motion.cjs",
+   "case": "wolf idle frame count changed (6, idle 5->6)",
+   "file": "data/ArenaBattleMotion.json",
+   "detected": true,
+   "exit": 1,
+   "message": "AssertionError [ERR_ASSERTION]: enemies 6 idle frame count / 6 !== 5",
+   "where": "validate-battle-motion.cjs:14:91",
+   "stdout": ""
+  },
+  {
+   "validator": "validate-battle-motion.cjs",
+   "case": "frame rect outside the atlas",
+   "file": "data/ArenaBattleMotion.json",
+   "detected": true,
+   "exit": 1,
+   "message": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value: / assert(f.rect[0]+f.rect[2]<=w&&f.rect[1]+f.rect[3]<=h)",
+   "where": "validate-battle-motion.cjs:14:221",
+   "stdout": ""
+  },
+  {
+   "validator": "validate-battle-motion.cjs",
+   "case": "approved Bretã R02 hand moved",
+   "file": "data/ArenaBattleMotion.json",
+   "detected": true,
+   "exit": 1,
+   "message": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal: / + actual - expected / { / cell: [ / 128, / 112",
+   "where": "validate-battle-motion.cjs:8:291",
+   "stdout": ""
+  },
+  {
+   "validator": "validate-battle-motion.cjs",
+   "case": "Bretã weaponLayer rule broken",
+   "file": "data/ArenaBattleMotion.json",
+   "detected": true,
+   "exit": 1,
+   "message": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal: / 'front' !== 'back'",
+   "where": "validate-battle-motion.cjs:8:181",
+   "stdout": ""
+  },
+  {
+   "validator": "validate-battle-motion.cjs",
+   "case": "cast frame carries a hand",
+   "file": "data/ArenaBattleMotion.json",
+   "detected": true,
+   "exit": 1,
+   "message": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal: / + actual - expected / + [ / + 1, / + 1 / + ] / - undefined",
+   "where": "validate-battle-motion.cjs:14:339",
+   "stdout": ""
+  },
+  {
+   "validator": "validate-battle-motion.cjs",
+   "case": "plugin order swapped (MV_MotionTimeline/Arena_BattleMotion)",
+   "file": "js/plugins.js",
+   "detected": true,
+   "exit": 1,
+   "message": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal: / + actual - expected / [ / [ / + 'Arena_BattleMotion', / - 'MV_MotionTimeline', / true,",
+   "where": "validate-battle-motion.cjs:17:398",
+   "stdout": ""
+  },
+  {
+   "validator": "validate-battle-motion.cjs",
+   "case": "item existing since M01-10 changed (2)",
+   "file": "data/Items.json",
+   "detected": true,
+   "exit": 1,
+   "message": "AssertionError [ERR_ASSERTION]: item 2 changed / + actual - expected / { / animationId: 0, / consumable: true, / damage: {",
+   "where": "validate-battle-motion.cjs:17:1487",
+   "stdout": ""
+  },
+  {
+   "validator": "validate-battle-motion.cjs",
+   "case": "Arena_Battle.js changed after audited baseline",
+   "file": "js/plugins/Arena_Battle.js",
+   "detected": true,
+   "exit": 1,
+   "message": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal: / + actual - expected / + 'diff --git a/js/plugins/Arena_Battle.js b/js/plugins/Arena_Battle.js\\n' + / + 'index 9ba3f2a..dba8b6d 100644\\n' + / + '--- a/js/plugins/Arena_Battle.js\\n' + / + '+",
+   "where": "validate-battle-motion.cjs:17:1164",
+   "stdout": ""
+  },
+  {
+   "validator": "validate-battle-motion.cjs",
+   "case": "engine file changed (rpg_sprites.js)",
+   "file": "js/rpg_sprites.js",
+   "detected": true,
+   "exit": 1,
+   "message": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal: / + actual - expected / + 'diff --git a/js/rpg_sprites.js b/js/rpg_sprites.js\\n' + / + 'index a18ffcd..6a7298a 100644\\n' + / + '--- a/js/rpg_sprites.js\\n' + / + '+++ b/js/rpg_sprites.js\\n' +",
+   "where": "validate-battle-motion.cjs:17:948",
+   "stdout": ""
+  },
+  {
+   "validator": "validate-narrative.cjs",
+   "case": "narrative section removed (14 -> 13)",
+   "file": "data/ArenaNarrative.json",
+   "detected": true,
+   "exit": 1,
+   "message": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal: / 13 !== 14",
+   "where": "validate-integration-r02.cjs:20:97",
+   "stdout": ""
+  },
+  {
+   "validator": "validate-narrative.cjs",
+   "case": "narrative section points to another picture",
+   "file": "data/ArenaNarrative.json",
+   "detected": true,
+   "exit": 1,
+   "message": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal: / + actual - expected / + 'Arena_intro_I02_r02.png' / - 'Arena_intro_I01_r02.png' / ^",
+   "where": "validate-integration-r02.cjs:20:581",
+   "stdout": ""
+  },
+  {
+   "validator": "validate-narrative.cjs",
+   "case": "enemy existing since M01-18 changed (1, rat HP)",
+   "file": "data/Enemies.json",
+   "detected": true,
+   "exit": 1,
+   "message": "AssertionError [ERR_ASSERTION]: data/Enemies.json 1 changed / + actual - expected / { / actions: [ / { / conditionParam1: 0,",
+   "where": "validate-integration-r02.cjs:8:157",
+   "stdout": ""
+  },
+  {
+   "validator": "validate-narrative.cjs",
+   "case": "troop existing since M01-18 changed (1)",
+   "file": "data/Troops.json",
+   "detected": true,
+   "exit": 1,
+   "message": "AssertionError [ERR_ASSERTION]: data/Troops.json 1 changed / + actual - expected / { / id: 1, / members: [ / { / enemyId: 1,",
+   "where": "validate-integration-r02.cjs:8:157",
+   "stdout": ""
+  },
+  {
+   "validator": "validate-narrative.cjs",
+   "case": "second gate-contact note on a refuge event",
+   "file": "data/Map008.json",
+   "detected": true,
+   "exit": 1,
+   "message": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal: / + actual - expected / [ / 236, / 237, / 238, / 239,",
+   "where": "validate-integration-r02.cjs:17:39",
+   "stdout": ""
+  },
+  {
+   "validator": "validate-narrative.cjs",
+   "case": "gate contact moved (236)",
+   "file": "data/Map008.json",
+   "detected": true,
+   "exit": 1,
+   "message": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal: / + actual - expected / [ / [ / + 13, / - 12, / 145",
+   "where": "validate-integration-r02.cjs:17:152",
+   "stdout": ""
+  },
+  {
+   "validator": "validate-narrative.cjs",
+   "case": "gate contact trigger changed (237)",
+   "file": "data/Map008.json",
+   "detected": true,
+   "exit": 1,
+   "message": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal: / 0 !== 1",
+   "where": "validate-integration-r02.cjs:17:369",
+   "stdout": ""
+  },
+  {
+   "validator": "validate-narrative.cjs",
+   "case": "canonical plugin parameters changed (Arena_Runtime)",
+   "file": "js/plugins.js",
+   "detected": true,
+   "exit": 1,
+   "message": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal: / + actual - expected / [ / { / description: 'Referência original preservada; substituída por Arena_Runtime.', / name: 'Community_Basic',",
+   "where": "validate-integration-r02.cjs:13:765",
+   "stdout": ""
+  },
+  {
+   "validator": "validate-narrative.cjs",
+   "case": "canonical plugin removed from registry (Arena_QuestJournal disabled)",
+   "file": "js/plugins.js",
+   "detected": true,
+   "exit": 1,
+   "message": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal: / + actual - expected / [ / { / description: 'Referência original preservada; substituída por Arena_Runtime.', / name: 'Community_Basic',",
+   "where": "validate-integration-r02.cjs:13:765",
+   "stdout": ""
+  },
+  {
+   "validator": "validate-narrative.cjs",
+   "case": "battle profile existing since M01-18 changed (enemy 2)",
+   "file": "data/ArenaBattleMotion.json",
+   "detected": true,
+   "exit": 1,
+   "message": "AssertionError [ERR_ASSERTION]: ArenaBattleMotion enemies.2 / + actual - expected / { / actionMotion: 'strike', / cell: [ / 192, / 112",
+   "where": "validate-integration-r02.cjs:14:589",
+   "stdout": ""
+  },
+  {
+   "validator": "validate-narrative.cjs",
+   "case": "Arena_Recovery.js changed after audited baseline",
+   "file": "js/plugins/Arena_Recovery.js",
+   "detected": true,
+   "exit": 1,
+   "message": "AssertionError [ERR_ASSERTION]: js/plugins/Arena_Recovery.js differs from audited baseline f0c6f75 / + actual - expected / '/*:\\n' + / ' * @plugindesc v0.6.0 Poções e descanso autorizado em refúgios configurados da dungeon.\\n' + / ' * @author Codex\\n' + / ' * ",
+   "where": "validate-integration-r02.cjs:9:167",
+   "stdout": ""
+  },
+  {
+   "validator": "validate-narrative.cjs",
+   "case": "existing approved face file modified",
+   "file": "img/faces/Arena_nord_male_r02.png",
+   "detected": true,
+   "exit": 1,
+   "message": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal: / + actual - expected / + 'img/faces/Arena_nord_male_r02.png\\n' / - ''",
+   "where": "validate-integration-r02.cjs:14:693",
+   "stdout": ""
+  },
+  {
+   "validator": "validate-narrative.cjs",
+   "case": "MapInfos existing entry renamed (1)",
+   "file": "data/MapInfos.json",
+   "detected": true,
+   "exit": 1,
+   "message": "AssertionError [ERR_ASSERTION]: MapInfos 1 / + actual - expected / { / expanded: true, / id: 1, / + name: 'M01 Laboratório x', / - name: 'M01 Laboratório',",
+   "where": "validate-integration-r02.cjs:25:196",
+   "stdout": "PASS 126 pagination cases;32 canonical plugin records preserved in order; engine/resources/races/loot tables/approved battle assets preserved;17 walk sheets;14 "
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+PASS16 identities/18 enemies, documented frame counts/atlas bounds, approved R02 bytes/profiles preserved, variable timings, separate grips, stowed cast/item, canonical16 baseline/14 preserved, equipment extensions audited; engine unchanged since 8137dac, rules at audited baseline.

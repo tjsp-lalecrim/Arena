@@ -1,0 +1,40 @@
+node:internal/assert/utils:146
+  throw error;
+  ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  [
+    '1',
+    '2',
+    '3',
++   '4',
++   '5',
++   '6',
++   '7',
++   '8',
++   '9',
++   '10',
++   '11',
++   '12',
++   '13',
++   '14',
++   '15',
++   '16',
++   '17',
++   '18'
+  ]
+
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [
+    '1',  '2',  '3',  '4',
+    '5',  '6',  '7',  '8',
+    '9',  '10', '11', '12',
+    '13', '14', '15', '16',
+    '17', '18'
+  ],
+  expected: [ '1', '2', '3' ],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
