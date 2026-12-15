@@ -38,7 +38,16 @@ Mantido **"Estocada pesada — adaga"**. Com o novo movimento, ele passa a descr
 - Espada curta e Estocada pesada (habilidade 8): quadros, apoios, dano e Vigor idênticos antes e depois.
 - O único dado alterado é o pesado da Bretã com adaga.
 
-Não reexecutei `test-weapon-grip-focused.cjs` nem o teste do piloto da adaga. O primeiro cobre a espada, que o teste acima já confirma inalterada. O segundo grava as evidências da adaga aprovada e passaria a refletir a amostra.
+### Estado dos testes
+
+| Situação | Teste | Resultado |
+| --- | --- | --- |
+| Executado e aprovado | `tools/test-dagger-thrust-sample.cjs` | PASS, como descrito acima |
+| Falha também na base | `tools/validate-battle-motion.cjs` | Falha na asserção da lista de inimigos esperada. Reexecutado em 15/12/2026 nesta branch e numa worktree destacada em `5e340ca`, com a mesma falha. Não foi corrigido por estar fora do escopo. |
+| Não executado | `tools/test-weapon-grip-focused.cjs` | Cobre a espada. A espada inalterada foi conferida pelo teste acima, mas este teste não rodou. |
+| Não executado | teste do piloto da adaga da Bretã | Grava as evidências da adaga aprovada e passaria a refletir a amostra. Pendente até a decisão sobre a amostra. |
+
+A suíte de combate **não** está aprovada como um todo: há uma falha preexistente e há cobertura pendente.
 
 ## Evidências
 
@@ -53,3 +62,12 @@ Não reexecutei `test-weapon-grip-focused.cjs` nem o teste do piloto da adaga. O
 Playtest → Combate técnico (piloto) → Teste da arma: Bretã / adaga → Combater → Habilidades → Estocada pesada — adaga.
 
 Se aprovada, a extensão a outras identidades exige inspeção própria por identidade.
+
+## Integração
+
+**Cuidado com o item 8** (`feature/qualidade-arma-maos`, arma e mãos da Alta-elfa). Ele também altera `data/ArenaBattleMotion.json`, mas em outro ponto: `weaponPoses["high_elf.female.base"]["1"].light`. Esta entrega altera `weaponPoses["breton.female.base"]["1"].heavy` e o plugin `js/plugins/Arena_BattleMotion.js` (v0.4.2, campo `rect`). A integração precisa **manter as duas mudanças**; sem o plugin v0.4.2, os registros com `rect` desta amostra perdem o quadro de corpo próprio.
+
+Conferido em 15/12/2026 com `git merge-tree` entre `15a597d` (item 8) e `4675098` (este item): a fusão textual é limpa. O JSON resultante é válido, contém as duas chaves e mantém o `rect`. Os dois testes focais **não** foram executados juntos sobre o resultado integrado; isso fica pendente para a integração.
+
+O plugin `Arena_BattleMotion.js` também é compartilhado com o trabalho de combate do Codex. Se houver conflito, preserve a leitura opcional de `rect` e reaplique os blocos de dados separadamente.
+
