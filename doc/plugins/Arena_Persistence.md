@@ -24,3 +24,7 @@ Testes: tools/test-persistence.cjs usa Chrome isolado e saves técnicos, sem per
 ## Integração M01-13
 
 M01-13: sourceStatus(sourceId) retorna {active,questId,itemId,missing} copiando o estado e reutilizando source(), sem conceder, avançar quest ou alterar schema. Consumidor Arena_Loot chama claimSource apenas para fonte ativa/quantidade faltante. Recibos de consumo/entrega continuam autoritativos. Chave permanece fonte de cela, tabela de inimigo sem vínculo normal.
+
+## Favoritos REF01 — 0.1.1
+
+favorites(), isFavorite(ref) e setFavorite(ref,marcado) gravam favorites[] no mesmo namespace arena versão 1, sem migração: saves anteriores recebem lista vazia pelo default de MV_StateStore e mantêm os demais dados. Referência validada como em setShortcut (função comum), sem quantidade ou índice. Desmarcar não toca hotbar. Detalhes em [FAVORITOS_ATALHOS_QUALIDADE.md](../FAVORITOS_ATALHOS_QUALIDADE.md).

@@ -37,6 +37,7 @@ Schema raiz 1, namespace arena versão 1. Autoridade: `$gameSystem._persistentSt
 | Inimigos | enemies[instanceId] | areaId, questSpecific, defeated, generation |
 | Áreas | areas[areaId] | completed, exitRevision, generation |
 | Atalhos | hotbar[slotId] | null ou {kind:item/skill,id:ID do banco}; sem quantidade/índice da lista/cache de disponibilidade |
+| Favoritos (REF01) | favorites[] | lista ordenada de {kind:item/skill,id}; só ordena o seletor de atalhos; save sem o campo recebe [] pelo default do namespace 1 |
 
 IDs numéricos do banco seguem DADOS_M01.md e não devem ser renumerados. IDs de instância de inimigos/fontes/áreas devem ser lógicos, estáveis e únicos; não usar somente ID da espécie nem posição na lista do mapa. generation identifica uma ocorrência futura de respawn; exitRevision identifica saída processada. O armazenamento não altera esses números sozinho e não reativa inimigos no load. Estado transitório de batalha, seleção do mouse, animação e encontro em curso não pertence a este contrato.
 
