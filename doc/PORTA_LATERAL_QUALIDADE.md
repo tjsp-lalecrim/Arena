@@ -42,4 +42,4 @@ Os contatos do M01-15 ficaram retidos só durante as capturas, para não abrir b
 
 ## Cuidados para aplicação
 
-A mesma folha é usada pelas portas do Stonekeep. Se a amostra for aprovada, a aplicação seria trocar a folha ativa pela candidata (mesmo nome) e conferir visualmente também as portas laterais do Stonekeep. Variações de espessura ou cor só com retorno sobre esta amostra.
+A mesma folha é referenciada por `Map008`, `Map009`, `Map015` e pelo laboratório de arquitetura (`ArenaArchitectureLab.json`), incluindo portas do Stonekeep. Se a amostra for aprovada, a aplicação seria trocar a folha ativa pela candidata (mesmo nome) e conferir visualmente as portas laterais desses mapas. Variações de espessura ou cor só com retorno sobre esta amostra.
