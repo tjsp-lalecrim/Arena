@@ -20,3 +20,7 @@ Validação: tools/validate-narrative.cjs, test-narrative.cjs, test-narrative-sm
 ## R02 vigente — v0.2
 
 ArenaNarrative.json schema2: cada seção contém picture;14 momentos(5 históricos/9 Ria), mais endingPicture. Namespace arenaNarrative v2 migra cursor/histórico v1, sem reiniciar quest ou recursos. Texto inalterado conserva cursor; frase da chave reformulada reinicia apenas essa frase. Controles de introdução Voltar/Continuar, sem botão de salvar; última página transfere diretamente. Salvar permanece normal depois e no fim. Fonte primária/arte/legibilidade/testes em REVISAO_INTEGRACAO_M01_18_R02.md. Dependências anteriores e APIs preservadas; sem vozes/plugins externos.
+
+## v0.3.1 — composição `backdrop` por seção (amostra REF07-B, 15/12/2026)
+
+Seção com `composition: "backdrop"` (e `focus` opcional `[x,y]` 0–1) usa a arte como fundo em *cover* e texto/título sem moldura sobre degradê local; controles inalterados. Só o R06 usa o campo, aguardando avaliação. Detalhes em [COMPOSICAO_NARRATIVA_QUALIDADE.md](../COMPOSICAO_NARRATIVA_QUALIDADE.md).

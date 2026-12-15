@@ -1,11 +1,13 @@
 /*:
- * @plugindesc v0.3.0 Narrativa M01 e apresentação compartilhada da visão MQ02.
+ * @plugindesc v0.3.1 Narrativa M01 e apresentação compartilhada da visão MQ02.
  * @author Codex
  * @help Após MV_NarrativePages, MV_StateStore, Arena_Quests e criação.
  * Configuração ArenaNarrative.json. Namespace arenaNarrative v2. Sem parâmetros.
  * API startCampaign/state/isCampaign/finish/registerChapterSequence. Sem vozes/prêmios.
  * Leitura MQ02 usa provedor/namespace próprios, mantendo dados e cursor M01.
  * Saves anteriores continuam técnicos; nunca simula introdução já presenciada.
+ * v0.3.1: seção com composition "backdrop" usa a arte como fundo (cover, foco
+ * opcional) e texto sem moldura sobre degradê local. Amostra única REF07-B.
  * Veja doc/plugins/Arena_Narrative.md e NARRATIVA_M01_18.md.
  */
 var ArenaNarrative,Scene_ArenaNarrative;
@@ -54,8 +56,10 @@ var ArenaNarrative,Scene_ArenaNarrative;
   if(!c||c.schemaVersion!==2||!c.sections.length||!c.endingPicture||!c.ending||!c.sections.every(function(v){return typeof v.text==='string'&&typeof v.picture==='string'&&['intro','ria'].indexOf(v.phase)>=0;}))throw Error('Arena: configuração narrativa inválida.');
   return true;
  };
- function layout(){
+ function layout(comp){
   var w=Graphics.boxWidth,h=Graphics.boxHeight,wide=h<500;
+  // REF07-B sample: art fills the scene; frameless text keeps the bottom band.
+  if(comp&&!chapter()){var bh=Math.max(4*31+32,Math.floor(h*(wide?.36:.3)));return {w:w,h:h,x:24,y:h-72-8-bh,width:w-48,height:bh,backdrop:true,art:{x:0,y:0,width:w,height:h}};}
   if(chapter()){
    if(wide){var cw=Math.floor(w*.52);return {w:w,h:h,x:cw+24,y:12,width:w-cw-48,height:h-96,art:{x:24,y:12,width:cw-24,height:h-96}};}
    var ch=Math.floor((h-96)*.59);return {w:w,h:h,x:24,y:24+ch,width:w-48,height:h-108-ch,art:{x:24,y:12,width:w-48,height:ch}};
@@ -85,16 +89,18 @@ var ArenaNarrative,Scene_ArenaNarrative;
  };
  Scene_ArenaNarrative.prototype.waitFresh=function(){this._awaitNeutral=true;this._readyAt=Date.now()+150;this._press=null;};
  Scene_ArenaNarrative.prototype.build=function(){
-  var l=layout();this._windowLayer.move(0,0,l.w,l.h);
+  var l=layout(this._comp);this._windowLayer.move(0,0,l.w,l.h);
   if(!this._body){this._header=new Panel(24,12,l.w-48,64);this._body=new Panel(l.x,l.y,l.width,l.height);this._footer=new Panel(24,l.h-72,l.w-48,60);[this._header,this._body,this._footer].forEach(function(w){ArenaBattleUI.theme(w);this.addWindow(w);},this);}
   else {[[this._header,24,12,l.w-48,64],[this._body,l.x,l.y,l.width,l.height],[this._footer,24,l.h-72,l.w-48,60]].forEach(function(v){v[0].move(v[1],v[2],v[3],v[4]);v[0].createContents();});}
   if(this._backgroundSprite.bitmap.width!==l.w||this._backgroundSprite.bitmap.height!==l.h){this._backgroundSprite.bitmap=new Bitmap(l.w,l.h);this._backgroundSprite.bitmap.fillAll('#0a1015');}
   this.draw();
  };
  Scene_ArenaNarrative.prototype.draw=function(){
-  var c=chapter(),s=viewState(),end=!c&&['ending','ended'].indexOf(s.phase)>=0,entry=end?null:section(s),l=layout();
+  var c=chapter(),s=viewState(),end=!c&&['ending','ended'].indexOf(s.phase)>=0,entry=end?null:section(s);
   if(!end&&!entry)throw Error('Arena: posição narrativa inválida no save.');
-  if(this._body.x!==l.x||this._body.width!==l.width||this._body.height!==l.height){this._body.move(l.x,l.y,l.width,l.height);this._body.createContents();}
+  this._comp=!c&&!!entry&&entry.composition==='backdrop';this._focusPoint=this._comp&&entry.focus||null;var l=layout(this._comp);
+  this.shade(l);
+  if(this._body.x!==l.x||this._body.y!==l.y||this._body.width!==l.width||this._body.height!==l.height){this._body.move(l.x,l.y,l.width,l.height);this._body.createContents();}
   [this._header,this._body,this._footer].forEach(function(w){w.contents.clear();});
   var title=end?'Fim da demonstração M01':s.phase==='ria'?'Ria Silmane · Em um sonho':'Arena · Antes da prisão';
   this._header.visible=!c;if(!c)paint(this._header,title,0,0,this._header.contentsWidth(),32,26);
@@ -116,7 +122,19 @@ var ArenaNarrative,Scene_ArenaNarrative;
   var n=this._buttons.length,width=this._footer.contentsWidth()/n;
   this._buttons.forEach(function(b,i){var x=i*width;b.rect={x:this._footer.x+16+x,y:this._footer.y+8,width:width,height:44};if(i===this._focus)this._footer.contents.fillRect(x,0,width-6,28,'#285052');paint(this._footer,b.text,x+4,0,width-14,28,c?18:20,b.disabled?'#66716d':null,'center');},this);
  };
- Scene_ArenaNarrative.prototype.placeArt=function(){var a=layout().art,b=this._art.bitmap;if(!b||!b.width)return;var scale=Math.min(a.width/b.width,a.height/b.height);this._art.scale.set(scale,scale);this._art.x=a.x+(a.width-b.width*scale)/2;this._art.y=a.y+(a.height-b.height*scale)/2;};
+ Scene_ArenaNarrative.prototype.placeArt=function(){var l=layout(this._comp),a=l.art,b=this._art.bitmap;if(!b||!b.width)return;
+  // Backdrop: cover without deformation, cropping around the authored focus point.
+  if(l.backdrop){var k=Math.max(a.width/b.width,a.height/b.height),f=this._focusPoint||[.5,.5];this._art.scale.set(k,k);this._art.x=Math.round(Math.min(0,Math.max(a.width-b.width*k,a.width/2-f[0]*b.width*k)));this._art.y=Math.round(Math.min(0,Math.max(a.height-b.height*k,a.height/2-f[1]*b.height*k)));return;}
+  var scale=Math.min(a.width/b.width,a.height/b.height);this._art.scale.set(scale,scale);this._art.x=a.x+(a.width-b.width*scale)/2;this._art.y=a.y+(a.height-b.height*scale)/2;};
+ // Localized contrast only behind header and text; the rest of the art stays untouched.
+ Scene_ArenaNarrative.prototype.shade=function(l){
+  if(!this._shade){this._shade=new Sprite();this.addChildAt(this._shade,this.children.indexOf(this._art)+1);}
+  [this._header,this._body].forEach(function(w){w.opacity=l.backdrop?0:255;});
+  this._shade.visible=!!l.backdrop;if(!l.backdrop)return;
+  if(!this._shade.bitmap||this._shade.bitmap.width!==l.w||this._shade.bitmap.height!==l.h)this._shade.bitmap=new Bitmap(l.w,l.h);
+  var b=this._shade.bitmap;b.clear();b.gradientFillRect(0,0,l.w,96,'rgba(6,9,12,0.72)','rgba(6,9,12,0)',true);
+  var top=Math.max(0,l.y-56);b.gradientFillRect(0,top,l.w,l.y-top,'rgba(6,9,12,0)','rgba(6,9,12,0.78)',true);b.fillRect(0,l.y,l.w,l.h-l.y,'rgba(6,9,12,0.78)');
+ };
  Scene_ArenaNarrative.prototype.action=function(id){
   var c=chapter(),s=viewState(),b=this._buttons.filter(function(v){return v.id===id;})[0];if(!b||b.disabled)return;
   this.waitFresh();

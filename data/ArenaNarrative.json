@@ -66,7 +66,12 @@
       "id": "R06",
       "phase": "ria",
       "text": "Ainda consigo exercer minha magia até certo ponto. Se seguir para oeste a partir desta cela e depois para sul, encontrará um Shift Gate, um portal mágico de transporte. Ele levará você para longe o bastante do centro do Império para ficar em segurança. Se sobreviver a estes esgotos, voltará a me ver.",
-      "picture": "Arena_intro_R06_r02"
+      "picture": "Arena_intro_R06_r02",
+      "composition": "backdrop",
+      "focus": [
+        0.5,
+        0.42
+      ]
     },
     {
       "id": "R07",
