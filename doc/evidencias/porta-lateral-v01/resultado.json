@@ -1,0 +1,47 @@
+{
+  "door": "door.02",
+  "identical": true,
+  "states": [
+    {
+      "event": [
+        31,
+        23
+      ],
+      "sprite": [
+        408,
+        384,
+        0.5,
+        1
+      ],
+      "frame": [
+        0,
+        288,
+        144,
+        144
+      ]
+    },
+    {
+      "event": [
+        31,
+        23
+      ],
+      "sprite": [
+        408,
+        384,
+        0.5,
+        1
+      ],
+      "frame": [
+        288,
+        288,
+        144,
+        144
+      ]
+    }
+  ],
+  "errors": [],
+  "pending": [
+    "owner visual approval",
+    "Stonekeep doors reuse this sheet: visual check there before applying"
+  ]
+}

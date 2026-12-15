@@ -1,0 +1,76 @@
+{
+  "reference": "Ressalva M01-14: porta lateral fina/pouco visível (APROVACAO_MAPA_M01_14.md)",
+  "status": "sample, not active; owner visual decision pending",
+  "source": "img/characters/!$Arena_Doors_M14_R03.png",
+  "sourceSha256": "50842de0af87fb0b53bf1b0748d9cc8ccb904befcddb18e51eabe9c8c896d39b",
+  "candidate": "art/candidates/porta-lateral-v01/!$Arena_Doors_M14_R03.png",
+  "candidateSha256": "b7d56bbbf203c5e244b5ac291d9f75bc269ea2f13d72d492d6581df28b12fe74",
+  "size": [
+    432,
+    576
+  ],
+  "params": {
+    "rim": 2,
+    "rimColor": [
+      24,
+      18,
+      14
+    ],
+    "rimAlpha": 235,
+    "shadow": [
+      3,
+      3
+    ],
+    "shadowAlpha": 120,
+    "shadowBlur": 2
+  },
+  "rowsChanged": [
+    1,
+    2
+  ],
+  "frames": [
+    {
+      "row": 1,
+      "col": 0,
+      "opaqueBefore": 1120,
+      "opaqueAfter": 1837,
+      "rimPixels": 582
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "opaqueBefore": 1227,
+      "opaqueAfter": 2057,
+      "rimPixels": 705
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "opaqueBefore": 1168,
+      "opaqueAfter": 1633,
+      "rimPixels": 386
+    },
+    {
+      "row": 2,
+      "col": 0,
+      "opaqueBefore": 1120,
+      "opaqueAfter": 1837,
+      "rimPixels": 582
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "opaqueBefore": 1226,
+      "opaqueAfter": 2047,
+      "rimPixels": 706
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "opaqueBefore": 1168,
+      "opaqueAfter": 1623,
+      "rimPixels": 386
+    }
+  ],
+  "invariant": "Every fully opaque source pixel kept identical in place; front/back rows byte-identical."
+}
