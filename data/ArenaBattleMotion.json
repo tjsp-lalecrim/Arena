@@ -13639,38 +13639,50 @@
             ]
           },
           {
+            "rect": [
+              128,
+              112,
+              128,
+              112
+            ],
             "hand": [
-              74,
-              16,
-              -25
+              68,
+              41,
+              -80
             ],
             "weaponLayer": "front",
             "gripCover": [
-              70,
-              12,
+              64,
+              37,
+              9,
+              9
+            ]
+          },
+          {
+            "rect": [
+              256,
+              112,
+              128,
+              112
+            ],
+            "hand": [
+              33,
+              40,
+              -88
+            ],
+            "weaponLayer": "front",
+            "gripCover": [
+              29,
+              36,
               9,
               9
             ]
           },
           {
             "hand": [
-              74,
-              21,
-              -25
-            ],
-            "weaponLayer": "front",
-            "gripCover": [
-              70,
-              18,
-              9,
-              7
-            ]
-          },
-          {
-            "hand": [
-              33,
-              73,
-              -115
+              34,
+              72,
+              -100
             ],
             "weaponLayer": "front",
             "gripCover": [
@@ -13681,17 +13693,23 @@
             ]
           },
           {
+            "rect": [
+              512,
+              112,
+              128,
+              112
+            ],
             "hand": [
-              74,
-              48,
-              -210
+              49,
+              41,
+              -75
             ],
             "weaponLayer": "front",
             "gripCover": [
-              71,
               45,
+              37,
               8,
-              7
+              9
             ]
           },
           {
@@ -14139,6 +14157,78 @@
               8,
               10
             ]
+          }
+        ]
+      }
+    },
+    "high_elf.female.base": {
+      "1": {
+        "light": [
+          {
+            "hand": [
+              72,
+              50,
+              -35
+            ],
+            "weaponLayer": "front"
+          },
+          {
+            "hand": [
+              79,
+              45,
+              10
+            ],
+            "weaponLayer": "back"
+          },
+          {
+            "hand": [
+              42,
+              44,
+              -70
+            ],
+            "weaponLayer": "front",
+            "gripCover": [
+              38,
+              40,
+              9,
+              9
+            ]
+          },
+          {
+            "hand": [
+              38,
+              41,
+              -90
+            ],
+            "weaponLayer": "front",
+            "gripCover": [
+              34,
+              37,
+              9,
+              9
+            ]
+          },
+          {
+            "hand": [
+              58,
+              44,
+              -65
+            ],
+            "weaponLayer": "front",
+            "gripCover": [
+              54,
+              39,
+              8,
+              10
+            ]
+          },
+          {
+            "hand": [
+              72,
+              50,
+              -35
+            ],
+            "weaponLayer": "front"
           }
         ]
       }

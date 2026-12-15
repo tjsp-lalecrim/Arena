@@ -1,9 +1,10 @@
 /*:
- * @plugindesc v0.4.0 Batalha em slots, formação horizontal e jogador à esquerda.
+ * @plugindesc v0.5.0 Batalha em slots, formação horizontal e jogador à esquerda.
  * @author Codex
  * @help Após Arena_BattleMotion e MV_BattleSlots. Sem plugins externos.
  * Configuração data/ArenaBattleUI.json: dimensões, slots, comandos e posições.
  * C: configurar atalhos. Tab: foco/categoria. 1–8: usar espaço correspondente.
+ * F ou estrela do cartão: marcar/desmarcar favorito (seletor, Habilidades, Itens).
  * Teclado/mouse/toque; descrições seguem seleção, sem depender de hover.
  * Atalhos usam ArenaPersistence.setShortcut; custos continuam nativos/Resources.
  * API ArenaBattleUI.resolve(reference,actor), config(), slotId(index).
@@ -48,9 +49,20 @@ var ArenaBattleUI;
         if(DataManager.isItem(item))return '×'+$gameParty.numItems(item);
         var parts=[],mp=a.skillMpCost(item),v=Number(item.meta.ArenaVigorCost||0);if(mp)parts.push(mp+' M');if(v)parts.push(v+' V');return parts.join(' / ')||'—';
     }
-    function describe(item,a){if(!item)return 'Remover a associação deste espaço.';var r=resolve(refOf(item),a);return item.name+' · '+cost(item,a)+'\n'+(r.reason?r.reason+' ':'')+item.description;}
-    ArenaBattleUI={resolve:resolve,config:config,slotId:slotId,theme:menuChrome,backgroundForArea:backgroundForArea,itemIcon:itemIcon};
-    Input.keyMapper[67]='arenaConfigure';for(var key=1;key<=8;key++)Input.keyMapper[48+key]='arenaSlot'+key;
+    function kindName(item){return DataManager.isItem(item)?'Item':item.stypeId===2?'Magia':'Técnica';}
+    function favorite(item){return !!item&&ArenaPersistence.isFavorite(refOf(item));}
+    function head(item,a){return kindName(item)+' · '+item.name+' · '+cost(item,a);}
+    // Line 1 identifies kind/name/cost; line 2 starts with the short favorite state so the reason is never pushed out.
+    function describe(item,a,prefix,hint){if(!item)return (prefix||'')+'Remover a associação deste espaço.';var r=resolve(refOf(item),a),fav=favorite(item),mark=hint?(fav?'Favorito · F: desmarcar':'F: favoritar')+' · ':fav?'Favorito · ':'';return (prefix||'')+head(item,a)+'\n'+mark+(r.reason?r.reason+' ':'')+item.description;}
+    // Favorites (REF01) are a picker preference only: never a condition to use or keep a shortcut.
+    function eligible(item){return !!item&&(DataManager.isSkill(item)||DataManager.isItem(item)&&(item.occasion===0||item.occasion===1));}
+    function favoriteItems(){return ArenaPersistence.favorites().map(function(f){return (f.kind==='skill'?$dataSkills:$dataItems)[f.id];}).filter(eligible);}
+    function toggleFavorite(w){var item=w.item();if(!item)return false;ArenaPersistence.setFavorite(refOf(item),!favorite(item));SoundManager.playCursor();w.redrawItem(w.index());w.updateHelp();return true;}
+    function starRect(rect){return new Rectangle(rect.x+rect.width-36,rect.y+8,28,28);}
+    function star(w,rect,on){var c=w.contents._context,r=starRect(rect),cx=r.x+r.width/2,cy=r.y+r.height/2;c.save();c.beginPath();for(var k=0;k<10;k++){var a=-Math.PI/2+k*Math.PI/5,d=k%2?5:12;c.lineTo(cx+Math.cos(a)*d,cy+Math.sin(a)*d);}c.closePath();if(on){c.fillStyle='#e0bf62';c.fill();c.strokeStyle='#fff0bf';}else c.strokeStyle='rgba(190,182,150,0.55)';c.lineWidth=1.5;c.stroke();c.restore();w.contents._setDirty();}
+    function favoriteTouch(K){var touch=K.prototype.onTouch;K.prototype.onTouch=function(triggered){if(triggered){var x=this.canvasToLocalX(TouchInput.x),y=this.canvasToLocalY(TouchInput.y),i=this.hitTest(x,y),data=this._data&&this._data[i];if(i>=0&&data){var r=starRect(this.itemRect(i));x-=this.padding;y-=this.padding;if(x>=r.x-4&&x<r.x+r.width+4&&y>=r.y-4&&y<r.y+r.height+4){this.select(i);toggleFavorite(this);return;}}}return touch.apply(this,arguments);};}
+    ArenaBattleUI={resolve:resolve,config:config,slotId:slotId,theme:menuChrome,backgroundForArea:backgroundForArea,itemIcon:itemIcon,favoriteItems:favoriteItems};
+    Input.keyMapper[67]='arenaConfigure';Input.keyMapper[70]='arenaFavorite';for(var key=1;key<=8;key++)Input.keyMapper[48+key]='arenaSlot'+key;
     var prevent=Input._shouldPreventDefault;
     Input._shouldPreventDefault=function(keyCode){return keyCode===9&&SceneManager._scene instanceof Scene_Battle||prevent.apply(this,arguments);};
 
@@ -152,7 +164,7 @@ var ArenaBattleUI;
         w.contents.fillRect(x,y,width,height,'rgba(10,22,25,0.66)');
         w.contents.fillRect(x,y,width,1,'#65716a');w.contents.fillRect(x,y+height-1,width,1,'#424c48');
         w.changePaintOpacity(enabled);
-        if(item){itemIcon(w,item,x+(width-44)/2,y+14,44);w.contents.fontSize=20;var label=DataManager.isSkill(item)&&config().skillLabels[String(item.id)]||item.name;wrap(w,label,width-16,2).forEach(function(line,n){w.contents.drawText(line,x+8,y+61+n*23,width-16,24,'center');});w.contents.fontSize=18;w.changeTextColor(DataManager.isItem(item)?'#d4c697':Number(item.meta.ArenaVigorCost||0)?'#b0ce9c':'#a5c6df');w.contents.drawText(cost(item,actor()),x+8,y+height-26,width-16,22,'right');}
+        if(item){itemIcon(w,item,x+(width-44)/2,y+14,44);w.contents.fontSize=20;var label=DataManager.isSkill(item)&&config().skillLabels[String(item.id)]||item.name;wrap(w,label,width-16,2).forEach(function(line,n){w.contents.drawText(line,x+8,y+61+n*23,width-16,24,'center');});w.contents.fontSize=18;w.changeTextColor(DataManager.isItem(item)?'#d4c697':Number(item.meta.ArenaVigorCost||0)?'#b0ce9c':'#a5c6df');w.contents.drawText(cost(item,actor()),x+8,y+height-26,width-16,22,'right');w.changePaintOpacity(true);star(w,rect,favorite(item));}
         else {w.contents.fontSize=21;w.contents.drawText('Limpar espaço',x+5,y+58,width-10,26,'center');}
         w.changePaintOpacity(true);w.resetTextColor();
     }
@@ -170,7 +182,7 @@ var ArenaBattleUI;
     var currentExt=Window_ActorCommand.prototype.currentExt;
     Window_ActorCommand.prototype.currentExt=function(){return this.currentSymbol()==='skill'?(this._arenaSType||1):currentExt.apply(this,arguments);};
     Window_ActorCommand.prototype.updateHelp=function(){if(this._helpWindow){var c=config().commands[this.index()];this._helpWindow.setText(c?c.description+'\nTab: atalhos · C: configurar · 1–'+config().slotCount+': executar.':'');}};
-    [Window_BattleSkill,Window_BattleItem].forEach(function(K){K.prototype.maxCols=function(){return config().cardColumns;};K.prototype.itemHeight=function(){return config().cardHeight;};K.prototype.standardPadding=function(){return 12;};K.prototype.drawItem=function(i){var item=this._data[i];if(item)card(this,item,this.itemRect(i),this.isEnabled(item));};K.prototype.updateHelp=function(){if(this._helpWindow)this._helpWindow.setText(this.item()?describe(this.item(),actor()):'Nenhuma opção nesta categoria. Cancelar retorna aos comandos.');};});
+    [Window_BattleSkill,Window_BattleItem].forEach(function(K){K.prototype.maxCols=function(){return config().cardColumns;};K.prototype.itemHeight=function(){return config().cardHeight;};K.prototype.standardPadding=function(){return 12;};K.prototype.drawItem=function(i){var item=this._data[i];if(item)card(this,item,this.itemRect(i),this.isEnabled(item));};K.prototype.updateHelp=function(){if(this._helpWindow)this._helpWindow.setText(this.item()?describe(this.item(),actor(),'',true):'Nenhuma opção nesta categoria. Cancelar retorna aos comandos.');};favoriteTouch(K);});
     function Help(){this.initialize.apply(this,arguments);}
     Help.prototype=Object.create(Window_Help.prototype);Help.prototype.constructor=Help;
     Help.prototype.standardPadding=function(){return 10;};
@@ -193,8 +205,14 @@ var ArenaBattleUI;
     Picker.prototype=Object.create(Window_Selectable.prototype);Picker.prototype.constructor=Picker;
     Picker.prototype.standardPadding=function(){return 12;};
     Picker.prototype.maxCols=function(){return config().cardColumns;};Picker.prototype.itemHeight=function(){return config().cardHeight;};Picker.prototype.maxItems=function(){return this._data?this._data.length:0;};
-    Picker.prototype.refresh=function(){this._data=[null].concat(actor().skills(),$gameParty.items().filter(function(i){return i.occasion===0||i.occasion===1;}));this.contents.clear();this.drawAllItems();};
-    Picker.prototype.item=function(){return this._data&&this._data[this.index()];};Picker.prototype.drawItem=function(i){card(this,this._data[i],this.itemRect(i),true);};Picker.prototype.updateHelp=function(){if(this._helpWindow)this._helpWindow.setText('Associar ao atalho '+(SceneManager._scene._arenaHotbar.index()+1)+'. '+describe(this.item(),actor()));};
+    // Order is fixed when the picker opens: favorites first (marking order), then the
+    // previous list. Toggling only redraws the star, so the cursor never jumps.
+    Picker.prototype.refresh=function(){var favs=favoriteItems(),rest=actor().skills().concat($gameParty.items().filter(function(i){return i.occasion===0||i.occasion===1;}));this._data=[null].concat(favs,rest.filter(function(i){return favs.indexOf(i)<0;}));this.contents.clear();this.drawAllItems();};
+    Picker.prototype.item=function(){return this._data&&this._data[this.index()];};Picker.prototype.drawItem=function(i){var item=this._data[i];card(this,item,this.itemRect(i),!item||resolve(refOf(item),actor()).usable);};
+    // An absent technique (other weapon) is listed for its star but never associated: M01-09 would clear it.
+    Picker.prototype.isCurrentItemEnabled=function(){var item=this.item();return !item||DataManager.isItem(item)||actor().skills().indexOf(item)>=0;};
+    Picker.prototype.updateHelp=function(){if(this._helpWindow)this._helpWindow.setText(describe(this.item(),actor(),'Atalho '+(SceneManager._scene._arenaHotbar.index()+1)+' · ',true));};
+    favoriteTouch(Picker);
     function resize(w,x,y,width,height){w.move(x,y,width,height);w.createContents();if(w.refresh)w.refresh();}
     var windows=Scene_Battle.prototype.createAllWindows;
     Scene_Battle.prototype.createAllWindows=function(){
@@ -267,6 +285,7 @@ var ArenaBattleUI;
         if(!this._arenaHotbar||!this.arenaAcceptsInput())return;
         var back=this._arenaBack;
         if(back.visible&&TouchInput.isTriggered()&&TouchInput.x>=back.x&&TouchInput.x<back.x+back.width&&TouchInput.y>=back.y&&TouchInput.y<back.y+back.height){this.cancelArenaInput();return;}
+        var listed=[this._arenaPicker,this._skillWindow,this._itemWindow].filter(function(w){return w.active&&w.visible;})[0];if(listed&&Input.isTriggered('arenaFavorite')){toggleFavorite(listed);return;}
         if(this._skillWindow.active&&this._skillWindow.visible){if(Input.isTriggered('tab'))this.setArenaCategory(this._skillWindow._stypeId===1?2:1);if(TouchInput.isTriggered()&&TouchInput.x<config().categoryWidth&&TouchInput.y>=config().helpHeight&&TouchInput.y<config().helpHeight+100)this.setArenaCategory(TouchInput.y<config().helpHeight+50?1:2);}
         if(this._actorCommandWindow.active||this._arenaHotbar.active){var h=this._arenaHotbar,x=TouchInput.x-h.x,y=TouchInput.y-h.y;
             if(Input.isTriggered('arenaConfigure')||TouchInput.isTriggered()&&x>0&&x<h.width&&y>=0&&y<26){if(this._arenaConfiguring)this.endArenaConfiguration();else this.beginArenaConfiguration();return;}

@@ -63,3 +63,7 @@ Exportação aditiva ArenaBattleUI.theme(window) aplica o acabamento às janelas
 O espelhamento do jogador inclui o recorte opcional `_arenaGripCover` produzido por Arena_BattleMotion0.4.1. Somente os apoios configurados para Bretã feminina/espada curta/Estocada pesada o utilizam; não altera comandos, custos, posição de batalha ou outras combinações. Contrato e evidência em [Arena_BattleMotion.md](Arena_BattleMotion.md).
 
 Exportação aditiva `ArenaBattleUI.itemIcon(window,item,x,y,size)` (REF15): reutiliza os ícones da batalha na consulta de habilidades do menu. Não altera a batalha.
+
+## Favoritos REF01 — 0.5.0
+
+Tecla F ou estrela no canto do cartão marca/desmarca favorito no seletor de atalhos e nas listas Habilidades/Itens da batalha, sem confirmar, escolher alvo ou consumir. Ao abrir, o seletor mostra Limpar espaço, os favoritos na ordem de marcação e depois a lista anterior, sem repetição; a ordem não muda enquanto está aberto. Cartões do seletor ficam esmaecidos quando resolve() indica indisponibilidade. Técnica favorita incompatível com a arma aparece esmaecida e não pode ser associada (M01-09 a limparia). Item favorito esgotado continua listado (×0) e pode ser associado, como já ocorre com atalhos de itens esgotados. Ajuda: linha 1 tipo · nome · custo/quantidade; linha 2 estado de favorito, motivo e descrição. Execução e autoridade dos atalhos inalteradas. Detalhes em [FAVORITOS_ATALHOS_QUALIDADE.md](../FAVORITOS_ATALHOS_QUALIDADE.md).

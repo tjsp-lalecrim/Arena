@@ -1,0 +1,43 @@
+{
+  "browser": "159.0.8154.58",
+  "checks": [
+    "New game: favorites start as an empty list in the existing arena namespace.",
+    "Legacy save without favorites loads with favorites=[]; its shortcut association and other data are preserved.",
+    "Keyboard F marks/unmarks in the picker; help names kind, cost and state; list order fixed while open; Esc leaves the slot empty with no use or payment.",
+    "Reopened picker lists favorites first (marking order) and the rest once; Enter associates the chosen favorite to the slot.",
+    "Mouse click on the card star in Itens marks and unmarks without confirming, targeting or consuming the item.",
+    "F in Habilidades unmarks the heavy technique; its shortcut 1 stays associated.",
+    "Shortcut 1 executes the heavy technique once with a single vigor debit (12).",
+    "Last potion used once through shortcut 2; the association remains as ×0 \"Item esgotado\" and a second press uses nothing. The exhausted favorite stays first in the picker, dimmed, still assignable.",
+    "Favorite spell with Mana 0: dimmed and assignable (existing rule); shortcut 4 is blocked with \"Mana insuficiente\" and uses nothing.",
+    "After switching weapon the heavy technique stays favorite, listed dimmed with \"Técnica incompatível com a arma\"; Enter buzzes and associates nothing.",
+    "Save/load keeps favorites order and every shortcut association."
+  ],
+  "favorites": [
+    {
+      "kind": "item",
+      "id": 2
+    },
+    {
+      "kind": "skill",
+      "id": 10
+    },
+    {
+      "kind": "skill",
+      "id": 6
+    }
+  ],
+  "hotbar": {
+    "battle.4": {
+      "kind": "skill",
+      "id": 10
+    },
+    "battle.1": null,
+    "battle.2": {
+      "kind": "item",
+      "id": 2
+    }
+  },
+  "errors": [],
+  "ownerEvaluation": "Pending: visual/functional approval by the owner; physical touch device not tested."
+}

@@ -1,0 +1,415 @@
+{
+ "base": "5e340ca",
+ "combination": "breton.female.base / weapon 1 (Adaga) / heavy (skill 6)",
+ "res": {
+  "antes": {
+   "adaga": {
+    "uses": [
+     6
+    ],
+    "effects": [
+     {
+      "skill": 6,
+      "damage": 34
+     }
+    ],
+    "ticks": 40,
+    "impactIndex": 3,
+    "frames": {
+     "0": {
+      "body": [
+       0,
+       224,
+       128,
+       112
+      ],
+      "weapon": [
+       6,
+       -66,
+       0.6109
+      ],
+      "cover": true
+     },
+     "1": {
+      "body": [
+       128,
+       224,
+       128,
+       112
+      ],
+      "weapon": [
+       -10,
+       -96,
+       0.4363
+      ],
+      "cover": true
+     },
+     "2": {
+      "body": [
+       256,
+       224,
+       128,
+       112
+      ],
+      "weapon": [
+       -10,
+       -91,
+       0.4363
+      ],
+      "cover": true
+     },
+     "3": {
+      "body": [
+       384,
+       224,
+       128,
+       112
+      ],
+      "weapon": [
+       31,
+       -39,
+       2.0071
+      ],
+      "cover": true
+     },
+     "4": {
+      "body": [
+       512,
+       224,
+       128,
+       112
+      ],
+      "weapon": [
+       -10,
+       -64,
+       3.6652
+      ],
+      "cover": true
+     },
+     "5": {
+      "body": [
+       640,
+       224,
+       128,
+       112
+      ],
+      "weapon": [
+       6,
+       -66,
+       0.6109
+      ],
+      "cover": true
+     }
+    },
+    "vigorSpent": 12
+   },
+   "espada": {
+    "uses": [
+     8
+    ],
+    "effects": [
+     {
+      "skill": 8,
+      "damage": 37
+     }
+    ],
+    "ticks": 40,
+    "impactIndex": 3,
+    "frames": {
+     "0": {
+      "body": [
+       0,
+       224,
+       128,
+       112
+      ],
+      "weapon": [
+       6,
+       -66,
+       0.6109
+      ],
+      "cover": true
+     },
+     "1": {
+      "body": [
+       128,
+       224,
+       128,
+       112
+      ],
+      "weapon": [
+       -10,
+       -96,
+       0.4363
+      ],
+      "cover": true
+     },
+     "2": {
+      "body": [
+       256,
+       224,
+       128,
+       112
+      ],
+      "weapon": [
+       -10,
+       -91,
+       0.4363
+      ],
+      "cover": true
+     },
+     "3": {
+      "body": [
+       384,
+       224,
+       128,
+       112
+      ],
+      "weapon": [
+       31,
+       -39,
+       2.0071
+      ],
+      "cover": true
+     },
+     "4": {
+      "body": [
+       512,
+       224,
+       128,
+       112
+      ],
+      "weapon": [
+       -10,
+       -64,
+       3.6652
+      ],
+      "cover": true
+     },
+     "5": {
+      "body": [
+       640,
+       224,
+       128,
+       112
+      ],
+      "weapon": [
+       6,
+       -66,
+       0.6109
+      ],
+      "cover": true
+     }
+    },
+    "vigorSpent": 12
+   }
+  },
+  "depois": {
+   "adaga": {
+    "uses": [
+     6
+    ],
+    "effects": [
+     {
+      "skill": 6,
+      "damage": 34
+     }
+    ],
+    "ticks": 40,
+    "impactIndex": 3,
+    "frames": {
+     "0": {
+      "body": [
+       0,
+       224,
+       128,
+       112
+      ],
+      "weapon": [
+       6,
+       -66,
+       0.6109
+      ],
+      "cover": true
+     },
+     "1": {
+      "body": [
+       128,
+       112,
+       128,
+       112
+      ],
+      "weapon": [
+       -4,
+       -71,
+       1.3963
+      ],
+      "cover": true
+     },
+     "2": {
+      "body": [
+       256,
+       112,
+       128,
+       112
+      ],
+      "weapon": [
+       31,
+       -72,
+       1.5359
+      ],
+      "cover": true
+     },
+     "3": {
+      "body": [
+       384,
+       224,
+       128,
+       112
+      ],
+      "weapon": [
+       30,
+       -40,
+       1.7453
+      ],
+      "cover": true
+     },
+     "4": {
+      "body": [
+       512,
+       112,
+       128,
+       112
+      ],
+      "weapon": [
+       15,
+       -71,
+       1.309
+      ],
+      "cover": true
+     },
+     "5": {
+      "body": [
+       640,
+       224,
+       128,
+       112
+      ],
+      "weapon": [
+       6,
+       -66,
+       0.6109
+      ],
+      "cover": true
+     }
+    },
+    "vigorSpent": 12
+   },
+   "espada": {
+    "uses": [
+     8
+    ],
+    "effects": [
+     {
+      "skill": 8,
+      "damage": 37
+     }
+    ],
+    "ticks": 40,
+    "impactIndex": 3,
+    "frames": {
+     "0": {
+      "body": [
+       0,
+       224,
+       128,
+       112
+      ],
+      "weapon": [
+       6,
+       -66,
+       0.6109
+      ],
+      "cover": true
+     },
+     "1": {
+      "body": [
+       128,
+       224,
+       128,
+       112
+      ],
+      "weapon": [
+       -10,
+       -96,
+       0.4363
+      ],
+      "cover": true
+     },
+     "2": {
+      "body": [
+       256,
+       224,
+       128,
+       112
+      ],
+      "weapon": [
+       -10,
+       -91,
+       0.4363
+      ],
+      "cover": true
+     },
+     "3": {
+      "body": [
+       384,
+       224,
+       128,
+       112
+      ],
+      "weapon": [
+       31,
+       -39,
+       2.0071
+      ],
+      "cover": true
+     },
+     "4": {
+      "body": [
+       512,
+       224,
+       128,
+       112
+      ],
+      "weapon": [
+       -10,
+       -64,
+       3.6652
+      ],
+      "cover": true
+     },
+     "5": {
+      "body": [
+       640,
+       224,
+       128,
+       112
+      ],
+      "weapon": [
+       6,
+       -66,
+       0.6109
+      ],
+      "cover": true
+     }
+    },
+    "vigorSpent": 12
+   }
+  }
+ },
+ "pending": [
+  "owner visual approval",
+  "name decision (kept: Estocada pesada — adaga)",
+  "other identities not covered"
+ ]
+}
