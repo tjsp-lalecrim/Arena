@@ -1,0 +1,64 @@
+// Janela de comparação/confirmação de equipamentos: regras, entrada, foco e geometria.
+// Uso: ARENA_URL=http://127.0.0.1:<porta>/ [ARENA_PLAYWRIGHT=...] [ARENA_EVIDENCE_DIR=...] node tools/test-equipment-comparison.cjs
+const fs=require('node:fs'),assert=require('node:assert/strict'),{chromium}=require(process.env.ARENA_PLAYWRIGHT||'playwright');
+const out=process.env.ARENA_EVIDENCE_DIR||'doc/evidencias/qualidade-comparacao-equipamentos',url=process.env.ARENA_URL||'http://127.0.0.1:8791/';
+async function open(browser,options){
+    const context=await browser.newContext(options),p=await context.newPage(),errors=[];
+    p.on('pageerror',e=>errors.push(e.message));p.on('response',r=>{if(r.status()>=400)errors.push(r.url());});
+    await p.goto(url);await p.waitForFunction(()=>window.ArenaInventory&&SceneManager._scene instanceof Scene_Title&&SceneManager._scene._commandWindow.isOpenAndActive()&&!SceneManager.isSceneChanging());
+    await p.evaluate(()=>{ArenaBattle.startLab();$gameTemp._arenaInventoryLab=true;});
+    await p.waitForFunction(()=>SceneManager._scene instanceof Scene_ArenaInventory&&SceneManager._scene.isActive());await p.waitForTimeout(600);
+    await p.evaluate(()=>{const run=MVEquipmentTransaction.run;window.__trades=0;MVEquipmentTransaction.run=function(){window.__trades++;return run.apply(this,arguments);};});
+    const t={p,context,errors,
+        key:async k=>{await p.keyboard.press(k,{delay:80});await p.waitForTimeout(150);},
+        hold:async(k,ms)=>{await p.keyboard.down(k);await p.waitForTimeout(ms);await p.keyboard.up(k);await p.waitForTimeout(150);},
+        save:()=>p.evaluate(()=>JSON.stringify(DataManager.makeSaveContents())),
+        trades:()=>p.evaluate(()=>window.__trades),
+        params:()=>p.evaluate(()=>Array.from({length:8},(_,n)=>$gameActors.actor(1).param(n))),
+        equips:()=>p.evaluate(()=>$gameActors.actor(1).equips().map(i=>i?i.id:null)),
+        count:(kind,id)=>p.evaluate(([kind,id])=>$gameParty.numItems((kind==='weapon'?$dataWeapons:$dataArmors)[id]),[kind,id]),
+        ui:()=>p.evaluate(()=>{const s=SceneManager._scene;return{inventory:s instanceof Scene_ArenaInventory,modal:!!(s._confirm&&s._confirm.visible),choice:s._confirm&&s._confirm.index(),active:['_nav','_itemWindow','_slots','_pager'].filter(n=>s[n]&&s[n].active),item:s._itemWindow&&s._itemWindow.index(),slot:s._slots&&s._slots.index(),top:s._detail&&s._detail._effectTop,max:s._detail&&s._detail._effectMax};}),
+        model:()=>p.evaluate(()=>SceneManager._scene._detail._comparison.preview),
+        offer:async(slot,kind,id)=>{await p.evaluate(([slot,kind,id])=>SceneManager._scene.offer(slot,id?{kind,id}:null),[slot,kind,id]);await p.waitForTimeout(180);},
+        pick:(kind,id)=>p.evaluate(([kind,id])=>{const s=SceneManager._scene,n=s._entries.findIndex(i=>i&&ArenaInventory.ref(i).kind===kind&&i.id===id);if(n<0)throw Error('missing '+kind+id);s.focus(s._itemWindow);s._itemWindow.select(n);return n;},[kind,id]),
+        at:(win,index)=>p.evaluate(([win,index])=>{const w=SceneManager._scene[win],r=w.itemRect(index),c=Graphics._canvas.getBoundingClientRect();return{x:c.x+(w.x+w.padding+r.x+r.width/2)*c.width/Graphics.width,y:c.y+(w.y+w.padding+r.y+Math.min(40,r.height/2))*c.height/Graphics.height};},[win,index]),
+        click:async q=>{await p.mouse.click(q.x,q.y,{delay:60});await p.waitForTimeout(300);},
+        shot:async name=>{await p.waitForTimeout(300);await p.screenshot({path:out+'/'+name+'.png'});},
+        // Redesenha registrando cada texto: dentro da janela, sem compressão horizontal e sem sobreposição.
+        layout:()=>p.evaluate(()=>{const s=SceneManager._scene,bad=[];let total=0;[s._detail,s._confirm].forEach(w=>{const b=w.contents,draw=b.drawText,boxes=[];b.drawText=function(text,x,y,max,line,align){text=String(text);if(text){const width=this.measureTextWidth(text),left=align==='center'?x+(max-width)/2:align==='right'?x+max-width:x,h=this.fontSize,top=y+(line-h)/2,box={text,left,right:left+width,top,bottom:top+h};if(width>max+1||box.left<0||box.right>this.width||box.top<0||box.bottom>this.height)bad.push(['overflow',box,max]);boxes.forEach(o=>{if(box.left<o.right&&box.right>o.left&&box.top<o.bottom-1&&box.bottom>o.top+1)bad.push(['overlap',o.text,text]);});boxes.push(box);}return draw.apply(this,arguments);};try{w.refresh();}finally{delete b.drawText;}total+=boxes.length;if(w.x<0||w.y<0||w.x+w.width>Graphics.boxWidth||w.y+w.height>Graphics.boxHeight)bad.push(['window',w.x,w.y,w.width,w.height]);});if(s._detail.y+s._detail.height>s._confirm.y)bad.push(['modal overlap']);const c=Graphics._canvas.getBoundingClientRect();if(c.left<0||c.top<0||c.right>innerWidth||c.bottom>innerHeight)bad.push(['canvas',c.left,c.top,c.right,c.bottom]);return{bad,total};})
+    };return t;
+}
+(async()=>{fs.mkdirSync(out,{recursive:true});const browser=await chromium.launch({channel:'chrome',headless:true}),checks=[],errors=[];try{
+for(const [label,viewport] of [['816x624',{width:816,height:624}],['640x520',{width:640,height:520}]]){
+    const t=await open(browser,{viewport,deviceScaleFactor:2}),{p}=t;let before,m;const ok=c=>checks.push(label+': '+c);
+    // Slot vazio, aumento, redução, manutenção e remoção; prévia idêntica ao resultado.
+    before=await t.save();await t.offer(0,'weapon',1);assert.deepEqual((await t.layout()).bad,[]);await t.shot('depois-slot-vazio-'+label);await t.key('Escape');assert.equal(await t.save(),before);assert.equal(await t.trades(),0);ok('slot vazio; abrir e cancelar preservam o save integral, sem transação');
+    const deltas=[];for(const [slot,kind,id,name] of [[0,'weapon',1],[0,'weapon',2],[3,'armor',1],[3,'armor',2,'aumento'],[3,'armor',2],[3,'armor',1,'reducao'],[3,'armor',0,'remover']]){
+        const n=await t.trades(),was=await t.equips(),stock=id?await t.count(kind,id):0;await t.offer(slot,kind,id);m=await t.model();assert.deepEqual(m.before,await t.params());assert.deepEqual((await t.layout()).bad,[]);if(name)await t.shot('depois-'+name+'-'+label);
+        const same=was[slot]===(id||null);await t.key('Enter');assert.deepEqual(await t.params(),m.after);assert.equal((await t.equips())[slot],id||null);assert.equal((await t.ui()).modal,false);assert.equal(await t.trades(),n+(same?0:1));if(id&&!same)assert.equal(await t.count(kind,id),stock-1);if(was[slot]&&!same)assert.equal(await t.count(kind,was[slot]),1);
+        deltas.push(m.after.reduce((s,v,i)=>s+v-m.before[i],0));}
+    assert.deepEqual(deltas,[2,1,3,3,0,-3,-3]);ok('aumento, redução, manutenção e remoção: oito parâmetros da prévia iguais aos finais, uma transação por troca');
+    // A tecla que abre não confirma; segurar não encadeia ações.
+    const index=await t.pick('armor',2);before=await t.save();let n=await t.trades();await t.hold('Enter',1300);assert.equal((await t.ui()).modal,true);assert.equal(await t.trades(),n);assert.equal(await t.save(),before);
+    await t.hold('Escape',1300);let u=await t.ui();assert.equal(u.inventory,true);assert.equal(u.modal,false);assert.deepEqual([u.active,u.item],[['_itemWindow'],index]);assert.equal(await t.save(),before);ok('Enter mantido só abre; Esc mantido só cancela; foco volta ao mesmo cartão');
+    await t.key('Enter');n=await t.trades();await t.hold('Enter',1300);assert.equal(await t.trades(),n+1);assert.equal((await t.ui()).modal,false);assert.equal((await t.equips())[3],2);
+    await t.offer(3,'armor',1);n=await t.trades();await p.evaluate(()=>{const s=SceneManager._scene;s.commit();s.commit();s._confirm.callHandler('confirm');});assert.equal(await t.trades(),n+1);assert.equal(await t.count('armor',2),1);assert.equal(await t.count('armor',1),0);ok('confirmação mantida ou repetida executa uma troca');
+    // Teclado: alternância de botões, Tab/PgDn isolados.
+    await t.pick('armor',2);before=await t.save();await t.key('Enter');await t.key('Tab');await t.key('PageDown');assert.deepEqual((await t.ui()).active,[]);await t.key('ArrowRight');assert.equal((await t.ui()).choice,1);assert.deepEqual((await t.layout()).bad,[]);await t.shot('depois-foco-cancelar-'+label);await t.key('Enter');assert.equal(await t.save(),before);assert.equal((await t.ui()).active[0],'_itemWindow');ok('setas alternam Confirmar/Cancelar; Enter em Cancelar não altera nada; fundo bloqueado');
+    // Mouse: duplo clique, cancelar, botão direito, confirmar.
+    const card=await t.at('_itemWindow',await t.pick('armor',2));n=await t.trades();await p.mouse.dblclick(card.x,card.y,{delay:30});await p.waitForTimeout(350);assert.equal((await t.ui()).modal,true);assert.equal(await t.trades(),n);
+    await t.click(await t.at('_confirm',1));assert.equal((await t.ui()).modal,false);assert.equal(await t.save(),before);await t.click(card);await p.mouse.click(card.x,card.y,{button:'right',delay:60});await p.waitForTimeout(250);u=await t.ui();assert.equal(u.inventory,true);assert.equal(u.modal,false);assert.equal(await t.save(),before);
+    const target=await t.at('_slots',3);await p.mouse.move(card.x,card.y);await p.mouse.down();await p.waitForTimeout(80);await p.mouse.move(target.x,target.y,{steps:10});await p.waitForTimeout(120);await p.mouse.up();await p.waitForTimeout(300);assert.equal((await t.ui()).modal,true);assert.equal(await t.trades(),n);await t.click(await t.at('_confirm',0));assert.equal((await t.equips())[3],2);assert.equal(await t.trades(),n+1);ok('duplo clique não confirma; Cancelar/botão direito preservam; arrastar, soltar e confirmar troca uma vez');
+    // Origem no slot: única opção disponível abre direto e o cancelamento devolve ao slot.
+    await p.evaluate(()=>{$gameParty.loseItem($dataArmors[1],99);const s=SceneManager._scene;s.refreshEntries();s.focus(s._slots);s._slots.select(3);});await t.key('Enter');assert.equal((await t.ui()).modal,true);await t.key('Escape');u=await t.ui();assert.deepEqual([u.active,u.slot],[['_slots'],3]);await p.evaluate(()=>{$gameParty.gainItem($dataArmors[1],1);SceneManager._scene.refreshEntries();});ok('cancelar prévia aberta pelo slot devolve o foco ao slot');
+    // Textos longos, inclusive palavra única, e rolagem da descrição.
+    await p.evaluate(()=>{$dataArmors[1].name='Couraça de couro endurecido e ornamentado da guarda de honra da Prisão Imperial';$dataArmors[2].name='Cotademalhareforçadadosguardiõesdacidadeimperial';$dataArmors[1].description='Proteção de couro para o torso, curtida em óleo e reforçada com placas costuradas à mão pelos artesãos da guarda. Peça rara: +1 adicional de Resistência (provisório). O forro interno conserva o calor nas galerias inundadas.';SceneManager._scene.refreshEntries();});
+    await t.offer(3,'armor',1);assert.deepEqual((await t.layout()).bad,[]);await t.shot('depois-nomes-longos-'+label);u=await t.ui();assert(u.max>0);n=await t.trades();await t.key('ArrowDown');assert.equal((await t.ui()).top,1);for(let i=0;i<u.max+2;i++)await t.key('ArrowDown');assert.equal((await t.ui()).top,u.max);assert.deepEqual((await t.layout()).bad,[]);await t.key('ArrowUp');assert.equal((await t.ui()).top,u.max-1);await p.mouse.wheel(0,-400);await p.waitForTimeout(200);assert((await t.ui()).top<u.max-1);assert.equal((await t.ui()).choice,0);assert.equal(await t.trades(),n);await t.key('Escape');ok('nomes longos quebram em linhas; descrição rola por setas e roda, sem confirmar; nenhum texto cortado, comprimido ou sobreposto');
+    assert.equal(await p.evaluate(()=>Graphics._errorPrinter.innerHTML),'');errors.push(...t.errors);await t.context.close();
+}
+// Toque emulado.
+{const t=await open(browser,{viewport:{width:916,height:412},isMobile:true,hasTouch:true,deviceScaleFactor:2}),{p}=t,cdp=await t.context.newCDPSession(p);
+    const tap=async q=>{await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[q]});await p.waitForTimeout(90);await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});await p.waitForTimeout(350);};
+    const card=await t.at('_itemWindow',await t.pick('armor',2)),before=await t.save();await tap(card);assert.equal((await t.ui()).modal,true);await tap(await t.at('_confirm',1));assert.equal((await t.ui()).modal,false);assert.equal(await t.save(),before);await tap(card);await tap(await t.at('_confirm',0));assert.equal((await t.equips())[3],2);assert.equal(await t.trades(),1);checks.push('toque emulado 916x412: abrir, cancelar e confirmar uma vez');errors.push(...t.errors);await t.context.close();}
+assert.deepEqual(errors,[]);fs.writeFileSync(out+'/resultado.json',JSON.stringify({browser:browser.version(),checks,errors,isolation:'Contextos descartáveis do Chrome; nenhum save pessoal. Nomes longos existem só na memória do teste.',limits:'Não substitui aprovação visual do responsável; sem dispositivo físico.'},null,2)+'\n');console.log('PASS '+checks.length+' cenários de comparação de equipamentos');
+}finally{await browser.close();}})().catch(e=>{console.error(e);process.exitCode=1;});

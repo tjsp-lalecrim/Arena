@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-15T13:03:00.067Z",
+  "browser": "159.0.8154.58",
+  "checks": [
+    "Rare = roll rare flag or <ArenaRare> in the database only; gold, potion, same book without flag, normal weapon and a name containing \"rara\" without metadata are not rare",
+    "Real goblin battle with forced roll: only the rare-branch book shows the RARO tag and gold frame; gold, gear and potion unchanged; help line says \"Item raro.\" only on it",
+    "Grant happens once: inventory/gold delta equals the receipt; arrow navigation and Enter close keep the same totals",
+    "FIXTURE summary (no grant): legacy <ArenaRare> armour/weapon (also in reserve) and the rare-branch book tagged; same book without flag, gold, potion and normal gear plain; quantities kept; scroll to the last row",
+    "640×480 window: same layout scaled with the canvas, tag and names readable (see capture)"
+  ],
+  "screenshots": [
+    "01-batalha-real-livro-raro.png",
+    "02-fixture-legado-reserva.png",
+    "03-fixture-rolagem.png",
+    "04-fixture-janela-640x480.png"
+  ],
+  "fixtures": "Rows in groups 3/4 are FIXTURES injected only into the summary display; nothing granted or saved."
+}

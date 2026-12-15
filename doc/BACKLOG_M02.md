@@ -2,6 +2,10 @@
 
 **Recomendação: não fechar o M02 ainda.** MQ02 está implementada de ponta a ponta e publicada para avaliação, mas a conclusão do percurso não comprova os mapas completos exigidos pelo [escopo vigente](MARCOS_DO_PROJETO.md#escopo-mínimo-funcional-vigente--decisão-de02112026). Os 15 acessos de encontros de Stonekeep foram corrigidos em 13/12; restam triagem geométrica/objetos, quatro eventos de tesouro e um refúgio candidato de Stonekeep, delimitação final da geometria/objetos de Fang Lair e M02-BAL. Não criar tag/release ou iniciar M03 por esta revisão. **O responsável adiou o teste da ilha de lava e autorizou esta revisão; teste pendente, sem aprovação presumida.**
 
+## Qualidade integrada para avaliação — 15/12/2026
+
+Seis melhorias de Claude reunidas e verificadas na campanha: comparação de equipamentos, avisos de quests, tela de atributos, transição de descanso, destaque de loot raro e consulta de habilidades. [Branches/SHAs, correção de interação e roteiro público](ROTEIRO_AVALIACAO_QUALIDADE.md#integração-conjunta--15122026). Comparação aprovada visualmente; demais testes manuais continuam adiados, sem aprovação presumida. Proposta de simplificação do menu permanece documental, sem remoção de comandos/Personagem. Stonekeep180/180,200ms/raio4, fórmulas, tabelas e saves preservados. A publicação autorizada não fecha M02 nem substitui M02-BAL ou os testes integrados pendentes.
+
 ## Perseguição compartilhada e trio de Winterhold —08/12/2026
 
 O pedido do guarda/morador/moradora já foi atendido nos commits76eeed9/e47ac45, integrados na main eea5eb4. Reutilizar esses assets e a amostra existente; avaliação visual adiada, sem nova geração ou ativação de MQ03. A validação da perseguição também confere que os três civis continuam em suas rotas nativas.

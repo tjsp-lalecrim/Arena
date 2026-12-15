@@ -1,0 +1,56 @@
+{
+ "browser": "159.0.8154.58",
+ "checks": [
+  "same 15 commands, order and handlers",
+  "visual keyboard map: ←/→ inside row and bottom buttons, ↑/↓ by row, no wrap",
+  "keyboard add/remove updates draft and preview without applying",
+  "mouse hits the drawn −/+ buttons",
+  "confirmation shows summary; Escape cancels set, nothing applied",
+  "keyboard confirm applies one point through the existing apply()",
+  "windows/buttons inside 816x624; smaller viewport canvas 628x480",
+  "Escape on table leaves the screen"
+ ],
+ "bounds": [
+  {
+   "k": "_info",
+   "x": 0,
+   "y": 0,
+   "w": 816,
+   "h": 104,
+   "inside": true
+  },
+  {
+   "k": "_choices",
+   "x": 0,
+   "y": 104,
+   "w": 816,
+   "h": 460,
+   "inside": true
+  },
+  {
+   "k": "_help",
+   "x": 0,
+   "y": 564,
+   "w": 816,
+   "h": 60,
+   "inside": true
+  },
+  {
+   "k": "_prompt",
+   "x": 218,
+   "y": 196,
+   "w": 380,
+   "h": 112,
+   "inside": true
+  },
+  {
+   "k": "_confirm",
+   "x": 218,
+   "y": 308,
+   "w": 380,
+   "h": 108,
+   "inside": true
+  }
+ ],
+ "errors": []
+}
