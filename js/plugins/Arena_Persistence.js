@@ -1,5 +1,5 @@
 /*:
- * @plugindesc v0.1.0 Contratos persistentes de Arena; sem UI ou eventos de campanha.
+ * @plugindesc v0.1.1 Contratos persistentes de Arena; sem UI ou eventos de campanha.
  * @author Codex
  * @help Requer MV_StateStore 0.1.0 antes deste plugin. Sem parâmetros/comandos.
  * Configuração e IDs de integração nesta camada; núcleo reutilizável separado.
@@ -18,7 +18,7 @@ var ArenaPersistence = (function() {
         character: { actorId: 1, raceId: null, genderId: null, baseVisualId: null },
         resources: {}, progression: { choices: {} },
         quests: { MQ01: { stage: 0, objectives: {}, completed: false, receipts: {} } },
-        sources: {}, enemies: {}, areas: {}, hotbar: {}
+        sources: {}, enemies: {}, areas: {}, hotbar: {}, favorites: []
     });
     function state() { return MVStateStore.read(namespace); }
     function id(value) {
@@ -35,6 +35,16 @@ var ArenaPersistence = (function() {
         return Object.prototype.hasOwnProperty.call(data.quests, questId) ? data.quests[questId] :
             { stage: 0, objectives: {}, completed: false, receipts: {} };
     }
+    // Shared by shortcuts and favorites: only {kind,id} of an existing database
+    // entry is stored, never list indices, quantities or availability.
+    function reference(value) {
+        if (!value || ['item', 'skill'].indexOf(value.kind) < 0) throw new Error('Arena: atalho inválido');
+        integer(value.id, 1);
+        var table = value.kind === 'item' ? $dataItems : $dataSkills;
+        if (!table[value.id]) throw new Error('Arena: referência de atalho ausente');
+        return { kind: value.kind, id: value.id };
+    }
+    function same(a, b) { return !!a && !!b && a.kind === b.kind && a.id === b.id; }
     function edit(mutate) {
         var data = state();
         mutate(data);
@@ -158,16 +168,23 @@ var ArenaPersistence = (function() {
             if (typeof completed !== 'boolean') throw new Error('Arena: área inválida');
             edit(function(d) { d.areas[areaId] = { completed: completed, exitRevision: exitRevision, generation: generation }; });
         },
-        setShortcut: function(slotId, reference) {
+        setShortcut: function(slotId, ref) {
             id(slotId);
-            if (reference !== null) {
-                if (!reference || ['item', 'skill'].indexOf(reference.kind) < 0) throw new Error('Arena: atalho inválido');
-                integer(reference.id, 1);
-                var table = reference.kind === 'item' ? $dataItems : $dataSkills;
-                if (!table[reference.id]) throw new Error('Arena: referência de atalho ausente');
-                reference = { kind: reference.kind, id: reference.id };
-            }
-            edit(function(d) { d.hotbar[slotId] = reference; });
+            var value = ref === null ? null : reference(ref);
+            edit(function(d) { d.hotbar[slotId] = value; });
+        },
+        // REF01: favorites only order the shortcut picker. Unmarking never
+        // touches hotbar associations; saves without the list load as [].
+        favorites: function() { return state().favorites; },
+        isFavorite: function(value) { return state().favorites.some(function(f) { return same(f, value); }); },
+        setFavorite: function(value, marked) {
+            value = reference(value);
+            if (typeof marked !== 'boolean') throw new Error('Arena: favorito inválido');
+            edit(function(d) {
+                d.favorites = d.favorites.filter(function(f) { return !same(f, value); });
+                if (marked) d.favorites.push(value);
+            });
+            return marked;
         }
     };
 })();
