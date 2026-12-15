@@ -1,0 +1,82 @@
+{
+  "id": 49585704278,
+  "html_url": "https://github.com/tjsp-lalecrim/Arena/actions/runs/49585704278",
+  "head_sha": "6f05a82d58d58d08bc134501f2e5e0d862ecb951",
+  "display_title": "Pages preview 205e472cae9f146af6514963b0601e26d232774b (publicar=true)",
+  "status": "completed",
+  "conclusion": "failure",
+  "created_at": "2026-12-15T16:10:37Z",
+  "updated_at": "2026-12-15T16:12:28Z",
+  "jobs": [
+    {
+      "id": 152688967695,
+      "name": "build",
+      "status": "completed",
+      "conclusion": "failure",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Exigir SHA imutavel",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Infraestrutura da versao deste workflow",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Codigo exato selecionado",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Node",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Conferir checkout, empacotar duas vezes e validar no Linux",
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "name": "Enviar somente a raiz do pacote de execucao",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "name": "Post Node",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "name": "Post Codigo exato selecionado",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Infraestrutura da versao deste workflow",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "id": 152690401237,
+      "name": "deploy",
+      "status": "completed",
+      "conclusion": "skipped",
+      "steps": []
+    }
+  ]
+}
