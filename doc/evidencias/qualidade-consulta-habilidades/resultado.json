@@ -1,0 +1,60 @@
+{
+ "browser": "159.0.8154.58",
+ "fixtures": "nova partida sintética; Espada curta; Cura/Dardo de fogo; 6 cópias temporárias de Dardo de fogo em memória",
+ "checks": [
+  "native Window_SkillList/SkillType/BattleSkill prototypes unchanged (2 cols, 240 px, battle subclass native)",
+  "same categories from the database and same native handlers",
+  "Enter on a battle-only technique keeps the list; Vigor/Mana unchanged",
+  "keyboard: Enter/↑/↓/Esc between categories and list, Magias shows Mana costs",
+  "mouse selects category and skill rows",
+  "empty category shows message; Enter/Esc stay predictable",
+  "8 entries scroll (topRow 3); long name shrinks/ellipsizes; long description limited to 3 lines",
+  "mouse wheel over list keeps native scrolling",
+  "windows inside 816x624; smaller viewport canvas 628x480",
+  "Esc from categories closes the screen",
+  "no resource spent during the whole consultation"
+ ],
+ "bounds": [
+  {
+   "k": "_statusWindow",
+   "x": 0,
+   "y": 0,
+   "w": 816,
+   "h": 100,
+   "inside": true
+  },
+  {
+   "k": "_skillTypeWindow",
+   "x": 0,
+   "y": 100,
+   "w": 212,
+   "h": 288,
+   "inside": true
+  },
+  {
+   "k": "_itemWindow",
+   "x": 212,
+   "y": 100,
+   "w": 604,
+   "h": 288,
+   "inside": true
+  },
+  {
+   "k": "_helpWindow",
+   "x": 0,
+   "y": 388,
+   "w": 816,
+   "h": 176,
+   "inside": true
+  },
+  {
+   "k": "_keysWindow",
+   "x": 0,
+   "y": 564,
+   "w": 816,
+   "h": 60,
+   "inside": true
+  }
+ ],
+ "errors": []
+}
