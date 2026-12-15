@@ -1,5 +1,9 @@
 # Pendências consolidadas após integração
 
+## Atualização de qualidade — 15/12/2026
+
+Integração autorizada das seis melhorias de Claude: [estado, aceites e roteiro conjunto](ROTEIRO_AVALIACAO_QUALIDADE.md#integração-conjunta--15122026). Comparação de equipamentos visualmente aprovada; notificações REF06, fade de descanso REF12, parcelas visuais de atributos/habilidades REF15 e destaque de raros estão implementados para avaliação manual. A proposta de reorganização do menu não foi implementada. Surpresa/respawn por descanso, mudanças de progressão e demais parcelas de QUALIDADE-01 continuam separadas. As classificações históricas abaixo não recolocam esses seis recortes como ausentes. M02 segue aberto.
+
 ## Triagem pós-M01 — planejamento do M02
 
 M01 concluído/publicado na tag m01, com ressalvas preservadas. Esta seção é a classificação vigente; vínculos M01 nas tabelas abaixo permanecem históricos, não reabrem o marco. A triagem original foi documental; execuções posteriores e cobertura constam em cada registro atualizado abaixo. Um defeito crítico identificado depois entra no backlog ativo, não aguarda QUALIDADE-01. Plano mínimo/decisões em [BACKLOG_M02.md](BACKLOG_M02.md); janela técnica futura em [QUALIDADE_01.md](QUALIDADE_01.md).
@@ -18,7 +22,7 @@ M01 concluído/publicado na tag m01, com ressalvas preservadas. Esta seção é 
 | REF08 — porta/Gate e ilustrações | Refinamento futuro | Preservar ilustrações, gatilhos e entrega m01; candidato pontual QUALIDADE-01 |
 | REF09 — arma/continuidade/pesado da adaga | Refinamento futuro | Pilotos aprovados mantidos; restante na fila QUALIDADE-01. Se um defeito impedir participante indispensável novo, tratar esse caso no M02 antes de multiplicá-lo |
 | REF10 — apresentação dos drops | Refinamento futuro | Menu aprovado preservado; candidato QUALIDADE-01 por lacuna concreta, separado de regras/catálogo |
-| REF11 — abordagem simultânea | Funcionamento e formação horizontal aprovados; raio ampliado para4tiles em13/12/2026 | [Contrato v0.5](plugins/Arena_Encounters.md#contrato-vigente-v05--grupo-local-e-contatos-13122026):200ms preservados, caminho local centrado no jogador sem cadeia, origem/recibo individual. Avaliação do raio4 e M02-BAL pendentes, sem matilha ou reforços posteriores |
+| REF11 — abordagem simultânea | Funcionamento e formação horizontal aprovados; raio ampliado para4tiles em13/12/2026 | [Contrato v0.5](plugins/Arena_Encounters.md#contrato-vigente-v05--grupo-local-e-contatos-13122026):200ms preservados, caminho local centrado no jogador sem cadeia, origem/recibo individual. Raio4 confirmado funcional pelo responsável; M02-BAL e demais avaliações integradas pendentes, sem matilha ou reforços posteriores |
 | REF12 — descanso | Refinamento futuro | Expansão integrada preservada. Fade, surpresa e respawn parcial continuam estudos distintos, fora do M02 mínimo. Sonho narrativo autorizado futuramente não implica passagem de horas/ataques |
 | REF13 — menu por toque | Refinamento futuro no alvo desktop | MOBILE-01.1, sem duplicação em QUALIDADE-01 |
 | REF14 — tela | Refinamento futuro | Parcela desktop candidata QUALIDADE-01; layout/paisagem/fullscreen mobile permanecem MOBILE-01.2/.3, não atendidos no M01 |

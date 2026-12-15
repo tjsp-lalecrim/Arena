@@ -18,3 +18,7 @@ Base: `origin/develop` c8abc67. Recorte autorizado isoladamente; não executa o 
 `tools/test-quest-notices.cjs` (Chrome headless, laboratório da dungeon, slot 18 descartável; `ARENA_URL` e `ARENA_EVIDENCE_DIR` opcionais). Cobre: início sem aviso; transição real com diálogo (aviso só depois); reconcile/takeKey repetidos sem duplicação; duas etapas sucessivas em ordem; save/load com aviso pendente e sem retroativos; conclusão durante batalha exibida ao voltar ao mapa com um único aviso; etapa por objetivo e conclusão final de MQ02; janela 560×430 com o cartão dentro do quadro.
 
 Capturas em [evidencias/qualidade-avisos-quests](evidencias/qualidade-avisos-quests/). Testes automatizados não substituem a aprovação visual/funcional do responsável.
+
+## Integração conjunta — 15/12/2026
+
+O aviso também pausa durante `ArenaRecovery.transitionActive()`: o fade transitório não integrava o `Scene_Map.isBusy()` nativo. A fila e a idade do cartão são preservadas, sem novas transições de quest ou escrita de save. Depois do descanso/narrativa, a apresentação retoma sem duplicar. Reprodução e resultado no [roteiro conjunto](ROTEIRO_AVALIACAO_QUALIDADE.md#integração-conjunta--15122026). Avaliação manual permanece pendente.

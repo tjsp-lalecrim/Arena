@@ -1,0 +1,393 @@
+{
+  "message": "page.waitForFunction: Timeout 25000ms exceeded.",
+  "checks": [
+    "Real New Game/creation/intro/cell; native walk and key interaction produce one notice after dialogue, no lab.",
+    "One normal refuge recovery/fade; queued/current quest notice pauses, then resumes once; brightness/movement restored.",
+    "Campaign menu -> equipment comparison cancel/commit -> attributes cancel/commit and inventory return -> skill consultation: no unintended costs; level2/weapon2 are explicit preparation fixtures.",
+    "Campaign native goblin contact/one transition, forced rare branch uses actual table; tag/summary, unique reward, normal save/load and no retroactive notices."
+  ],
+  "observed": {
+    "fade": [
+      {
+        "ms": 1,
+        "active": true,
+        "fade": 42,
+        "notice": 63,
+        "move": false
+      },
+      {
+        "ms": 17,
+        "active": true,
+        "fade": 64,
+        "notice": 15,
+        "move": false
+      },
+      {
+        "ms": 34,
+        "active": true,
+        "fade": 87,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 50,
+        "active": true,
+        "fade": 107,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 67,
+        "active": true,
+        "fade": 128,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 83,
+        "active": true,
+        "fade": 148,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 100,
+        "active": true,
+        "fade": 170,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 117,
+        "active": true,
+        "fade": 191,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 133,
+        "active": true,
+        "fade": 212,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 150,
+        "active": true,
+        "fade": 233,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 167,
+        "active": true,
+        "fade": 255,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 190,
+        "active": true,
+        "fade": 255,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 206,
+        "active": true,
+        "fade": 255,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 230,
+        "active": true,
+        "fade": 255,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 240,
+        "active": true,
+        "fade": 255,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 251,
+        "active": true,
+        "fade": 255,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 268,
+        "active": true,
+        "fade": 255,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 284,
+        "active": true,
+        "fade": 255,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 305,
+        "active": true,
+        "fade": 255,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 332,
+        "active": true,
+        "fade": 242,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 343,
+        "active": true,
+        "fade": 228,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 355,
+        "active": true,
+        "fade": 216,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 372,
+        "active": true,
+        "fade": 199,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 390,
+        "active": true,
+        "fade": 182,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 404,
+        "active": true,
+        "fade": 166,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 422,
+        "active": true,
+        "fade": 148,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 438,
+        "active": true,
+        "fade": 132,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 457,
+        "active": true,
+        "fade": 113,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 472,
+        "active": true,
+        "fade": 97,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 489,
+        "active": true,
+        "fade": 81,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 506,
+        "active": true,
+        "fade": 63,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 522,
+        "active": true,
+        "fade": 46,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 539,
+        "active": true,
+        "fade": 29,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 551,
+        "active": true,
+        "fade": 16,
+        "notice": 0,
+        "move": false
+      },
+      {
+        "ms": 569,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 593,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 606,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 622,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 636,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 654,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 670,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 687,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 705,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 721,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 737,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 753,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 770,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      }
+    ],
+    "loot": {
+      "rows": [
+        {
+          "kind": "gold",
+          "quantity": 2,
+          "category": "gold",
+          "rare": false,
+          "origin": "encounter/imperial-dungeons/imperial.enemy.04/generation/0"
+        },
+        {
+          "kind": "item",
+          "id": 2,
+          "quantity": 1,
+          "category": "potions",
+          "rare": false,
+          "origin": "encounter/imperial-dungeons/imperial.enemy.04/generation/0"
+        },
+        {
+          "kind": "armor",
+          "id": 1,
+          "quantity": 1,
+          "category": "equipment",
+          "rare": false,
+          "origin": "encounter/imperial-dungeons/imperial.enemy.04/generation/0"
+        },
+        {
+          "kind": "item",
+          "id": 5,
+          "quantity": 1,
+          "category": "rare",
+          "rare": true,
+          "origin": "encounter/imperial-dungeons/imperial.enemy.04/generation/0"
+        }
+      ],
+      "texts": [
+        "Recompensas · 25 EXP",
+        "G",
+        "Ouro",
+        "×2",
+        "Poção de cura",
+        "×1",
+        "Couraça de couro",
+        "×1",
+        "RARO",
+        "Livro de Cura",
+        "×1",
+        "Moedas adicionadas ao ouro do grupo.",
+        "Enter / toque: continuar · setas: detalhes"
+      ]
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,340 @@
+{
+  "message": "Quest notice must pause/hide during the rest transition: [{\"ms\":133,\"active\":true,\"fade\":213,\"notice\":255,\"move\":false},{\"ms\":156,\"active\":true,\"fade\":240,\"notice\":255,\"move\":false},{\"ms\":171,\"active\":true,\"fade\":255,\"notice\":255,\"move\":false},{\"ms\":196,\"active\":true,\"fade\":255,\"notice\":255,\"move\":false},{\"ms\":206,\"active\":true,\"fade\":255,\"notice\":255,\"move\":false},{\"ms\":213,\"active\":true,\"fade\":255,\"notice\":255,\"move\":false},{\"ms\":234,\"active\":true,\"fade\":255,\"notice\":255,\"move\":false},{\"ms\":250,\"active\":true,\"fade\":255,\"notice\":255,\"move\":false},{\"ms\":271,\"active\":true,\"fade\":255,\"notice\":255,\"move\":false},{\"ms\":288,\"active\":true,\"fade\":255,\"notice\":255,\"move\":false},{\"ms\":304,\"active\":true,\"fade\":255,\"notice\":255,\"move\":false},{\"ms\":334,\"active\":true,\"fade\":242,\"notice\":255,\"move\":false},{\"ms\":357,\"active\":true,\"fade\":214,\"notice\":255,\"move\":false},{\"ms\":364,\"active\":true,\"fade\":207,\"notice\":255,\"move\":false},{\"ms\":372,\"active\":true,\"fade\":199,\"notice\":255,\"move\":false},{\"ms\":381,\"active\":true,\"fade\":199,\"notice\":255,\"move\":false},{\"ms\":402,\"active\":true,\"fade\":168,\"notice\":255,\"move\":false},{\"ms\":420,\"active\":true,\"fade\":151,\"notice\":255,\"move\":false},{\"ms\":437,\"active\":true,\"fade\":133,\"notice\":255,\"move\":false},{\"ms\":453,\"active\":true,\"fade\":116,\"notice\":255,\"move\":false},{\"ms\":470,\"active\":true,\"fade\":99,\"notice\":255,\"move\":false},{\"ms\":486,\"active\":true,\"fade\":83,\"notice\":255,\"move\":false},{\"ms\":502,\"active\":true,\"fade\":66,\"notice\":255,\"move\":false},{\"ms\":517,\"active\":true,\"fade\":51,\"notice\":255,\"move\":false},{\"ms\":534,\"active\":true,\"fade\":34,\"notice\":255,\"move\":false},{\"ms\":550,\"active\":true,\"fade\":17,\"notice\":255,\"move\":false}]",
+  "checks": [
+    "Real New Game/creation/intro/cell; native walk and key interaction produce one notice after dialogue, no lab."
+  ],
+  "observed": {
+    "fade": [
+      {
+        "ms": 0,
+        "active": true,
+        "fade": 41,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 16,
+        "active": true,
+        "fade": 62,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 32,
+        "active": true,
+        "fade": 84,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 49,
+        "active": true,
+        "fade": 105,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 66,
+        "active": true,
+        "fade": 126,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 82,
+        "active": true,
+        "fade": 147,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 98,
+        "active": true,
+        "fade": 168,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 116,
+        "active": true,
+        "fade": 191,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 133,
+        "active": true,
+        "fade": 213,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 156,
+        "active": true,
+        "fade": 240,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 171,
+        "active": true,
+        "fade": 255,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 196,
+        "active": true,
+        "fade": 255,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 206,
+        "active": true,
+        "fade": 255,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 213,
+        "active": true,
+        "fade": 255,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 234,
+        "active": true,
+        "fade": 255,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 250,
+        "active": true,
+        "fade": 255,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 271,
+        "active": true,
+        "fade": 255,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 288,
+        "active": true,
+        "fade": 255,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 304,
+        "active": true,
+        "fade": 255,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 334,
+        "active": true,
+        "fade": 242,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 357,
+        "active": true,
+        "fade": 214,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 364,
+        "active": true,
+        "fade": 207,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 372,
+        "active": true,
+        "fade": 199,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 381,
+        "active": true,
+        "fade": 199,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 402,
+        "active": true,
+        "fade": 168,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 420,
+        "active": true,
+        "fade": 151,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 437,
+        "active": true,
+        "fade": 133,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 453,
+        "active": true,
+        "fade": 116,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 470,
+        "active": true,
+        "fade": 99,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 486,
+        "active": true,
+        "fade": 83,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 502,
+        "active": true,
+        "fade": 66,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 517,
+        "active": true,
+        "fade": 51,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 534,
+        "active": true,
+        "fade": 34,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 550,
+        "active": true,
+        "fade": 17,
+        "notice": 255,
+        "move": false
+      },
+      {
+        "ms": 568,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 584,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 600,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 617,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 634,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 650,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 667,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 684,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 700,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 717,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 734,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 750,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      },
+      {
+        "ms": 769,
+        "active": false,
+        "fade": 0,
+        "notice": 255,
+        "move": true
+      }
+    ]
+  },
+  "errors": []
+}

@@ -1,0 +1,331 @@
+[
+  {
+    "ms": 0,
+    "active": true,
+    "fade": 22,
+    "notice": 111,
+    "move": false
+  },
+  {
+    "ms": 13,
+    "active": true,
+    "fade": 42,
+    "notice": 63,
+    "move": false
+  },
+  {
+    "ms": 30,
+    "active": true,
+    "fade": 62,
+    "notice": 15,
+    "move": false
+  },
+  {
+    "ms": 47,
+    "active": true,
+    "fade": 85,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 63,
+    "active": true,
+    "fade": 106,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 79,
+    "active": true,
+    "fade": 126,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 102,
+    "active": true,
+    "fade": 154,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 119,
+    "active": true,
+    "fade": 176,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 135,
+    "active": true,
+    "fade": 196,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 152,
+    "active": true,
+    "fade": 218,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 168,
+    "active": true,
+    "fade": 238,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 186,
+    "active": true,
+    "fade": 255,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 203,
+    "active": true,
+    "fade": 255,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 218,
+    "active": true,
+    "fade": 255,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 234,
+    "active": true,
+    "fade": 255,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 252,
+    "active": true,
+    "fade": 255,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 268,
+    "active": true,
+    "fade": 255,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 286,
+    "active": true,
+    "fade": 255,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 299,
+    "active": true,
+    "fade": 255,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 315,
+    "active": true,
+    "fade": 255,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 336,
+    "active": true,
+    "fade": 251,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 351,
+    "active": true,
+    "fade": 236,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 368,
+    "active": true,
+    "fade": 217,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 384,
+    "active": true,
+    "fade": 201,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 402,
+    "active": true,
+    "fade": 183,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 418,
+    "active": true,
+    "fade": 167,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 434,
+    "active": true,
+    "fade": 150,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 453,
+    "active": true,
+    "fade": 131,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 467,
+    "active": true,
+    "fade": 116,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 484,
+    "active": true,
+    "fade": 99,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 502,
+    "active": true,
+    "fade": 81,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 517,
+    "active": true,
+    "fade": 65,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 534,
+    "active": true,
+    "fade": 48,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 551,
+    "active": true,
+    "fade": 31,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 567,
+    "active": true,
+    "fade": 14,
+    "notice": 0,
+    "move": false
+  },
+  {
+    "ms": 585,
+    "active": false,
+    "fade": 0,
+    "notice": 255,
+    "move": true
+  },
+  {
+    "ms": 601,
+    "active": false,
+    "fade": 0,
+    "notice": 255,
+    "move": true
+  },
+  {
+    "ms": 619,
+    "active": false,
+    "fade": 0,
+    "notice": 255,
+    "move": true
+  },
+  {
+    "ms": 634,
+    "active": false,
+    "fade": 0,
+    "notice": 255,
+    "move": true
+  },
+  {
+    "ms": 652,
+    "active": false,
+    "fade": 0,
+    "notice": 255,
+    "move": true
+  },
+  {
+    "ms": 667,
+    "active": false,
+    "fade": 0,
+    "notice": 255,
+    "move": true
+  },
+  {
+    "ms": 684,
+    "active": false,
+    "fade": 0,
+    "notice": 255,
+    "move": true
+  },
+  {
+    "ms": 705,
+    "active": false,
+    "fade": 0,
+    "notice": 255,
+    "move": true
+  },
+  {
+    "ms": 717,
+    "active": false,
+    "fade": 0,
+    "notice": 255,
+    "move": true
+  },
+  {
+    "ms": 734,
+    "active": false,
+    "fade": 0,
+    "notice": 255,
+    "move": true
+  },
+  {
+    "ms": 751,
+    "active": false,
+    "fade": 0,
+    "notice": 255,
+    "move": true
+  },
+  {
+    "ms": 768,
+    "active": false,
+    "fade": 0,
+    "notice": 255,
+    "move": true
+  }
+]

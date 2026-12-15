@@ -44,7 +44,8 @@ var ArenaQuestNotices;
  }
  function safe(scene){
   return scene instanceof Scene_Map&&scene.isActive()&&!SceneManager.isSceneChanging()&&!$gameMessage.isBusy()&&!$gameMap.isEventRunning()&&
-   !$gamePlayer.isTransferring()&&!$gameParty.inBattle()&&!scene.isBusy()&&!(scene._encounterEffectDuration>0);
+   !$gamePlayer.isTransferring()&&!$gameParty.inBattle()&&!scene.isBusy()&&!(scene._encounterEffectDuration>0)&&
+   !(window.ArenaRecovery&&ArenaRecovery.transitionActive&&ArenaRecovery.transitionActive());
  }
  // Small HUD card: same palette as Diário; outline diamond for step, filled for quest.
  function Sprite_ArenaQuestNotice(){this.initialize.apply(this,arguments);}

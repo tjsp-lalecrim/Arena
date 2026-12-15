@@ -1,6 +1,28 @@
 # Roteiro de avaliação conjunta — melhorias de qualidade
 
-Preparado em 15/12/2026 sobre `origin/develop` c8abc67. Documento de avaliação, sem integração: nenhuma branch foi mesclada. Revisão e integração ficam com o Codex principal. Testes manuais de todas as entregas, exceto a aprovação visual da comparação de equipamentos, continuam pendentes e sem aprovação presumida.
+## Integração conjunta — 15/12/2026
+
+As oito branches foram reunidas em `feature/m02-integracao-qualidade-claude`, a partir de `develop c8abc67`; merges preservados até `6031ec8`. SHAs remotos conferidos antes da integração: comparação `992749c`, avisos `be5cd5f`, atributos `ff3fece`, descanso `2dd57bd`, loot `ebcca51`, habilidades `4b6194f`, análise `e25e9a5` e roteiro `404818b`. A análise do menu permanece **proposta documental**: nenhum comando foi removido/reordenado e nenhuma tela Personagem foi criada.
+
+**Aprovação recebida:** comparação de equipamentos aprovada visualmente pelo responsável; referência local `doc/prints/aprovacao-comparacao-equipamentos-bbbef5d9.png`. As demais cinco melhorias continuam com avaliação manual/visual adiada. A integração técnica não substitui esses aceites nem encerra M02. Agrupamento com raio4 confirmado anteriormente;200ms/caminho local/sem cadeia e correções A3/C3 de Stonekeep preservados.
+
+**Revisão e verificações:** seis testes focais executados sobre a árvore integrada ([resultados](evidencias/qualidade-integrada-v01/focais.json)), além de [uma mesma sessão de campanha](evidencias/qualidade-integrada-v01/campanha.json) com Novo Jogo/criação/introdução, chave, comparação/cancelamento/confirmação, atributos/retorno, consulta sem custo, contato real de goblin, resumo de loot, vitória/recibo únicos, save/load, porta da cela/Gate/continuação para Rihad, cama e visão de Ria. Preparação controlada de nível2/arma2, posições de porta/Gate/pousada, rolagem rara e vitória HP0 estão identificadas: não representam teste integral das dungeons ou balanceamento. Perfil Chrome descartável e slot29 isolado; nenhum save pessoal.
+
+**Correção conjunta:** o aviso que já estava visível continuava sobre o fade do descanso. `Arena_QuestNotices.safe` agora pausa/oculta a apresentação enquanto `ArenaRecovery.transitionActive()` estiver ativo, conservando fila, idade e deduplicação; depois retoma. [Reprodução anterior](evidencias/qualidade-integrada-v01/antes-aviso-durante-descanso.json) e [traço posterior](evidencias/qualidade-integrada-v01/notificacao-descanso.json). Descanso não duplica a recuperação; Ria assume a narrativa sem fade residual, e seu único aviso aparece depois de voltar ao mapa. Repetidos os focais de descanso e avisos após o ajuste. Os arquivos `falha-conjunta.*` preservam tentativas iniciais de sincronização da automação; o resultado vigente é `campanha.json`.
+
+O registro mantém todas as entradas anteriores, com **um único** `Arena_QuestNotices`, após Journal e antes de Recovery. Exportação aditiva `ArenaBattleUI.itemIcon`; regras/tabelas de atributos, habilidades, progressão, loot e combate sem alteração. Dados/mapas/namespace/estrutura de save não mudaram. As oito worktrees originais foram preservadas;40 arquivos locais modificados na worktree de descanso não entraram na integração.
+
+### Percurso público curto, sem laboratório
+
+1. Retomar uma partida da campanha ou iniciar **Novo Jogo**. Na cela, pegar a chave e abrir a porta: um aviso por etapa, após fechar o texto, sem confirmação adicional.
+2. Abrir **Habilidade**: consultar técnicas/Magias, custos e categorias; Enter em técnica de combate não gasta recurso. Esc retorna à categorias e ao menu. Conferir também em janela menor.
+3. Vencer um encontro e conferir **Recompensas**. Linhas comuns continuam normais; `RARO` acompanha somente metadado/rolagem já existente. A raridade não é garantida no teste manual: não repetir combates indefinidamente para obtê-la; capturas técnicas identificadas já cobrem esse ramo.
+4. Com recursos gastos, usar um refúgio: escurecer/clarear (~600ms), recuperação integral única e retorno dos controles. Avisos aguardam o fim do fade. Enter repetido não repete o descanso. No nível2+, Item → Atributos: montar/cancelar e confirmar um conjunto; voltar ao inventário. Comparação de equipamento pode ser consultada sem reabrir sua aprovação visual.
+5. Retomar um save **em Rihad, nível2+, antes da visão**. Seguir o informante/placas Pousada até a cama, descansar e ler Ria. Depois deve aparecer um único aviso da etapa. Salvar/carregar e descansar novamente: recuperação preservada, visão e aviso não se repetem. Um save posterior à visão serve para testar o descanso comum, mas não reproduz a primeira apresentação.
+
+Debug permanece habilitado só no desenvolvimento; o pacote público usa perfil de jogador desabilitado. Mesma origem `https://tjsp-lalecrim.github.io/Arena/` e namespace `arena:m01:save-v1`, sem limpar dados. Versão/manifesto/execução pública em [PAGES_INFRA](PAGES_INFRA.md); publicação não é release.
+
+As seções seguintes preservam o inventário e o roteiro preparatório de Claude. A seção de laboratórios vale somente no ambiente de desenvolvimento; não é requisito para avaliar a prévia pública. A sequência sugerida foi utilizada, não é uma nova ordem de implementação.
 
 ## 1. Entregas
 
