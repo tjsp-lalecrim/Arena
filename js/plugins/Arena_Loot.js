@@ -1,9 +1,11 @@
 /*:
- * @plugindesc v0.4.0 Loot por origem/geração, grupos e fallback variável de tesouros.
+ * @plugindesc v0.4.1 Loot por origem/geração, grupos e fallback variável de tesouros.
  * @author Codex
  * @help Após MV_LootRules, Arena_Inventory e Arena_Persistence. Config: ArenaLoot.json.
  * EXP nativa preservada; ouro/drops nativos substituídos, nunca somados.
  * ArenaLoot.snapshot/collectPending/recoverSource/startLab. Sem plugins externos.
+ * Resumo: destaca como raro só a linha com rare=true do sorteio (ramo raro de
+ * MV_LootRules) ou item com <ArenaRare> no banco; nunca pelo nome.
  */
 var ArenaLoot;
 (function(){
@@ -83,14 +85,25 @@ var ArenaLoot;
     BattleManager.processVictory=function(){if(this._arenaVictoryHandled||!$gameTroop.isAllDead()||$gameParty.isAllDead())return;this._arenaVictory=true;try{victory.apply(this,arguments);this._arenaVictoryHandled=true;}finally{this._arenaVictory=false;}};
     var busy=BattleManager.isBusy;
     BattleManager.isBusy=function(){return !!this._arenaLootDisplay||busy.apply(this,arguments);};
+    // Rarity comes only from existing metadata: the roll's rare branch flag or the
+    // database <ArenaRare> tag. Names, categories and item types are never used.
+    function rareRow(row){if(!row||row.kind==='gold')return false;if(row.rare===true)return true;var item=object(row);return !!(item&&item.meta&&item.meta.ArenaRare);}
+    ArenaLoot.isRareRow=rareRow;
     function aggregate(record){var result=[],keys={};record.received.concat(record.pending.map(function(r){return Object.assign({},r,{waiting:true});})).forEach(function(r){var key=[r.kind,r.id,r.rare,r.waiting].join(':');if(keys[key]!==undefined)result[keys[key]].quantity+=r.quantity;else{keys[key]=result.length;result.push(Object.assign({},r));}});return result;}
     function Summary(){this.initialize.apply(this,arguments);}
     Summary.prototype=Object.create(Window_Selectable.prototype);Summary.prototype.constructor=Summary;
     Summary.prototype.standardPadding=function(){return 16;};Summary.prototype.itemHeight=function(){return 44;};Summary.prototype.maxItems=function(){return Math.max(1,(this._rows||[]).length);};Summary.prototype.maxPageRows=function(){return Math.floor((this.contentsHeight()-122)/this.itemHeight());};
     Summary.prototype.itemRect=function(n){var r=Window_Selectable.prototype.itemRect.call(this,n);r.y+=90;return r;};
     Summary.prototype.refresh=function(){this.contents.clear();if(!this._rows)return;this.contents.fontSize=23;this.resetTextColor();this.contents.drawText('Recompensas · '+this._exp+' EXP',0,0,this.contentsWidth(),29);this.drawAllItems();this.updateHelp();this.changeTextColor('#b6bcad');this.contents.fontSize=16;this.contents.drawText('Enter / toque: continuar · setas: detalhes',0,this.contentsHeight()-27,this.contentsWidth(),25,'center');};
-    Summary.prototype.updateHelp=function(){if(!this._rows)return;var r=this._rows[this.index()],item=r&&object(r),text=r?(r.waiting?'Reserva salva: entrega automática quando houver espaço.':item?item.description:'Moedas adicionadas ao ouro do grupo.'):'Nenhuma recompensa de loot nesta batalha.';this.contents.clearRect(0,34,this.contentsWidth(),50);this.contents.fontSize=16;this.changeTextColor('#c4cabd');var words=text.split(/\s+/),line='',rows=[];words.forEach(function(word){var next=line?line+' '+word:word;if(this.textWidth(next)>this.contentsWidth()&&line){rows.push(line);line=word;}else line=next;},this);if(line)rows.push(line);rows.slice(0,2).forEach(function(s,i){this.contents.drawText(s,0,34+i*23,this.contentsWidth(),23);},this);this.resetTextColor();};
-    Summary.prototype.drawItem=function(n){var r=this.itemRect(n),row=this._rows[n];this.contents.fillRect(r.x+2,r.y,r.width-4,42,'rgba(18,39,41,.85)');this.contents.fontSize=19;this.resetTextColor();if(!row){this.contents.drawText('Sem recompensas',r.x+12,r.y,r.width-24,40);return;}var item=object(row);if(item)ArenaInventory.drawItemIcon(this,item,r.x+8,r.y+6,28);else{this.changeTextColor('#d4bc72');this.contents.drawText('G',r.x+8,r.y,28,40,'center');this.resetTextColor();}var name=item?item.name:'Ouro';if(row.waiting)name='Reserva · '+name;this.contents.drawText(name,r.x+48,r.y,r.width-135,40);this.contents.drawText('×'+row.quantity,r.x+r.width-85,r.y,75,40,'right');};
+    Summary.prototype.updateHelp=function(){if(!this._rows)return;var r=this._rows[this.index()],item=r&&object(r),text=r?(r.waiting?'Reserva salva: entrega automática quando houver espaço.':item?item.description:'Moedas adicionadas ao ouro do grupo.'):'Nenhuma recompensa de loot nesta batalha.';if(rareRow(r))text='Item raro. '+text;this.contents.clearRect(0,34,this.contentsWidth(),50);this.contents.fontSize=16;this.changeTextColor('#c4cabd');var words=text.split(/\s+/),line='',rows=[];words.forEach(function(word){var next=line?line+' '+word:word;if(this.textWidth(next)>this.contentsWidth()&&line){rows.push(line);line=word;}else line=next;},this);if(line)rows.push(line);rows.slice(0,2).forEach(function(s,i){this.contents.drawText(s,0,34+i*23,this.contentsWidth(),23);},this);this.resetTextColor();};
+    Summary.prototype.drawItem=function(n){var r=this.itemRect(n),row=this._rows[n],rare=rareRow(row),c=this.contents;c.fillRect(r.x+2,r.y,r.width-4,42,rare?(n===this.index()?'rgba(96,78,36,.85)':'rgba(52,42,20,.85)'):'rgba(18,39,41,.85)');c.fontSize=19;this.resetTextColor();if(!row){c.drawText('Sem recompensas',r.x+12,r.y,r.width-24,40);return;}
+        // Rare rows: warm tint, gold edge and a text tag, so the cue never relies on colour alone.
+        if(rare)c.fillRect(r.x+2,r.y,4,42,'#d4bc72'); // Edge only: the native cursor frame stays visible on focus.
+        var item=object(row);if(item)ArenaInventory.drawItemIcon(this,item,r.x+8,r.y+6,28);else{this.changeTextColor('#d4bc72');c.drawText('G',r.x+8,r.y,28,40,'center');this.resetTextColor();}var name=item?item.name:'Ouro';if(row.waiting)name='Reserva · '+name;
+        var tag=0;if(rare){c.fontSize=15;tag=Math.ceil(this.textWidth('RARO'))+16;var tx=r.x+r.width-91-tag;c.fillRect(tx,r.y+10,tag,22,'#d4bc72');c.fillRect(tx+1,r.y+11,tag-2,20,'rgba(30,24,10,1)');this.changeTextColor('#ecd795');c.drawText('RARO',tx,r.y+10,tag,22,'center');c.fontSize=19;this.changeTextColor('#f0dc9c');tag+=8;}
+        c.drawText(name,r.x+48,r.y,r.width-135-tag,40);this.resetTextColor();c.drawText('×'+row.quantity,r.x+r.width-85,r.y,75,40,'right');};
+    // A rare row's tint would mute the native cursor, so it is redrawn lighter while focused.
+    Summary.prototype.select=function(n){var old=this.index();Window_Selectable.prototype.select.call(this,n);if(this._rows&&this.contents)[old,this.index()].forEach(function(i){if(i>=0&&rareRow(this._rows[i]))this.redrawItem(i);},this);};
     Summary.prototype.onTouch=function(triggered){if(triggered)this.processOk();};
     var create=Scene_Battle.prototype.createAllWindows;
     Scene_Battle.prototype.createAllWindows=function(){create.apply(this,arguments);this._arenaLootWindow=new Summary(88,96,640,430);ArenaBattleUI.theme(this._arenaLootWindow);this._arenaLootWindow.hide();this._arenaLootWindow.deactivate();var close=function(){this._arenaLootWindow.hide();this._arenaLootWindow.deactivate();BattleManager._arenaLootDisplay=null;Input.update();TouchInput.update();}.bind(this);this._arenaLootWindow.setHandler('ok',close);this._arenaLootWindow.setHandler('cancel',close);this.addWindow(this._arenaLootWindow);};
