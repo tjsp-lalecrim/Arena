@@ -1,18 +1,18 @@
 {
-  "id": 49585704278,
-  "html_url": "https://github.com/tjsp-lalecrim/Arena/actions/runs/49585704278",
-  "head_sha": "6f05a82d58d58d08bc134501f2e5e0d862ecb951",
+  "id": 49587207926,
+  "html_url": "https://github.com/tjsp-lalecrim/Arena/actions/runs/49587207926",
+  "head_sha": "6fcea43653c8bc7213b6934956d7771f5d9bfb0a",
   "display_title": "Pages preview 205e472cae9f146af6514963b0601e26d232774b (publicar=true)",
   "status": "completed",
-  "conclusion": "failure",
-  "created_at": "2026-12-15T16:10:37Z",
-  "updated_at": "2026-12-15T16:12:28Z",
+  "conclusion": "success",
+  "created_at": "2026-12-15T16:17:20Z",
+  "updated_at": "2026-12-15T16:19:53Z",
   "jobs": [
     {
-      "id": 152688967695,
+      "id": 152694337496,
       "name": "build",
       "status": "completed",
-      "conclusion": "failure",
+      "conclusion": "success",
       "steps": [
         {
           "name": "Set up job",
@@ -42,17 +42,17 @@
         {
           "name": "Conferir checkout, empacotar duas vezes e validar no Linux",
           "status": "completed",
-          "conclusion": "failure"
+          "conclusion": "success"
         },
         {
           "name": "Enviar somente a raiz do pacote de execucao",
           "status": "completed",
-          "conclusion": "skipped"
+          "conclusion": "success"
         },
         {
           "name": "Post Node",
           "status": "completed",
-          "conclusion": "skipped"
+          "conclusion": "success"
         },
         {
           "name": "Post Codigo exato selecionado",
@@ -72,11 +72,32 @@
       ]
     },
     {
-      "id": 152690401237,
+      "id": 152696098738,
       "name": "deploy",
       "status": "completed",
-      "conclusion": "skipped",
-      "steps": []
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Ler configuracao Pages previamente habilitada pelo responsavel",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Publicar o artefato validado nesta execucao",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
     }
   ]
 }
