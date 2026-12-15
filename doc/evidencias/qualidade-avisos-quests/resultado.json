@@ -1,0 +1,16 @@
+{
+ "browser": "159.0.8154.58",
+ "url": "http://127.0.0.1:8791/",
+ "checks": [
+  "lab start arms baseline at stage 10 without retroactive notices",
+  "step notice queued during dialogue, shown after it with quest title and step text; player keeps control",
+  "repeated reconcile/takeKey emits no duplicate",
+  "successive step transitions shown one after another in order",
+  "load re-arms baseline: pending/retroactive notices (MQ01 30, MQ02 20) not shown",
+  "completion during battle shown only after return to map; single quest notice (final step absorbed)",
+  "objective-only step notice, then final MQ02 completion with remaining step absorbed",
+  "smaller window: canvas 560x428, card 420x76 inside 816x624"
+ ],
+ "errors": [],
+ "isolation": "Disposable Chrome context, lab new game, slot 18"
+}
